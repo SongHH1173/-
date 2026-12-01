@@ -40,7 +40,7 @@ python3 -m http.server 3000
 ## 2. 스키마와 시드 넣기
 
 1. 좌측 **SQL Editor** → **New query**
-2. `supabase/schema.sql` 전체를 붙여넣고 **Run** (테이블 7개 + RLS + 뷰 3개 + 함수 4개)
+2. `supabase/schema.sql` 전체를 붙여넣고 **Run** (테이블 7개 + RLS + 집계 뷰 6개·국가별 3개 포함 + 함수 4개). v9로 이미 배포했다면 같은 파일을 다시 Run — `country` 열과 국가별 뷰만 추가되고 데이터는 그대로 남습니다.
 3. 이어서 `supabase/seed.sql` 전체를 붙여넣고 **Run** → 기본 124종
 4. 확인:
 

@@ -165,9 +165,20 @@
   var raw = localStorage.getItem("ramenDex:v3") || "";
   var data = null;
   try { data = JSON.parse(raw); } catch (e) {}
+  /* v10에서 추가된 국가 저장분(country·countryPicked)은 v8 스냅샷에 없는 필드라
+     비교용 코어에서 빼고 나머지 저장 내용만 대조한다. */
+  var core = data ? JSON.parse(JSON.stringify(data)) : null;
+  if (core) {
+    delete core.country;
+    delete core.countryPicked;
+    Object.keys(core.reviews || {}).forEach(function (k) {
+      (core.reviews[k] || []).forEach(function (r) { delete r.country; });
+    });
+  }
+  var coreRaw = core ? JSON.stringify(core) : "";
   R.local = {
-    bytes: raw.length,
-    hash: hash(raw),
+    bytes: coreRaw.length,
+    hash: hash(coreRaw),
     lang: data ? data.lang : null,
     reviewItems: data ? Object.keys(data.reviews || {}) : [],
     reviewCount: data ? Object.keys(data.reviews || {}).reduce(function (n, k) { return n + (data.reviews[k] || []).length; }, 0) : 0,

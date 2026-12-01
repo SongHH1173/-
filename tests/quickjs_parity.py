@@ -86,6 +86,10 @@ def sync_catalog(v8_src, v9_src):
 # 데이터/동작 비교와 무관한 알려진 차이라 해시 비교에서 제외한다.
 SKIP_HASH_KEYS = {"sheet"}
 
+# v10부터 영어 모드의 구매 링크는 국내 몰이 아니라 Amazon·Yamibuy·YesStyle로 바뀐다.
+# 그래서 영어 전환 뒤의 목록·가격 화면은 v8과 다른 것이 정상이다.
+SKIP_TAG_HASH = {("afterEnglish", "grid"), ("afterEnglish", "price")}
+
 
 def main():
     dump = "--dump" in sys.argv
@@ -115,7 +119,7 @@ def main():
     checks = 0
     for tag in sorted(v8["hashes"]):
         for key in sorted(v8["hashes"][tag]):
-            if key in SKIP_HASH_KEYS:
+            if key in SKIP_HASH_KEYS or (tag, key) in SKIP_TAG_HASH:
                 continue
             checks += 1
             a = v8["hashes"][tag][key]

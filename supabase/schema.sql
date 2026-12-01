@@ -133,6 +133,8 @@ create table if not exists public.ramen_reviews (
   heat        smallint not null default 1 check (heat between 0 and 5),
   body        text not null default '' check (char_length(body) <= 200),
   taste       jsonb,
+  -- 평가를 남긴 이용자의 국가 (나라별 인기 순위 집계용)
+  country     text not null default 'KR' check (country ~ '^[A-Z]{2}$'),
   created_at  timestamptz not null default now()
 );
 
@@ -168,6 +170,8 @@ create table if not exists public.user_top5 (
   item_id    text not null references public.ramen_items(id) on delete cascade,
   rank       smallint not null check (rank between 1 and 5),
   weight     smallint not null default 0 check (weight between 0 and 5),
+  -- TOP5 를 만든 이용자의 국가
+  country    text not null default 'KR' check (country ~ '^[A-Z]{2}$'),
   updated_at timestamptz not null default now(),
   primary key (user_id, rank),
   unique (user_id, item_id)
@@ -458,6 +462,77 @@ end $$;
 grant select on public.ramen_item_stats to anon, authenticated;
 grant select on public.user_top5_weights to anon, authenticated;
 grant select on public.discontinued_vote_counts to anon, authenticated;
+
+-- -------------------------------------------------------------
+-- 6-b. 나라별 인기 순위 (기존 배포 DB용 마이그레이션)
+--   이미 만들어진 테이블에도 country 열을 더한다. 기본값은 'KR'.
+-- -------------------------------------------------------------
+alter table public.ramen_reviews add column if not exists country text not null default 'KR';
+alter table public.user_top5    add column if not exists country text not null default 'KR';
+
+do $$
+begin
+  begin
+    alter table public.ramen_reviews add constraint ramen_reviews_country_ok check (country ~ '^[A-Z]{2}$');
+  exception when duplicate_object then null; when others then null;
+  end;
+  begin
+    alter table public.user_top5 add constraint user_top5_country_ok check (country ~ '^[A-Z]{2}$');
+  exception when duplicate_object then null; when others then null;
+  end;
+end $$;
+
+create index if not exists ramen_reviews_country_idx on public.ramen_reviews (country, item_id);
+create index if not exists user_top5_country_idx on public.user_top5 (country, item_id);
+
+-- 국가별 집계 뷰 (공개 읽기용)
+--   * user_top5_country_weights : 나라별 TOP5 가중치 합계
+--   * ramen_review_country_stats: 나라별 리뷰 수·평균 별점
+--   * ramen_country_rank_input  : 앱 점수식(리뷰 가중치 + TOP5)을 그대로 계산한 재료
+create or replace view public.user_top5_country_weights as
+select item_id,
+       country,
+       sum(weight)::int as total_weight,
+       count(*)::int    as voters
+  from public.user_top5
+ group by item_id, country;
+
+create or replace view public.ramen_review_country_stats as
+select r.item_id,
+       r.country,
+       count(*)::int                                     as review_count,
+       coalesce(round(avg(r.stars)::numeric, 2), 0)::float8 as avg_stars
+  from public.ramen_reviews r
+ group by r.item_id, r.country;
+
+create or replace view public.ramen_country_rank_input as
+select coalesce(t.item_id, s.item_id) as item_id,
+       coalesce(t.country, s.country) as country,
+       coalesce(t.total_weight, 0)    as top5_weight,
+       coalesce(s.review_count, 0)    as review_count,
+       coalesce(s.avg_stars, 0)       as avg_stars,
+       -- 앱과 같은 가중치: TOP5 포인트 + 리뷰(0.8 + (별점-3)*0.5) 합
+       (coalesce(t.total_weight, 0)
+        + coalesce(s.review_count, 0) * 0.8
+        + (coalesce(s.avg_stars, 0) - 3) * 0.5 * coalesce(s.review_count, 0))::float8 as country_score
+  from public.user_top5_country_weights t
+  full join public.ramen_review_country_stats s
+    on s.item_id = t.item_id and s.country = t.country;
+
+do $$
+declare v text;
+begin
+  foreach v in array array['user_top5_country_weights','ramen_review_country_stats','ramen_country_rank_input'] loop
+    begin
+      execute format('alter view public.%I set (security_invoker = true)', v);
+    exception when others then null;  -- PG 15 미만이면 무시
+    end;
+  end loop;
+end $$;
+
+grant select on public.user_top5_country_weights to anon, authenticated;
+grant select on public.ramen_review_country_stats to anon, authenticated;
+grant select on public.ramen_country_rank_input to anon, authenticated;
 
 commit;
 

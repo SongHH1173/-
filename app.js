@@ -3,14 +3,22 @@
    라면 37종: 실제 제품, 봉지/컵 형태, 8각 맛 지표, 가격 예시
    ========================================================= */
 const AXES = [
-  {k:"heat",  ko:"매운맛",    en:"Heat",  sk:"매운맛", se:"Heat"},
-  {k:"salt",  ko:"짠맛",      en:"Salt",  sk:"짠맛",   se:"Salt"},
-  {k:"savor", ko:"감칠맛",    en:"Umami", sk:"감칠",   se:"Umami"},
-  {k:"nutty", ko:"고소함",    en:"Nutty", sk:"고소",   se:"Nutty"},
-  {k:"sweet", ko:"단맛",      en:"Sweet", sk:"단맛",   se:"Sweet"},
-  {k:"body",  ko:"진한 맛",   en:"Body",  sk:"진함",   se:"Body"},
-  {k:"noodle",ko:"면 쫄깃함", en:"Chew",  sk:"면",     se:"Chew"},
-  {k:"arom",  ko:"향신·알싸함",en:"Aroma",sk:"향신",   se:"Aroma"}
+  {k:"heat",  n:{ko:"매운맛",en:"Heat",zh:"辣度",ja:"辛さ",th:"ความเผ็ด",vi:"Độ cay",es:"Picante"},
+               s:{ko:"매운맛",en:"Heat",zh:"辣",ja:"辛",th:"เผ็ด",vi:"Cay",es:"Picante"}},
+  {k:"salt",  n:{ko:"짠맛",en:"Salt",zh:"咸味",ja:"しょっぱさ",th:"ความเค็ม",vi:"Vị mặn",es:"Salado"},
+               s:{ko:"짠맛",en:"Salt",zh:"咸",ja:"塩",th:"เค็ม",vi:"Mặn",es:"Salado"}},
+  {k:"savor", n:{ko:"감칠맛",en:"Umami",zh:"鲜味",ja:"うま味",th:"อูมามิ",vi:"Vị umami",es:"Umami"},
+               s:{ko:"감칠",en:"Umami",zh:"鲜",ja:"うま味",th:"อูมามิ",vi:"Umami",es:"Umami"}},
+  {k:"nutty", n:{ko:"고소함",en:"Nutty",zh:"坚果香",ja:"香ばしさ",th:"ความมันหอม",vi:"Vị bùi",es:"Nuez"},
+               s:{ko:"고소",en:"Nutty",zh:"坚果",ja:"香ばし",th:"มันหอม",vi:"Bùi",es:"Nuez"}},
+  {k:"sweet", n:{ko:"단맛",en:"Sweet",zh:"甜味",ja:"甘さ",th:"ความหวาน",vi:"Vị ngọt",es:"Dulce"},
+               s:{ko:"단맛",en:"Sweet",zh:"甜",ja:"甘",th:"หวาน",vi:"Ngọt",es:"Dulce"}},
+  {k:"body",  n:{ko:"진한 맛",en:"Body",zh:"浓郁",ja:"コク",th:"รสเข้มข้น",vi:"Đậm đà",es:"Cuerpo"},
+               s:{ko:"진함",en:"Body",zh:"浓",ja:"コク",th:"เข้มข้น",vi:"Đậm",es:"Cuerpo"}},
+  {k:"noodle",n:{ko:"면 쫄깃함",en:"Chew",zh:"面条筋道",ja:"麺の弾力",th:"เส้นเหนียวนุ่ม",vi:"Độ dai sợi mì",es:"Textura"},
+               s:{ko:"면",en:"Chew",zh:"面",ja:"麺",th:"เส้น",vi:"Mì",es:"Textura"}},
+  {k:"arom",  n:{ko:"향신·알싸함",en:"Aroma",zh:"辛香",ja:"薬味・ピリ辛",th:"กลิ่นเครื่องเทศ",vi:"Thơm cay",es:"Especias"},
+               s:{ko:"향신",en:"Aroma",zh:"香辛",ja:"薬味",th:"香料",vi:"Gia vị",es:"Especias"}}
 ];
 
 const RAMEN = [
@@ -2287,7 +2295,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v9","Ramen Dex · v9"],
+  foot:["Ramen Dex · v10","Ramen Dex · v10"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -2456,6 +2464,38 @@ Object.assign(S, {
   adNoAdminFoot:["admin_users 테이블에 {email}을(를) 추가하면 검수 대기열이 열립니다.","Add {email} to the admin_users table to open the review queue."]
 });
 
+/* ---------- v10 다국어 · 나라별 순위 문구 ---------- */
+Object.assign(S, {
+  langLbl:["언어","Language"],
+  metaCount:["{n}종의 라면","{n} ramen"],
+  metaMine:["내 리뷰 {n}","your reviews {n}"],
+  ctryAll:["전체","All"],
+  ctryKR:["한국","Korea"],
+  ctryUS:["미국","USA"],
+  ctryCN:["중국","China"],
+  ctryJP:["일본","Japan"],
+  ctryTH:["태국","Thailand"],
+  ctryVN:["베트남","Vietnam"],
+  ctryMX:["멕시코·중남미","Mexico & LatAm"],
+  ctryEU:["유럽","Europe"],
+  ctrySub:["국가를 고르면 그 나라에서 잘 팔리는 순서로 다시 매깁니다. 각 줄의 🇰🇷 배지는 같은 라면의 한국 순위예요.",
+    "Pick a country to re-rank by what sells there. The 🇰🇷 badge on each row is that bowl's Korean rank."],
+  ctryNote:["국가별 순위는 각 시장의 실제 K-라면 인기 경향을 시드 가중치로 깔고, 그 나라 이용자의 TOP5·리뷰 점수를 더해 계산합니다. 초기라 예시 값이 섞여 있어요.",
+    "Each country chart starts from that market's real K-ramen popularity weights, then adds that country's TOP 5 and review scores. Early on, sample data is mixed in."],
+  ctryHeadTop:["{name} 1위 {ramen} · 한국 {kr}위","{name} #1 {ramen} · Korea #{kr}"],
+  ctryKrRank:["🇰🇷 {n}위","🇰🇷 #{n}"],
+  ctryDiffUp:["한국보다 {n}계단 위","{n} places higher than Korea"],
+  ctryDiffDown:["한국보다 {n}계단 아래","{n} places lower than Korea"],
+  ctryDiffSame:["한국과 같은 순위","Same rank as Korea"],
+  ctrySaved:["내 국가를 {name}로 바꿨어요","Country set to {name}"],
+  ctryHint:["내 리뷰와 TOP 5가 이 나라 순위에 반영됩니다","Your reviews and TOP 5 count on this country's chart"],
+  ctryColVs:["한국 순위","vs Korea"],
+  t5Country:["내 국가 · TOP 5","My country · TOP 5"],
+  rvCountry:["평가 국가","Reviewing as"],
+  priceNoteGl:["가격은 프로토타입 예시 값이고, 링크는 해외 몰 검색으로 연결됩니다. 실제 판매가·배송비는 다를 수 있어요.",
+    "Prices are prototype samples; links open overseas store searches. Real prices and shipping differ."]
+});
+
 const CAT = {soup:"catSoup", stir:"catStir", mix:"catMix", jjajang:"catJjajang"};
 const FILTERS = [
   {id:"all", key:"all"},
@@ -2476,19 +2516,101 @@ const PERIODS = [
   {id:"week", key:"rankWeek", w:2.5},
   {id:"month", key:"rankMonth", w:1.5}
 ];
-const SITES = [
-  {ko:"쿠팡", en:"Coupang", f:0.82, pack:{bag:20, cup:16}, url: q => "https://www.coupang.com/np/search?q=" + encodeURIComponent(q)},
-  {ko:"네이버쇼핑", en:"Naver", f:0.88, pack:{bag:5, cup:6}, url: q => "https://search.shopping.naver.com/search/all?query=" + encodeURIComponent(q)},
-  {ko:"G마켓", en:"Gmarket", f:0.90, pack:{bag:5, cup:4}, url: q => "https://browse.gmarket.co.kr/search?keyword=" + encodeURIComponent(q)},
-  {ko:"11번가", en:"11st", f:0.97, pack:{bag:1, cup:1}, url: q => "https://search.11st.co.kr/Search.tmall?kwd=" + encodeURIComponent(q)}
+/* ---------- 구매처: 한국어는 국내 몰, 그 외 언어는 해외 배송 몰 ---------- */
+const SITES_KO = [
+  {id:"coupang", ko:"쿠팡", en:"Coupang", f:0.82, pack:{bag:20, cup:16}, url: q => "https://www.coupang.com/np/search?q=" + encodeURIComponent(q)},
+  {id:"naver", ko:"네이버쇼핑", en:"Naver", f:0.88, pack:{bag:5, cup:6}, url: q => "https://search.shopping.naver.com/search/all?query=" + encodeURIComponent(q)},
+  {id:"gmarket", ko:"G마켓", en:"Gmarket", f:0.90, pack:{bag:5, cup:4}, url: q => "https://browse.gmarket.co.kr/search?keyword=" + encodeURIComponent(q)},
+  {id:"11st", ko:"11번가", en:"11st", f:0.97, pack:{bag:1, cup:1}, url: q => "https://search.11st.co.kr/Search.tmall?kwd=" + encodeURIComponent(q)}
 ];
+const SITES_GL = [
+  {id:"amazon", ko:"아마존", en:"Amazon", f:0.93, pack:{bag:5, cup:6}, url: q => "https://www.amazon.com/s?k=" + encodeURIComponent(q)},
+  {id:"yamibuy", ko:"야미바이", en:"Yamibuy", f:0.88, pack:{bag:5, cup:6}, url: q => "https://www.yamibuy.com/en/search?q=" + encodeURIComponent(q)},
+  {id:"yesstyle", ko:"예스스타일", en:"YesStyle", f:0.99, pack:{bag:5, cup:5}, url: q => "https://www.yesstyle.com/en/search.html?q=" + encodeURIComponent(q)}
+];
+const sitesFor = () => (isKO() ? SITES_KO : SITES_GL);
+
+/* ---------- 나라별 인기 순위 ----------
+   CSW: 시장별 실제 K-라면 인기 경향을 점수 가산치로 표현한 시드.
+   여기에 그 나라 이용자의 TOP5 가중치·리뷰 점수가 더해진다. */
+const COUNTRIES = [
+  {id:"ALL", flag:"🌍", key:"ctryAll"},
+  {id:"KR",  flag:"🇰🇷", key:"ctryKR"},
+  {id:"US",  flag:"🇺🇸", key:"ctryUS"},
+  {id:"CN",  flag:"🇨🇳", key:"ctryCN"},
+  {id:"JP",  flag:"🇯🇵", key:"ctryJP"},
+  {id:"TH",  flag:"🇹🇭", key:"ctryTH"},
+  {id:"VN",  flag:"🇻🇳", key:"ctryVN"},
+  {id:"MX",  flag:"🇲🇽", key:"ctryMX"},
+  {id:"EU",  flag:"🇪🇺", key:"ctryEU"}
+];
+const COUNTRY_IDS = COUNTRIES.map(c => c.id);
+const ctryMeta = id => COUNTRIES.filter(c => c.id === id)[0] || COUNTRIES[0];
+const ctryName = id => t(ctryMeta(id).key);
+const CSW = {
+  KR: {shin:2.5, "jjapagetti":2, "jin-spicy":1.8, buldak:1.2, bibim:1.2, samyang:1, "shin-black":0.8},
+  US: {"carbonara":17, buldak:14, "shin-toomba":12.5, "buldak-cheese":9.5, shin:9, "cream-carbonara":8.5,
+       "shin-black":7.5, "buldak-extreme":7.5, "jjapagetti":6.5, "four-cheese":6.5, rose:5.5, "jin-spicy":5.5,
+       "buldak-mala":5, "shin-tomyum":4, "buldak-corn":4, "buldak-curry":3.5, neoguri:3, "buldak-yakisoba":3, "shin-red":2.5},
+  CN: {"buldak-mala":15, buldak:14.5, shin:10.5, "jjapagetti":9, "jjajang-buldak":8, "jin-spicy":7.5,
+       "noodlefitw-maratang":7, "buldak-cheese":6, "jjapagetti-black":5.5, "shin-toomba":5, "buldak-curry":5,
+       "jin-jjajang":5, "shin-black":4.5, "jjawang":3.5, sangnamja:3, "jjasullang":3, carbonara:3},
+  JP: {"buldak-yakisoba":17, "shin-toomba":12, shin:10.5, carbonara:9.5, buldak:8.5, "shin-black":7.5,
+       "jjapagetti":7.5, "buldak-cheese":6.5, "jjajang-buldak":6, "jin-spicy":4.5, kokomen:4, "buldak-curry":3.5,
+       "shin-red":3, "jjapagetti-black":3, "four-cheese":2.5, "jjajang":2},
+  TH: {"shin-tomyum":20, buldak:11.5, "buldak-mala":11, shin:9.5, carbonara:8, "jin-spicy":6, "kimchi-ramyeon":6,
+       "buldak-cheese":5.5, "kongnamul-kimchi":4.5, "buldak-extreme":4, "jjapagetti":4, "shin-red":3.5,
+       "buldak-tang":3.5, "jjareureu":3, "teumsae-kimchi":2.5},
+  VN: {shin:13, buldak:11.5, "shin-tomyum":9.5, "jin-spicy":8.5, carbonara:8, "buldak-mala":7.5,
+       "buldak-cheese":6, "kimchi-ramyeon":5.5, "jjapagetti":4.5, "shin-toomba":4, rose:3.5, "buldak-yakisoba":3},
+  MX: {buldak:16, "buldak-extreme":10.5, carbonara:9.5, shin:8.5, "shin-toomba":7.5, "buldak-cheese":6.5,
+       habanero:6.5, "buldak-mala":5.5, "jin-spicy":5, "buldak-corn":4.5, "teumsae":3.5, "shin-red":3},
+  EU: {"carbonara":17, buldak:10.5, shin:9.5, "shin-toomba":8.5, "buldak-cheese":7.5, "four-cheese":6.5,
+       "jin-spicy":5.5, rose:5.5, "buldak-yakisoba":5, "jjapagetti":4.5, "ari-truffle-bulgogi":4.5,
+       "ari-bongole":4, "cream-carbonara":4, "shin-black":3.5, "ari-gochujang-butter":3}
+};
+function seedW(cid, id) {
+  const m = CSW[cid];
+  return (m && m[id]) || 0;
+}
+/* 서버/기기 어느 쪽이든 내 기록의 국가를 모른다면 기기 설정으로 추정 */
+function guessCountry() {
+  const byLang = {ko:"KR", en:"US", zh:"CN", ja:"JP", th:"TH", vi:"VN", es:"MX"};
+  try {
+    const tz = String(Intl.DateTimeFormat().resolvedOptions().timeZone || "");
+    if (/^Asia\/Seoul|^Asia\/Pyongyang/.test(tz)) return "KR";
+    if (/^Asia\/Shanghai|^Asia\/Chongqing|^Asia\/Urumqi|^Asia\/Hong_Kong|^Asia\/Taipei|^Asia\/Macau/.test(tz)) return "CN";
+    if (/^Asia\/Tokyo/.test(tz)) return "JP";
+    if (/^Asia\/Bangkok/.test(tz)) return "TH";
+    if (/^Asia\/Ho_Chi_Minh|^Asia\/Saigon/.test(tz)) return "VN";
+    if (/^America\/Mexico_City|^America\/Monterrey|^America\/Tijuana|^America\/Bogota|^America\/Lima|^America\/Santiago|^America\/Sao_Paulo|^America\/Argentina/.test(tz)) return "MX";
+    if (/^America\/|^US\/|^Canada\//.test(tz)) return "US";
+    if (/^Europe\/|^Atlantic\//.test(tz)) return "EU";
+  } catch (e) {}
+  const nav = (typeof navigator !== "undefined" && navigator) ? String(navigator.language || "").slice(0, 2).toLowerCase() : "";
+  if (byLang[nav]) return byLang[nav];
+  return byLang[store.lang] || "KR";
+}
+function setCountry(id, quiet) {
+  if (COUNTRY_IDS.indexOf(id) < 0 || id === "ALL") return;
+  if (store.country === id && store.countryPicked) return;
+  store.country = id;
+  store.countryPicked = true;
+  save();
+  if (cloudLive() && top5List().length) cloudSaveTop5(top5List());
+  renderTop5();
+  renderRank();
+  if (openId) renderSheet(true);
+  if (!quiet) toast(t("ctrySaved").replace("{name}", ctryName(id)));
+}
 
 /* ---------- state ---------- */
-const store = {lang:"ko", reviews:{}, top5:[], petition:{cheers:{}, memos:{}, counts:{}},
-  olympics:{history:[]}, peerReviews:{}, t5Agg:{},
+const store = {lang:"ko", country:"KR", countryPicked:false, reviews:{}, top5:[], petition:{cheers:{}, memos:{}, counts:{}},
+  olympics:{history:[]}, peerReviews:{}, t5Agg:{}, cAgg:{cRev:{}, cTop:{}},
   pending:[], approved:[], rejected:[], adminOk:false, adminSkip:false};
 const ui = {
-  q:"", filter:"all", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", priceFmt:"bag", t5q:"",
+  q:"", filter:"all", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
+  priceFmt:"bag", t5q:"", langOpen:false,
   petMemo:null, petDraft:"",
   compareId:"", form:{stars:0, spice:1, taste:null, base:null, touched:false}
 };
@@ -2497,15 +2619,79 @@ let openId = null, lastFocus = null, uid = 0, toastTimer = null, shuffling = fal
 /* ---------- tiny helpers ---------- */
 const $ = (s, root) => (root || document).querySelector(s);
 const $$ = (s, root) => Array.prototype.slice.call((root || document).querySelectorAll(s));
-const lang = () => (store.lang === "en" ? 1 : 0);
-const t = k => (S[k] ? S[k][lang()] : k);
+/* ---------- 언어 · 국가 ----------
+   7개 언어: ko(기본) en zh ja th vi es — S 는 [ko,en] 짝을 기본으로 두고
+   나머지 5개 언어는 i18n.js 의 window.RAMEN_I18N.ui 에서 가져와 덮어쓴다.
+   번역이 없는 키는 영어로 fallback 한다. */
+const LANGS = [
+  {code:"ko", flag:"🇰🇷", label:"한국어",     short:"KO"},
+  {code:"en", flag:"🇺🇸", label:"English",    short:"EN"},
+  {code:"zh", flag:"🇨🇳", label:"中文",        short:"ZH"},
+  {code:"ja", flag:"🇯🇵", label:"日本語",      short:"JA"},
+  {code:"th", flag:"🇹🇭", label:"ไทย",         short:"TH"},
+  {code:"vi", flag:"🇻🇳", label:"Tiếng Việt", short:"VI"},
+  {code:"es", flag:"🇪🇸", label:"Español",    short:"ES"}
+];
+const LANG_CODES = LANGS.map(l => l.code);
+const LANG_I = {ko:0, en:1};
+const I18N = (typeof window !== "undefined" && window.RAMEN_I18N) ? window.RAMEN_I18N : {};
+const SX = (I18N && I18N.ui) ? I18N.ui : {};
+const langOf = code => LANGS.filter(l => l.code === code)[0] || LANGS[0];
+const isKO = () => store.lang === "ko";
+/* UI 문자열 */
+const t = k => {
+  const row = S[k];
+  if (!row) return k;
+  const i = LANG_I[store.lang];
+  if (i !== undefined) return row[i] === undefined || row[i] === null ? row[0] : row[i];
+  const tr = SX[k];
+  if (tr && typeof tr[store.lang] === "string") return tr[store.lang];
+  return row[1] === undefined ? row[0] : row[1];
+};
+/* 라면 이름·제조사·설명·포인트처럼 언어별 사전이 붙은 값: 없으면 영어, 그다음 한국어 */
+const nm = o => {
+  if (o == null) return "";
+  if (typeof o === "string") return o;
+  const v = o[store.lang];
+  if (v !== undefined && v !== null && v !== "") return v;
+  if (o.en !== undefined && o.en !== "") return o.en;
+  return o.ko !== undefined ? o.ko : "";
+};
 const fm = v => (Math.round(v * 10) / 10).toFixed(1);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const num = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
-const money = n => (store.lang === "en" ? "\u20A9" : "") + num(n) + (store.lang === "en" ? "" : "원");
+const money = n => (isKO() ? num(n) + "원" : "\u20A9" + num(n));
 const find = id => RAMEN.filter(r => r.id === id)[0] || null;
-const packLabel = n => (store.lang === "en" ? (n === 1 ? "single" : n + "-pack") : (n === 1 ? "낱개" : n + "입"));
+const packLabel = n => (isKO() ? (n === 1 ? "낱개" : n + "입") : (n === 1 ? "single" : n + "-pack"));
 const perUnit = f => t(f === "cup" ? "perCup" : "perBag");
+/* 상세 시트에서 보여 줄 다른 언어 이름(한국어면 영문, 그 외면 한국어) */
+const altName = item => {
+  const m = item.name || {};
+  const want = isKO() ? "en" : "ko";
+  const other = m[want];
+  if (!other) return "";
+  return other === nm(m) ? "" : other;
+};
+/* i18n.js 의 라면 이름·제조사 현지 표기를 데이터에 심는다 (없는 항목은 영문 fallback) */
+function applyLexicon() {
+  const NAMES = (I18N && I18N.names) ? I18N.names : null;
+  const BRANDS = (I18N && I18N.brands) ? I18N.brands : null;
+  const KEYS = ["zh", "ja", "th", "vi", "es"];
+  if (NAMES) {
+    RAMEN.forEach(it => {
+      const m = NAMES[it.id];
+      if (!m || !it.name) return;
+      KEYS.forEach(k => { if (m[k]) it.name[k] = m[k]; });
+    });
+  }
+  if (BRANDS) {
+    RAMEN.forEach(it => {
+      const m = it.brand ? BRANDS[it.brand.ko] : null;
+      if (!m || !it.brand) return;
+      KEYS.forEach(k => { if (m[k]) it.brand[k] = m[k]; });
+    });
+  }
+}
 function hash32(str) {
   let h = 2166136261;
   for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
@@ -2670,8 +2856,8 @@ async function pullAll() {
   try {
     const jobs = [
       sb.from("ramen_items").select("*").order("sort_no", {ascending:true}).order("created_at", {ascending:true}),
-      sb.from("ramen_reviews").select("id,item_id,user_id,author_name,stars,heat,body,taste,created_at").order("created_at", {ascending:false}).limit(5000),
-      sb.from("user_top5").select("user_id,item_id,rank,weight"),
+      sb.from("ramen_reviews").select("id,item_id,user_id,author_name,stars,heat,body,taste,created_at,country").order("created_at", {ascending:false}).limit(5000),
+      sb.from("user_top5").select("user_id,item_id,rank,weight,country"),
       sb.from("discontinued_vote_counts").select("disc_id,votes"),
       sb.from("discontinued_memos").select("disc_id,author_name,body,created_at").order("created_at", {ascending:true}).limit(2000)
     ];
@@ -2704,6 +2890,7 @@ function applyItems(rows) {
   if (!list.length) return;
   RAMEN.length = 0;
   list.forEach(it => RAMEN.push(it));
+  applyLexicon();
 }
 function rowToItem(r) {
   if (!r || !r.id) return null;
@@ -2751,38 +2938,53 @@ function rowToItem(r) {
     user: r.source === "submission"
   };
 }
+const normCountry = c => (COUNTRY_IDS.indexOf(String(c || "").toUpperCase()) >= 0 && String(c).toUpperCase() !== "ALL")
+  ? String(c).toUpperCase() : "KR";
 function applyReviews(rows, uid) {
   if (uid) store.reviews = {};
   store.peerReviews = {};
+  const cRev = {};
   rows.forEach(r => {
     if (!r || !r.item_id) return;
     const id = String(r.item_id);
     const stars = Math.max(0, Math.min(5, Math.round(Number(r.stars) || 0)));
     const heat = Math.max(0, Math.min(5, Math.round(Number(r.heat) || 0)));
     const at = Date.parse(r.created_at) || 0;
+    const ctry = normCountry(r.country);
+    const bucket = cRev[ctry] || (cRev[ctry] = {});
+    bucket[id] = (bucket[id] || 0) + revWeight(stars);
     if (uid && r.user_id === uid) {
       const own = store.reviews[id] || (store.reviews[id] = []);
       own.push({
-        id: String(r.id), s: stars, sp: heat, t: String(r.body || ""),
+        id: String(r.id), s: stars, sp: heat, t: String(r.body || ""), country: ctry,
         taste: (r.taste && typeof r.taste === "object") ? r.taste : undefined, at: at
       });
     } else {
       const peers = store.peerReviews[id] || (store.peerReviews[id] = []);
       peers.push({
         u: String(r.author_name || (store.lang === "en" ? "Someone" : "어떤 이")),
-        s: stars, sp: heat, t: {ko: String(r.body || ""), en: String(r.body || "")}, peer: true, at: at
+        s: stars, sp: heat, t: {ko: String(r.body || ""), en: String(r.body || "")}, peer: true, country: ctry, at: at
       });
     }
   });
+  if (!store.cAgg) store.cAgg = {cRev:{}, cTop:{}};
+  store.cAgg.cRev = cRev;
 }
 function applyTop5(rows, uid) {
   const agg = {};
+  const cTop = {};
   rows.forEach(r => {
     if (!r || !r.item_id) return;
     const id = String(r.item_id);
-    agg[id] = (agg[id] || 0) + (Number(r.weight) || 0);
+    const w = Number(r.weight) || 0;
+    agg[id] = (agg[id] || 0) + w;
+    const ctry = normCountry(r.country);
+    const bucket = cTop[ctry] || (cTop[ctry] = {});
+    bucket[id] = (bucket[id] || 0) + w;
   });
   store.t5Agg = agg;
+  if (!store.cAgg) store.cAgg = {cRev:{}, cTop:{}};
+  store.cAgg.cTop = cTop;
   if (!uid) return;
   const mine = rows.filter(r => r && r.user_id === uid)
     .sort((a, b) => (Number(a.rank) || 9) - (Number(b.rank) || 9))
@@ -2919,6 +3121,7 @@ async function cloudUpsertReview(itemId, rec) {
   const row = {
     id: String(rec.id), item_id: String(itemId), user_id: u.id, author_name: authorName(),
     stars: rec.s, heat: rec.sp, body: String(rec.t || "").slice(0, 200),
+    country: normCountry(rec.country || store.country),
     taste: rec.taste || null, created_at: new Date(rec.at || Date.now()).toISOString()
   };
   const res = await sb.from("ramen_reviews").upsert(row, {onConflict:"id"});
@@ -2937,11 +3140,12 @@ async function cloudSaveTop5(list) {
   const del = await sb.from("user_top5").delete().eq("user_id", u.id);
   if (del.error) { syncFail(del.error); return; }
   if (ids.length) {
-    const rows = ids.map((id, i) => ({user_id: u.id, item_id: id, rank: i + 1, weight: T5W[i]}));
+    const country = normCountry(store.country);
+    const rows = ids.map((id, i) => ({user_id: u.id, item_id: id, rank: i + 1, weight: T5W[i], country: country}));
     const ins = await sb.from("user_top5").insert(rows);
     if (ins.error) { syncFail(ins.error); return; }
   }
-  const all = await sb.from("user_top5").select("user_id,item_id,rank,weight");
+  const all = await sb.from("user_top5").select("user_id,item_id,rank,weight,country");
   if (!all.error) applyTop5(all.data || [], u.id);
   renderRank();
   renderTop5Badge();
@@ -3024,6 +3228,7 @@ async function maybeMigrate() {
         stars: Math.max(1, Math.min(5, Math.round(r.s))),
         heat: Math.max(0, Math.min(5, Math.round(r.sp || 1))),
         body: String(r.t || "").slice(0, 200),
+        country: normCountry(r.country || store.country),
         taste: r.taste || null,
         created_at: new Date(r.at || Date.now()).toISOString()
       });
@@ -3278,6 +3483,12 @@ function loadStore() {
   if (!p) p = read(LS1);
   if (!p) { seedPending(); return; }
   if (p.lang === "en" || p.lang === "ko") store.lang = p.lang;
+  else if (LANG_CODES.indexOf(p.lang) >= 0) store.lang = p.lang;
+  store._langSaved = LANG_CODES.indexOf(p.lang) >= 0;
+  if (COUNTRY_IDS.indexOf(p.country) >= 0 && p.country !== "ALL") {
+    store.country = p.country;
+    store.countryPicked = p.countryPicked === true;
+  }
   if (p.reviews && typeof p.reviews === "object") store.reviews = p.reviews;
   if (Array.isArray(p.top5)) store.top5 = p.top5.filter(id => typeof id === "string").slice(0, 5);
   if (p.petition && typeof p.petition === "object") {
@@ -3325,7 +3536,8 @@ let storageWarned = false;
 function save() {
   try {
     localStorage.setItem(LS3, JSON.stringify({
-      lang: store.lang, reviews: store.reviews, top5: store.top5,
+      lang: store.lang, country: store.country, countryPicked: store.countryPicked,
+      reviews: store.reviews, top5: store.top5,
       petition: {cheers: store.petition.cheers, memos: store.petition.memos},
       olympics: store.olympics,
       pending: store.pending, approved: store.approved, rejected: store.rejected,
@@ -3362,8 +3574,8 @@ function avgOf(item) {
 }
 
 /* ---------- taste axes ---------- */
-const axName = ax => (lang() ? ax.en : ax.ko);
-const axShort = ax => (lang() ? ax.se : ax.sk);
+const axName = ax => nm(ax.n);
+const axShort = ax => nm(ax.s);
 function tasteCopy(t2) {
   const o = {};
   AXES.forEach(a => { o[a.k] = t2[a.k]; });
@@ -3429,7 +3641,7 @@ const ONERR = "onerror=\"this.closest('.poster').classList.add('p-fail')\"";
 function posterHTML(item, opts) {
   const o = opts || {};
   const tone = item.tone || "#222226";
-  const name = item.name[store.lang];
+  const name = nm(item.name);
   const cls = "poster" + (o.cls ? " " + o.cls : "") + (item.posterUrl ? "" : " p-fail");
   let h = '<span class="' + cls + '" style="--tone:' + esc(tone) + '">' +
     '<span class="p-art" aria-hidden="true"><span class="p-initial">' + esc(name) + '</span></span>';
@@ -3463,12 +3675,14 @@ function fmtPills(item, big) {
 function offersFor(item, fmt) {
   const base = item.price[fmt];
   if (!base) return [];
-  const q = item.name.ko + (fmt === "cup" ? " 컵라면" : "");
-  const out = SITES.map(s => {
+  const koMode = isKO();
+  const q = (koMode ? item.name.ko : (item.name.en || item.name.ko)) +
+    (fmt === "cup" ? (koMode ? " 컵라면" : " cup") : (koMode ? "" : " ramen"));
+  const out = sitesFor().map(s => {
     const jitter = 0.96 + (hash32(item.id + fmt + s.ko) % 7) / 100;
     const unit = Math.max(200, Math.round(base * s.f * jitter / 10) * 10);
     const count = s.pack[fmt];
-    return {site: lang() ? s.en : s.ko, count: count, unit: unit, price: unit * count, url: s.url(q)};
+    return {site: koMode ? s.ko : s.en, count: count, unit: unit, price: unit * count, url: s.url(q)};
   });
   out.sort((a, b) => a.unit - b.unit);
   return out;
@@ -3523,18 +3737,51 @@ function top5AggWeight(id) {
 function scoreOf(item, periodId) {
   return baseScore(item, periodId) + top5AggWeight(item.id);
 }
-function rankRows(periodId, catId) {
+/* 리뷰 하나가 그 나라 점수에 더하는 가중치 (별점 좋을수록 조금 더) */
+const revWeight = stars => 0.8 + (Number(stars) - 3) * 0.5;
+/* 그 나라 이용자들이 남긴 TOP5 가중치 + 리뷰 점수 */
+function ctryUserWeight(cid, id) {
+  let w = 0;
+  const agg = store.cAgg || {};
+  const pours = (agg.cRev && agg.cRev[cid]) || null;
+  if (pours && pours[id]) w += pours[id];
+  const put = (agg.cTop && agg.cTop[cid]) || null;
+  if (put && put[id]) w += put[id];
+  if (!cloudLive()) {
+    /* 로컬 모드: 이 기기에 쌓인 내 리뷰·TOP5 를 내 국가 점수로 합산 */
+    if (store.country === cid) {
+      mineOf(id).forEach(r => { w += revWeight(r.s); });
+      w += top5Weight(id);
+    }
+  }
+  return w;
+}
+function ctryScoreOf(item, periodId, cid) {
+  if (!cid || cid === "ALL") return scoreOf(item, periodId);
+  return scoreOf(item, periodId) + seedW(cid, item.id) + ctryUserWeight(cid, item.id);
+}
+function rankRows(periodId, catId, cid) {
   const cat = catId || "all";
+  const country = cid || "ALL";
   const byScore = (a, b) => (b.score - a.score) || (avgOf(b.it) - avgOf(a.it)) || (a.it.name.ko < b.it.name.ko ? -1 : 1);
   const pool = RAMEN.filter(it => inRankCat(it, cat));
-  const rows = pool.map(it => ({it:it, score:scoreOf(it, periodId)}));
+  const rows = pool.map(it => ({it:it, score:ctryScoreOf(it, periodId, country)}));
   rows.sort(byScore);
   const prev = pool.map(it => ({it:it, score:baseScore(it, periodId + "p")}));
   prev.sort(byScore);
   const prevRank = {};
   prev.forEach((r, i) => { prevRank[r.it.id] = i + 1; });
+  /* 다른 나라 순위를 볼 때는 같은 분류의 한국 순위를 함께 계산해 배지로 붙인다 */
+  let krRank = null;
+  if (country !== "ALL") {
+    krRank = {};
+    const krRows = pool.map(it => ({it:it, score:ctryScoreOf(it, periodId, "KR")}));
+    krRows.sort(byScore);
+    krRows.forEach((r, i) => { krRank[r.it.id] = i + 1; });
+  }
   return rows.map((r, i) => ({it:r.it, rank:i + 1, score:r.score, weight:top5Weight(r.it.id),
-    t5:top5Rank(r.it.id), heat:r.it.taste.heat, delta:(prevRank[r.it.id] || 0) - (i + 1)}));
+    t5:top5Rank(r.it.id), heat:r.it.taste.heat, kr:krRank ? krRank[r.it.id] : 0,
+    delta:(prevRank[r.it.id] || 0) - (i + 1)}));
 }
 /* 국물라면 = cat "soup", 볶음·비빔면 = 국물 없는 면(볶음·비빔·짜장) */
 function inRankCat(item, catId) {
@@ -3543,8 +3790,9 @@ function inRankCat(item, catId) {
   return true;
 }
 /* 맵기 순: 8각 지표의 매운맛(spicy = taste.heat) 내림차순, 동점이면 순위 점수 → 평균 별점 */
-function heatRows(periodId) {
-  const rows = RAMEN.map(it => ({it:it, heat:it.taste.heat, score:scoreOf(it, periodId),
+function heatRows(periodId, cid) {
+  const country = cid || "ALL";
+  const rows = RAMEN.map(it => ({it:it, heat:it.taste.heat, score:ctryScoreOf(it, periodId, country),
     weight:top5Weight(it.id), t5:top5Rank(it.id)}));
   rows.sort((a, b) => (b.heat - a.heat) || (b.score - a.score) || (avgOf(b.it) - avgOf(a.it)) ||
     (a.it.name.ko < b.it.name.ko ? -1 : 1));
@@ -3639,12 +3887,12 @@ function cmpTableHTML(item, b) {
 function tasteHTML(item) {
   const b = ui.compareId ? find(ui.compareId) : null;
   const opts = RAMEN.filter(r => r.id !== item.id)
-    .slice().sort((x, y) => (x.name[store.lang] < y.name[store.lang] ? -1 : 1))
-    .map(r => '<option value="' + r.id + '"' + (ui.compareId === r.id ? " selected" : "") + '>' + esc(r.name[store.lang]) + '</option>').join("");
+    .slice().sort((x, y) => (nm(x.name) < nm(y.name) ? -1 : 1))
+    .map(r => '<option value="' + r.id + '"' + (ui.compareId === r.id ? " selected" : "") + '>' + esc(nm(r.name)) + '</option>').join("");
   return '<div class="radar-card">' +
     '<div class="radar-top"><div class="legend">' +
-      '<span class="a"><i></i>' + esc(shortName(item.name[store.lang])) + '</span>' +
-      '<span class="b" id="legendB"><i></i>' + esc(b ? shortName(b.name[store.lang]) : t("legendB")) + '</span>' +
+      '<span class="a"><i></i>' + esc(shortName(nm(item.name))) + '</span>' +
+      '<span class="b" id="legendB"><i></i>' + esc(b ? shortName(nm(b.name)) : t("legendB")) + '</span>' +
     '</div></div>' +
     '<div id="chartWrap">' + radarSVG(item.taste, b ? b.taste : null) + '</div>' +
     '<div class="cmp-row"><label for="cmpSel">' + esc(t("compareLbl")) + '</label>' +
@@ -3738,12 +3986,12 @@ function cleanReport(r) {
 function reportToItem(r) {
   const cat = REPORT_CATS.indexOf(r.cat) >= 0 ? r.cat : "soup";
   const fmts = r.formats.slice();
-  const brand = r.brand || (store.lang === "ko" ? "기타" : "Other");
-  const line = r.desc || (store.lang === "ko"
+  const brand = r.brand || (isKO() ? "기타" : "Other");
+  const line = r.desc || (isKO()
     ? "이용자가 제보하고 관리자가 승인한 라면입니다."
     : "A ramyun reported by a user and approved by the admin.");
-  const p1 = store.lang === "ko" ? "이용자 제보 · 관리자 승인으로 등록" : "Added by user report · approved by admin";
-  const p2 = store.lang === "ko" ? "맛 지표와 가격은 기본값이니 리뷰로 채워 주세요" : "Taste and price start at defaults — fill them with reviews";
+  const p1 = isKO() ? "이용자 제보 · 관리자 승인으로 등록" : "Added by user report · approved by admin";
+  const p2 = isKO() ? "맛 지표와 가격은 기본값이니 리뷰로 채워 주세요" : "Taste and price start at defaults — fill them with reviews";
   return {
     id: r.id,
     name: {ko: r.name, en: r.name},
@@ -3752,7 +4000,7 @@ function reportToItem(r) {
     formats: fmts,
     releasedAt: r.releasedAt || "",
     posterUrl: r.posterUrl || "",
-    posterFrom: store.lang === "ko" ? "이용자 제보 이미지" : "User-submitted image",
+    posterFrom: isKO() ? "이용자 제보 이미지" : "User-submitted image",
     tone: BRAND_TONE[r.brand] || "#4A4E57",
     taste: tasteCopy(DEFAULT_TASTE[cat] || DEFAULT_TASTE.soup),
     price: {},
@@ -4013,6 +4261,27 @@ function cache() {
   el.adminSheet = $("#adminSheet"); el.adminInner = $("#adminInner");
   el.addReport = $("#addReport"); el.addReportTxt = $("#addReportTxt");
   el.openAdmin = $("#openAdmin"); el.adminTxt = $("#adminTxt"); el.adminBadge = $("#adminBadge");
+  el.langWrap = $("#langWrap"); el.langCur = $("#langCur"); el.langMenu = $("#langMenu");
+  el.langCurFlag = $("#langCurFlag"); el.langCurCode = $("#langCurCode");
+  el.ctryChips = $("#ctryChips"); el.ctryHead = $("#ctryHead"); el.t5Ctry = $("#t5Ctry");
+}
+function renderLangUI() {
+  const m = langOf(store.lang);
+  if (el.langCurFlag) el.langCurFlag.textContent = m.flag;
+  if (el.langCurCode) el.langCurCode.textContent = m.short;
+  if (el.langCur) {
+    el.langCur.setAttribute("aria-label", t("langLbl") + " · " + m.label);
+    el.langCur.setAttribute("aria-expanded", ui.langOpen ? "true" : "false");
+  }
+  if (el.langMenu) {
+    el.langMenu.hidden = !ui.langOpen;
+    $$("[data-lang]", el.langMenu).forEach(b => {
+      const on = b.dataset.lang === store.lang;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+  }
+  if (el.langWrap) el.langWrap.classList.toggle("open", !!ui.langOpen);
 }
 function renderChrome() {
   document.documentElement.lang = store.lang;
@@ -4058,7 +4327,7 @@ function renderChrome() {
   el.priceTitle.textContent = t("priceTitle");
   el.priceSub.textContent = t("priceSub");
   el.priceNotice.textContent = t("priceTabNotice");
-  el.priceNote.textContent = t("priceNote");
+  el.priceNote.textContent = t(isKO() ? "priceNote" : "priceNoteGl");
   el.steps.innerHTML = ["step1", "step2", "step3"].map((k, i) =>
     '<li class="' + (i === 0 ? "on" : "") + '"><span class="n">' + (i + 1) + '</span><span>' + t(k) + '</span></li>'
   ).join("");
@@ -4066,6 +4335,7 @@ function renderChrome() {
     b.classList.toggle("on", b.dataset.lang === store.lang);
     b.setAttribute("aria-pressed", b.dataset.lang === store.lang ? "true" : "false");
   });
+  renderLangUI();
   renderSegs();
   renderAdminBadge();
   if (el.reportSheet && el.reportSheet.classList.contains("open")) renderReport();
@@ -4111,6 +4381,42 @@ function setRankCat(id) {
   ui.rankCat = id;
   renderRank();
 }
+function renderCtryChips() {
+  if (!el.ctryChips) return;
+  el.ctryChips.innerHTML = COUNTRIES.map(c =>
+    '<button class="chip ctry-chip' + (ui.rankCountry === c.id ? " on" : "") +
+    '" type="button" data-ctry="' + c.id + '" aria-pressed="' + (ui.rankCountry === c.id) + '">' +
+    '<span class="cf" aria-hidden="true">' + c.flag + '</span>' + esc(t(c.key)) + '</button>'
+  ).join("");
+}
+function setRankCountry(id) {
+  if (COUNTRY_IDS.indexOf(id) < 0 || ui.rankCountry === id) return;
+  ui.rankCountry = id;
+  renderRank();
+  /* 칩 줄이 가로로 스크롤되므로 고른 칩이 보이게 맞춰 준다 */
+  const on = el.ctryChips ? $(".ctry-chip.on", el.ctryChips) : null;
+  if (on && on.scrollIntoView) on.scrollIntoView({block:"nearest", inline:"center"});
+}
+/* 한국 순위 대비 배지: 이 나라에서 더 잘 나가면 ▲, 한국에서 더 인기면 ▼ */
+function ctryBadgeHTML(r, cid) {
+  if (!cid || cid === "ALL" || !r.kr) return "";
+  const diff = r.kr - r.rank;
+  let cls = "ctry-badge";
+  if (diff >= 5) cls += " up";
+  else if (diff <= -5) cls += " down";
+  const tip = diff > 0 ? t("ctryDiffUp").replace("{n}", diff)
+    : (diff < 0 ? t("ctryDiffDown").replace("{n}", -diff) : t("ctryDiffSame"));
+  const mark = diff >= 5 ? '<i aria-hidden="true">▲</i>' : (diff <= -5 ? '<i aria-hidden="true">▼</i>' : '');
+  return '<span class="' + cls + '" title="' + esc(tip) + '">' + esc(t("ctryKrRank").replace("{n}", r.kr)) + mark + '</span>';
+}
+function ctryHeadHTML(rows) {
+  const cid = ui.rankCountry;
+  if (!cid || cid === "ALL" || !rows || !rows.length) return "";
+  const m = ctryMeta(cid), top = rows[0];
+  return '<div class="ctry-head"><span class="ch-flag" aria-hidden="true">' + m.flag + '</span>' +
+    '<span class="ch-txt">' + esc(t("ctryHeadTop").replace("{name}", ctryName(cid))
+      .replace("{ramen}", nm(top.it.name)).replace("{kr}", String(top.kr || 0))) + '</span></div>';
+}
 
 /* ---------- render: hero ---------- */
 function pickHero() {
@@ -4124,8 +4430,8 @@ function pickHero() {
 function renderHero() {
   const item = find(ui.heroId) || pickHero();
   el.heroName.style.opacity = "1";
-  el.heroName.textContent = item.name[store.lang];
-  el.heroLine.innerHTML = '<strong style="color:var(--ink);font-weight:800">' + esc(t("hook")) + '</strong><br>' + esc(item.desc[store.lang]);
+  el.heroName.textContent = nm(item.name);
+  el.heroLine.innerHTML = '<strong style="color:var(--ink);font-weight:800">' + esc(t("hook")) + '</strong><br>' + esc(nm(item.desc));
   el.heroArt.innerHTML = posterHTML(item);
   const avg = avgOf(item), n = allReviews(item).length;
   el.heroMeta.innerHTML = fmtPills(item, false) +
@@ -4147,8 +4453,9 @@ function visibleList() {
   let list = RAMEN.filter(r => matches(r, ui.filter));
   if (q) {
     list = list.filter(r => {
-      const hay = [r.name.ko, r.name.en, r.brand.ko, r.brand.en, r.desc.ko, r.desc.en]
-        .concat(r.points.ko, r.points.en).join(" ").toLowerCase();
+      const hay = [r.name.ko, r.name.en, r.name[store.lang] || "", r.brand.ko, r.brand.en, r.brand[store.lang] || "",
+        r.desc.ko, r.desc.en, r.desc[store.lang] || ""]
+        .concat(r.points.ko, r.points.en, r.points[store.lang] || []).join(" ").toLowerCase();
       return hay.indexOf(q) !== -1;
     });
   }
@@ -4171,14 +4478,14 @@ function renderList() {
             (r5 ? r5 : "★") + '</button>' +
         '</span>' +
         '<span class="card-body">' +
-          '<span class="card-top"><span class="card-name">' + esc(item.name[store.lang]) + '</span>' +
-            '<span class="card-brand">' + esc(item.brand[store.lang]) + '</span></span>' +
+          '<span class="card-top"><span class="card-name">' + esc(nm(item.name)) + '</span>' +
+            '<span class="card-brand">' + esc(nm(item.brand)) + '</span></span>' +
           '<span class="card-sub"><span class="rate"><span class="st">★</span>' + fm(avgOf(item)) + '</span>' +
             '<span class="cnt">' + rs.length + t("reviewUnit") + '</span><span style="color:#D5D8DE">·</span>' +
             '<span>' + esc(t(CAT[item.cat])) + '</span>' +
             (r5 ? '<span class="t5-flag">' + esc(t("t5RankFlag").replace("{n}", r5).replace("{p}", "+" + T5W[r5 - 1])) + '</span>' : '') +
             (mine ? '<span class="mine-flag">' + esc(t("mineShort")) + '</span>' : '') + '</span>' +
-          '<span class="card-desc">' + esc(item.desc[store.lang]) + '</span>' +
+          '<span class="card-desc">' + esc(nm(item.desc)) + '</span>' +
           '<span class="card-bottom">' + fmtPills(item, false) +
             '<span class="card-tail"><span class="heats">' + flames(item.taste.heat) + '</span>' +
             (best ? '<span class="card-price">' + esc(t("lowest")) + ' <b>' + money(best.unit) + '</b>/' + esc(unitShort(best.fmt)) + '</span>' : '') +
@@ -4187,8 +4494,8 @@ function renderList() {
         '</span></div>';
     }).join("");
   }
-  el.metaLeft.innerHTML = '<b>' + list.length + '</b>' + (store.lang === "ko" ? "종의 라면" : " ramen");
-  el.metaRight.textContent = (store.lang === "ko" ? "내 리뷰 " : "your reviews ") + myCount();
+  el.metaLeft.innerHTML = '<b>' + list.length + '</b>' + esc(t("metaCount").replace("{n}", ""));
+  el.metaRight.textContent = t("metaMine").replace("{n}", myCount());
   if (firstList) firstList = false;
   else el.grid.classList.add("still");
 }
@@ -4199,13 +4506,24 @@ const RANK_NOTE = {all:"rankNote", soup:"rankCatNote", stir:"rankCatNote", spicy
 function renderRank() {
   renderSegs();
   renderRankChips();
+  renderCtryChips();
   renderTop5Badge();
   const spicy = ui.rankCat === "spicy";
-  el.rankSub.textContent = t(RANK_SUB[ui.rankCat] || "rankSub");
-  el.rankNote.textContent = t(RANK_NOTE[ui.rankCat] || "rankNote");
+  const cid = COUNTRY_IDS.indexOf(ui.rankCountry) >= 0 ? ui.rankCountry : "ALL";
+  const ctryMode = cid !== "ALL";
+  el.rankSub.textContent = t(ctryMode ? "ctrySub" : (RANK_SUB[ui.rankCat] || "rankSub"));
+  el.rankNote.textContent = t(ctryMode ? "ctryNote" : (RANK_NOTE[ui.rankCat] || "rankNote"));
   el.colScore.textContent = spicy ? t("rankHeatCol") : t("colScore");
-  if (el.rankWrap && el.rankWrap.classList) el.rankWrap.classList.toggle("spicy", spicy);
-  const rows = spicy ? heatRows(ui.rankPeriod) : rankRows(ui.rankPeriod, ui.rankCat);
+  el.colDelta.textContent = ctryMode ? t("ctryColVs") : t("colDelta");
+  if (el.rankWrap && el.rankWrap.classList) {
+    el.rankWrap.classList.toggle("spicy", spicy);
+    el.rankWrap.classList.toggle("ctry", ctryMode && !spicy);
+  }
+  const rows = spicy ? heatRows(ui.rankPeriod, cid) : rankRows(ui.rankPeriod, ui.rankCat, cid);
+  if (el.ctryHead) {
+    el.ctryHead.innerHTML = ctryHeadHTML(rows);
+    el.ctryHead.hidden = !ctryMode;
+  }
   el.rankList.innerHTML = rows.map(r => {
     const it = r.it, n = allReviews(it).length;
     let dCls = "flat", dTxt = "–";
@@ -4219,16 +4537,17 @@ function renderRank() {
     const sub = spicy
       ? fmtPills(it, false) + heatBar(r.heat) + '<span>' + esc(t(CAT[it.cat])) + '</span>' +
         '<span>★' + fm(avgOf(it)) + ' · ' + t("rankReviews") + ' ' + n + '</span>' + flag
-      : fmtPills(it, false) + '<span>' + esc(t(CAT[it.cat])) + '</span>' + flag;
+      : fmtPills(it, false) + '<span>' + esc(t(CAT[it.cat])) + '</span>' + flag + ctryBadgeHTML(r, cid);
     const score = spicy
       ? '<span class="rank-score heat"><span class="sc"><span class="fl" aria-hidden="true">🌶️</span>' + r.heat + '</span>' +
         '<small class="heat-lbl">' + esc(t("rankHeatOf").replace("{v}", r.heat)) + '</small></span>'
       : '<span class="rank-score"><span class="sc">' + fm(r.score) + '</span>' +
-        '<small><span style="color:#DE8B1A">★</span>' + fm(avgOf(it)) + ' · ' + t("rankReviews") + ' ' + n + '</small></span>';
+        '<small><span style="color:#DE8B1A">★</span>' + fm(avgOf(it)) +
+        (ctryMode ? '' : ' · ' + t("rankReviews") + ' ' + n) + '</small></span>';
     return '<button class="rank-row' + (spicy ? " heat-row" : "") + (r.rank <= 3 ? " top" + r.rank : "") +
-      (r.t5 ? " has-t5" : "") + '" type="button" data-open="' + it.id + '">' +
+      (r.t5 ? " has-t5" : "") + (ctryMode ? " ctry-row" : "") + '" type="button" data-open="' + it.id + '">' +
       '<span class="rank-no">' + r.rank + '</span>' +
-      '<span class="rank-main"><span class="rank-name">' + esc(it.name[store.lang]) + '</span>' +
+      '<span class="rank-main"><span class="rank-name">' + esc(nm(it.name)) + '</span>' +
         '<span class="rank-sub">' + sub + '</span></span>' +
       score +
       '<span class="rank-delta ' + dCls + '">' + dTxt + '</span></button>';
@@ -4253,7 +4572,7 @@ function petRows() {
 }
 function petRowHTML(r) {
   const d = r.d, on = !!store.petition.cheers[d.id], memoOpen = ui.petMemo === d.id, memos = memosOf(d.id);
-  const yrs = typeof d.years === "string" ? d.years : d.years[store.lang];
+  const yrs = typeof d.years === "string" ? d.years : nm(d.years);
   const form = memoOpen
     ? '<span class="pet-memoform"><input class="pet-input" id="petInput" type="text" maxlength="60" value="' + esc(ui.petDraft) +
       '" placeholder="' + esc(t("petMemoPh")) + '" aria-label="' + esc(t("petMemoPh")) + '">' +
@@ -4267,13 +4586,13 @@ function petRowHTML(r) {
     '<span class="pet-rank">' + r.rank + '</span>' +
     '<span class="pet-thumb">' + posterHTML(d, {cls:"pet-poster", newTag:false}) + '</span>' +
     '<span class="pet-main">' +
-      '<span class="pet-top"><b class="pet-name">' + esc(d.name[store.lang]) + '</b>' +
-        '<span class="pet-brand">' + esc(d.brand[store.lang]) + '</span></span>' +
+      '<span class="pet-top"><b class="pet-name">' + esc(nm(d.name)) + '</b>' +
+        '<span class="pet-brand">' + esc(nm(d.brand)) + '</span></span>' +
       '<span class="pet-meta"><span class="pet-status ' + d.status + '">' +
         esc(t(d.status === "orig" ? "petStatusOrig" : "petStatusOff")) + '</span>' +
         '<span class="pet-years">' + esc(yrs) + '</span>' +
         (memos.length ? '<span class="pet-years">· ' + esc(t("petMemos")) + ' ' + memos.length + '</span>' : '') + '</span>' +
-      '<span class="pet-desc">' + esc(d.desc[store.lang]) + '</span>' +
+      '<span class="pet-desc">' + esc(nm(d.desc)) + '</span>' +
       '<span class="pet-foot">' +
         '<button class="pet-cheer' + (on ? " on" : "") + '" type="button" data-cheer="' + d.id + '" aria-pressed="' + on + '">' +
           '<span class="emo" aria-hidden="true">👍</span><span>' + esc(t("petCheer")) + '</span>' +
@@ -4339,7 +4658,7 @@ function renderTop5Badge() {
       '<button class="btn btn-light t5-make" type="button" data-tab="top5">' + esc(t("t5Make")) + '</button></div>';
     return;
   }
-  const chips = list.map((id, i) => '<span class="t5-chip"><b>' + (i + 1) + '</b>' + esc(find(id).name[store.lang]) +
+  const chips = list.map((id, i) => '<span class="t5-chip"><b>' + (i + 1) + '</b>' + esc(nm(find(id).name)) +
     '<i>+' + T5W[i] + '</i></span>').join("");
   el.t5Badge.innerHTML = '<div class="t5-badge on">' +
     '<div class="t5-badge-top"><span class="dot"></span><b>' + esc(t("t5BadgeOn")) + '</b>' +
@@ -4347,9 +4666,19 @@ function renderTop5Badge() {
       '<button class="t5-edit" type="button" data-tab="top5">' + esc(t("t5Edit")) + '</button></div>' +
     '<div class="t5-chips">' + chips + '</div></div>';
 }
+function ctryOptionsHTML(cur) {
+  return COUNTRIES.filter(c => c.id !== "ALL").map(c =>
+    '<option value="' + c.id + '"' + (c.id === cur ? " selected" : "") + '>' + c.flag + ' ' + esc(t(c.key)) + '</option>'
+  ).join("");
+}
 function renderTop5() {
   if (!el.t5List) return;
   const list = top5List();
+  if (el.t5Ctry) {
+    el.t5Ctry.innerHTML = '<span class="tc-lbl">' + esc(t("t5Country")) + '</span>' +
+      '<select class="ctry-sel" id="t5Country" aria-label="' + esc(t("t5Country")) + '">' + ctryOptionsHTML(store.country) + '</select>' +
+      '<span class="tc-hint">' + esc(t("ctryHint")) + '</span>';
+  }
   const rows = [];
   for (let i = 0; i < 5; i++) {
     const id = list[i];
@@ -4359,8 +4688,8 @@ function renderTop5() {
       const it = find(id);
       rows.push('<div class="t5-row" data-t5row="' + it.id + '">' + rk +
         '<span class="t5-thumb">' + posterHTML(it, {cls:"t5-poster", newTag:false}) + '</span>' +
-        '<span class="t5-main"><span class="t5-name">' + esc(it.name[store.lang]) + '</span>' +
-          '<span class="t5-sub">' + esc(it.brand[store.lang]) + ' · ★' + fm(avgOf(it)) + '</span></span>' +
+        '<span class="t5-main"><span class="t5-name">' + esc(nm(it.name)) + '</span>' +
+          '<span class="t5-sub">' + esc(nm(it.brand)) + ' · ★' + fm(avgOf(it)) + '</span></span>' +
         '<span class="t5-btns">' +
           '<button class="t5-ib" type="button" data-t5up="' + it.id + '" aria-label="' + esc(t("t5MoveUp")) +
             '"' + (i === 0 ? " disabled" : "") + '>▲</button>' +
@@ -4385,8 +4714,8 @@ function renderTop5Picker() {
   const picked = top5List();
   const q = (ui.t5q || "").trim().toLowerCase();
   let list = RAMEN.filter(r => picked.indexOf(r.id) < 0);
-  if (q) list = list.filter(r => (r.name.ko + " " + r.name.en + " " + r.brand.ko + " " + r.brand.en)
-    .toLowerCase().indexOf(q) >= 0);
+  if (q) list = list.filter(r => [r.name.ko, r.name.en, r.name[store.lang] || "", r.brand.ko, r.brand.en, r.brand[store.lang] || ""]
+    .join(" ").toLowerCase().indexOf(q) >= 0);
   if (!list.length) {
     el.t5PickerList.innerHTML = '<p class="t5-pk-empty">' + esc(t("t5PickerEmpty")) + '</p>';
     return;
@@ -4394,8 +4723,8 @@ function renderTop5Picker() {
   el.t5PickerList.innerHTML = list.map(it =>
     '<button class="t5-pk" type="button" data-t5pick="' + it.id + '">' +
       '<span class="t5-pk-th">' + posterHTML(it, {cls:"t5-poster", newTag:false}) + '</span>' +
-      '<span class="t5-pk-main"><span class="t5-pk-name">' + esc(it.name[store.lang]) + '</span>' +
-        '<span class="t5-pk-sub">' + esc(it.brand[store.lang]) + ' · ★' + fm(avgOf(it)) + '</span></span>' +
+      '<span class="t5-pk-main"><span class="t5-pk-name">' + esc(nm(it.name)) + '</span>' +
+        '<span class="t5-pk-sub">' + esc(nm(it.brand)) + ' · ★' + fm(avgOf(it)) + '</span></span>' +
       '<span class="t5-pk-add">' + esc(t("t5Pick")) + '</span></button>').join("");
 }
 
@@ -4411,7 +4740,7 @@ function renderPrice() {
     const it = r.it, o = r.offer;
     return '<button class="pr-row" type="button" data-open="' + it.id + '">' +
       '<span class="pr-no">' + (i + 1) + '</span>' +
-      '<span class="pr-main"><span class="pr-name">' + esc(it.name[store.lang]) + '</span>' +
+      '<span class="pr-main"><span class="pr-name">' + esc(nm(it.name)) + '</span>' +
         '<span class="pr-sub">' + (i === 0 ? '<span class="low-badge">' + esc(t("lowest")) + '</span>' : '') +
           esc(o.site) + ' ' + esc(packLabel(o.count)) + ' · ' + esc(t("priceConv")) + ' ' + money(it.price[ui.priceFmt]) + '</span></span>' +
       '<span class="pr-price"><b>' + money(o.unit) + '</b><span>' + esc(perUnit(ui.priceFmt)) + ' · ' + money(o.price) + '</span></span>' +
@@ -4439,9 +4768,9 @@ function olySizes(catId) {
   return OLY_SIZES.filter(s => n >= s);
 }
 function olySizeLabel(n) {
-  if (n === 2) return store.lang === "en" ? "Final" : "결승";
-  if (n === 4) return store.lang === "en" ? "Semis" : "4강";
-  return store.lang === "en" ? "Top " + n : n + "강";
+  if (n === 2) return isKO() ? "결승" : "Final";
+  if (n === 4) return isKO() ? "4강" : "Semis";
+  return isKO() ? n + "강" : "Top " + n;
 }
 function olyCatLabel(catId) {
   const c = OLY_CATS.filter(x => x.id === catId)[0];
@@ -4458,8 +4787,8 @@ function olyHistory() {
 function olyName(rec) {
   if (!rec) return "";
   const it = rec.w ? find(rec.w) : null;
-  if (it) return it.name[store.lang];
-  if (rec.n) return rec.n[store.lang] || rec.n.ko || "";
+  if (it) return nm(it.name);
+  if (rec.n) return nm(rec.n);
   return "";
 }
 /* 통산 우승 횟수: 많이 이긴 순, 같으면 최근 우승순 */
@@ -4538,12 +4867,12 @@ function renderOlyHome() {
 
 function olyCardHTML(it) {
   return '<button class="oly-card" type="button" data-oly="' + esc(it.id) + '" aria-label="' +
-    esc(t("olyPickAria").replace("{name}", it.name[store.lang])) + '">' +
+    esc(t("olyPickAria").replace("{name}", nm(it.name))) + '">' +
     '<span class="oly-art">' + posterHTML(it, {cls:"oly-poster"}) + '</span>' +
-    '<span class="oly-name">' + esc(it.name[store.lang]) + '</span>' +
-    '<span class="oly-brand">' + esc(it.brand[store.lang]) + '</span>' +
+    '<span class="oly-name">' + esc(nm(it.name)) + '</span>' +
+    '<span class="oly-brand">' + esc(nm(it.brand)) + '</span>' +
     '<span class="oly-fmt">' + fmtPills(it, false) + '</span>' +
-    '<span class="oly-desc">' + esc(it.desc[store.lang]) + '</span>' +
+    '<span class="oly-desc">' + esc(nm(it.desc)) + '</span>' +
     '<span class="oly-pick">' + esc(t("olyPickHint")) + '</span></button>';
 }
 
@@ -4588,8 +4917,8 @@ function renderOlyWin() {
     '<div class="oly-trophy" aria-hidden="true">🏆</div>' +
     '<p class="oly-wkicker">' + esc(t("olyWinKicker")) + '</p>' +
     '<div class="oly-winposter">' + posterHTML(it, {cls:"win-poster"}) + '</div>' +
-    '<h3 class="oly-winname">' + esc(it.name[store.lang]) + '</h3>' +
-    '<p class="oly-winbrand">' + esc(it.brand[store.lang]) + '</p>' +
+    '<h3 class="oly-winname">' + esc(nm(it.name)) + '</h3>' +
+    '<p class="oly-winbrand">' + esc(nm(it.brand)) + '</p>' +
     '<p class="oly-winmeta">' + esc(t("olyWinMeta").replace("{cat}", olyCatLabel(r.cat)).replace("{size}", olySizeLabel(r.size))) + '</p>' +
     '<p class="oly-wincomment">' + esc(comment) + '</p>' +
     '<div class="oly-acts">' +
@@ -4597,7 +4926,7 @@ function renderOlyWin() {
       '<button class="btn btn-ghost" type="button" data-olyagain>' + esc(t("olyAgain")) + '</button>' +
       '<button class="btn btn-ghost" type="button" data-olyother>' + esc(t("olyOther")) + '</button>' +
     '</div>' +
-    (runner ? '<p class="oly-runner">' + esc(t("olyRunner").replace("{name}", runner.name[store.lang])) + '</p>' : '');
+    (runner ? '<p class="oly-runner">' + esc(t("olyRunner").replace("{name}", nm(runner.name))) + '</p>' : '');
 }
 
 function renderOlympics() {
@@ -4670,7 +4999,7 @@ function olyPick(id) {
     oly.match++;
   }
   renderOlyMatch();
-  if (it) toast(t("olyAdvance").replace("{name}", it.name[store.lang]).replace("{round}", next));
+  if (it) toast(t("olyAdvance").replace("{name}", nm(it.name)).replace("{round}", next));
 }
 function quitOly() {
   oly.players = []; oly.winners = []; oly.match = 0; oly.result = null;
@@ -4711,7 +5040,7 @@ function priceBlockHTML(item) {
     });
     s += '</div>';
   });
-  s += '<p class="price-note">' + esc(t("priceNote")) + '</p></div>';
+  s += '<p class="price-note">' + esc(t(isKO() ? "priceNote" : "priceNoteGl")) + '</p></div>';
   return s;
 }
 function tasteChips(tst) {
@@ -4723,7 +5052,7 @@ function tasteChips(tst) {
 function rvHTML(r) {
   const mine = !r.base && !r.peer;
   const name = mine ? t("me") : r.u;
-  const txt = mine ? r.t : r.t[store.lang];
+  const txt = mine ? r.t : nm(r.t);
   const stars = "★★★★★".slice(0, r.s) + '<span class="off">' + "★★★★★".slice(0, 5 - r.s) + '</span>';
   return '<div class="rv' + (mine ? " mine" : "") + '">' +
     '<span class="av">' + esc(String(name).slice(0, 1)) + '</span>' +
@@ -4746,6 +5075,9 @@ function formHTML(item) {
       '<span class="spice-row">' + [1,2,3,4,5].map(i =>
         '<button class="spice-btn" type="button" data-sp="' + i + '" aria-label="' + t("spice") + ' ' + i + '">' + FLAME + '</button>'
       ).join("") + '</span><span class="spice-val" id="spiceVal"></span></div>' +
+    '<div class="f-row f-ctry"><span class="f-label">' + esc(t("rvCountry")) + '</span>' +
+      '<select class="ctry-sel" id="rvCountry" aria-label="' + esc(t("rvCountry")) + '">' + ctryOptionsHTML(store.country) + '</select>' +
+      '<span class="ctry-hint">' + esc(t("ctryHint")) + '</span></div>' +
     '<details class="tf"><summary>' + t("tfTitle") + '<span class="tf-hint">' + t("tfHint") + '</span>' + CHEV + '</summary>' +
       AXES.map(ax => '<div class="tf-row"><span class="tf-lab">' + esc(axName(ax)) + '</span>' +
         '<span class="dots">' + [1,2,3,4,5].map(v =>
@@ -4769,21 +5101,21 @@ function renderSheet(keepDraft) {
       '<button class="d-close" type="button" data-close aria-label="' + esc(t("close")) + '">' + XICON + '</button>' +
       '<div class="d-poster">' + posterHTML(item) + '</div>' +
       '<div class="d-poster-meta">' +
-        '<span>' + esc(item.brand[store.lang]) + '</span><span class="dot"></span>' +
-        '<span>' + esc(item.posterUrl ? (store.lang === "ko" && item.posterFrom ? item.posterFrom : t("posterMall")) : t("posterNone")) + '</span>' +
+        '<span>' + esc(nm(item.brand)) + '</span><span class="dot"></span>' +
+        '<span>' + esc(item.posterUrl ? (isKO() && item.posterFrom ? item.posterFrom : t("posterMall")) : t("posterNone")) + '</span>' +
         '<button class="slot-btn" type="button" data-poster-slot>' + esc(t("posterSlot")) +
           '<span class="soon">SOON</span></button>' +
       '</div>' +
       '<div class="d-head">' +
-        '<h2 id="dTitle">' + esc(item.name[store.lang]) + '</h2>' +
-        (item.name.en !== item.name.ko ? '<p class="d-en">' + esc(item.name[store.lang === "ko" ? "en" : "ko"]) + '</p>' : '') +
+        '<h2 id="dTitle">' + esc(nm(item.name)) + '</h2>' +
+        (altName(item) ? '<p class="d-en">' + esc(altName(item)) + '</p>' : '') +
         '<div class="d-forms">' + fmtPills(item, true) + '</div>' +
         (both ? '<span class="d-forms-note">' + esc(t("fmtBothNote")) + '</span>' : '') +
         '<div class="d-badges">' +
           (isNewItem(item) ? '<span class="tag tag-new">' + esc(t("badgeNew")) + '</span>' : '') +
           (item.releasedAt ? '<span class="tag tag-date">' + esc(t("releasedOn").replace("{d}", fmtReleased(item.releasedAt))) + '</span>' : '') +
           (item.user ? '<span class="tag tag-user">' + esc(t("userTag")) + '</span>' : '') +
-          '<span class="tag tag-brand">' + esc(item.brand[store.lang]) + '</span>' +
+          '<span class="tag tag-brand">' + esc(nm(item.brand)) + '</span>' +
           '<span class="tag tag-cat">' + esc(t(CAT[item.cat])) + '</span>' +
         '</div>' +
         '<div class="d-t5">' + t5SheetBtn(item) + '</div>' +
@@ -4792,9 +5124,9 @@ function renderSheet(keepDraft) {
       '</div>' +
     '</div>' +
     '<div class="d-body">' +
-      '<p class="d-desc">' + esc(item.desc[store.lang]) + '</p>' +
+      '<p class="d-desc">' + esc(nm(item.desc)) + '</p>' +
       '<h3 class="sec-t">' + t("points") + '</h3>' +
-      '<ul class="points">' + item.points[store.lang].map(p => '<li>' + esc(p) + '</li>').join("") + '</ul>' +
+      '<ul class="points">' + nm(item.points).map(p => '<li>' + esc(p) + '</li>').join("") + '</ul>' +
       '<h3 class="sec-t">' + t("taste") + '</h3>' +
       '<div id="tasteWrap">' + tasteHTML(item) + '</div>' +
       '<h3 class="sec-t">' + t("price") + '</h3>' +
@@ -4852,7 +5184,7 @@ function refreshTaste() {
   const tw = $("#tblWrap", el.sheetInner);
   if (tw) tw.innerHTML = cmpTableHTML(item, b);
   const lg = $("#legendB", el.sheetInner);
-  if (lg) lg.innerHTML = '<i></i>' + esc(b ? shortName(b.name[store.lang]) : t("legendB"));
+  if (lg) lg.innerHTML = '<i></i>' + esc(b ? shortName(nm(b.name)) : t("legendB"));
   const ce = $("#cmpEmpty", el.sheetInner);
   if (ce) ce.hidden = !!b;
 }
@@ -4896,7 +5228,7 @@ function submitReview() {
   const text = (ta ? ta.value : "").trim().slice(0, 80);
   const list = mineOf(item.id).slice();
   const heat = ui.form.taste ? ui.form.taste.heat : ui.form.spice;
-  const rec = {id:"m" + Date.now().toString(36), s:ui.form.stars, sp:heat, t:text, at:Date.now()};
+  const rec = {id:"m" + Date.now().toString(36), s:ui.form.stars, sp:heat, t:text, country:store.country, at:Date.now()};
   if (tasteDiffers(ui.form.taste, ui.form.base)) rec.taste = tasteCopy(ui.form.taste);
   list.unshift(rec);
   store.reviews[item.id] = list;
@@ -4949,14 +5281,14 @@ function addTop5(id) {
   if (list.indexOf(id) >= 0) { toast(t("t5Already")); return; }
   if (list.length >= 5) { toast(t("t5Full")); return; }
   list.push(id);
-  t5Set(list, t("t5Picked").replace("{name}", item.name[store.lang]).replace("{n}", list.length));
+  t5Set(list, t("t5Picked").replace("{name}", nm(item.name)).replace("{n}", list.length));
 }
 function removeTop5(id) {
   const item = find(id);
   const list = top5List(), i = list.indexOf(id);
   if (!item || i < 0) return;
   list.splice(i, 1);
-  t5Set(list, t("t5Removed").replace("{name}", item.name[store.lang]));
+  t5Set(list, t("t5Removed").replace("{name}", nm(item.name)));
 }
 function moveTop5(id, dir) {
   const list = top5List(), i = list.indexOf(id), j = i + dir;
@@ -4997,7 +5329,7 @@ function shuffleHero() {
   let n = 0;
   const iv = setInterval(() => {
     const r = RAMEN[Math.floor(Math.random() * RAMEN.length)];
-    el.heroName.textContent = r.name[store.lang];
+    el.heroName.textContent = nm(r.name);
     el.heroName.style.opacity = "0.5";
     if (++n >= 7) {
       clearInterval(iv);
@@ -5009,10 +5341,14 @@ function shuffleHero() {
   }, 70);
 }
 function setLang(l) {
-  if (l !== "ko" && l !== "en") return;
-  if (store.lang === l) return;
+  if (LANG_CODES.indexOf(l) < 0) return;
+  if (store.lang === l) { ui.langOpen = false; renderLangUI(); return; }
   store.lang = l;
+  /* 아직 직접 고른 적이 없으면 접속 언어에 맞춰 내 국가도 따라간다 */
+  if (!store.countryPicked) store.country = guessCountry();
   save();
+  syncLangURL();
+  ui.langOpen = false;
   renderChrome();
   renderChips();
   renderHero();
@@ -5025,8 +5361,37 @@ function setLang(l) {
   if (el.t5Picker && !el.t5Picker.hidden) renderTop5Picker();
   if (openId) renderSheet();
   renderAccount();
+  if (el.reportSheet && el.reportSheet.classList.contains("open")) renderReport();
   if (el.authSheet && el.authSheet.classList.contains("open")) renderAuth();
   if (el.adminSheet && el.adminSheet.classList.contains("open")) renderAdminShell();
+}
+function detectLang() {
+  try {
+    const nav = (typeof navigator !== "undefined" && navigator) ? String(navigator.language || "").toLowerCase() : "";
+    const two = nav.slice(0, 2);
+    if (LANG_CODES.indexOf(two) >= 0) return two;
+  } catch (e) {}
+  return "ko";
+}
+function langFromQuery() {
+  try {
+    const s = (typeof location !== "undefined" && location && location.search) ? String(location.search) : "";
+    if (!s) return null;
+    const q = /[?&]lang=([A-Za-z-]+)/.exec(s);
+    if (!q) return null;
+    const v = String(q[1]).toLowerCase().slice(0, 2);
+    return LANG_CODES.indexOf(v) >= 0 ? v : null;
+  } catch (e) { return null; }
+}
+function syncLangURL() {
+  try {
+    if (typeof history === "undefined" || !history || !history.replaceState) return;
+    if (typeof location === "undefined" || !location) return;
+    const parts = String(location.search || "").replace(/^\?/, "").split("&")
+      .filter(p => p && p.indexOf("lang=") !== 0);
+    parts.push("lang=" + store.lang);
+    history.replaceState(null, "", location.pathname + "?" + parts.join("&") + (location.hash || ""));
+  } catch (e) {}
 }
 function setTab(tab) {
   if (["dex", "rank", "price", "top5", "petition", "olympics"].indexOf(tab) < 0) return;
@@ -5051,8 +5416,20 @@ function setTab(tab) {
 /* ---------- events ---------- */
 function wire() {
   document.addEventListener("click", e => {
+    if (e.target.closest("#langCur")) {
+      ui.langOpen = !ui.langOpen;
+      renderLangUI();
+      return;
+    }
+    if (ui.langOpen && !e.target.closest("#langWrap")) {
+      ui.langOpen = false;
+      renderLangUI();
+    }
     const langBtn = e.target.closest("[data-lang]");
     if (langBtn) { setLang(langBtn.dataset.lang); return; }
+
+    const ctryBtn = e.target.closest("[data-ctry]");
+    if (ctryBtn) { setRankCountry(ctryBtn.dataset.ctry); return; }
 
     const tabBtn = e.target.closest("[data-tab]");
     if (tabBtn) { setTab(tabBtn.dataset.tab); return; }
@@ -5220,6 +5597,10 @@ function wire() {
       ui.compareId = e.target.value;
       refreshTaste();
     }
+    if (e.target && e.target.id === "rvCountry") setCountry(e.target.value);
+  });
+  document.addEventListener("change", e => {
+    if (e.target && e.target.id === "t5Country") setCountry(e.target.value);
   });
   el.sheetInner.addEventListener("keydown", e => {
     if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-global]")) {
@@ -5228,6 +5609,7 @@ function wire() {
   });
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && openId) closeDetail();
+    if (e.key === "Escape" && ui.langOpen) { ui.langOpen = false; renderLangUI(); }
     if (e.key === "Escape" && el.t5Picker && !el.t5Picker.hidden) closeTop5Picker();
     if (e.key === "Escape" && el.reportSheet && el.reportSheet.classList.contains("open")) closeReport();
     if (e.key === "Escape" && el.adminSheet && el.adminSheet.classList.contains("open")) closeAdmin();
@@ -5244,6 +5626,12 @@ function wire() {
 function boot() {
   cache();
   loadStore();
+  /* 접속 언어: ?lang=xx > 기기에 저장한 언어 > 브라우저 언어 */
+  const qLang = langFromQuery();
+  if (qLang) store.lang = qLang;
+  else if (!store._langSaved) store.lang = detectLang();
+  if (!store.countryPicked) store.country = guessCountry();
+  applyLexicon();
   cacheCloud();
   /* 클라우드 로그인 전 기기 저장분: 첫 로그인 때 계정으로 옮긴다 */
   try {

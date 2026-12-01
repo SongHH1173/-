@@ -134,6 +134,9 @@ def run_local(browser, base):
     data = json.loads(ls)
     check("로컬 리뷰 저장", data["reviews"].get("shin") and data["reviews"]["shin"][0]["s"] == 4, str(data["reviews"])[:120])
     check("리뷰 화면 반영", page.eval_on_selector_all("#sheetInner .rv.mine", "e => e.length") == 1)
+    axes = page.inner_text("#tasteWrap")
+    check("8축 지표명", all(k in axes for k in ["매운맛", "감칠맛", "향신"]), axes[:80])
+    check("8축 지표 undefined 없음", "undefined" not in page.inner_html("#sheetInner"))
     page.screenshot(path=os.path.join(SHOTS, "ramen-local-detail.png"))
     page.click(".d-close")
 
@@ -177,11 +180,122 @@ def run_local(browser, base):
     page.screenshot(path=os.path.join(SHOTS, "ramen-local-account.png"))
     page.click("[data-authclose]")
 
-    # 영어 전환
-    page.click('.lang-btn[data-lang="en"]')
+    # 영어 전환 (K-라면 해외 별칭으로 이름이 바뀐다)
+    page.click("#langCur")
+    page.click('.lang-opt[data-lang="en"]')
     page.wait_for_timeout(200)
     check("영어 전환", "Shin" in page.inner_html("#grid") or "Ramyun" in page.inner_html("#grid"))
+    check("언어 메뉴 닫힘", not page.is_visible("#langMenu"))
     page.screenshot(path=os.path.join(SHOTS, "ramen-local-en.png"))
+
+    # 영어 모드 구매처: 해외 몰 링크
+    page.click('[data-tab="dex"]')
+    page.wait_for_timeout(150)
+    page.click('#grid [data-open="shin"]')
+    page.wait_for_selector("#sheet.open")
+    offers = page.eval_on_selector_all("#sheetInner .offer", "els => els.map(e => e.getAttribute('href'))")
+    check("영어 모드 해외 구매 링크", all(("amazon.com" in h or "yamibuy.com" in h or "yesstyle.com" in h) for h in offers) and len(offers) > 0, offers)
+    page.click(".d-close")
+
+    # 7개 언어 전환 (탭 라벨과 라면 이름이 그 언어로 바뀌는지)
+    for code, tab_label, probe in [("zh", "图鉴", "辛拉面"), ("ja", "図鑑", "辛ラーメン"),
+                                   ("th", "สารานุกรม", "ซินรามยอน"), ("vi", "Sổ tay", "Sổ tay"), ("es", "Guía", "Guía")]:
+        page.click("#langCur")
+        page.click('.lang-opt[data-lang="%s"]' % code)
+        page.wait_for_timeout(160)
+        lang_attr = page.get_attribute("html", "lang")
+        check("언어 전환 %s · html lang" % code, lang_attr == code, lang_attr)
+        check("언어 전환 %s · 탭 라벨" % code, tab_label in page.inner_text("#tabDex"), page.inner_text("#tabDex"))
+        if code in ("zh", "ja", "th"):
+            check("언어 전환 %s · 라면 이름" % code, probe in page.inner_text("#grid"), probe)
+        check("언어 전환 %s · 메뉴 닫힘" % code, not page.is_visible("#langMenu"))
+    page.screenshot(path=os.path.join(SHOTS, "ramen-local-es.png"))
+
+    # ?lang= 링크로 시작
+    ctx2, page2, errors2 = new_page(browser, cloud=False)
+    page2.goto(base + "/index.html?lang=ja", wait_until="load")
+    page2.wait_for_selector("#grid [data-open]", timeout=15000)
+    check("?lang=ja 자동 시작", page2.get_attribute("html", "lang") == "ja", page2.get_attribute("html", "lang"))
+    check("?lang=ja 탭 라벨", "図鑑" in page2.inner_text("#tabDex"), page2.inner_text("#tabDex"))
+    check("?lang=ja URL 유지", "lang=ja" in page2.url, page2.url)
+    check("?lang=ja 콘솔 오류 없음", not errors2, errors2[:3])
+    page2.screenshot(path=os.path.join(SHOTS, "ramen-local-ja.png"))
+    ctx2.close()
+
+    # 나라별 순위: 내 기록이 없는 새 방문 상태에서 시드 순위를 확인한다
+    ctx3, page3, errors3 = new_page(browser, cloud=False)
+    page3.add_init_script("window.RAMEN_TODAY = '2026-12-01';")
+    page3.goto(base + "/index.html", wait_until="load")
+    page3.wait_for_selector("#grid [data-open]", timeout=15000)
+    page3.click('[data-tab="rank"]')
+    page3.wait_for_timeout(250)
+    check("국가 칩 9개", page3.eval_on_selector_all("#ctryChips [data-ctry]", "e => e.length") == 9,
+          page3.eval_on_selector_all("#ctryChips [data-ctry]", "e => e.length"))
+
+    def top3():
+        return page3.eval_on_selector_all("#rankList .rank-row .rank-name", "els => els.slice(0,3).map(e => e.textContent)")
+
+    kr_top = top3()
+    page3.click('[data-ctry="US"]')
+    page3.wait_for_timeout(250)
+    us_top = top3()
+    check("미국 순위가 한국과 다름", kr_top != us_top, "%s / %s" % (kr_top, us_top))
+    check("미국 1위 = 까르보불닭", "까르보불닭" in us_top[0], us_top)
+    check("한국 순위 배지 124개", page3.eval_on_selector_all("#rankList .ctry-badge", "e => e.length") == 124,
+          page3.eval_on_selector_all("#rankList .ctry-badge", "e => e.length"))
+    check("국가 헤드라인 표시", page3.is_visible("#ctryHead") and "까르보불닭" in page3.inner_text("#ctryHead"),
+          page3.inner_text("#ctryHead"))
+    page3.screenshot(path=os.path.join(SHOTS, "ramen-local-rank-us.png"))
+
+    page3.click('[data-ctry="JP"]')
+    page3.wait_for_timeout(200)
+    jp_top = top3()
+    check("일본 1위 = 야키소바 불닭", "야키소바" in jp_top[0], jp_top)
+    page3.click('[data-ctry="TH"]')
+    page3.wait_for_timeout(200)
+    th_top = top3()
+    check("태국 1위 = 신라면 똠얌", "똠얌" in th_top[0], th_top)
+    page3.screenshot(path=os.path.join(SHOTS, "ramen-local-rank-th.png"))
+    page3.click('[data-ctry="CN"]')
+    page3.wait_for_timeout(200)
+    cn_top = top3()
+    check("중국 1위 = 마라 불닭", "마라" in cn_top[0], cn_top)
+    page3.click('[data-ctry="MX"]')
+    page3.wait_for_timeout(200)
+    mx_top = top3()
+    check("멕시코 1위 = 불닭볶음면", "불닭볶음면" in mx_top[0], mx_top)
+    page3.click('[data-ctry="EU"]')
+    page3.wait_for_timeout(200)
+    eu_top = top3()
+    check("유럽 1위 = 까르보불닭", "까르보불닭" in eu_top[0], eu_top)
+    check("국가별 순위 콘솔 오류 없음", not errors3, errors3[:3])
+    ctx3.close()
+
+    # 한국어로 돌아와 내 국가·리뷰 국가 확인
+    page.click("#langCur")
+    page.click('.lang-opt[data-lang="ko"]')
+    page.wait_for_timeout(200)
+
+    # 내 국가 선택 → 저장
+    page.click('[data-tab="top5"]')
+    page.wait_for_selector("#t5Country")
+    page.select_option("#t5Country", "TH")
+    page.wait_for_timeout(250)
+    data = json.loads(page.evaluate("localStorage.getItem('ramenDex:v3')"))
+    check("내 국가 저장", data.get("country") == "TH", data.get("country"))
+
+    # 리뷰에 국가 값
+    page.click('[data-tab="dex"]')
+    page.click('#grid [data-open="shin"]')
+    page.wait_for_selector("#sheet.open")
+    check("리뷰 폼 국가 선택기", page.is_visible("#rvCountry"), page.inner_text("#rvCountry"))
+    page.select_option("#rvCountry", "VN")
+    page.click('.star-btn[data-star="5"]')
+    page.click("#submitReview")
+    page.wait_for_timeout(300)
+    data = json.loads(page.evaluate("localStorage.getItem('ramenDex:v3')"))
+    recs = [r for r in data["reviews"].get("shin", []) if r.get("country")]
+    check("리뷰에 국가 저장", bool(recs) and recs[0]["country"] == "VN", data["reviews"].get("shin"))
 
     check("로컬 콘솔 오류 없음", not errors, errors[:3])
     ctx.close()
@@ -215,6 +329,8 @@ def run_cloud(browser, base):
     page.wait_for_timeout(500)
     rows = page.evaluate("window.__FAKE.db.ramen_reviews.filter(r => r.user_id === 'u1')")
     check("리뷰가 DB에 저장", len(rows) == 1 and rows[0]["item_id"] == "a" and rows[0]["stars"] == 5, rows)
+    check("리뷰에 country 저장", bool(rows) and rows[0].get("country") in ("KR", "US", "CN", "JP", "TH", "VN", "MX", "EU"),
+          rows[0].get("country") if rows else None)
     check("내 리뷰 표시", page.eval_on_selector_all("#sheetInner .rv.mine", "e => e.length") == 1)
     page.screenshot(path=os.path.join(SHOTS, "ramen-cloud-detail.png"))
     page.click(".d-close")
@@ -231,6 +347,8 @@ def run_cloud(browser, base):
     page.wait_for_timeout(800)
     t5 = page.evaluate("window.__FAKE.db.user_top5.filter(r => r.user_id === 'u1')")
     check("TOP5가 DB에 저장", len(t5) == 1 and t5[0]["item_id"] == "c" and t5[0]["weight"] == 5, t5)
+    check("TOP5에 country 저장", bool(t5) and t5[0].get("country") in ("KR", "US", "CN", "JP", "TH", "VN", "MX", "EU"),
+          t5[0].get("country") if t5 else None)
     page.click('[data-tab="rank"]')
     page.wait_for_timeout(300)
     after = page.inner_text('.rank-row[data-open="c"] .sc')

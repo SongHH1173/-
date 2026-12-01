@@ -35,7 +35,7 @@
       ]
     },
     {
-      "source": "/(app|styles).(js|css)",
+      "source": "/(app|i18n|styles).(js|css)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=600, stale-while-revalidate=86400" }
       ]

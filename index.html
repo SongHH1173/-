@@ -27,9 +27,20 @@
         </div>
       </div>
       <div class="top-actions">
-        <div class="lang" role="group" aria-label="Language / 언어">
-          <button class="lang-btn" type="button" data-lang="ko">KR</button>
-          <button class="lang-btn" type="button" data-lang="en">EN</button>
+        <div class="langwrap" id="langWrap">
+          <button class="lang-cur" id="langCur" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="langMenu" aria-label="Language">
+            <span class="lc-code" id="langCurCode">KO</span>
+            <svg class="lc-chev" viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="lang-menu" id="langMenu" role="listbox" aria-label="Language" hidden>
+            <button class="lang-opt" type="button" role="option" data-lang="ko" aria-selected="true"><span class="lf" aria-hidden="true">🇰🇷</span><span class="ln">한국어</span></button>
+            <button class="lang-opt" type="button" role="option" data-lang="en" aria-selected="false"><span class="lf" aria-hidden="true">🇺🇸</span><span class="ln">English</span></button>
+            <button class="lang-opt" type="button" role="option" data-lang="zh" aria-selected="false"><span class="lf" aria-hidden="true">🇨🇳</span><span class="ln">中文</span></button>
+            <button class="lang-opt" type="button" role="option" data-lang="ja" aria-selected="false"><span class="lf" aria-hidden="true">🇯🇵</span><span class="ln">日本語</span></button>
+            <button class="lang-opt" type="button" role="option" data-lang="th" aria-selected="false"><span class="lf" aria-hidden="true">🇹🇭</span><span class="ln">ไทย</span></button>
+            <button class="lang-opt" type="button" role="option" data-lang="vi" aria-selected="false"><span class="lf" aria-hidden="true">🇻🇳</span><span class="ln">Tiếng Việt</span></button>
+            <button class="lang-opt" type="button" role="option" data-lang="es" aria-selected="false"><span class="lf" aria-hidden="true">🇪🇸</span><span class="ln">Español</span></button>
+          </div>
         </div>
         <button class="acct-btn" id="acctBtn" type="button" aria-haspopup="dialog" aria-controls="authSheet">
           <span class="acct-av" id="acctAv" aria-hidden="true">·</span>
@@ -119,6 +130,10 @@
       <h2 id="rankTitle">평가 순위</h2>
       <p id="rankSub">사람들이 남긴 평가를 모아 일간·주간·월간으로 정리했어요. 순위를 누르면 바로 상세로 갑니다.</p>
     </div>
+    <div class="ctry-bar">
+      <div class="chips ctry-chips" id="ctryChips" role="group" aria-label="Country ranking"></div>
+    </div>
+    <div class="ctry-headline" id="ctryHead" hidden></div>
     <div id="t5Badge"></div>
     <div class="seg3" id="segRank" role="tablist" aria-label="기간">
       <button type="button" role="tab" data-period="day">일간</button>
@@ -143,6 +158,7 @@
       <h2 id="t5Title">나만의 TOP 5</h2>
       <p id="t5Sub">1위부터 5위까지 담으면 순위 탭에 가중 점수로 바로 합산됩니다.</p>
     </div>
+    <div class="t5-ctry" id="t5Ctry"></div>
     <div class="t5-legend" id="t5Legend"></div>
     <div class="t5-sum" id="t5Sum"></div>
     <div class="t5-card">
@@ -242,5 +258,6 @@
 <!-- 설정값: 여기 두 값이 비어 있으면 로컬(localStorage) 모드로 동작합니다.
      Supabase JS v2 SDK(@supabase/supabase-js@2)는 키가 채워져 있을 때 app.js가 CDN에서 불러옵니다. -->
 <script src="config.js"></script>
+<script src="i18n.js"></script>
 <script src="app.js"></script>
 </body>
