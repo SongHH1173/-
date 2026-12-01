@@ -1,0 +1,4699 @@
+/* =========================================================
+   라면도감 · Ramen Dex  — v2 data
+   라면 37종: 실제 제품, 봉지/컵 형태, 8각 맛 지표, 가격 예시
+   ========================================================= */
+const AXES = [
+  {k:"heat",  ko:"매운맛",    en:"Heat",  sk:"매운맛", se:"Heat"},
+  {k:"salt",  ko:"짠맛",      en:"Salt",  sk:"짠맛",   se:"Salt"},
+  {k:"savor", ko:"감칠맛",    en:"Umami", sk:"감칠",   se:"Umami"},
+  {k:"nutty", ko:"고소함",    en:"Nutty", sk:"고소",   se:"Nutty"},
+  {k:"sweet", ko:"단맛",      en:"Sweet", sk:"단맛",   se:"Sweet"},
+  {k:"body",  ko:"진한 맛",   en:"Body",  sk:"진함",   se:"Body"},
+  {k:"noodle",ko:"면 쫄깃함", en:"Chew",  sk:"면",     se:"Chew"},
+  {k:"arom",  ko:"향신·알싸함",en:"Aroma",sk:"향신",   se:"Aroma"}
+];
+
+const RAMEN = [
+  {
+    id:"shin", name:{ko:"신라면",en:"Shin Ramyun"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202602/6d46fc455d0e51dbf338488cdcd29d55.jpg",
+    posterFrom:"농심몰", tone:"#C8102F",
+    taste:{heat:4, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:3, arom:3},
+    price:{bag:1000, cup:1500},
+    desc:{ko:"국물 라면의 기준점. 쇠고기 육수에 고추장과 마늘을 얹은 얼큰한 국물이 ‘매운 라면’의 교과서처럼 남는다.",
+          en:"The benchmark for Korean soup ramen — beefy broth with gochujang and garlic, the textbook definition of ‘spicy ramyun’."},
+    points:{
+      ko:["후추·마늘 향이 살아 있는 진한 쇠고기 국물","매운데 텁텁하지 않아 끝까지 숟가락이 간다","계란·파만 넣어도 완성되는 기본기"],
+      en:["Deep beef broth with pepper and garlic up front","Spicy but never muddy — you keep going back for the spoon","Just an egg and some scallion and it is done"]},
+    reviews:[
+      {u:"김라면", s:5, sp:4, t:{ko:"국물이 진해서 밥 말아 먹으면 두 그릇이에요.",en:"Broth is so deep I add rice and end up eating two bowls."}},
+      {u:"면치기장인", s:4, sp:4, t:{ko:"맵기가 딱 중간. 어디서 사도 실패가 없는 선택.",en:"Heat sits right in the middle — never a bad buy anywhere."}},
+      {u:"야식탐험가", s:5, sp:5, t:{ko:"해외에서도 이 이름 하나면 통한다는 게 신기해요.",en:"Wild that this one name works overseas too."}}]
+  },
+  {
+    id:"shin-red", name:{ko:"신라면 더 레드",en:"Shin Ramyun The Red"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/d8d579fa8a385a84dd77085e2cc6e03d.jpg",
+    posterFrom:"농심몰", tone:"#8E0E1C",
+    taste:{heat:5, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:3, arom:4},
+    price:{bag:1500, cup:1800},
+    desc:{ko:"신라면의 국물을 더 진하고 더 맵게 끌어올린 상위 버전. 더 날카로운 고추 매운맛이 앞에 서고 진한 육수가 뒤를 받친다.",
+          en:"Shin Ramyun pushed richer and hotter. A sharper chili heat leads, and a heavy beef broth holds it up."},
+    points:{
+      ko:["입 끝을 때리는 날카로운 고추 매운맛","국물이 진해 면발에 잘 붙는다","순한맛을 기대하고 먹으면 놀랄 수 있는 강도"],
+      en:["A sharp chili heat that stings the tip of your tongue","Thick, clingy broth that coats the noodles","Much hotter than people expect from the name"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:5, t:{ko:"신라면이 순해 보일 정도예요. 국물은 확실히 더 진해요.",en:"Makes regular Shin taste mild. The broth is definitely deeper."}},
+      {u:"숙취엔라면", s:4, sp:5, t:{ko:"다음 날 아침에 먹으면 얼굴이 확 깨요.",en:"Eat it the morning after and your face just wakes up."}},
+      {u:"국물파", s:5, sp:4, t:{ko:"면보다 국물이 주인공인 라면.",en:"The broth is the star here, not the noodles."}}]
+  },
+  {
+    id:"jin-spicy", name:{ko:"진라면 매운맛",en:"Jin Ramyun Spicy"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/1775615260061hYqkY.urrybmelqszc.jpg",
+    posterFrom:"오뚜기몰", tone:"#D8431C",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{bag:1000, cup:1300},
+    desc:{ko:"매운맛을 부드럽게 다듬은 국물. 자극보다 감칠맛이 앞서서 매일 먹어도 질리지 않는 쪽에 가깝다.",
+          en:"Heat rounded off until it is smooth. Savoury over sharp, the kind you can eat every day without tiring of it."},
+    points:{
+      ko:["고춧가루보다 감칠맛이 먼저 온다","맵기는 중간, 위로 갈수록 은근히 쌓인다","부대찌개·라볶이 베이스로도 잘 어울림"],
+      en:["Savouriness arrives before the chili","Medium heat that quietly builds toward the end","Works as a base for budae-jjigae or rabokki"]},
+    reviews:[
+      {u:"오뚜기덕후", s:5, sp:3, t:{ko:"매일 먹어도 안 질리는 유일한 라면이에요.",en:"The only one I can eat daily without getting sick of it."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"여기에 치즈 한 장 올리면 그냥 끝.",en:"One slice of cheese on top and it is over."}},
+      {u:"맵찔이", s:4, sp:2, t:{ko:"매운 것 못 먹어도 이 정도는 괜찮아요.",en:"Even I can handle this level and I am bad with spice."}}]
+  },
+  {
+    id:"jin-mild", name:{ko:"진라면 순한맛",en:"Jin Ramyun Mild"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/1775615292397h7jTu.rhog5s5svh2x.jpg",
+    posterFrom:"오뚜기몰", tone:"#1E3F7C",
+    taste:{heat:1, salt:3, savor:3, nutty:3, sweet:2, body:3, noodle:3, arom:2},
+    price:{bag:1000, cup:1300},
+    desc:{ko:"맵기를 거의 지운 대신 국물의 구수함을 남긴 버전. 아이부터 매운 것을 못 먹는 어른까지 같은 냄비를 쓸 수 있다.",
+          en:"Almost no heat, all the savoury body left in. One pot works for kids and for adults who cannot do spice."},
+    points:{
+      ko:["고소한 국물에 매운맛은 거의 없다","면은 매운맛과 같은 쫄깃한 중간 굵기","국물에 밥 말아 먹기 좋은 담백함"],
+      en:["Nutty broth with essentially no burn","Same springy mid-thickness noodle as the spicy one","Clean enough to pour over rice"]},
+    reviews:[
+      {u:"아이엄마", s:5, sp:1, t:{ko:"아이가 먹기에 딱 좋아요. 국물도 안 남겨요.",en:"Perfect for my kid — not a drop of broth left."}},
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"속이 편해서 야식으로 자주 먹어요.",en:"Easy on the stomach, so it is my usual late-night bowl."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"맵찔이 입문용으로는 최고, 저는 심심해요.",en:"Great starter bowl; a bit plain for me."}}]
+  },
+  {
+    id:"buldak", name:{ko:"불닭볶음면",en:"Buldak Bokkeum Myeon"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag","cup"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/100005_2023072614515711.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#17181A",
+    taste:{heat:5, salt:3, savor:3, nutty:2, sweet:4, body:3, noodle:4, arom:3},
+    price:{bag:1250, cup:1800},
+    desc:{ko:"국물을 거의 남기지 않고 볶아 먹는 라면. 닭갈비 양념에 카라멜 향이 얹혀 단맛 다음에 화끈한 매운맛이 터진다.",
+          en:"Stir-fried, barely any liquid. Dak-galbi seasoning with a caramel edge: sweetness first, then a hot punch."},
+    points:{
+      ko:["단맛 뒤에 오는 강한 고추 매운맛","국물형보다 쫄깃하고 굵은 면","치즈·마요·계란 노른자로 매운맛 조절 가능"],
+      en:["Strong chili heat that lands after the sweetness","Thicker, chewier noodle than soup types","Cheese, mayo or an egg yolk tames it"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"매운맛의 기준. 이거 먹고 다른 라면이 순해 보여요.",en:"The heat benchmark — everything else tastes mild after."}},
+      {u:"치즈한장", s:4, sp:5, t:{ko:"모짜렐라 올려서 먹으면 매운맛이 반으로 줄어요.",en:"Melt mozzarella on top and the burn halves."}},
+      {u:"해외친구", s:5, sp:5, t:{ko:"외국 친구들이 가장 먼저 찾는 라면이에요.",en:"The first ramen my foreign friends ask for."}}]
+  },
+  {
+    id:"carbonara", name:{ko:"까르보불닭볶음면",en:"Carbonara Buldak"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag","cup"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/100006_2023072614563612.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#C98080",
+    taste:{heat:4, salt:3, savor:4, nutty:3, sweet:3, body:5, noodle:4, arom:2},
+    price:{bag:1700, cup:1800},
+    desc:{ko:"불닭에 크림과 치즈를 더한 버전. 매운맛이 크림에 감겨 부드러워지고, 대신 느끼하게 진한 맛이 남는다.",
+          en:"Buldak with cream and cheese. The heat gets wrapped up soft, leaving a rich, almost buttery finish."},
+    points:{
+      ko:["분말에 크림이 들어가 매운맛이 둥글게 감긴다","불닭 시리즈 중 가장 진한 맛","파슬리·후추를 조금 더하면 훨씬 좋아짐"],
+      en:["Cream in the powder rounds the chili off","The richest of the Buldak line","A little parsley and black pepper lifts it"]},
+    reviews:[
+      {u:"크림러버", s:5, sp:4, t:{ko:"매운 거 못 먹는데 이건 계속 먹게 돼요.",en:"I cannot handle spice, yet I keep eating this."}},
+      {u:"면치기장인", s:4, sp:4, t:{ko:"물 조절만 잘하면 진짜 크림 파스타 같아요.",en:"Nail the water amount and it tastes like cream pasta."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"불닭의 매운맛은 살아 있는데 훨씬 부드러워요.",en:"The Buldak burn is still there, just far softer."}}]
+  },
+  {
+    id:"rose", name:{ko:"로제불닭볶음면",en:"Rosé Buldak"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag","cup"],
+    releasedAt:"2021-10-01",
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2024/02/100086_temp_17078010633063view.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#D0574F",
+    taste:{heat:3, salt:3, savor:4, nutty:2, sweet:3, body:5, noodle:4, arom:3},
+    price:{bag:1700, cup:1800},
+    desc:{ko:"토마토의 산미와 크림을 함께 얹은 불닭. 매운맛을 크림이 감싸서 불닭 입문자에게 가장 무난한 쪽이다.",
+          en:"Buldak with tomato acidity plus cream. The cream wraps the heat, making it the friendliest Buldak to start with."},
+    points:{
+      ko:["토마토 산미 + 크림의 조합","불닭 중 매운맛이 가장 낮은 편","소스가 진해 면에 잘 코팅된다"],
+      en:["Tomato tang meets cream","The mildest heat in the Buldak family","Thick sauce that coats every strand"]},
+    reviews:[
+      {u:"신상헌터", s:5, sp:3, t:{ko:"신상 중에 제일 잘 나온 것 같아요. 토마토가 포인트.",en:"Best of the recent releases — the tomato is the point."}},
+      {u:"파스타러", s:5, sp:3, t:{ko:"라면인데 파스타 먹는 기분이에요.",en:"It is ramen but it feels like pasta."}},
+      {u:"맵찔이", s:4, sp:3, t:{ko:"불닭 처음 도전하는 사람에게 추천해요.",en:"My pick for anyone's first Buldak."}}]
+  },
+  {
+    id:"jjapagetti", name:{ko:"짜파게티",en:"Jjapagetti"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202608/9e6af6aa1e85dffa056763be891bd71b.jpg",
+    posterFrom:"농심몰", tone:"#4A2C1A",
+    taste:{heat:1, salt:4, savor:4, nutty:4, sweet:4, body:4, noodle:4, arom:2},
+    price:{bag:1000, cup:1400},
+    desc:{ko:"짜장 소스를 물에 풀어 볶아 먹는 라면. 달큰한 춘장 향과 감자·양파 조각이 씹히는 맛이 오랫동안 사랑받은 이유다.",
+          en:"Black-bean sauce loosened in water, then stir-fried. Sweet chunjang aroma and bits of potato and onion explain its long reign."},
+    points:{
+      ko:["달큰한 춘장 향과 고소함","건더기(감자·양파)가 씹는 재미를 준다","밥에 얹어 먹는 ‘짜파밥’으로도 유명"],
+      en:["Sweet-savoury chunjang aroma","Dried potato and onion give it something to chew","Famous as ‘jjapa-bap’ — served over rice"]},
+    reviews:[
+      {u:"짜장성애자", s:5, sp:1, t:{ko:"물 조절 실패하면 그날 하루가 무너져요. 그만큼 맛있어요.",en:"Get the water wrong and your day is ruined — that good."}},
+      {u:"자취요리사", s:5, sp:1, t:{ko:"삼겹살 굽고 마지막에 볶으면 최고의 마무리.",en:"Grill pork belly, then fry this in the pan — perfect finish."}},
+      {u:"해외친구", s:4, sp:1, t:{ko:"외국인 입맛에도 가장 무난했어요.",en:"The safest one for foreign palates too."}}]
+  },
+  {
+    id:"jjapagetti-black", name:{ko:"짜파게티 더블랙",en:"Jjapagetti The Black"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202608/a125393cb818131144fe40468079d9e2.jpg",
+    posterFrom:"농심몰", tone:"#191310",
+    taste:{heat:1, salt:4, savor:5, nutty:5, sweet:3, body:5, noodle:4, arom:2},
+    price:{bag:1700, cup:1600},
+    desc:{ko:"짜파게티를 더 진하고 더 고급스럽게 만든 버전. 춘장을 더 많이 넣고 면을 굵게 잡아 소스가 진하게 붙는다.",
+          en:"A richer, dressier Jjapagetti: more chunjang, a thicker noodle, and sauce that clings hard."},
+    points:{
+      ko:["춘장 함량이 높아 훨씬 진한 짜장 맛","굵은 면에 소스가 두껍게 코팅된다","일반 짜파게티보다 달지 않고 묵직함"],
+      en:["More chunjang — a deeper, darker sauce","Thick noodles hold a heavy coat of it","Less sweet, more weight than the original"]},
+    reviews:[
+      {u:"짜장성애자", s:5, sp:1, t:{ko:"원조보다 진해요. 밥 없이도 충분히 든든.",en:"Deeper than the original — filling without rice."}},
+      {u:"신상헌터", s:4, sp:1, t:{ko:"가격이 좀 있지만 값은 해요.",en:"Costs more, but it earns it."}},
+      {u:"면치기장인", s:4, sp:1, t:{ko:"면이 굵어서 호불호가 갈릴 수 있어요.",en:"The thick noodle will divide people."}}]
+  },
+  {
+    id:"neoguri", name:{ko:"너구리",en:"Neoguri"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202610/43eb72b14880d42c7ca47a86cad5f1f3.jpg",
+    posterFrom:"농심몰", tone:"#B0121E",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:5, arom:3},
+    price:{bag:1150, cup:1500},
+    desc:{ko:"굵고 넓적한 면이 인상적인 해물 국물 라면. 다시마와 미역이 들어가 국물이 시원하고, 면을 오래 끓여도 불지 않는다.",
+          en:"Famous for its thick, wide noodle and seafood broth. Kelp and seaweed keep it clean-tasting, and the noodle survives a long boil."},
+    points:{
+      ko:["우동 같은 굵은 면의 씹는 맛","다시마·미역이 들어간 시원한 해물 국물","오래 끓여도 잘 불지 않는 편"],
+      en:["Udon-like thick noodle with real chew","Clean seafood broth with kelp and seaweed","Holds up well to a long boil"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:2, t:{ko:"국물이 진한데도 시원해서 끝까지 마시게 돼요.",en:"Rich yet clean — I drink the whole bowl."}},
+      {u:"면치기장인", s:5, sp:2, t:{ko:"면 굵기 하나로 이 라면을 삽니다.",en:"I buy this for the noodle thickness alone."}},
+      {u:"캠핑요리사", s:4, sp:3, t:{ko:"캠핑에서 끓이면 왜인지 더 맛있어요.",en:"Somehow better cooked at a campsite."}}]
+  },
+  {
+    id:"ansung", name:{ko:"안성탕면",en:"Ansungtangmyun"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202603/b188f91815548ad8b0b32880b3ca1763.jpg",
+    posterFrom:"농심몰", tone:"#D98324",
+    taste:{heat:2, salt:3, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:3},
+    price:{bag:950, cup:1250},
+    desc:{ko:"된장을 닮은 구수한 국물이 특징. 매운맛은 약하고, 후추와 마늘 향이 은은하게 올라오는 편안한 맛이다.",
+          en:"A broth that leans on doenjang-like savouriness. Barely spicy, with a soft lift of pepper and garlic."},
+    points:{
+      ko:["된장 베이스의 구수하고 깊은 국물","매운맛이 약해 속이 편하다","후추 향이 은근히 매운맛을 대신한다"],
+      en:["Doenjang-like depth in the broth","Low heat, easy on the stomach","Black pepper does the work the chili would"]},
+    reviews:[
+      {u:"국물파", s:4, sp:2, t:{ko:"맵지 않은데 국물이 밍밍하지 않아요. 그게 어려운 건데.",en:"Not spicy, yet never bland — harder than it sounds."}},
+      {u:"아이엄마", s:5, sp:1, t:{ko:"온 가족이 같이 먹기 좋은 라면.",en:"Good one for the whole family."}},
+      {u:"숙취엔라면", s:3, sp:2, t:{ko:"해장용으로는 살짝 약해요.",en:"A touch gentle for a hangover cure."}}]
+  },
+  {
+    id:"bibim", name:{ko:"팔도비빔면",en:"Paldo Bibimmyeon"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag","cup"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/190231_234102_noodle-001.png",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#D31F2C",
+    taste:{heat:3, salt:3, savor:2, nutty:2, sweet:5, body:2, noodle:2, arom:4},
+    price:{bag:1000, cup:1300},
+    desc:{ko:"여름이 오면 생각나는 비빔면의 원조. 새콤달콤한 양념에 가는 면이 어울려, 뜨거운 국물 없이도 입맛을 살린다.",
+          en:"The original bibimmyeon, the one you crave in summer. Sweet-sour sauce and a thin noodle brighten the appetite without hot broth."},
+    points:{
+      ko:["새콤달콤한 고추장 양념","가는 면이 양념을 고루 입는다","삶아서 바로 찬물에 헹구는 게 핵심"],
+      en:["Sweet-sour gochujang sauce","Thin noodles take the sauce evenly","Rinse in cold water right after boiling — that is the trick"]},
+    reviews:[
+      {u:"여름라면", s:5, sp:3, t:{ko:"7월에 이거 없으면 여름이 아니에요.",en:"Without this in July it is not summer."}},
+      {u:"다이어트중", s:4, sp:3, t:{ko:"국물 없는 라면이라 부담이 덜해요.",en:"No broth, so it feels lighter."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"삶은 계란 하나 올리면 완벽.",en:"One boiled egg on top and it is perfect."}}]
+  },
+  {
+    id:"jinbibim", name:{ko:"진비빔면",en:"Jin Bibimmyeon"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"mix", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/1789450128266kfnST.qhq5g2kyf9ys.jpg",
+    posterFrom:"오뚜기몰", tone:"#D8431C",
+    taste:{heat:3, salt:3, savor:3, nutty:4, sweet:3, body:2, noodle:2, arom:3},
+    price:{bag:1300, cup:1700},
+    desc:{ko:"진라면 감성으로 만든 비빔면. 양념이 팔도비빔면보다 부드럽고, 고소한 감칠맛이 뒤에 남는다.",
+          en:"A bibimmyeon in the Jin Ramyun spirit. Softer sauce than the classic, with a savoury nuttiness lingering behind."},
+    points:{
+      ko:["고소한 감칠맛이 살아 있다","매운맛이 부드럽고 산미가 은은함","양념이 진해 면에 잘 붙는다"],
+      en:["A savoury, nutty finish","Gentle heat with a whisper of acidity","Thick sauce that sticks to the noodle"]},
+    reviews:[
+      {u:"신상헌터", s:4, sp:3, t:{ko:"팔도보다 순한데 고소함은 더해요.",en:"Milder than Paldo but nuttier."}},
+      {u:"여름라면", s:5, sp:3, t:{ko:"양념이 부드러워서 매일 먹어도 좋아요.",en:"The sauce is soft enough to eat every day."}},
+      {u:"비빔면덕후", s:3, sp:3, t:{ko:"익숙한 맛이라 새로울 건 없어요.",en:"Familiar taste — nothing new."}}]
+  },
+  {
+    id:"yeol", name:{ko:"열라면",en:"Yeol Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/1791248847597Fw4Sp.vbbvhu71jw37.jpg",
+    posterFrom:"오뚜기몰", tone:"#C80F19",
+    taste:{heat:5, salt:4, savor:3, nutty:2, sweet:1, body:3, noodle:2, arom:4},
+    price:{bag:1000, cup:1300},
+    desc:{ko:"이름 그대로 ‘열’이 오르는 라면. 가는 면과 맑은 국물에 고추 매운맛이 정면으로 들어와, 매운 국물을 찾는 사람의 기본값이다.",
+          en:"Heat in the name and on the tongue: thin noodles, clear broth, straight-ahead chili."},
+    points:{
+      ko:["국물형 중 가장 직관적으로 매운 편","가느다란 면이 국물을 빨리 머금는다","부대찌개·라볶이 양념 베이스로도 인기"],
+      en:["The most straightforwardly hot soup ramyun","Thin noodles soak the broth fast","Popular as a base for budae-jjigae and rabokki"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:5, t:{ko:"불닭이 볶음이라면 이건 국물 매운맛의 정석이에요.",en:"Buldak is the stir-fry standard; this is the soup one."}},
+      {u:"숙취엔라면", s:5, sp:5, t:{ko:"국물까지 다 마시면 속이 확 풀려요.",en:"Finish the broth and your stomach untangles."}},
+      {u:"맵찔이", s:2, sp:5, t:{ko:"저는 국물 한 숟갈이 한계였어요.",en:"One spoon of broth was my limit."}}]
+  },
+  {
+    id:"chamkkae", name:{ko:"참깨라면",en:"Chamkkae Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/1770963656954uNriZ.1hv38rcgyuzw4.jpg",
+    posterFrom:"오뚜기몰", tone:"#D89A1E",
+    taste:{heat:2, salt:3, savor:4, nutty:5, sweet:2, body:4, noodle:3, arom:4},
+    price:{bag:1200, cup:1400},
+    desc:{ko:"참깨가 든 작은 스프가 인상적인 라면. 고소한 향이 국물 전체를 감싸서, 매운맛보다 향으로 기억되는 쪽이다.",
+          en:"Its little sesame packet is the signature. A nutty aroma wraps the whole bowl, so you remember the scent more than the heat."},
+    points:{
+      ko:["참깨 스프의 고소한 향","은은한 고추기름과 마늘의 조화","계란을 풀어 넣으면 향이 더 살아난다"],
+      en:["Nutty sesame aroma from its own packet","Soft chili oil balanced with garlic","A beaten egg brings the aroma out further"]},
+    reviews:[
+      {u:"고소한게좋아", s:5, sp:2, t:{ko:"참깨 향 때문에 다른 라면으로 못 갈아타요.",en:"The sesame keeps me from switching brands."}},
+      {u:"국물파", s:4, sp:2, t:{ko:"맵지 않은데 향이 진해서 좋아요.",en:"Not spicy, but the aroma is strong."}},
+      {u:"야식탐험가", s:3, sp:2, t:{ko:"호불호 갈리는 향이에요. 저는 좋아요.",en:"Divisive aroma. I like it."}}]
+  },
+  {
+    id:"samyang", name:{ko:"삼양라면",en:"Samyang Ramyun"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/100004_2023072614515215.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#D25E1C",
+    taste:{heat:2, salt:3, savor:3, nutty:2, sweet:1, body:3, noodle:3, arom:3},
+    price:{bag:910, cup:1400},
+    desc:{ko:"한국 라면의 시작점에 있는 이름. 지금 기준으로는 담백하고 향이 은은해, 매운 라면에 지친 날 다시 찾게 되는 맛이다.",
+          en:"The name at the beginning of Korean ramyun. By today's standards it is mild and softly aromatic — the one you return to when spicy food tires you out."},
+    points:{
+      ko:["옛날 라면 특유의 담백한 국물","후추 향이 은은하게 남는다","계란·파를 넣으면 훨씬 좋아지는 클래식"],
+      en:["The clean, old-school broth profile","A faint pepper note that lingers","A classic that improves with egg and scallion"]},
+    reviews:[
+      {u:"추억의맛", s:4, sp:2, t:{ko:"어릴 때 먹던 그 맛이에요. 향이 다르죠.",en:"Exactly the taste from childhood — the aroma is distinct."}},
+      {u:"라면역사", s:4, sp:2, t:{ko:"한 번쯤 먹어봐야 하는 이름이에요.",en:"One of those names you should try at least once."}},
+      {u:"맵찔이", s:3, sp:1, t:{ko:"요즘 입맛엔 살짝 심심해요.",en:"A little plain for today's palate."}}]
+  },
+  {
+    id:"suttae", name:{ko:"수타면",en:"Suttaemyeon"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    posterUrl:null,
+    posterFrom:null, tone:"#A34A1C",
+    taste:{heat:2, salt:4, savor:3, nutty:2, sweet:1, body:3, noodle:4, arom:2},
+    price:{bag:900, cup:null},
+    desc:{ko:"면발이 도톰하고 굵어 씹는 재미가 살아 있는 봉지라면. 국물은 자극 없이 담백해서 매운 라면 사이에서 쉬어 가는 한 그릇이 된다.",
+          en:"A bag ramyun with a thick, chewy noodle. The broth is mild and clean — the bowl you rest on between spicy ones."},
+    points:{
+      ko:["도톰한 면발의 씹는 맛","후추 향이 은은한 담백한 국물","컵보다 봉지로 즐기는 쪽"],
+      en:["A thick, satisfying chew","Clean broth with a quiet pepper note","The kind you buy as a bag"]},
+    reviews:[
+      {u:"봉지파", s:4, sp:2, t:{ko:"면이 두꺼워서 라면이 아니라 국수 먹는 기분이에요.",en:"The noodle is so thick it feels like noodles, not ramyun."}},
+      {u:"추억의맛", s:5, sp:2, t:{ko:"옛날 국숫집 국물 같아요. 계란 필수.",en:"Tastes like an old noodle shop broth. Egg required."}},
+      {u:"면치기장인", s:4, sp:1, t:{ko:"매운 거 먹다 지칠 때 딱 좋아요.",en:"Just right when spicy food wears you out."}}]
+  },
+  {
+    id:"wangttukkeong", name:{ko:"왕뚜껑",en:"Wangttukkeong"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/142144_noodle-005.png",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#1D5CA0",
+    taste:{heat:3, salt:4, savor:3, nutty:2, sweet:2, body:3, noodle:4, arom:3},
+    price:{bag:1250, cup:1400},
+    desc:{ko:"넓은 뚜껑과 큰 용기로 유명한 팔도의 대표 용기면. 얼큰한 해물 국물에 건더기가 푸짐해, 컵라면 한 끼로 든든한 쪽이다.",
+          en:"Paldo's signature cup, famous for its wide lid and big bowl. A spicy seafood broth with plenty of bits makes it a full meal in a cup."},
+    points:{
+      ko:["뚜껑이 넓어 젓가락 놓기 좋은 용기","얼큰한 해물 국물과 푸짐한 건더기","국물까지 든든한 한 끼가 되는 구성"],
+      en:["A wide lid that doubles as a chopstick rest","Spicy seafood broth with generous bits","A full meal out of one cup"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:3, t:{ko:"여행 갈 때 이거 하나면 든든해요.",en:"One of these and a trip is sorted."}},
+      {u:"해물러버", s:4, sp:3, t:{ko:"국물이 얼큰한데 해물 맛이 살아 있어요.",en:"Spicy broth with the seafood still there."}},
+      {u:"야식탐험가", s:3, sp:3, t:{ko:"면이 불는 게 조금 빨라요.",en:"The noodle softens a bit fast."}}]
+  },
+  {
+    id:"yukgaejang", name:{ko:"육개장 사발면",en:"Yukgaejang Sabal"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/2c69db514ca24883699640bd55f73ecb.jpg",
+    posterFrom:"농심몰", tone:"#8C1A17",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:2, arom:3},
+    price:{bag:null, cup:1100},
+    desc:{ko:"매운 소고기 국물에 파와 고사리 건더기를 넣은 사발면. 이름 그대로 해장으로 먹는 컵라면의 기본값이다.",
+          en:"A cup of spicy beef broth with scallion and fernbrake. The default cup you reach for when you need to sober up."},
+    points:{
+      ko:["소고기 국물의 진한 감칠맛","매운맛이 세지 않고 부담이 적다","국물까지 마시게 되는 해장 컵라면"],
+      en:["Deep beef savouriness","Heat that stays gentle and easy","A hangover cup you drink to the bottom"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:3, t:{ko:"술 먹은 다음 날 이거 하나면 살아나요.",en:"One of these the morning after and I am back."}},
+      {u:"컵라면러", s:4, sp:3, t:{ko:"가격 대비 국물이 진해요.",en:"Rich broth for the price."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"맵기는 은근한 정도, 국물 맛은 확실해요.",en:"Mild heat, but the broth is solid."}}]
+  },
+  {
+    id:"jjawang", name:{ko:"짜왕",en:"Jjawang"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["bag"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/b568d85b2722f8a774d5483317622983.jpg",
+    posterFrom:"농심몰", tone:"#2A1A12",
+    taste:{heat:1, salt:4, savor:5, nutty:4, sweet:4, body:5, noodle:4, arom:2},
+    price:{bag:1200, cup:null},
+    desc:{ko:"짜장을 물에 풀지 않고 소스째 볶아 내는 프리미엄 짜장. 두꺼운 면에 춘장이 진하게 붙고 감자·양파 건더기가 씹힌다.",
+          en:"A premium black-bean noodle fried straight in its sauce. Thick noodles hold the chunjang, with potato and onion to chew."},
+    points:{
+      ko:["춘장을 따로 볶아 훨씬 진한 소스","굵은 면이 소스를 두껍게 입는다","짜파게티보다 달지 않고 묵직한 쪽"],
+      en:["Chunjang fried separately for a deeper sauce","Thick noodles take a heavy coat","Less sweet and weightier than Jjapagetti"]},
+    reviews:[
+      {u:"짜장성애자", s:5, sp:1, t:{ko:"중국집 짜장에 제일 가까운 봉지라면이에요.",en:"The closest a bag ramyun gets to restaurant jjajang."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"삼겹살 굽고 마무리로 볶으면 진짜 끝.",en:"Grill pork belly, fry this after, and you are done."}},
+      {u:"면치기장인", s:4, sp:1, t:{ko:"면이 굵어서 불는 게 조금 빠른 게 흠.",en:"The thick noodle softens a little fast."}}]
+  },
+  {
+    id:"shin-black", name:{ko:"신라면 블랙",en:"Shin Ramyun Black"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202603/2840439a5d9a5e419db3a974974080a7.jpg",
+    posterFrom:"농심몰", tone:"#221A17",
+    taste:{heat:4, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:4},
+    price:{bag:1800, cup:2200},
+    desc:{ko:"사골 육수에 소고기 건더기를 더한 프리미엄 신라면. 국물이 한층 진하고 매운맛은 오히려 둥글게 다듬어져 있다.",
+          en:"Shin Ramyun with beef bone broth and real beef bits. Deeper broth, and heat rounded off rather than pushed up."},
+    points:{
+      ko:["사골 베이스라 국물이 훨씬 진하다","소고기 건더기가 들어 있어 씹는 맛이 있다","매운맛은 신라면보다 부드러운 편"],
+      en:["Beef-bone base makes the broth much deeper","Real beef bits give it something to chew","Softer heat than regular Shin"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"가격값 하는 국물. 국물만 따로 팔아도 사 먹을 것 같아요.",en:"Broth worth the price — I would buy it on its own."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"블랙은 매운맛보다 국물의 깊이로 승부해요.",en:"Black wins on depth, not heat."}},
+      {u:"야식탐험가", s:4, sp:3, t:{ko:"비싸서 자주는 못 먹지만 한 번 먹으면 기억에 남아요.",en:"Too pricey for weekly, but it stays with you."}}]
+  },
+  {
+    id:"baehongdong", name:{ko:"배홍동 비빔면",en:"Baehongdong Bibimmyeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/e6cebac92538b8a2a507a18d5b035000.jpg",
+    posterFrom:"농심몰", tone:"#D8452A",
+    taste:{heat:4, salt:3, savor:4, nutty:2, sweet:3, body:3, noodle:3, arom:4},
+    price:{bag:1300, cup:null},
+    desc:{ko:"배·홍합·동치미 초절임을 내세운 비빔면. 새콤한 산미와 고추장 매운맛이 같이 와서 여름 비빔면의 새 기준이 됐다.",
+          en:"A bibimmyeon built on pear, clam and dongchimi brine. Tangy acidity with gochujang heat — the new summer yardstick."},
+    points:{
+      ko:["배즙의 달콤한 산미가 먼저 온다","고추장 매운맛이 팔도비빔면보다 세다","면이 가늘어 양념이 고루 돈다"],
+      en:["Sweet pear acidity hits first","More gochujang heat than the classic","Thin noodles take the sauce evenly"]},
+    reviews:[
+      {u:"여름라면", s:5, sp:4, t:{ko:"새콤한 게 진짜 배 맛이에요. 여름엔 이거만 먹어요.",en:"The tang really tastes of pear. All I eat in summer."}},
+      {u:"비빔면덕후", s:4, sp:4, t:{ko:"팔도가 질릴 때 딱 좋은 대안.",en:"The right change when Paldo gets boring."}},
+      {u:"맵찔이", s:3, sp:4, t:{ko:"생각보다 매워요. 저는 물을 좀 넣었어요.",en:"Hotter than expected — I added a splash of water."}}]
+  },
+  {
+    id:"ojingeo", name:{ko:"오징어짬뽕",en:"Ojingeo Jjamppong"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202312/ea598406bbb65df652a2da17b7976f57.jpg",
+    posterFrom:"농심몰", tone:"#C8321B",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:3},
+    price:{bag:1100, cup:1500},
+    desc:{ko:"오징어 건더기와 불맛 나는 짬뽕 국물. 해물 향이 진하고 매운맛은 중간 정도로 잡혀 있어 오래 먹기 좋다.",
+          en:"Squid bits and a wok-charred jjamppong broth. Strong seafood aroma with medium heat — an easy everyday bowl."},
+    points:{
+      ko:["오징어 건더기가 씹는 재미를 준다","해물 향과 고추기름의 균형","컵으로도 맛이 크게 다르지 않다"],
+      en:["Squid bits give it real chew","Balanced seafood aroma and chili oil","The cup version holds up too"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:3, t:{ko:"짬뽕 중에 제일 무난하게 맛있어요.",en:"The most reliably good jjamppong."}},
+      {u:"숙취엔라면", s:4, sp:3, t:{ko:"해장으로 딱. 국물이 얼큰해요.",en:"Perfect hangover bowl — spicy broth."}},
+      {u:"컵라면러", s:4, sp:3, t:{ko:"큰사발로 먹으면 진짜 짬뽕 한 그릇.",en:"The big cup is a proper bowl of jjamppong."}}]
+  },
+  {
+    id:"gamja", name:{ko:"감자면",en:"Gamjamyun"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/417686f79bbcd2816cdfd4bbfc896255.jpg",
+    posterFrom:"농심몰", tone:"#C7A24A",
+    taste:{heat:2, salt:3, savor:3, nutty:2, sweet:2, body:3, noodle:3, arom:2},
+    price:{bag:1150, cup:null},
+    desc:{ko:"감자 전분을 넣어 면이 부드럽게 넘어가는 국물 라면. 맵지 않고 구수해서 매운 라면 사이에서 쉬어 가는 한 그릇이다.",
+          en:"Soup ramyun with potato starch in the noodle, so it slips down soft. Mild and savoury — the bowl you rest on between spicy ones."},
+    points:{
+      ko:["감자 전분 면의 부드러운 식감","맵지 않은 구수한 국물","계란을 풀면 더 부드러워진다"],
+      en:["Soft potato-starch noodle","Mild, savoury broth","A beaten egg makes it softer still"]},
+    reviews:[
+      {u:"아이엄마", s:5, sp:1, t:{ko:"아이가 국물까지 다 먹어요. 안 매워서 좋아요.",en:"My kid finishes the broth — great because it is not spicy."}},
+      {u:"위가약한사람", s:4, sp:2, t:{ko:"속이 편해서 자주 찾게 돼요.",en:"Easy on the stomach, so I keep coming back."}},
+      {u:"면치기장인", s:3, sp:2, t:{ko:"면은 좋은데 국물이 살짝 심심해요.",en:"Great noodle, broth a little plain."}}]
+  },
+  {
+    id:"jin-jjamppong", name:{ko:"진짬뽕",en:"Jin Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1793147830424H1SI3.t4yimtdhmk3b.jpg",
+    posterFrom:"오뚜기몰", tone:"#B3241C",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:1400, cup:1800},
+    desc:{ko:"불향을 입힌 해물 짬뽕 국물. 진라면의 부드러움보다 짬뽕의 진한 맛을 앞세운 오뚜기의 대표 짬뽕이다.",
+          en:"Seafood jjamppong with a wok-fire note. Less Jin Ramyun softness, more of jjamppong's deep savour."},
+    points:{
+      ko:["불향이 살아 있는 진한 국물","해물 건더기가 넉넉한 편","매운맛은 중간, 국물 맛은 진하다"],
+      en:["Real wok-fire depth in the broth","Generous seafood bits","Medium heat, deep flavour"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"짬뽕 국물이 이렇게 진한 봉지라면은 처음이에요.",en:"Never had a bag jjamppong this deep."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"해물 추가하면 중국집 부럽지 않아요.",en:"Add seafood and it beats the restaurant."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"맵기보다 감칠맛으로 승부하는 짬뽕.",en:"It wins on savour, not heat."}}]
+  },
+  {
+    id:"jin-jjajang", name:{ko:"진짜장",en:"Jin Jjajang"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"jjajang", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782097517074KTQc3.qhvp28pd5mib.jpg",
+    posterFrom:"오뚜기몰", tone:"#3A2417",
+    taste:{heat:1, salt:4, savor:4, nutty:5, sweet:3, body:4, noodle:4, arom:2},
+    price:{bag:1300, cup:1700},
+    desc:{ko:"진라면 계열의 짜장. 춘장을 부드럽게 풀어 내 짜파게티보다 순하고 고소한 쪽이라 아이와 같이 먹기 좋다.",
+          en:"The Jin Ramyun family's black-bean noodle. Chunjang loosened softly — milder and nuttier than Jjapagetti."},
+    points:{
+      ko:["고소한 춘장 향이 부드럽게 퍼진다","짜파게티보다 덜 달다","면이 도톰해 소스가 넉넉히 붙는다"],
+      en:["Soft, nutty chunjang aroma","Less sweet than Jjapagetti","Thick noodle holds plenty of sauce"]},
+    reviews:[
+      {u:"아이엄마", s:5, sp:1, t:{ko:"아이가 짜파게티보다 이걸 더 좋아해요.",en:"My kid prefers this to Jjapagetti."}},
+      {u:"짜장성애자", s:4, sp:1, t:{ko:"고소함은 좋은데 진한 맛은 짜왕이 낫네요.",en:"Nice nuttiness, but Jjawang is deeper."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"치즈 올리면 아이들도 잘 먹어요.",en:"Cheese on top and kids clean the bowl."}}]
+  },
+  {
+    id:"cream-jjamppong", name:{ko:"크림진짬뽕",en:"Cream Jin Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/179497977643433Rrx.1iv9d9hlk9wl3.jpg",
+    posterFrom:"오뚜기몰", tone:"#D89A7A",
+    taste:{heat:3, salt:3, savor:4, nutty:3, sweet:2, body:5, noodle:3, arom:3},
+    price:{bag:1500, cup:null},
+    desc:{ko:"진짬뽕에 크림을 더한 버전. 짬뽕의 불맛이 크림에 감겨 부드러워지고, 대신 진한 맛이 오래 남는다.",
+          en:"Jin Jjamppong with cream. The wok heat gets wrapped soft, and the richness lingers longer."},
+    points:{
+      ko:["크림이 매운맛을 둥글게 감싼다","짬뽕보다 진하고 부드러운 국물","파슬리·후추를 조금 더하면 더 좋아짐"],
+      en:["Cream rounds the heat off","Richer and softer than plain jjamppong","A little parsley and pepper lifts it"]},
+    reviews:[
+      {u:"크림러버", s:5, sp:3, t:{ko:"짬뽕인데 크림이라니, 반칙이에요.",en:"Jjamppong with cream — that is cheating."}},
+      {u:"신상헌터", s:4, sp:3, t:{ko:"신상 중에 제일 무난하게 성공한 쪽.",en:"One of the safest new releases."}},
+      {u:"맵찔이", s:4, sp:3, t:{ko:"매운맛이 부드러워서 끝까지 먹을 수 있어요.",en:"Soft enough that I finish the bowl."}}]
+  },
+  {
+    id:"real-cheese", name:{ko:"리얼치즈라면",en:"Real Cheese Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1773626811731nb4dy.1ji28s1qwpsv9.jpg",
+    posterFrom:"오뚜기몰", tone:"#E0A93B",
+    taste:{heat:2, salt:3, savor:4, nutty:3, sweet:3, body:4, noodle:3, arom:2},
+    price:{bag:1400, cup:null},
+    desc:{ko:"체다 치즈를 넣어 국물이 부드럽고 고소한 라면. 매운맛은 약하고 치즈 향이 앞에 서서 아이 입맛에 잘 맞는다.",
+          en:"A ramyun with cheddar stirred in, so the broth turns soft and nutty. Mild heat, cheese up front."},
+    points:{
+      ko:["치즈 향이 국물 전체에 퍼진다","매운맛이 약해 부담 없다","떡·햄을 넣으면 부대찌개처럼 된다"],
+      en:["Cheese aroma through the whole bowl","Low heat, easy to eat","Add rice cake and ham and it turns budae-jjigae"]},
+    reviews:[
+      {u:"치즈한장", s:5, sp:1, t:{ko:"치즈 라면은 이게 진리예요.",en:"This is the truth of cheese ramyun."}},
+      {u:"아이엄마", s:4, sp:2, t:{ko:"아이들이 좋아해서 자주 사요.",en:"The kids love it, so I buy it often."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"제겐 너무 순해서 심심해요.",en:"Too mild for me — a bit plain."}}]
+  },
+  {
+    id:"curry", name:{ko:"오뚜기 카레면",en:"Ottogi Curry Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782181262935HiXpp.to2amtjzuibd.jpg",
+    posterFrom:"오뚜기몰", tone:"#C58B2A",
+    taste:{heat:2, salt:3, savor:4, nutty:3, sweet:3, body:4, noodle:3, arom:4},
+    price:{bag:1200, cup:null},
+    desc:{ko:"카레 향이 국물 전체에 퍼지는 라면. 걸쭉한 카레 맛이라 밥을 말아 먹고 싶어지는 쪽이다.",
+          en:"Curry aroma through the whole broth. Thick enough in flavour that you want to pour it over rice."},
+    points:{
+      ko:["카레 향이 진하고 은은하게 맵다","국물이 걸쭉해 면에 잘 붙는다","밥 말아 먹으면 한 끼가 된다"],
+      en:["Deep curry aroma with a gentle heat","Thick broth that clings to the noodle","Over rice it becomes a meal"]},
+    reviews:[
+      {u:"추억의맛", s:5, sp:2, t:{ko:"카레면은 오래됐는데도 안 질려요.",en:"Old product, never tired of it."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"밥 말아 먹으려고 일부러 국물을 남겨요.",en:"I leave broth on purpose to add rice."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"카레 맛은 확실한데 매운맛은 거의 없어요.",en:"Clear curry, almost no heat."}}]
+  },
+  {
+    id:"nagasaki", name:{ko:"나가사끼짬뽕",en:"Nagasaki Jjamppong"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/_temp_16902615245757view.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#E4C87A",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:1100, cup:null},
+    desc:{ko:"2011년 흰 국물 라면 바람의 한 축. 닭육수에 해물을 얹은 맑은 국물에 칼칼한 매운맛이 한 줄 들어 있다.",
+          en:"One leg of the 2011 white-broth boom: clear chicken-and-seafood broth with a thin line of chili running through."},
+    points:{
+      ko:["맑은 해물 국물에 칼칼한 매운맛","꼬꼬면보다 해물 쪽에 가깝다","가느다란 면이 국물을 잘 머금는다"],
+      en:["Clear seafood broth with a clean kick","Closer to seafood than Kokomen","Thin noodles soak it up"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:3, t:{ko:"흰 국물인데도 안 밍밍해요. 그게 어려운 건데.",en:"White broth that never tastes thin — hard to do."}},
+      {u:"라면역사", s:4, sp:3, t:{ko:"유행이 지나도 이 맛은 남아 있어요.",en:"The trend passed, the taste stayed."}},
+      {u:"컵라면러", s:4, sp:3, t:{ko:"큰컵이 더 맛있다는 건 기분 탓일까요.",en:"The big cup tastes better — probably my imagination."}}]
+  },
+  {
+    id:"buldak-tang", name:{ko:"불닭볶음탕면",en:"Buldak Bokkeumtang"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/100009_2023072617153715.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#A81C15",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:5, noodle:4, arom:3},
+    price:{bag:1500, cup:null},
+    desc:{ko:"불닭 소스를 국물에 풀어 낸 버전. 볶음면의 매운맛을 국물로 옮겨 와서 숟가락으로 먹는 불닭이다.",
+          en:"Buldak sauce loosened into a broth — the stir-fry heat moved into a bowl you eat with a spoon."},
+    points:{
+      ko:["불닭 특유의 단맛 뒤 매운맛이 국물로","닭갈비 국물에 가까운 진한 맛","면이 굵어 국물을 견딘다"],
+      en:["Buldak's sweet-then-hot curve, in broth form","Close to a dak-galbi stew","A thick noodle that holds up"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"불닭을 국물로 먹는 새로운 길이 열렸어요.",en:"A new way to eat Buldak — as soup."}},
+      {u:"숙취엔라면", s:4, sp:4, t:{ko:"매운 국물이 땡길 때 이게 제일 편해요.",en:"The easiest fix when I want hot broth."}},
+      {u:"맵찔이", s:3, sp:5, t:{ko:"국물은 끝까지 못 마셨어요.",en:"I could not finish the broth."}}]
+  },
+  {
+    id:"yeolmu", name:{ko:"열무비빔면",en:"Yeolmu Bibimmyeon"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/_temp_16902633497914view.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#7FA24B",
+    taste:{heat:2, salt:3, savor:3, nutty:3, sweet:4, body:2, noodle:3, arom:3},
+    price:{bag:1300, cup:null},
+    desc:{ko:"열무 김치의 시원한 산미를 살린 비빔면. 팔도비빔면보다 덜 달고 새콤한 쪽이라 느끼함이 없다.",
+          en:"A bibimmyeon built on the cool tang of yeolmu kimchi. Less sweet and more sour than the classic."},
+    points:{
+      ko:["열무 산미가 살아 있어 시원하다","달지 않아 부담이 적다","삶은 계란을 올리면 더 좋다"],
+      en:["Live yeolmu tang, nicely cooling","Not sweet, so it feels light","A boiled egg makes it better"]},
+    reviews:[
+      {u:"여름라면", s:5, sp:2, t:{ko:"입맛 없을 때 이거 하나면 살아나요.",en:"One of these and my appetite is back."}},
+      {u:"다이어트중", s:4, sp:2, t:{ko:"국물 없고 안 달아서 자주 먹어요.",en:"No broth, not sweet — I eat it often."}},
+      {u:"비빔면덕후", s:4, sp:2, t:{ko:"팔도보다 새콤한 쪽을 좋아하면 이거.",en:"If you like it tarter than Paldo, this is it."}}]
+  },
+  {
+    id:"teumsae", name:{ko:"틈새라면 빨계떡",en:"Teumsae Ramyun"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/132442_noodle-038.png",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#D8261F",
+    taste:{heat:5, salt:4, savor:3, nutty:2, sweet:1, body:3, noodle:2, arom:4},
+    price:{bag:1400, cup:null},
+    desc:{ko:"틈새라면의 봉지 버전. 계란과 떡이 들어간 매운 국물로, 이름값 하는 강한 매운맛이 정면으로 온다.",
+          en:"The bag version of Teumsae — egg and rice cake in a hot broth, with the straight-ahead heat the name promises."},
+    points:{
+      ko:["국물형 중 손에 꼽는 강한 매운맛","떡과 계란이 들어가 씹는 맛이 있다","매운맛을 즐기는 사람의 기본값"],
+      en:["Among the hottest soup ramyun there is","Rice cake and egg give it chew","A default for heat seekers"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"불닭 국물 버전 중 제일 깔끔하게 매워요.",en:"The cleanest strong heat of the soup ones."}},
+      {u:"숙취엔라면", s:4, sp:5, t:{ko:"해장으로 먹으면 정신이 번쩍 들어요.",en:"One bowl and you are wide awake."}},
+      {u:"맵찔이", s:2, sp:5, t:{ko:"한 입 먹고 물 두 컵 마셨어요.",en:"One bite, two cups of water."}}]
+  },
+  {
+    id:"sangnamja", name:{ko:"상남자라면",en:"Sangnamja Ramyun"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/014421_noodle-037.png",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#8C3A1E",
+    taste:{heat:4, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:4},
+    price:{bag:1500, cup:null},
+    desc:{ko:"돈사골과 마늘로 국물을 밀어붙인 라면. 진하고 기름진 맛이 앞에 서고 매운맛이 뒤에서 받친다.",
+          en:"Pork-bone broth and garlic, pushed hard. Rich and oily up front, with heat holding the back."},
+    points:{
+      ko:["돈사골 국물의 진한 맛","마늘 향이 세게 올라온다","매운맛보다 국물의 무게로 승부"],
+      en:["Deep pork-bone broth","Garlic comes on strong","Weight of broth over heat"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"진한 국물 마니아에겐 이게 정답이에요.",en:"The answer for deep-broth fans."}},
+      {u:"신상헌터", s:4, sp:4, t:{ko:"이름부터 세 보이는데 맛도 세네요.",en:"Loud name, and the taste matches."}},
+      {u:"위가약한사람", s:3, sp:4, t:{ko:"기름져서 저는 조금 부담됐어요.",en:"A bit heavy for me."}}]
+  },
+  {
+    id:"kokomen", name:{ko:"꼬꼬면",en:"Kokomen"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/131205_noodle-024.png",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#F2C230",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:3},
+    price:{bag:1300, cup:1800},
+    desc:{ko:"이경규가 예능에서 만들어 2011년 하얀 라면 열풍을 일으킨 그 라면. 닭육수에 고추를 얹은 담백하고 칼칼한 국물이 특징이에요. 2015년 무렵 매대에서 거의 사라졌다가 2025년 봄 노란 새 포장으로 다시 나와 지금도 팔립니다.",
+          en:"The bowl Lee Kyung-kyu invented on a variety show and the spark of the 2011 white-ramyun boom — chicken broth with a chili edge. It all but vanished from shelves around 2015, then returned in spring 2025 in a new yellow pack and is on sale again."},
+    points:{
+      ko:["닭육수에 고추를 얹은 담백·칼칼한 국물","기름기가 적어 마무리 국물로도 부담 없다","매운맛이 세지 않아 매운 것 잘 못 먹어도 무난"],
+      en:["Chicken broth with a chili edge — clean, not heavy","Low on grease, so the last spoonful is still easy","Mild enough for people who avoid heat"]},
+    reviews:[
+      {u:"하얀국물파", s:5, sp:2, t:{ko:"10년 만에 다시 만났는데 그 담백한 맛 그대로예요.",en:"Ten years later it is still that clean, savoury bowl."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"칼칼함은 이름값보다 약해요. 대신 국물은 깔끔해요.",en:"Less punch than the name suggests, but the broth is clean."}},
+      {u:"야식탐험가", s:4, sp:2, t:{ko:"숙취 다음 날 부담 없이 먹기 좋아요.",en:"Easy on the stomach the morning after."}}]
+  },
+  {
+    id:"spaghetti", name:{ko:"오뚜기 스파게티",en:"Ottogi Spaghetti"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1687763233833WYzYZ.s4ma963cd25y.jpg",
+    posterFrom:"오뚜기몰", tone:"#C0392B",
+    taste:{heat:2, salt:3, savor:4, nutty:3, sweet:4, body:3, noodle:3, arom:3},
+    price:{bag:1300, cup:null},
+    desc:{ko:"토마토·크림 소스를 볶아 먹는 스파게티 라면. 단맛과 산미가 같이 와서 아이들 입맛에도 잘 맞는다.",
+          en:"A spaghetti ramyun fried in tomato-cream sauce. Sweet and tangy at once, which is why kids like it."},
+    points:{
+      ko:["토마토 산미와 크림의 조합","볶아 먹는 재미가 있다","치즈를 더하면 훨씬 진해진다"],
+      en:["Tomato tang meets cream","The fun of frying it yourself","Cheese makes it much richer"]},
+    reviews:[
+      {u:"파스타러", s:5, sp:2, t:{ko:"라면인데 파스타 먹는 기분이에요.",en:"Ramyun that eats like pasta."}},
+      {u:"아이엄마", s:4, sp:2, t:{ko:"아이들이 제일 좋아하는 라면이에요.",en:"My kids' favourite ramyun."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"물 조절만 잘하면 진짜 파스타.",en:"Nail the water and it is real pasta."}}]
+  },
+  {
+    id:"habanero", name:{ko:"하바네로라임 불닭볶음면",en:"Habanero Lime Buldak"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2023-06-01",
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/100007_2023072614564017.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#6E8B3D",
+    taste:{heat:5, salt:3, savor:3, nutty:2, sweet:3, body:3, noodle:4, arom:4},
+    price:{bag:1700, cup:null},
+    desc:{ko:"하바네로 고추와 라임을 더한 불닭. 매운맛이 날카롭고, 라임 향이 뒤에서 상큼하게 받쳐 준다.",
+          en:"Buldak with habanero and lime — sharp heat at the front, a fresh lime note holding it up."},
+    points:{
+      ko:["하바네로의 날카로운 매운맛","라임 향이 매운맛을 정리해 준다","불닭 시리즈 중 향이 가장 강하다"],
+      en:["Habanero's sharp edge","Lime keeps the heat tidy","The most aromatic of the Buldak line"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"라임 덕분에 매운맛이 깔끔하게 끝나요.",en:"Lime makes the burn finish clean."}},
+      {u:"치즈한장", s:4, sp:5, t:{ko:"매운맛은 세지만 향이 좋아서 계속 먹게 돼요.",en:"Hot, but the aroma keeps me going back."}},
+      {u:"신상헌터", s:4, sp:5, t:{ko:"불닭 신상 중에 제일 개성 있어요.",en:"The most distinctive new Buldak."}}]
+  },
+  {
+    id:"mukpama", name:{ko:"무파마탕면",en:"Mupama Tangmyeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/d1858b08115af017f16a118bbcebd904.jpg",
+    posterFrom:"농심몰", tone:"#8D5B2A",
+    taste:{heat:2, salt:4, savor:4, nutty:4, sweet:1, body:4, noodle:3, arom:3},
+    price:{bag:1000,cup:1600},
+    desc:{ko:"무와 파, 마늘을 넣은 맑은 쇠고기 국물. 이름 그대로 ‘무·파·마늘’이 국물의 뼈대를 잡고, 안성탕면보다 훨씬 담백하게 떨어지는 쪽이다.",
+          en:"A clear beef broth built on radish, scallion and garlic — the name is the recipe. Noticeably lighter than Ansungtangmyun."},
+    points:{
+      ko:["무·파·마늘 향이 국물 앞에 서고 매운맛은 거의 없다","면이 가늘어 국물을 잘 머금는다"],
+      en:["Radish, scallion and garlic lead; barely any heat","Thin noodles that drink up the broth"]},
+    reviews:[
+      {u:"국물파", s:4, sp:1, t:{ko:"안성탕면이 부담스러울 때 이걸 찾아요. 국물이 깔끔해요.",en:"I reach for this when Ansung feels heavy. Clean broth."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"무가 씹혀서 국물이 다르게 느껴져요.",en:"You can chew the radish, and it changes the broth."}}]
+  },
+  {
+    id:"dongji-cold", name:{ko:"둥지냉면 동치미물냉면",en:"Dongji Cold Noodle (Dongchimi)"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202606/b72d53caeac03d9ded4277527e8a5499.jpg",
+    posterFrom:"농심몰", tone:"#6C8FB0",
+    taste:{heat:1, salt:3, savor:4, nutty:1, sweet:3, body:2, noodle:4, arom:2},
+    price:{bag:1700},
+    desc:{ko:"동치미 국물을 그대로 살린 물냉면. 얼음 몇 개 띄우면 여름 매대에서 가장 자주 손이 가는 쪽이고, 매운맛은 사실상 없다.",
+          en:"Cold noodle in dongchimi brine — add ice and it is the summer staple. Practically no heat."},
+    points:{
+      ko:["동치미 특유의 시원하고 살짝 신 국물","메밀보다 쫄깃한 냉면 전용 면발"],
+      en:["Dongchimi's cold, faintly sour broth","A chewier noodle than buckramen-style naengmyeon"]},
+    reviews:[
+      {u:"여름만기다림", s:5, sp:1, t:{ko:"얼음 넣고 겨자 조금이면 여름엔 이거만 먹어요.",en:"Ice and a dab of mustard — this is all I eat in summer."}},
+      {u:"국물파", s:3, sp:1, t:{ko:"차게 먹어야 제맛이에요. 미지근하면 그냥 밀면.",en:"It has to be ice cold; lukewarm it is just plain noodles."}}]
+  },
+  {
+    id:"baehongdong-jjol", name:{ko:"배홍동쫄쫄면",en:"Baehongdong Jjoljjolmyeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202404/45ee4bda7420191c840f72be4b8d9ef4.jpg",
+    posterFrom:"농심몰", tone:"#C2452F",
+    taste:{heat:3, salt:4, savor:3, nutty:1, sweet:4, body:3, noodle:5, arom:3},
+    price:{bag:1700},
+    desc:{ko:"배홍동 비빔면을 쫄쫄면 굵기로 바꾼 비빔면. 양념은 달콤새콤한데 면이 두꺼워서 씹는 맛이 훨씬 세다.",
+          en:"Baehongdong bibim sauce on a thick jjoljjolmyeon noodle — same sweet-sour dressing, far more chew."},
+    points:{
+      ko:["쫄쫄면 특유의 두껍고 쫄깃한 면","달콤새콤한 비빔 양념에 오이·계란 곁들이기"],
+      en:["The thick, springy jjoljjolmyeon noodle","Sweet-sour sauce that wants cucumber and egg"]},
+    reviews:[
+      {u:"면치기장인", s:5, sp:3, t:{ko:"비빔면이 너무 가늘다고 느낀 사람한테 딱이에요.",en:"Perfect if regular bibimmyeon feels too thin."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"삶는 시간이 길어서 그만큼 쫄깃해요.",en:"Longer boil, and it pays off in chew."}}]
+  },
+  {
+    id:"kaguri", name:{ko:"카구리 큰사발면",en:"Kaguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    releasedAt:"2021-10",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202405/f1e7b18d9c9068b453646b28323b9a18.jpg",
+    posterFrom:"농심몰", tone:"#B3271F",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{cup:1800},
+    desc:{ko:"PC방에서 유행한 ‘너구리에 카레’ 레시피를 농심이 그대로 제품화한 큰사발면. 너구리의 다시마와 어묵은 그대로 두고 국물만 카레로 바꿔 매콤하고 진하다.",
+          en:"Nongshim turned the PC-bang 'Neoguri plus curry' recipe into a bowl: Neoguri's kelp and fishcake stay, the broth turns curried — spicier and thicker."},
+    points:{
+      ko:["카레 국물에 너구리 다시마·어묵이 그대로","카레맛인데 매콤해서 국물형 중엔 진한 편"],
+      en:["Curried broth with Neoguri's kelp and fishcake","Curry with a kick — a heavier bowl than most"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"카레인데 너구리 맛이 살아 있어요. 어묵이 포인트.",en:"It is curry, but the Neoguri is still there — the fishcake is the point."}},
+      {u:"야식탐험가", s:4, sp:3, t:{ko:"물 적게 넣을수록 맛있어요. 진한 걸 좋아하면 반 컵만.",en:"Less water is better — half a cup if you like it thick."}}]
+  },
+  {
+    id:"sarigomtang", name:{ko:"사리곰탕면",en:"Sarigomtang Noodle"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    releasedAt:"1988-02",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/2c2fca039c5623e964aa7d777ce4035d.jpg",
+    posterFrom:"농심몰", tone:"#B98C5A",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:3, arom:2},
+    price:{bag:1000,cup:1500},
+    desc:{ko:"1988년에 나온 사골 곰탕 국물 라면. 매운맛이 전혀 없고 뽀얀 국물에 파 건더기뿐이라, 국물에 밥을 말아 먹는 쪽으로 오래 사랑받았다.",
+          en:"A beef-bone gomtang ramyun from 1988: milky broth, no heat at all, and only scallion in the packet — the bowl people pour rice into."},
+    points:{
+      ko:["진하고 구수한 사골 국물에 후추를 더하면 제맛","매운맛이 없어 아침·해장용으로도 먹는다"],
+      en:["Deep beef-bone broth that wants pepper","No heat, so it works at breakfast or after drinking"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:1, t:{ko:"숙취에 이만한 게 없어요. 파 듬뿍 넣으면 끝.",en:"Nothing beats it the morning after. Loads of scallion and done."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"국물에 밥 말아 먹으려고 사는 라면이에요.",en:"I buy it to pour rice into the broth."}}]
+  },
+  {
+    id:"twigim-udon", name:{ko:"튀김우동 큰사발면",en:"Twigim Udon Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/202ba1df9e60c77792ac5a12609c2760.jpg",
+    posterFrom:"농심몰", tone:"#C08A3E",
+    taste:{heat:1, salt:3, savor:4, nutty:2, sweet:2, body:3, noodle:4, arom:2},
+    price:{cup:1700},
+    desc:{ko:"가쓰오 국물에 두툼한 우동 면, 튀김 부스러기를 넣은 사발면. 매운 라면이 부담스러운 날의 선택지다.",
+          en:"Bonito broth, thick udon noodles and tempura bits. The pick for a day when spicy is too much."},
+    points:{
+      ko:["가쓰오 향이 확실한 일본식 국물","사발면인데 우동 면발이 굵다"],
+      en:["A properly bonito-forward Japanese broth","Bowl noodles, but with real udon thickness"]},
+    reviews:[
+      {u:"아이엄마", s:4, sp:1, t:{ko:"아이도 잘 먹어요. 매운 걸 못 먹는 날 쓰기 좋아요.",en:"My kid eats it too — good for no-spice days."}},
+      {u:"야식탐험가", s:3, sp:1, t:{ko:"튀김 부스러기가 금방 불어서 아쉬워요.",en:"The tempura bits go soggy fast, which is a shame."}}]
+  },
+  {
+    id:"saewootang", name:{ko:"새우탕면",en:"Saewootang Noodle"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202509/5aef597257a8776a6053738d20389739.jpg",
+    posterFrom:"농심몰", tone:"#C4553E",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:1100,cup:1600},
+    desc:{ko:"새우를 우려낸 국물에 고추를 더한 얼큰한 해물 국물 라면. 감칠맛이 세서 국물을 다 먹게 되는 쪽이다.",
+          en:"Shrimp broth with chili — a hot seafood soup ramyun whose savouriness keeps you at the bowl."},
+    points:{
+      ko:["새우 육수의 진한 감칠맛","얼큰한 정도는 중간, 국물 양이 넉넉하다"],
+      en:["Deep, shrimp-forward savouriness","Medium heat with plenty of broth"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"국물이 진해서 밥 말아 먹으면 두 끼예요.",en:"Thick enough that rice turns it into two meals."}},
+      {u:"해외친구", s:4, sp:3, t:{ko:"새우 향이 확실해서 호불호 없이 좋아했어요.",en:"The shrimp is unmistakable — everyone liked it."}}]
+  },
+  {
+    id:"gimchi-sabal", name:{ko:"김치사발면",en:"Kimchi Sabal"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/b6b330d6f5b01fb7a8e3a6fecbb68ddf.jpg",
+    posterFrom:"농심몰", tone:"#B62A2A",
+    taste:{heat:3, salt:4, savor:3, nutty:1, sweet:2, body:3, noodle:3, arom:3},
+    price:{cup:1000},
+    desc:{ko:"김치 국물에 밥을 말아 먹는 느낌을 사발면으로 옮긴 제품. 30년 넘게 팔리는 이유는 그냥 싸고 익숙해서다.",
+          en:"Bowl ramyun that tastes like rice stirred into kimchi soup — cheap, familiar, and selling for over thirty years."},
+    points:{
+      ko:["익은 김치의 신맛과 매운맛","가격 대비 국물 양이 넉넉하다"],
+      en:["The sour heat of well-fermented kimchi","Plenty of broth for the price"]},
+    reviews:[
+      {u:"야식탐험가", s:4, sp:3, t:{ko:"편의점에서 제일 무난한 사발면이에요.",en:"The safest bowl at any convenience store."}},
+      {u:"숙취엔라면", s:4, sp:3, t:{ko:"밥 반 공기 말아 먹으면 딱이에요.",en:"Half a bowl of rice in it and it is perfect."}}]
+  },
+  {
+    id:"shin-rose", name:{ko:"신라면 로제",en:"Shin Ramyun Rosé"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["bag","cup"],
+    releasedAt:"2026-05-18",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202605/46764057f0cd80cf9cd59c77b1696119.jpg",
+    posterFrom:"농심몰", tone:"#D2705E",
+    taste:{heat:4, salt:3, savor:4, nutty:2, sweet:3, body:5, noodle:3, arom:3},
+    price:{bag:1700,cup:1900},
+    desc:{ko:"신라면에 토마토·크림·고추장을 더한 볶음면. 신라면 40주년 기념으로 나온 모디슈머 제품이라 매운맛은 신라면 그대로, 마무리만 부드럽다.",
+          en:"Shin Ramyun as a stir-fried rosé — tomato, cream and gochujang. A 40th-anniversary modisumer release: the same Shin heat, a softer finish."},
+    points:{
+      ko:["토마토 산미가 먼저, 크림이 매운맛을 감싼다","불닭 로제보다 고추장 향이 뚜렷하다"],
+      en:["Tomato tang first, cream wrapping the heat","Gochujang is more present than in Buldak rosé"]},
+    reviews:[
+      {u:"신상헌터", s:4, sp:4, t:{ko:"신라면 매운맛은 살아 있는데 훨씬 둥글어요.",en:"The Shin burn is there, just rounder."}},
+      {u:"맵찔이", s:4, sp:3, t:{ko:"처음엔 낯설었는데 두 번째부터 계속 찾게 돼요.",en:"Odd at first, then I kept coming back."}}]
+  },
+  {
+    id:"shin-gold", name:{ko:"신라면 골드",en:"Shin Ramyun Gold"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2026-01-02",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202512/80b68723d182456bf8049407e180a96a.jpg",
+    posterFrom:"농심몰", tone:"#B08A33",
+    taste:{heat:4, salt:4, savor:5, nutty:3, sweet:1, body:5, noodle:4, arom:3},
+    price:{bag:1500},
+    desc:{ko:"신라면 40주년 프리미엄 버전. 닭고기를 우려낸 국물에 신라면 매운맛을 얹어 기존 신라면보다 국물이 훨씬 두껍고 값은 1.5배다.",
+          en:"The 40th-anniversary premium Shin: chicken-drawn broth with the familiar heat. Thicker than the original, at 1.5 times the price."},
+    points:{
+      ko:["닭 육수 때문에 국물 결이 확실히 다르다","값이 비싼 대신 건더기와 국물이 두껍다"],
+      en:["The chicken broth clearly changes the body","Pricier, but the toppings and broth are heavier"]},
+    reviews:[
+      {u:"국물파", s:5, sp:4, t:{ko:"값이 아깝지 않아요. 신라면 국물이 이렇게 진할 수 있구나 했어요.",en:"Worth the premium — I did not know Shin broth could be this deep."}},
+      {u:"매운맛연구소", s:3, sp:4, t:{ko:"맛은 좋은데 두 배 가까운 값이면 매번은 못 사요.",en:"Good, but at nearly double I cannot buy it every time."}}]
+  },
+  {
+    id:"gambas", name:{ko:"감바스짜파게티",en:"Gambas Jjapagetti"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["bag"],
+    releasedAt:"2026-10-27",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202610/725e1f3b85cd914983b605ba149d9796.jpg",
+    posterFrom:"농심몰", tone:"#6B4226",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:3, body:4, noodle:4, arom:3},
+    price:{bag:1500},
+    desc:{ko:"짜파게티에 감바스의 마늘·올리브유·새우를 얹은 2026년 신제품. 소비자 요리 대회 우승 레시피를 그대로 제품화했고, 튀김 마늘과 새우맛볼이 별첨으로 들어 있다.",
+          en:"Jjapagetti with gambas garlic, olive oil and shrimp — a 2026 release built from a consumer recipe contest winner, with fried garlic and shrimp bites on the side."},
+    points:{
+      ko:["튀김 마늘 향이 짜장 위에 진하게 얹힌다","올리브 플레이크·새우맛볼로 씹는 맛이 늘었다"],
+      en:["Fried garlic sits right on top of the black bean","Olive flakes and shrimp bites add texture"]},
+    reviews:[
+      {u:"신상헌터", s:5, sp:2, t:{ko:"짜파게티에 마늘만 넣어도 달라지는데 이건 아예 다른 음식이에요.",en:"Even garlic alone changes Jjapagetti — this is a different dish."}},
+      {u:"짜장성애자", s:4, sp:2, t:{ko:"물 조절은 여전히 어렵지만 마늘 향이 다 덮어줘요.",en:"Water is still tricky, but the garlic covers for it."}}]
+  },
+  {
+    id:"haemul-eomuk", name:{ko:"신라면 해물&어묵",en:"Shin Ramyun Seafood & Fishcake"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2026-11-30",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202611/72295aa4dc5678737b5505e3537cb6bb.jpg",
+    posterFrom:"농심몰", tone:"#C0392B",
+    taste:{heat:4, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:3, arom:3},
+    price:{bag:1500},
+    desc:{ko:"신라면 40주년 한정판. 셰프 에드워드 리와 함께 만든 두 안 가운데 소비자 투표(약 6만명 중 55%)로 뽑힌 해물·어묵 조합으로, 11월 30일부터 2027년 1분기까지 판매된다.",
+          en:"A 40th-anniversary Shin limited edition: the seafood-and-fishcake version that won a 60,000-person vote, developed with chef Edward Lee. On sale from 30 November through Q1 2027."},
+    points:{
+      ko:["신라면 국물에 해물 향과 어묵 건더기","한정판이라 매대에서 보이면 사게 된다"],
+      en:["Shin broth with seafood aroma and fishcake pieces","Limited, so you buy it when you see it"]},
+    reviews:[
+      {u:"신상헌터", s:5, sp:4, t:{ko:"투표로 뽑혔다길래 사봤는데 어묵이 진짜 들어 있어요.",en:"Bought it because it won a vote — the fishcake is really in there."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"해물 향이 신라면 국물과 생각보다 잘 어울려요.",en:"The seafood sits better with Shin than I expected."}}]
+  },
+  {
+    id:"budae", name:{ko:"부대찌개라면",en:"Budae Jjigae Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1780027617498BLzUh.skk2dt58kyt5.jpg",
+    posterFrom:"오뚜기몰", tone:"#B83B2C",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:1300,cup:1600},
+    desc:{ko:"부대찌개를 라면으로 옮긴 국물. 햄과 소시지 건더기에 고추장·마늘 향이 겹쳐서 실제 부대찌개처럼 얼큰하다.",
+          en:"Budae jjigae in a bag: ham and sausage bits with gochujang and garlic, properly spicy."},
+    points:{
+      ko:["햄·소시지 건더기가 씹힌다","고추장·마늘 향이 부대찌개 쪽에 가깝다"],
+      en:["You can chew the ham and sausage","Gochujang and garlic pull it toward the real stew"]},
+    reviews:[
+      {u:"자취요리사", s:4, sp:3, t:{ko:"치즈 한 장 올리면 진짜 부대찌개예요.",en:"One slice of cheese and it is the real thing."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"건더기가 많은 편이라 든든해요.",en:"Generous toppings make it filling."}}]
+  },
+  {
+    id:"kongguksu", name:{ko:"콩국수라면",en:"Kongguksu Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782097681564ZNMxP.rlaosf1pgqbb.jpg",
+    posterFrom:"오뚜기몰", tone:"#D9CBAE",
+    taste:{heat:1, salt:2, savor:3, nutty:4, sweet:2, body:2, noodle:3, arom:1},
+    price:{bag:1400},
+    desc:{ko:"콩물을 그대로 부어 만드는 라면. 국물이 걸쭉하고 고소해서 매운 라면과 완전히 다른 계열이고, 차게 먹어도 된다.",
+          en:"A ramyun you make by pouring in soy milk — thick, nutty, and a world away from spicy ramyun. Good cold too."},
+    points:{
+      ko:["콩 특유의 고소함이 국물 전체를 잡는다","매운맛이 없어 아이도 먹는다"],
+      en:["Soy nuttiness carries the whole bowl","No heat at all, so kids can eat it"]},
+    reviews:[
+      {u:"여름만기다림", s:4, sp:1, t:{ko:"차게 만들어 먹으면 진짜 콩국수 느낌이에요.",en:"Chilled, it really tastes like kongguksu."}},
+      {u:"아이엄마", s:4, sp:1, t:{ko:"국물이 걸쭉해서 면에 잘 붙어요.",en:"The thick broth clings to the noodles."}}]
+  },
+  {
+    id:"gul-jjamppong", name:{ko:"굴진짬뽕",en:"Gul Jin Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782097761532Q4mAW.1hrbeykcew9yd.jpg",
+    posterFrom:"오뚜기몰", tone:"#5B6B5A",
+    taste:{heat:4, salt:4, savor:5, nutty:1, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:1400},
+    desc:{ko:"진짬뽕에 굴을 더한 버전. 진짬뽕의 불맛 위에 굴 특유의 비린 감칠맛이 얹혀서 국물이 더 진해진다.",
+          en:"Jin Jjamppong plus oysters — the wok-fire base picks up a briny depth that makes the broth heavier."},
+    points:{
+      ko:["굴의 진한 감칠맛이 국물 뒤에 깔린다","진짬뽕보다 해물 향이 강하다"],
+      en:["Oyster savouriness sits under the broth","More seafood aroma than plain Jin Jjamppong"]},
+    reviews:[
+      {u:"국물파", s:5, sp:4, t:{ko:"진짬뽕보다 국물이 진해요. 굴 좋아하면 이쪽.",en:"Deeper than Jin Jjamppong — pick this if you like oysters."}},
+      {u:"해외친구", s:3, sp:4, t:{ko:"굴 향이 강해서 호불호가 갈릴 것 같아요.",en:"The oyster is strong; I can see it dividing people."}}]
+  },
+  {
+    id:"kimchi-ramyeon", name:{ko:"김치라면",en:"Kimchi Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1773023381316U9Gax.qec48z9gcwmp.jpg",
+    posterFrom:"오뚜기몰", tone:"#C0392B",
+    taste:{heat:3, salt:4, savor:3, nutty:1, sweet:2, body:3, noodle:3, arom:3},
+    price:{bag:1000},
+    desc:{ko:"볶은 김치 향이 나는 국물 라면. 신김치의 시큼한 맛을 라면 국물에 옮겨 놓아서 김치찌개에 가깝다.",
+          en:"Broth that smells of stir-fried kimchi — closer to kimchi stew than to a plain soup ramyun."},
+    points:{
+      ko:["볶은 김치의 시큼한 향","국물이 자극적이지 않아 매일 먹기 좋다"],
+      en:["The sour aroma of fried kimchi","Not aggressive, easy to eat often"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"김치찌개 끓인 것 같은 국물이에요.",en:"Tastes like broth from a kimchi stew."}},
+      {u:"야식탐험가", s:3, sp:3, t:{ko:"김치를 따로 넣으면 더 맛있어요.",en:"Add your own kimchi and it gets better."}}]
+  },
+  {
+    id:"bukeot", name:{ko:"북엇국라면",en:"Bukeotguk Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782870141298vPKUl.uv5ugayrayxt.jpg",
+    posterFrom:"오뚜기몰", tone:"#D6C9A8",
+    taste:{heat:1, salt:3, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:2},
+    price:{bag:1300},
+    desc:{ko:"북어를 우려낸 맑은 국물 라면. 술 마신 다음 날 먹는 북엇국을 그대로 라면으로 옮겨서 국물이 시원하고 짭짤하다.",
+          en:"Clear broth drawn from dried pollack — the morning-after soup, turned into ramyun."},
+    points:{
+      ko:["북어 특유의 시원하고 짭짤한 국물","계란을 풀어 넣으면 북엇국 완성"],
+      en:["Dried pollack's clean, saline broth","Crack an egg in and it is the real soup"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:1, t:{ko:"해장용으로 이게 제일 편해요. 매운맛이 없어서요.",en:"My easiest hangover bowl — no heat at all."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"국물이 맑은데 맛은 깊어요.",en:"Clear broth, but it has depth."}}]
+  },
+  {
+    id:"miyeokguk", name:{ko:"쇠고기미역국라면",en:"Beef Seaweed Soup Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782870326042BL3xQ.1iuketxdjxf8m.jpg",
+    posterFrom:"오뚜기몰", tone:"#4E6B4A",
+    taste:{heat:1, salt:3, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:1},
+    price:{bag:1300,cup:1500},
+    desc:{ko:"미역국을 라면으로 만든 오래된 제품. 참기름에 볶은 미역 향이 국물에 그대로 남아 있고, 매운맛은 없다.",
+          en:"Seaweed soup as ramyun: the sesame-oil seaweed aroma stays in the broth, and there is no heat."},
+    points:{
+      ko:["참기름에 볶은 미역 향","생일날 먹는 미역국과 같은 결"],
+      en:["Sesame-oil fried seaweed aroma","The same register as birthday seaweed soup"]},
+    reviews:[
+      {u:"아이엄마", s:5, sp:1, t:{ko:"생일 아침에 이걸로 대신 먹여요.",en:"I serve this instead on birthday mornings."}},
+      {u:"위가약한사람", s:5, sp:1, t:{ko:"속이 편해서 자주 먹어요.",en:"Easy on the stomach, so I eat it often."}}]
+  },
+  {
+    id:"memil", name:{ko:"메밀비빔면",en:"Memil Bibimmyeon"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1787015417279JCtm1.r1csfuc18shl.jpg",
+    posterFrom:"오뚜기몰", tone:"#8A7A4E",
+    taste:{heat:2, salt:4, savor:3, nutty:3, sweet:3, body:2, noodle:4, arom:2},
+    price:{bag:1400},
+    desc:{ko:"메밀을 섞은 면에 새콤한 양념을 비벼 먹는 비빔면. 일반 비빔면보다 면이 거칠고 향이 구수하다.",
+          en:"Buckwheat-blend noodles with a sour dressing — coarser and nuttier than ordinary bibimmyeon."},
+    points:{
+      ko:["메밀 특유의 구수한 향","양념이 새콤해서 여름에 잘 넘어간다"],
+      en:["Buckwheat's toasted aroma","Sour enough to go down easily in summer"]},
+    reviews:[
+      {u:"여름만기다림", s:4, sp:2, t:{ko:"비빔면이 질릴 때 바꿔 먹기 좋아요.",en:"A good change when bibimmyeon gets tired."}},
+      {u:"면치기장인", s:3, sp:2, t:{ko:"면이 조금 퍽퍽한데 그게 메밀 맛이에요.",en:"The noodle is a bit coarse — that is the buckwheat."}}]
+  },
+  {
+    id:"haemul-jjamppong", name:{ko:"해물짬뽕",en:"Haemul Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1681091701592yyMDZ.qe6krosga0kj.jpg",
+    posterFrom:"오뚜기몰", tone:"#B3502E",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:1, body:3, noodle:3, arom:4},
+    price:{bag:1200},
+    desc:{ko:"오뚜기의 기본 해물 짬뽕 라면. 마늘·생강 향이 앞에 서고 해물은 분말 쪽이라 국물이 가볍게 떨어진다.",
+          en:"Ottogi's plain seafood jjamppong: garlic and ginger up front, lighter than the premium versions."},
+    points:{
+      ko:["마늘·고추 향이 먼저 온다","가격 대비 국물 구성이 충실하다"],
+      en:["Garlic and chili arrive first","Solid broth for the price"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"진짬뽕보다 가볍게 먹기 좋아요.",en:"Lighter than Jin Jjamppong, which I like some days."}},
+      {u:"자취요리사", s:3, sp:3, t:{ko:"가격 생각하면 충분히 만족해요.",en:"For the price, more than enough."}}]
+  },
+  {
+    id:"odongtong", name:{ko:"오동통면",en:"Odongtongmyeon"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782800757224Vw1JJ.t8cfuwwh3jhg.jpg",
+    posterFrom:"오뚜기몰", tone:"#C97A3A",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:2},
+    price:{bag:1100,cup:1500},
+    desc:{ko:"김치와 다시마를 넣은 얼큰한 국물 라면. 면이 두툼한 편이라 국물이 진하게 배어든다.",
+          en:"A spicy broth with kimchi and kelp; thick noodles that soak it up."},
+    points:{
+      ko:["두툼한 면에 국물이 진하게 밴다","김치 향이 은근히 올라온다"],
+      en:["Thick noodles that take on the broth","Kimchi aroma creeps up on you"]},
+    reviews:[
+      {u:"야식탐험가", s:4, sp:3, t:{ko:"예전부터 먹던 맛인데 아직도 무난해요.",en:"An old favourite that still holds up."}},
+      {u:"숙취엔라면", s:4, sp:2, t:{ko:"국물이 진해서 해장에 좋아요.",en:"Hearty enough for a hangover."}}]
+  },
+  {
+    id:"jeju-ttot", name:{ko:"제주똣똣라면",en:"Jeju Ttotttot Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1762224607458GaxUS.1jyd8pzb02fqu.jpg",
+    posterFrom:"오뚜기몰", tone:"#A6482E",
+    taste:{heat:3, salt:3, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:1600},
+    desc:{ko:"제주 대정마늘과 흑돼지로 만든 프리미엄 국물 라면. 제주 기념품숍에서 시작해 전국으로 넓어진 제품이라 값이 일반 라면의 두 배다.",
+          en:"A premium bowl built on Jeju garlic and black pork — started in island gift shops and expanded nationwide, at twice a normal price."},
+    points:{
+      ko:["구운 마늘 향이 국물 앞에 진하게","돼지 육수라 국물이 묵직하다"],
+      en:["Roasted garlic leads the broth","Pork base makes the broth weighty"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"값이 있지만 마늘 향은 확실해요.",en:"Pricey, but the garlic is unmistakable."}},
+      {u:"신상헌터", s:3, sp:3, t:{ko:"기념품으로 사 왔는데 맛은 무난했어요.",en:"Bought it as a souvenir; decent but not amazing."}}]
+  },
+  {
+    id:"yeotnal-japchae", name:{ko:"옛날잡채",en:"Old-style Japchae Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"mix", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1790815304071Bp87Q.vey62jbizcja.jpg",
+    posterFrom:"오뚜기몰", tone:"#7C5B3A",
+    taste:{heat:1, salt:3, savor:3, nutty:3, sweet:4, body:3, noodle:3, arom:1},
+    price:{bag:1400,cup:1600},
+    desc:{ko:"잡채를 라면으로 옮긴 볶음면. 간장·참기름 향에 당면 대신 라면 면발이 들어가서 단맛이 강한 편이다.",
+          en:"Japchae as a stir-fried ramyun: soy and sesame aroma, ramyun noodles in place of glass noodles, and plenty of sweetness."},
+    points:{
+      ko:["간장·참기름 향이 잡채에 가깝다","단맛이 강해 호불호이 갈린다"],
+      en:["Soy and sesame read as japchae","Quite sweet — people split on it"]},
+    reviews:[
+      {u:"아이엄마", s:5, sp:1, t:{ko:"아이가 잡채를 안 먹는데 이건 먹어요.",en:"My kid refuses japchae but eats this."}},
+      {u:"맵찔이", s:3, sp:1, t:{ko:"달아서 반 정도 먹으면 물려요.",en:"Sweet enough that half a bowl is my limit."}}]
+  },
+  {
+    id:"hangang", name:{ko:"한강라면",en:"Hangang Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2026-09-09",
+    posterUrl:"https://www.otoki.com/pds/editor/2609/7b566ec9683349d29eb922c2181375a8.jpg",
+    posterFrom:"오뚜기 보도자료", tone:"#3B3C8C", posterFit:"contain",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:4, arom:3},
+    price:{bag:1500},
+    desc:{ko:"한강공원 라면 조리기에서 끓여 먹던 모습을 그대로 봉지면으로 만든 2026년 9월 신제품. 계란블럭과 청양고추를 넣고, 조리기에 넣는 것을 전제로 면의 복원성과 퍼짐성을 따로 보정했다.",
+          en:"Ottogi's September 2026 release that packages the Hangang park noodle-machine experience: egg cubes and cheongyang chili, with the noodle tuned for recovery and spread in a machine."},
+    points:{
+      ko:["큼직한 계란블럭과 청양고추 건더기","면이 불어도 퍼지지 않게 잡혀 있다"],
+      en:["Big egg cubes and cheongyang chili pieces","Noodles that hold up without going mushy"]},
+    reviews:[
+      {u:"신상헌터", s:4, sp:3, t:{ko:"한강에서 먹던 그 맛은 아니지만 계란 건더기가 좋아요.",en:"Not quite the park taste, but the egg pieces are great."}},
+      {u:"야식탐험가", s:4, sp:3, t:{ko:"국물이 얼큰한데 자극적이진 않아요.",en:"Spicy, but not aggressive."}}]
+  },
+  {
+    id:"gul-miyeok", name:{ko:"굴미역국라면",en:"Oyster Seaweed Soup Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2026-10-29",
+    posterUrl:"https://img1.yna.co.kr/etc/inner/KR/2026/10/25/AKR20261025036100030_01_i_P4.jpg",
+    posterFrom:"롯데마트·오뚜기(연합뉴스)", tone:"#5A3A34",
+    taste:{heat:1, salt:3, savor:5, nutty:2, sweet:1, body:3, noodle:3, arom:1},
+    price:{bag:1600},
+    desc:{ko:"롯데마트 단독으로 나온 미역국라면 후속작. 국산 굴과 바지락·홍합으로 국물을 내고 참기름에 볶은 미역을 넣었으며, 포장은 일월오봉도를 모티브로 했다.",
+          en:"The follow-up to Lotte Mart's seaweed-soup ramyun: Korean oysters, clams and mussels in the broth with sesame-fried seaweed, in an Irwol Obongdo-inspired pack."},
+    points:{
+      ko:["굴·바지락·홍합이 겹친 진한 해물 국물","매운맛이 없어 선물용으로도 나온다"],
+      en:["Oyster, clam and mussel stacked into one broth","No heat, which is why it works as a gift"]},
+    reviews:[
+      {u:"국물파", s:5, sp:1, t:{ko:"미역국라면이 이렇게 진할 수 있구나 했어요.",en:"I did not expect a seaweed ramyun this deep."}},
+      {u:"신상헌터", s:4, sp:1, t:{ko:"포장이 예뻐서 외국인 친구 선물로 샀어요.",en:"I bought it as a gift for a foreign friend — the pack is lovely."}}]
+  },
+  {
+    id:"eolkeun-bukeot", name:{ko:"얼큰 북엇국라면",en:"Spicy Bukeotguk Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2026-11-13",
+    posterUrl:"https://www.otoki.com/pds/editor/2611/af66375be1fd4c8bba7b22c412427811.jpg",
+    posterFrom:"오뚜기 보도자료", tone:"#B33A2B", posterFit:"contain",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:4, arom:3},
+    price:{bag:1500},
+    desc:{ko:"G마켓과 공동 기획한 북엇국라면의 매운 버전. 기존 북엇국라면의 맑은 국물에 고춧가루를 더하고 면에 쌀가루를 넣어 부드럽게 만들었으며, 11월 13일부터 정상 판매로 돌아왔다.",
+          en:"A spicy take on Bukeotguk Ramyun, co-planned with Gmarket: chili added to the clear pollack broth, rice flour in the noodle for softness. Regular sales from 13 November."},
+    points:{
+      ko:["북엇국 국물에 고춧가루가 더해진 칼칼함","쌀가루를 넣어 면이 소면처럼 부드럽다"],
+      en:["Pollack broth with a chili edge","Rice flour makes the noodle soft, like somyeon"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:3, t:{ko:"해장에 매운맛까지 원할 때 딱이에요.",en:"Exactly what I want when a hangover cure needs heat."}},
+      {u:"신상헌터", s:4, sp:3, t:{ko:"G마켓에서만 판다길래 사봤는데 국물이 좋아요.",en:"Bought it because it was Gmarket-only; the broth is good."}}]
+  },
+  {
+    id:"bajirak-jjamppong", name:{ko:"팔도 바지락 짬뽕",en:"Paldo Bajirak Jjamppong"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2026-10-26",
+    posterUrl:"https://www.paldofood.co.kr/data/product/145253_261116_%E1%84%89%E1%85%A1%E1%86%BC%E1%84%89%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%86%E1%85%B5%E1%84%8C%E1%85%B5.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#7A4A32",
+    taste:{heat:3, salt:4, savor:5, nutty:1, sweet:1, body:4, noodle:4, arom:4},
+    price:{bag:1500},
+    desc:{ko:"건조 바지락살을 그대로 넣은 2026년 10월 신제품. 목이버섯·청경채를 더하고 해물 육수에 고기 짬뽕 풍미를 얹었으며, 출시 3주 만에 100만 개가 팔렸다.",
+          en:"An October 2026 release with whole dried clam meat, wood-ear mushroom and bok choy, on a seafood-and-pork jjamppong base — a million units in three weeks."},
+    points:{
+      ko:["바지락 살이 건더기로 실제로 씹힌다","해물 육수에 고기 풍미가 더해진 국물"],
+      en:["You actually chew clam meat","Seafood broth with a meaty backbone"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"건더기가 이렇게 많은 짬뽕은 처음이에요.",en:"I have never had a jjamppong with this much in it."}},
+      {u:"신상헌터", s:4, sp:3, t:{ko:"바지락이 진짜 들어 있어서 놀랐어요.",en:"Genuinely surprised the clams are real."}}]
+  },
+  {
+    id:"samyang-hot", name:{ko:"삼양라면 매운맛",en:"Samyang Ramyun Hot"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2024/02/100056_temp_17072858738910view.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#C8102F",
+    taste:{heat:3, salt:4, savor:3, nutty:2, sweet:2, body:3, noodle:3, arom:2},
+    price:{bag:1000},
+    desc:{ko:"삼양라면의 매운 버전. 원조의 기름진 고소함에 고추를 더해 국물이 조금 더 각지고, 그만큼 해장 쪽으로도 쓴다.",
+          en:"The hot version of the original Samyang Ramyun — same fried richness with chili, a sharper broth that also works as a hangover bowl."},
+    points:{
+      ko:["원조 삼양라면의 고소함에 고추를 더했다","국물이 각져서 밥보다 술안주 쪽에 가깝다"],
+      en:["The original's nuttiness plus chili","Sharper broth — closer to drinking food than rice"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"원조보다 이게 손이 가요. 국물이 덜 느끼해요.",en:"I reach for this more than the original — less greasy."}},
+      {u:"숙취엔라면", s:4, sp:3, t:{ko:"해장에 딱이에요. 고소함이 남아 있어서 좋아요.",en:"Perfect for a hangover, and the nuttiness stays."}}]
+  },
+  {
+    id:"kan-jjamppong", name:{ko:"간짬뽕",en:"Kan Jjamppong"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2024/02/100106_temp_17080664987962view.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#B8442C",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:1300,cup:1700},
+    desc:{ko:"1980년대부터 팔린 삼양의 짬뽕 라면. 불맛과 마늘 향이 강하고 매운맛이 확실해서, 짬뽕 라면 중에서도 가장 공격적인 쪽이다.",
+          en:"Samyang's jjamppong since the 1980s: heavy wok fire and garlic, and the hottest of the jjamppong line."},
+    points:{
+      ko:["마늘·불맛이 진하게 올라온다","짬뽕 라면 가운데 매운맛이 세다"],
+      en:["Strong garlic and wok char","The hottest of the jjamppong family"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:4, t:{ko:"옛날부터 이 맛이에요. 요즘 짬뽕보다 훨씬 셉니다.",en:"Unchanged for decades, and hotter than modern jjamppong."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"마늘 향이 진짜 좋아요. 술 마신 다음 날에도 먹어요.",en:"The garlic is superb — I eat it the morning after too."}}]
+  },
+  {
+    id:"cream-carbonara", name:{ko:"크림까르보불닭볶음면",en:"Cream Carbonara Buldak"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2020-09",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20231117/20231117144609269545.jpg",
+    posterFrom:"삼양식품 공식 홈페이지", tone:"#D0A79B",
+    taste:{heat:4, salt:3, savor:4, nutty:3, sweet:3, body:5, noodle:4, arom:2},
+    price:{bag:1700},
+    desc:{ko:"까르보불닭에 크림을 더해 더 진하게 만든 버전. 매운맛은 그대로인데 분말이 두꺼워져 소스가 면에 뭉쳐 붙는다.",
+          en:"Carbonara Buldak with more cream: the heat stays, but the powder is heavier so the sauce clumps onto the noodles."},
+    points:{
+      ko:["크림이 두꺼워 소스가 뭉친다","까르보보다 매운맛이 더 오래 남는다"],
+      en:["Thicker cream that clumps","The heat lingers longer than plain carbonara"]},
+    reviews:[
+      {u:"크림러버", s:5, sp:4, t:{ko:"까르보보다 이게 더 꾸덕해요. 물 조절만 잘하면요.",en:"Creamier than carbonara if you get the water right."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"크림이 많아도 매운맛은 안 죽어요.",en:"Even with all that cream the heat survives."}}]
+  },
+  {
+    id:"four-cheese", name:{ko:"4가지치즈불닭볶음면",en:"Four Cheese Buldak"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2021-06",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20250312/20250312174356881187.jpg",
+    posterFrom:"삼양식품 공식 홈페이지", tone:"#D8B98A",
+    taste:{heat:4, salt:3, savor:4, nutty:4, sweet:3, body:5, noodle:4, arom:2},
+    price:{bag:1700},
+    desc:{ko:"체다·모짜렐라 등 네 가지 치즈를 넣은 불닭. 치즈 향이 진해서 매운맛이 크림보다 더 둥글게 감긴다.",
+          en:"Buldak with four cheeses — cheddar, mozzarella and more. The cheese aroma rounds the heat even further than cream does."},
+    points:{
+      ko:["네 가지 치즈 향이 확실하다","매운맛이 치즈에 감겨 가장 부드럽다"],
+      en:["Four distinct cheeses on the nose","The softest heat in the Buldak line"]},
+    reviews:[
+      {u:"치즈한장", s:5, sp:3, t:{ko:"치즈 좋아하면 이게 제일이에요.",en:"If you like cheese, this is the one."}},
+      {u:"맵찔이", s:4, sp:3, t:{ko:"불닭인데 별로 안 매워요. 처음엔 이걸 추천해요.",en:"It is Buldak but barely hot — my starter recommendation."}}]
+  },
+  {
+    id:"jjajang-buldak", name:{ko:"짜장불닭볶음면",en:"Jjajang Buldak"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2018-03",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20231117/20231117145301195561.jpg",
+    posterFrom:"삼양식품 공식 홈페이지", tone:"#4A3222",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:3, body:4, noodle:4, arom:2},
+    price:{bag:1700},
+    desc:{ko:"춘장을 넣은 불닭. 짜장의 단맛이 먼저 오고 불닭의 매운맛이 그 뒤를 받쳐서, 짜장라면과 볶음면 사이 어딘가에 있다.",
+          en:"Buldak with chunjang: black-bean sweetness first, Buldak heat after — somewhere between jjajang ramyun and stir-fried noodles."},
+    points:{
+      ko:["춘장 단맛과 불닭 매운맛이 겹친다","짬뽕보다 매운맛이 뒤에 온다"],
+      en:["Chunjang sweetness over Buldak heat","The heat arrives later than in Buldak Jjamppong"]},
+    reviews:[
+      {u:"짜장성애자", s:5, sp:3, t:{ko:"짜장인데 매운맛이 있어서 계속 먹게 돼요.",en:"It is jjajang with heat, and I keep eating it."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"불닭 중에서는 순한 편이에요.",en:"On the mild side for Buldak."}}]
+  },
+  {
+    id:"jjajjaroni", name:{ko:"짜짜로니",en:"Jjajjaroni"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"jjajang", formats:["bag","cup"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/08/100040_2023081717225714.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#5B3A22",
+    taste:{heat:1, salt:4, savor:4, nutty:4, sweet:4, body:4, noodle:4, arom:2},
+    price:{bag:1000,cup:1500},
+    desc:{ko:"삼양의 짜장라면. 짜파게티보다 춘장 향이 진하고 단맛이 적어서, 짜장면에 가까운 쪽을 좋아하면 이쪽이다.",
+          en:"Samyang's black-bean noodle — stronger chunjang, less sweetness than Jjapagetti, closer to actual jjajangmyeon."},
+    points:{
+      ko:["춘장 향이 짜파게티보다 진하다","단맛이 적어 짜장면에 가깝다"],
+      en:["Deeper chunjang than Jjapagetti","Less sweet, more like the restaurant dish"]},
+    reviews:[
+      {u:"짜장성애자", s:5, sp:1, t:{ko:"짜파게티보다 이게 짜장면에 가까워요.",en:"Closer to real jjajangmyeon than Jjapagetti."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"양파 듬뿍 넣고 볶으면 진짜 짜장면이에요.",en:"Lots of onion and it turns into the real thing."}}]
+  },
+  {
+    id:"buldak-jjamppong", name:{ko:"불닭짬뽕",en:"Buldak Jjamppong"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2022-03",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20231117/20231117145736712581.jpg",
+    posterFrom:"삼양식품 공식 홈페이지", tone:"#A62B21",
+    taste:{heat:5, salt:4, savor:4, nutty:1, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:1500},
+    desc:{ko:"불닭의 매운맛을 국물 짬뽕으로 옮긴 제품. 국물형 불닭이라 매운맛이 훨씬 오래가고, 마늘·해물 향이 뒤에 깔린다.",
+          en:"Buldak heat as a soupy jjamppong — the broth version keeps the burn far longer, with garlic and seafood underneath."},
+    points:{
+      ko:["국물형이라 매운맛이 오래간다","마늘·해물 향이 국물에 깔린다"],
+      en:["As a soup the heat lasts much longer","Garlic and seafood sit under the broth"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"국물 불닭이라 더 매워요. 각오하고 드세요.",en:"Soup Buldak is hotter — go in prepared."}},
+      {u:"국물파", s:4, sp:5, t:{ko:"매운데 국물이 있어서 계속 먹게 돼요.",en:"Hot, but the broth keeps me going."}}]
+  },
+  {
+    id:"kongnamul-kimchi", name:{ko:"콩나물김치라면",en:"Kongnamul Kimchi Ramyun"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2021-05",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20231117/20231117152138347653.jpg",
+    posterFrom:"삼양식품 공식 홈페이지", tone:"#B4462B",
+    taste:{heat:3, salt:4, savor:3, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{bag:1300},
+    desc:{ko:"콩나물을 넣은 김치 국물 라면. 실제로 콩나물 건더기가 들어 있어서 씹는 맛이 있고, 김치의 신맛이 국물 앞에 선다.",
+          en:"Kimchi broth with soybean sprouts — real sprout pieces to chew on, and the kimchi sourness leads."},
+    points:{
+      ko:["콩나물 건더기가 실제로 씹힌다","김치 신맛이 국물 앞에 선다"],
+      en:["Real soybean sprouts to chew","Kimchi sourness up front"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"콩나물이 들어 있어서 국물이 시원해요.",en:"The sprouts keep the broth clean."}},
+      {u:"숙취엔라면", s:4, sp:3, t:{ko:"해장에 콩나물은 진리예요.",en:"Sprouts are the answer to a hangover."}}]
+  },
+  {
+    id:"matitneun", name:{ko:"맛있는라면",en:"Masitneun Ramyun"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2024/02/100072_temp_17072885147036view.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#C24E28",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:2},
+    price:{bag:1200,cup:1600},
+    desc:{ko:"이름 그대로 무난한 국물 라면. 쇠고기와 다시마 국물에 고춧가루를 조금 얹은 정도라, 매운 라면 사이에서 쉬어 가는 역할을 한다.",
+          en:"A plain, well-balanced beef-and-kelp broth with only a little chili — the breather between hot bowls."},
+    points:{
+      ko:["쇠고기·다시마 국물이 무난하게 떨어진다","매운맛이 약해 아이와 나눠 먹기 좋다"],
+      en:["Beef and kelp, reliably balanced","Mild enough to share with a child"]},
+    reviews:[
+      {u:"아이엄마", s:4, sp:1, t:{ko:"아이랑 같이 먹기 좋아요. 자극적이지 않아요.",en:"Good to share with my kid — not aggressive."}},
+      {u:"위가약한사람", s:4, sp:2, t:{ko:"속이 편하고 국물이 깔끔해요.",en:"Gentle, with a clean broth."}}]
+  },
+  {
+    id:"maptang-garlic", name:{ko:"맵탱 마늘조개라면",en:"Maeptaeng Garlic Clam"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2023-08",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20250404/20250404142535191229.jpg",
+    posterFrom:"삼양식품 공식 홈페이지", tone:"#5E6B5A",
+    taste:{heat:4, salt:4, savor:5, nutty:1, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:1400},
+    desc:{ko:"맵탱 라인의 마늘조개 국물. 조개 육수의 시원함 위에 구운 마늘 향이 얹혀서, 매운데도 국물이 깔끔하게 끝난다.",
+          en:"The garlic-clam member of the Maeptaeng line: clam broth with roasted garlic, spicy but clean at the finish."},
+    points:{
+      ko:["구운 마늘 향이 국물 앞에 온다","조개 육수라 매운맛이 깔끔하게 끝난다"],
+      en:["Roasted garlic leads","Clam broth keeps the heat clean"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:4, t:{ko:"마늘조개 조합이 진짜 잘 맞아요.",en:"Garlic and clam genuinely work together."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"맵탱 중에 제일 좋아요. 국물이 시원해요.",en:"My favourite Maeptaeng — the broth is bright."}}]
+  },
+  {
+    id:"samyang1963", name:{ko:"삼양1963",en:"Samyang 1963"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2025-11",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20260917/20260917104035290567.jpg",
+    posterFrom:"삼양식품 공식 홈페이지", tone:"#8C6A3F",
+    taste:{heat:3, salt:4, savor:5, nutty:4, sweet:1, body:5, noodle:4, arom:2},
+    price:{bag:1400},
+    desc:{ko:"1963년 삼양라면의 정체성을 현대적으로 다시 만든 프리미엄 라면. 옛 우지 유탕 방식을 되살려 면과 국물의 고소함이 다르고, 값도 두 배다.",
+          en:"Samyang's 60th-anniversary premium rework of the 1963 original, reviving the old beef-tallow frying — nuttier noodle and broth, at double the price."},
+    points:{
+      ko:["우지 유탕 특유의 고소함이 살아 있다","국물이 진하고 면이 굵다"],
+      en:["The beef-tallow fry comes through","Deep broth, thick noodle"]},
+    reviews:[
+      {u:"국물파", s:5, sp:2, t:{ko:"값이 있지만 국물은 확실히 다릅니다.",en:"Pricey, but the broth is genuinely different."}},
+      {u:"신상헌터", s:4, sp:2, t:{ko:"옛날 라면이 이런 맛이었나 싶어요.",en:"It made me wonder if old ramyun tasted like this."}}]
+  },
+  {
+    id:"jjareureu", name:{ko:"짜르르",en:"Jjareureu"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"jjajang", formats:["bag"],
+    releasedAt:"2026-07-01",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20260703/20260703142455903510.png",
+    posterFrom:"삼양식품 공식 홈페이지", tone:"#4B3220",
+    taste:{heat:1, salt:4, savor:5, nutty:4, sweet:3, body:5, noodle:5, arom:2},
+    price:{bag:1800},
+    desc:{ko:"우지로 튀긴 면과 로스팅 짜장스프, 큼직한 소고기 다이스로 만든 2026년 프리미엄 짜장라면. 물을 버리지 않는 조리법이라 우지의 고소함이 소스에 그대로 남는다.",
+          en:"A 2026 premium jjajang: noodles fried in beef tallow, a roasted black-bean sauce and big beef dice. You keep the noodle water, so the tallow richness stays in the sauce."},
+    points:{
+      ko:["우지 유탕면의 고소함이 짜장소스와 겹친다","물을 버리지 않아 국물기 있는 짜장이 된다"],
+      en:["Beef-tallow noodles meet the black-bean sauce","No draining, so the jjajang stays saucy"]},
+    reviews:[
+      {u:"짜장성애자", s:4, sp:1, t:{ko:"짜짜로니보다 세련됐어요. 단맛이 덜해서 좋아요.",en:"More refined than Jjajjaroni — I like the restraint."}},
+      {u:"신상헌터", s:4, sp:1, t:{ko:"2026년 짜장 신제품 중엔 이게 제일 나아요.",en:"The best of the 2026 black-bean releases."}}]
+  },
+  {
+    id:"teumsae-kimchi", name:{ko:"틈새라면 매운김치",en:"Teumsae Spicy Kimchi"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/132643_noodle-039.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#B93A28",
+    taste:{heat:4, salt:4, savor:3, nutty:1, sweet:2, body:3, noodle:4, arom:3},
+    price:{bag:1300},
+    desc:{ko:"틈새라면에 매운 김치를 더한 버전. 빨계떡의 계란·떡 대신 김치 산미가 들어와서, 매운맛은 그대로인데 국물이 더 시큼하다.",
+          en:"Teumsae with spicy kimchi: the egg and rice cake give way to kimchi sourness, so the heat stays but the broth turns sharper."},
+    points:{
+      ko:["김치 산미가 매운맛 앞에 붙는다","면이 얇아 금방 불지만 빨리 먹으면 쫄깃하다"],
+      en:["Kimchi sourness hangs on the heat","Thin noodle — eat fast and it stays springy"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"빨계떡보다 시큼한 게 오히려 좋아요.",en:"I actually prefer the sourness over 빨계떡."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"김치라면인데 매워요. 밥 말면 딱이에요.",en:"A kimchi ramyun that bites — perfect with rice."}}]
+  },
+  {
+    id:"teumsae-gogi", name:{ko:"틈새라면 고기짬뽕",en:"Teumsae Gogi Jjamppong"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    releasedAt:"2023-01",
+    posterUrl:"https://www.paldofood.co.kr/data/product/132851_noodle-040.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#A83A24",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:1400},
+    desc:{ko:"틈새라면의 짬뽕 버전. 사골 육수에 베트남 하늘초를 더해 매운맛을 강조했고, 고기 건더기가 들어 있어 국물이 묵직하다.",
+          en:"Teumsae as a jjamppong: beef-bone broth with Vietnamese sky chili for heat, and meat pieces that weight the soup."},
+    points:{
+      ko:["사골 국물에 하늘초 매운맛","고기 건더기가 들어 있어 든든하다"],
+      en:["Beef-bone broth with sky chili","Meat pieces make it a meal"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:4, t:{ko:"틈새라면 매운맛이 짬뽕에도 살아 있어요.",en:"The Teumsae heat survives the jjamppong."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"국물이 진해서 좋아요. 면은 좀 얇아요.",en:"I like the deep broth; the noodle is thin."}}]
+  },
+  {
+    id:"ilpum-haemul", name:{ko:"일품해물라면",en:"Ilpum Haemul Ramyun"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/132719_noodle-120.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#C0603A",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:1, body:3, noodle:3, arom:3},
+    price:{bag:1200},
+    desc:{ko:"팔도가 1990년대부터 팔아 온 해물 국물 라면. 오징어·새우 향이 분명하고 매운맛은 중간 정도로, 지금 봐도 구성이 단순하고 정직하다.",
+          en:"Paldo's seafood soup ramyun since the 1990s: clear squid and shrimp notes, middle heat, and a recipe that still reads as honest."},
+    points:{
+      ko:["오징어·새우 향이 분명하다","건더기가 많아 국물이 진하다"],
+      en:["Distinct squid and shrimp","Generous bits make the broth deep"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"옛날 라면인데 아직도 맛있어요.",en:"An old product that still tastes good."}},
+      {u:"숙취엔라면", s:4, sp:3, t:{ko:"해물 국물이 생각날 때 이걸 먹어요.",en:"This is what I eat when I want seafood broth."}}]
+  },
+  {
+    id:"namja", name:{ko:"남자라면",en:"Namja Ramyun"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/142412_noodle-031.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#8A2B21",
+    taste:{heat:5, salt:4, savor:3, nutty:1, sweet:1, body:3, noodle:3, arom:4},
+    price:{bag:1200},
+    desc:{ko:"‘남자라면’이라는 이름값을 하는 매운 국물 라면. 향신료와 고추가 앞에 서고 감칠맛은 뒤로 빠져서, 매운맛만 보고 고르는 쪽이다.",
+          en:"A hot soup ramyun that lives up to the name: spice and chili up front, savouriness behind. One for people buying on heat alone."},
+    points:{
+      ko:["고추·향신료 매운맛이 바로 온다","감칠맛보다 매운맛이 먼저다"],
+      en:["Chili and spice hit immediately","Heat before depth"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"이름값은 해요. 매운맛만 원하면 이거.",en:"It earns the name — pick it for heat alone."}},
+      {u:"맵찔이", s:2, sp:4, t:{ko:"저는 절반도 못 먹었어요.",en:"I could not finish half a bowl."}}]
+  },
+  {
+    id:"bibim-hot", name:{ko:"팔도비빔면 매운맛",en:"Paldo Bibimmyeon Hot"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/142115_noodle-003.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#C4331F",
+    taste:{heat:4, salt:4, savor:3, nutty:1, sweet:4, body:3, noodle:5, arom:3},
+    price:{bag:1300},
+    desc:{ko:"팔도비빔면의 매운 버전. 원래의 달콤새콤한 양념에 고추를 더해, 단맛 뒤에 매운맛이 따라오는 구조다.",
+          en:"Paldo Bibimmyeon, hot: the sweet-sour dressing with chili added, so the heat follows the sugar."},
+    points:{
+      ko:["단맛 다음에 매운맛이 온다","면발은 원조와 같은 쫄깃함"],
+      en:["Sugar first, heat after","Same springy noodle as the original"]},
+    reviews:[
+      {u:"면치기장인", s:4, sp:4, t:{ko:"비빔면이 순하다고 느낀 사람에게 좋아요.",en:"Good if regular bibimmyeon feels too mild."}},
+      {u:"매운맛연구소", s:3, sp:4, t:{ko:"매운맛이 오래 남지 않는 게 아쉬워요.",en:"I wish the heat lasted longer."}}]
+  },
+  {
+    id:"seolleong", name:{ko:"진국 설렁탕면",en:"Jinguk Seolleongtang"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/131353_noodle-034.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#C9B89A",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:3, arom:2},
+    price:{bag:1100},
+    desc:{ko:"설렁탕 국물을 그대로 라면으로 만든 제품. 뽀얀 국물에 소고기 향이 진하고 매운맛이 없어서, 라면인데 해장국에 가깝다.",
+          en:"Seolleongtang as ramyun: milky broth, deep beef aroma, no heat at all — closer to a hangover soup than a ramyun."},
+    points:{
+      ko:["뽀얀 설렁탕 국물에 소고기 향","매운맛이 없어 아침에 먹기 좋다"],
+      en:["Milky broth with beef aroma","No heat, so it works at breakfast"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:1, t:{ko:"해장국 대신 먹어요. 파 넣으면 진짜 설렁탕.",en:"I use it instead of soup — scallion makes it real."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"국물이 뽀얗고 진해요. 소금은 직접 맞춰야 해요.",en:"Thick and milky; you salt it yourself."}}]
+  },
+  {
+    id:"roasting-jeongmyeon", name:{ko:"로스팅 정면",en:"Roasting Jeongmyeon"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://shop-pulmuone.edge.naverncp.com//BOS/il/2024/12/20/640_39D83C01FAB649D6881F.jpg",
+    posterFrom:"풀무원 공식몰", tone:"#5C7A55",
+    taste:{heat:1, salt:2, savor:4, nutty:3, sweet:1, body:2, noodle:4, arom:1},
+    price:{bag:1400},
+    desc:{ko:"콩 채수와 장으로 국물을 낸 비건 라면. 튀기지 않은 건면에 로스팅 공법을 써서, 기름기 없이도 국물이 진하다.",
+          en:"A vegan ramyun built on soy broth and soy sauce, with a non-fried noodle roasted for depth — clean but not thin."},
+    points:{
+      ko:["콩·버섯 국물이 기름지지 않게 진하다","건면인데도 면이 쫄깃하다"],
+      en:["Soy and mushroom depth without grease","A non-fried noodle that still chews"]},
+    reviews:[
+      {u:"위가약한사람", s:5, sp:1, t:{ko:"속이 정말 편해요. 라면인데 부담이 없어요.",en:"Genuinely easy on the stomach."}},
+      {u:"자취요리사", s:3, sp:1, t:{ko:"기름진 라면이 당길 때 대신 먹어요.",en:"My substitute when I want ramyun but not the oil."}}]
+  },
+  {
+    id:"roasting-jjajang-fagi", name:{ko:"로스팅짜장면 파기름",en:"Roasting Jjajang Pa-gireum"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"jjajang", formats:["bag"],
+    posterUrl:"https://shop-pulmuone.edge.naverncp.com//BOS/il/2024/04/09/640_1A0524F379FF4061B5A7.jpg",
+    posterFrom:"풀무원 공식몰", tone:"#4F3A22",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:4, body:4, noodle:4, arom:2},
+    price:{bag:1300},
+    desc:{ko:"춘장·양파·고기를 세 번 볶은 풀무원의 짜장 건면. 파기름을 더해 단맛보다 향이 앞서고, 면은 튀기지 않아 담백하다.",
+          en:"Pulmuone's roasted black-bean noodle, with the chunjang, onion and pork fried three times plus scallion oil — aroma before sweetness, on a non-fried noodle."},
+    points:{
+      ko:["파기름 향이 짜장 위에 올라온다","건면이라 기름기가 적다"],
+      en:["Scallion oil over the black bean","A non-fried noodle, so it is light"]},
+    reviews:[
+      {u:"짜장성애자", s:4, sp:1, t:{ko:"파기름 향이 진짜 좋아요. 단맛은 적어요.",en:"The scallion oil is lovely, and it is not sweet."}},
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"짜장인데 속이 편해요.",en:"Jjajang that sits easy."}}]
+  },
+  {
+    id:"roasting-seoul", name:{ko:"로스팅 서울라면",en:"Roasting Seoul Ramyun"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://shop-pulmuone.edge.naverncp.com//BOS/il/2025/06/18/640_4CC26F01C1084F6195CF.jpg",
+    posterFrom:"풀무원 공식몰", tone:"#4E5D6B",
+    taste:{heat:2, salt:3, savor:4, nutty:3, sweet:2, body:3, noodle:4, arom:2},
+    price:{bag:1400},
+    desc:{ko:"서울시와 함께 만든 서울 공식 라면. 로스팅한 건면에 다시마·멸치 국물을 얹어, 자극 없이 깔끔한 쪽으로 잡았다.",
+          en:"Seoul's official ramyun, made with the city government: a roasted non-fried noodle on kelp and anchovy broth — clean rather than punchy."},
+    points:{
+      ko:["다시마·멸치 국물이 깔끔하다","건면이라 국물이 맑다"],
+      en:["Clean kelp and anchovy broth","A non-fried noodle keeps the broth clear"]},
+    reviews:[
+      {u:"국물파", s:4, sp:2, t:{ko:"자극적이지 않아서 자주 먹게 돼요.",en:"Not aggressive, so I eat it often."}},
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"밤에 먹어도 부담이 없어요.",en:"No trouble even late at night."}}]
+  },
+  {
+    id:"mishi-eolkeun", name:{ko:"더미식 장인라면 얼큰한맛",en:"The Mishi Jangin Ramyun Spicy"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://m.the-mishik.com/web/product/medium/202605/dd4534c8fa03fba8f34130cd75cd786d.jpg",
+    posterFrom:"더미식 공식몰", tone:"#B03A2A",
+    taste:{heat:4, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:4, arom:3},
+    price:{bag:2200},
+    desc:{ko:"하림이 더미식 브랜드로 내놓은 프리미엄 봉지라면. 닭 육수에 고추를 얹은 얼큰한 국물이고, 면발과 스프 구성이 일반 라면보다 두껍다. 값은 두 배.",
+          en:"Harim's premium bag ramyun under The Mishi: chicken broth with chili, thicker noodle and seasoning than a standard bowl, at twice the price."},
+    points:{
+      ko:["닭 육수 국물에 고추 향이 올라온다","면발이 굵고 스프가 진하다"],
+      en:["Chicken broth with chili on top","Thick noodle, rich seasoning"]},
+    reviews:[
+      {u:"국물파", s:5, sp:4, t:{ko:"값은 있지만 국물이 진짜 진해요.",en:"Pricey, but the broth is genuinely deep."}},
+      {u:"신상헌터", s:4, sp:4, t:{ko:"프리미엄 라면 중엔 이게 제일 무난해요.",en:"The safest of the premium releases."}}]
+  },
+  {
+    id:"mishi-dambak", name:{ko:"더미식 장인라면 담백한맛",en:"The Mishi Jangin Ramyun Light"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://m.the-mishik.com/web/product/medium/202605/afffeed4ce4006b81d0efb3c840f4808.jpg",
+    posterFrom:"더미식 공식몰", tone:"#C8B48C",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:4, arom:2},
+    price:{bag:2200},
+    desc:{ko:"장인라면의 순한 쪽. 닭 육수를 맑게 내고 고추를 빼서, 프리미엄 라면인데 매운맛이 전혀 없다.",
+          en:"The mild half of the line: clear chicken broth, no chili, so a premium ramyun with no heat at all."},
+    points:{
+      ko:["맑은 닭 육수에 기름기가 적다","매운맛이 없어 호텔 조식 같은 결"],
+      en:["Clear chicken broth, low grease","No heat — closer to a hotel breakfast"]},
+    reviews:[
+      {u:"아이엄마", s:5, sp:1, t:{ko:"아이도 어른도 다 먹을 수 있어요.",en:"Both my kid and the adults can eat it."}},
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"국물이 깔끔하고 면이 좋아요.",en:"Clean broth, good noodle."}}]
+  },
+  {
+    id:"mishi-mapssa", name:{ko:"더미식 장인라면 맵싸한맛",en:"The Mishi Jangin Ramyun Tangy-Hot"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://m.the-mishik.com/web/product/medium/202605/402d8b66f8bf481ab99da1d7081e5bc1.jpg",
+    posterFrom:"더미식 공식몰", tone:"#A63A2E",
+    taste:{heat:5, salt:4, savor:4, nutty:1, sweet:2, body:4, noodle:4, arom:4},
+    price:{bag:2200},
+    desc:{ko:"장인라면 라인에서 가장 매운 제품. 이름처럼 맵고 싸한 향이 앞에 서고, 국물은 닭 육수라 텁텁하지 않다.",
+          en:"The hottest of the Jangin line: a sharp, tangy heat up front, on a chicken broth that stays clean."},
+    points:{
+      ko:["향이 싸하고 매운맛이 세다","닭 육수라 매운데도 국물이 맑다"],
+      en:["Sharp aroma and strong heat","Chicken broth keeps it clean despite the heat"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"프리미엄 라면 중에 이 정도로 매운 건 드물어요.",en:"Rare for a premium ramyun to be this hot."}},
+      {u:"맵찔이", s:3, sp:5, t:{ko:"맛은 좋은데 저한테는 너무 매워요.",en:"Tastes good, but too hot for me."}}]
+  },
+  {
+    id:"mishi-ojingeo", name:{ko:"더미식 오징어라면",en:"The Mishi Squid Ramyun"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://m.the-mishik.com/web/product/medium/202508/5f5e227487208127e0f6c43c9cc66bfe.jpg",
+    posterFrom:"더미식 공식몰", tone:"#7A5A44",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:1, body:4, noodle:4, arom:3},
+    price:{bag:2200},
+    desc:{ko:"오징어를 앞세운 해물 국물 라면. 오징어 향이 진하고 국물이 검은빛을 띠어서, 오징어짬뽕 계열과는 또 다른 결이다.",
+          en:"A seafood soup built on squid: strong squid aroma and a dark broth, a different register from squid jjamppong."},
+    points:{
+      ko:["오징어 향이 국물 전체에 깔린다","국물 색이 진해 보기에도 진하다"],
+      en:["Squid aroma throughout","A dark broth that looks as deep as it tastes"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"오징어 향이 진짜 나요. 해물 좋아하면 추천.",en:"The squid is real — recommended if you like seafood."}},
+      {u:"신상헌터", s:3, sp:3, t:{ko:"값이 세서 자주는 못 먹겠어요.",en:"Too pricey to eat often."}}]
+  },
+  {
+    id:"pulmu-hongge", name:{ko:"로스팅 짬뽕 홍게",en:"Roasting Jjamppong Hong-ge"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://shop-pulmuone.edge.naverncp.com//BOS/il/2023/02/03/640_1FDBD05A121D4EC681E2.jpg",
+    posterFrom:"풀무원 공식몰", tone:"#B2503A",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:4, arom:3},
+    price:{bag:1400},
+    desc:{ko:"홍게를 넣은 풀무원의 짬뽕 건면. 게 국물의 단맛이 먼저 오고 매운맛은 뒤에 붙어서, 일반 짬뽕 라면보다 순하다.",
+          en:"Pulmuone's crab jjamppong on a non-fried noodle: crab sweetness first, heat behind, milder than a standard jjamppong."},
+    points:{
+      ko:["게 국물의 단맛이 먼저 온다","건면이라 국물이 기름지지 않다"],
+      en:["Crab sweetness arrives first","A non-fried noodle keeps the broth light"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"게 향이 은근히 좋아요. 매운맛은 약해요.",en:"The crab is subtle and good; the heat is mild."}},
+      {u:"아이엄마", s:4, sp:2, t:{ko:"아이도 먹을 수 있는 짬뽕이에요.",en:"A jjamppong my kid can eat."}}]
+  }
+];
+/* =========================================================
+   단종·재출시 청원 데이터
+   실제로 단종된 한국 라면 7종. (꼬꼬면은 2025년 봄 새 포장으로 돌아와 RAMEN 현역으로 옮겼습니다)
+   판매 종료 제품이라 공식 판매몰 상품 이미지가 없어, 옛 포장 실물 사진·옛 광고·보도사진을
+   data URI(base64)로 심어 단일 HTML에서도 인터넷 없이 뜨게 했습니다. (출처는 POSTERS.md)
+   seed = 예시 공감 수(내 공감은 이 기기에 따로 저장)
+   ========================================================= */
+const DISC = [
+  {
+    id:"ibaeknyang", name:{ko:"이백냥",en:"200 Won (Ibaeknyang)"},
+    brand:{ko:"삼양",en:"Samyang"}, years:{ko:"1987–1990년대",en:"1987–1990s"}, status:"off", seed:18760, tone:"#B23A2A",
+    posterUrl:"data:image/jpeg;base64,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",
+    posterFrom:"삼양 이백냥 매콤한 맛 봉지(복각판 실물 사진)",
+    desc:{ko:"이름값 200원. 신라면에 맞서 내놓은 매운 쇠고기 국물 라면이었지만 오래가지 못했어요. 2020년 봄 한정판으로 잠깐 돌아왔다가 다시 사라졌고, 지금도 재출시 요청이 많은 이름입니다.",
+          en:"Named for its 200-won price. A spicy beef-broth answer to Shin Ramyun that never lasted. A limited run in spring 2020 came and went, and it still tops re-release wish lists."}
+  },
+  {
+    id:"giseumyeon", name:{ko:"기스면",en:"Giseumyeon"},
+    brand:{ko:"오뚜기",en:"Ottogi"}, years:"2011–2014", status:"off", seed:12840, tone:"#D9C9A3",
+    posterUrl:"data:image/jpeg;base64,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AnaRyeKUdoR7H5iWP639oE0B4nvAaDOCL8Jt9W2m7k+qc7+Nz4XPiU+KT4ZPjk+CT4kiuLYn3oOpc+OgVp/5h//aAAwDAQACAAMAAAAQ888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888GC2MuW+2018888888888rR3xJ8qydU888888888890t/4ueGT888888888888raPALMj7888886+qXaX8IhWVrEvw8tjffpDZVAnee1eMUS7p8qABSgszmHibZqg/n5i58shmB1cKuat9u0s5zPN488eQcz0wagFKqt6SVtCz88chlBhtWayuHcnuS6AB+8cW6n1mlFCLYr5cCDq6/8uZbs8dNPPNd9ueOOeOc88888888888888888888888888888888888888888888888888888888888888888888888888888888/8QAKREBAAICAQIFAwUBAAAAAAAAAQARITFBUfAQYXGRoYHR8SAwYLHB4f/aAAgBAwEBPxD+NCFWqnmvCdwnYJT8JT8JT8JT8JYXv9t6BgHMXqUbhCDmUlwemI0MuP2ytZAJIQLL1WOXydYeNjfStoiLz+N1XLwb1ejQe8yT95Q394436QqfusSoNRoRYq5QaZ6xjEpW5t/UrqEbZdy9pzC+/KLU3GvFzgsdswEtVEQvd1zWrjthi8EJG8qWN+CtKiaNfZmBfH7zUQz6P9TdzrRx9Jk4fxHZvGTr66jtUg6YjtCj1uclfJ94JWDxTT5Zy0qKzJ/v/sZBiy3jLDMMPohKhRmJb+IpYvowcx6yzde0yhdL0o/olBA1BfKu++k2u345hVq+7947ou0MRtGJsubKqLuo6RD531iA0QzCVGXB08bBTHSPp2z6vfxUnSXQ9ZtPOFZqTPff+Q2m15vnfd597iO0OmYR5Ud18pTdSqpK3GEzeZUxEuPA+Kypx7c/MrMBvF3ym/Pf1jLdgjz8VqArU6Ads2ZOr1NcwiMXZ6MFgAxhKXJK6dagBI9ft36QaLaluiLVspq4JPOPmU8QgPUSAR5jbTUYiYCDjZLhgrO8dlecVgyTAKuvp1hAH5Ygo7zBoaZ0UnKI9BcGkYGjkZRtzNeFFmhBrdPMK9/8fiDItY3zGOci9egmk4d9sdC7/uWuRFUx0qwK+sSlMU1bIb32/SFdeBTw2n13Phc1phsw9H73OGX1f+SvX8AzQ88zlp9LInj5P3j0iaZnaqdqp3qneqd6v0bZW3f8R//EACkRAQACAQEHBQEBAQEBAAAAAAEAESExQVFhcZGh8IGxwdHhEPEwYCD/2gAIAQIBAT8Q/wDNKgF3OC/n8DPCzwv5PC/kt/v8l/8Af5FJlf8ANtunv+yjter9y/I82KWh42R2p1YFaerLgrcGWUGm7owNp0y/cRptDPPb/wA9JNJb+xjuMDezh6k3hanj+scSPI3H3BnHSuHRrjgQamoifPaHlnJToppX/Um1W/cuBqWbxa00xEljGmADbgKv0+ZcDoN+YC0NhuPtlgc7DfNsbHuQBXXOnJ/+lHmO8eroAfL2iyPbqesKiZcNiUDXOGjwYMGvmPdhZCbjnp+xEI5e0UGyE85VEdt3wQU09LxV+dpplB1gcFtN2l7r892Fsqe8ee2v8C2JoPl4eXPQJCl8cyUljvremSHqjg+09pnW4XpfUQU7sZOnqnSprlPRmCud9C9w94fFqYo1wp+pVnOyexFCALxl4YV81hQwvF4xCV7SpqkNbEz3JsBM06fXT1ioWEKUK0rudNkqiZ1OGz5/i0XDwVQWZq8ZozqIidLGbQl7l8BC3YybV92peabOWgfMJQHVtg9XbsgPakIKcdNIQKL0OOkoVRyP8iEUt69eM5QCOUIMSWykYsEQCILCaO0/Jatbx/QMswOCAvMXHGWQ2o7jbqHT12Rwd0zi0dtvt2his17xJuR7qwe0kwMiYvpn1mbINyalZv2mWhcVrx/bi7rLsPYjXSrz51j2Bdq/EQo6coML1fX5lL/pvv3iaK+nrNNwiGW+7x03RqGjZyf66Ng7ZfEFtKY6583MHUvb98oma1VY52rTp/sZE4C7rEsgAdlXjruhEAnD9iLYjTGD03yyz8Gw2Qwa6v5jp0OhjSX64h395gnY/YBND+DYaIHnpESBgfj+7IDBWwas7QTaNmp7PCaJFOLj10lHxnvAW0Qu7CF+cOEbDrvjbUbprw2H3zI4XpNpC3C0ANwDtUdoOJCslbiNWIORiOgXb7hrqpSZHz4giWfxGgWsXv4wPqLqhc9w17OzAdDy5TnSdm4rSq2y6WunPlL7GXol12jSgL1OXlawB0YH1qCGQY9xajofsWuZ79oZRDlK9E9ZoDOEhtRNqpDeRRHZj+DS8JomEh9GOA+1Q+qOVPmOU2xLwx9NfFX5MVkONPuQTal+GyCqldZqBPNc8yzxXPFc8VzxX/Uh6NH/AJH/xAAqEAEAAgIBAwMEAgMBAQAAAAABABEhMUFRYXGBkaGxwdHwIPEQQOEwgP/aAAgBAQABPxD/AOVCZABavEAKz9kG/E/wUPr9rvP0D7zp/td5m/e94Jpv26z9g+8/SPvP6d+Z/TvzP6V+Z/Vp/Vp/Vp/VoyjplAf9ZWei/DMC4hzcQDUavUB0mDiUpohdIHSB0m2p4MTGmK4uX6R84A3cLwoHq/8AH+sIKwRGXcI1rEfgRv4n8Dimnmgf8u84eYWYq54f8ecLEPbVCM4KFXsvu/6+GGDfrLzuLPaGBbJ6Or0O7UVNXbSnQFl9rg9IjpHsmQBXVjdvn8S/AfEMr0cyzlRwJYNFM+zBYCztEGEfiETwHKuoYu8zqsr7/wCulBeN37Q7E05lekwoz0CBaGg2y6rLAAwoFhXyrcTnAWylTnS7503ggmPXrrREGgukzmmMYqsWDiwE9wcsMpTCInoZheFk4WX8x4Umk+7hEmuChjQNLV9XESkaw6YO+R5J3WWAAj7MHn2UEOIzegff0/2Rp6CKnlMUFVFow+kT2uXJTqUW1ZdLdVDiwQVlO4zLYENi3hmGhOEVrdEWuGZlQx6XuJmK2+DodCc47C3oZnUwYR7r+IVKwsEliUM1T6y4aV+ZQem5SBz10vN9Ywho2+30jlShmkH5i1W1DscP9k6d5RaWNhHI4pmTnWH95PCNdpcOSX/Sr8IWAbTNaVuV0ZlY0i5EFJMVr1izFwrulwJGWUO2hsjR4lrWeYdL6dDl7RXx3rVtZY6QVQbXV4DlYhJHi648XNY1UqY31PaDQMv67S2Yq0r0f9nNIDToyieLMQ042iIHhTTGOMWY2o0cGDEoXW++a7Vyy8jezl6H70jddscDiDqK0oeuT6wtS3aHbr+ZZFYCb4AdgwTbh4GnaOSFBA4Qp0WvajRFtsIeaIMBwPIp9oopzW+v/IyDrMx/7i78szYOut6+kFvp7Qcv/AwLy90H4PIk3q9EEdN/4sgOUL2guf3gm2XAbAjaIUelgqOK3AYNR6tWfQlEBTpebeYJuMtvoBt6A3PGWnWk+aYO9S+z46XId3R5hQJA0BgAmwjd39X7RbRPJym/kHpC6VQeBH6E95lPJzL1IVAw0Fc1Vj/6MgWdWvMQ7Al1g/MAVh1wQQCLbxV812hC92KLqtPT4Y4V20O16Q3UoBdWNgUz6c11WVj1OP8ApSPUR1/KoC9rov1IyZZbDuDLwLHM/J9GJ7sCsbUoENQIMqu6iEUFCk/WXKrDnMvAs+SGELfcsMOWMFLKs45lsDNVm9mUtN+ukac8NfeMCmcis58/aORIizXhOBfEwdQGO8ssb6XCtDH0HCHmsvrAC7awvVYy0HKS9NmyJclk5Jg5usU8yoPA5VBQPYgxp7H5lAPAHRcH3Ps/w74aVTem7PzMJq1i7SHJ3IWDLpMlHZ5iYWRd1vHmXCCSlQ8ioLdL8Bjs9pSBAkSdboVOs+JOMIUpNhBsi7H3gl4qzftFOPlO9u7fnxFyTHDPpgzFnZnvoAYijOALU7Dmo/FloTK+dDvAqEB+dSB6QnMajHuxNDlpnUoowzl61X6suV6y9Km6Zqsx0NxGy0XVL6y05zrFvZZmWdO3WLZcimMPMqrRx0CwLzpfPpNa2Iq2z24OY/dAsvSyPmbu7Unmn/kyHSivEooB7cxEKXPYK79DbH5G1x6WdXjoesDo2ZbVAHAbcVcC2Iet46n4mCufHchUoxfPHaVDapIdwfkY5/hnimRDqtd1xXQd+uRYUi1MtOSlL5DEpSl6BUrJ2I5gVbbc7Ux5gI5XHQ9l0liYEotKqjZeVjYpBIqQLVgeKJcefakZoVbZuM7cOFHvMb5gZY4MlkdFTze1azzFeQNPa3j3gAaEmmysC3mViecDKt1XXGIWFpglrvuV5bHSiBm64zE0hZquVncvXUGWgtV6EAADWJli6Crd5Tm7tYqAgCCmzgfmJrYsqoeCIEyE8BgOftB5Q5upiOqTUXBy+SsVDZBdZdMFNOjeIEsgSgPFeEmYCij0UxeQWzkGGWhvGPxzMxdpgn8LV7oYJqkGIiczQ7O++JcQpl7iosXOD5xLF7lPH70hug/NcX8KYhKQBfN4g15qgtI5VxOd2GePUZkPq63fpkEFyUyF2dOI4mqjZjuDnMdgjqG31lIdSS6RTgwe0rIlbONaXKGCKF17qoEYrAWY4n1BNxFeBay10AZV6EvJCm29BAL23N6nwkxp/I5cEQ0LQ9Ikobo5IFjRyGVVOmtKC6xzEAtqNly7Uqi9TA2yN7JUNueW+MEyjSPJGCLaNgdG5h51ZFOMXb/yYgSqmQ7e7FrEZAhzY9IYF1ANxRtlsjQOloPq2+sABm6GO0Gly+kS8Qn6A496jWYh+MHw2eJUCe9PlDrm+ksehoh8V64Uqez/AA7u+MF4jLKS1bOMZ9o1KHZC4WCWOfNFpteM84mCwr46w0bA61F4LR1iL1MSYF0G8QMFyrZWsNDRt1HlXWFTkrZvUs2TBUhgViaLuuESj+IOs6dhfJe7CL0wookaRUcCjTvEUdPEZHcKQhtOB8zPqaps9VN+fko9LRzD1aSWRiGEw7kaazW72I7dRzk1LEQDWF0K864x0jnZTrMYv0MJdmIn8/E1wEc7LKlpEF7dWEDcrIW4IOz6QihKAB1K4iITA9aL9MeUmu4Vljz2QRxGuhl7Izb30UQYG3C4T1iPqIGryAAxzVw+M2OGG15WtsZa9yvpKmpaS94T8/wAxYlJEMHakartw0Y4gwULRCmQBoW1rniPpuTGYptQS1VwM9a/CJIUDimLEcmynEKprgTC5mrao2wQyMfWlsrzgo0SzAxEra44t29T3prl3G6tx53+7jFlvYWOtfRAhqpGVhPUqg3D2RwuALQhVmhabXpiZ+auaYIcUYe9OY4Osr8RmBBE2yuCN73cVi3clhmHgurWAjKc4y7Q28a1ohsFsDg7D3ss+kAcAqfTEQAhUFt0PS/pHeMYUwud9cwIWU1Uj+InG+RaatB07wV/PYbdOD2jXvTgJ94OqWFe2sva8XLA9GYWGh6XdpLJoPNDSSnWQJ3AAZbMnpF7nUGl3eSXVJ/ZsIffXkz8xmCI+iXXVctcsqezqOsNb1msB4y+/wDEKKUhS2BfXH6wWsO7SI2eijpxFiwEWk1eGTRYAaNSsVeh2Ga41QcBMY313otGzF7ighLgcgGUL14ILV8uS89W9LoPSCV5uqcO2IVjKUKZaAxvh7RgDApgdUFci+t9oZn2Cud5YVyimWDe6F81zRpuqIPdC4PW2ZVrBhg7tw4H3egbh9dWmxSQ0Zwd8wYOC1rz8VpeWAjTonLf2+WDW5FLvAOayKyA4y7cG4b8BUYoK16RRYXAm6eZc4noM9JciWLaU5qz4gaOZI07mYqavvB1uHEHdhHljLdRaYqRyhqOAZXglXFoCLCGrR3nEqcHIoF0TB4pkMURrGEYFBhorX9qH0IA4HUZSjhRK5BT/HThOiWoe44Maz1jBxgKUicg/vEUwQQ3Z1IKCmXcZC2XPOD60ZdQptUXDvMLg52wbqgCIGBtWoJgqsJOAUxe31iNBCxwcoc849EGEfECLf6M1kea/JEWkFBWA+pCboPhH7MoRzeYKLgMATqDrweTT3MwJjEqkxg4ChfmXJooot19Nd03XuVaKq4MUNdIBnbqXdw1wEprejj1ggJeXI9oDCFMHPQen5iThwlyPsvtMFwq3CFZHrsiIUBAMb5irntK6uuohsnKpWYqAb4r9VQBXK6aWzkB3eIrexAvALAC+kTA/B7hNBBeqbjtHXWLKeyS78gN6YEZMXO9Br0WZ0Nhh7P4kqyGxl+mGVbTqk2D8osGYoYqrvmsesLim6bioyvd3DeasMW0epy9hhusZulyqOgp10KIOQ25GWD4CUNMVyjg1h2wAhaKDvLr1rBa0O9Cox8qUmqEFq6TONVFyUAtOTFPRGDIwM6Q469iMit+CABHVAfV+aO72i4Z6F0cf96zR8RBcpwO58Qgs/PJ5jcUAGrC3pbj+5kZFh1Ao2p0QlWDurBxeZn1fT4M8RSoBBRQT6m+pM6KmbLfpBVXpFRwVesshUDQytZxKJZVqy0AuweCMTEZUBZyrIYePMdxryortZcDgxLFMDrmgx7Qq0u7q+sImD1vFKxK26C/K/H8blUC2PZ9Srp3CGsHojCh19iouYRRkDeKMEDHBTA4bHrV+sPcSgqG9eCw+W4oq+3eEsYRCqjbkhmY7MOLZSjmzBeZ0mjvO9mSwbY+ItBL9gFFvLUC9w5RIZ9Gu0vRBQJp3ArmNFRFxRSLf2l9HUXgvEtybbgGq7DrXEWACyRWnObwzFB7WqFOUuOrFHgcfeciyttZiq2wzTaEWOveu0vb6feVF4oVQsq+p7RdCAqqa1ZnvcCyd6VCulcJh7X4IXnAYE5HrxjtCIAwqAMGOV+OIGEENMXZ7wu2MrSpRT3+r9/wgeZEijkOgt71HROzqq8qbu25Uyvx/luGCOA6kD2D1lijSIC4R9pkG89UVQPf8zCQqHUXfrn+N8oqItNJjqPiMXa7p0e1wI78CqL9JW5pptfV3R4gTJq8rFVd7IjpPgHNO4wLyrMr+GF24UUFHUgpkB0mBtvN5YJ8QPRyP1loetvXEKjogpbbWgTNcyrTmh0MaIJo2auZxWktBcO4BBoSVPg14urgkN5L77YrHb5lwVa1BnJTWHm76ytc2ZrAQXZAslulwOxgoXNwiVBEM0Ghgr5iToFcMaLYAEGhGril9aqVRwbdblmtAQqDx4KDBzHAU2gWyrxfyvUKsg4adkfOxuKq+dYt5foUbBLZa+LefEDEL0xbYDh8H2ZWMhqpQBXzrEZqJmZGavuwmPMEOF5gwLtgD4ncR6SPi1A9TkhQAEOR/hedQ2KbAU+kYu5KtQKKm49UNiKnAs3qicKa56esx1lePXHeX2hKQUVrbF+G6iY3GsPapsiYH4lSQsi2XIwrdcEWxj6lW29jEQ0U2LeV35mTVDAaHXpAVL2OhVZquHrqrjLt66INqHm2v+SvMArY2BuyXCxkqtkvwqtN5hJNobicV69IQSJctZhyCtXFnGa5ijYELrFXKeEix3tg1VNZigVjneAr43AsSaL5rjHtEzF4Rg6RW7DJsPlx4j2qyoI6wGOwWapuI0FvTVMNK7KRx9WEC08N+V+xCsN4vkZdrFViiRLASmlL7wOiltglotXfIQSEcN235hC6CuVV0jpcqSW5hBxFHEJ3hmYJ8DtWvZ/gl4B1NNqIg5U0VdgewbesPA16Ap5oWYn1Oss4+Fel4z469JXWTsHdYtdRRKfMJgOTO+sM8oNyyva0R1SzDNsy6866ykZ0/aqgndlht7vL4Y4S1uwcHnkzyx9kdD1X5qZnhyBetvddxcwtIQcYhwUtjFPf0xXaIWth4B0/uPEAAVsKcla73C2oh0BWCgdctRVy1oBQYOuX6zXxltn/AA6TLFSrQV8zo/AjcpTWn4lTb12PNYZVvZQvuzfh7S4z/jf+9mSvll35Yufcj/2Ir88bqG6g1wG3BLOfUP44QzhPC6R0bUpOdtKkPG+hUD2mKBdky044+0JZVPpyA584jMhwZOucr2O3+CyNSFjG1lzT6HE1KNBT4gW6/IfqTH/pHiHCg1S+hMLNuFX1Y96jA/mMzfvI9j94rMqgKOpyr3IXGtKD6wpz+jzDmH78z9f7zz/vzBn4B/MBv2v5n9e/MP8AnPzF/wBj5mX9j3hzr+3WfvH3hyf5jQQOVdbnABsTjz/M2iHRLn9LgAAAcH/nR/8AK3//2Q==",
+    posterFrom:"오뚜기 기스면 출시 보도사진(뉴스핌 2012)",
+    desc:{ko:"하얀 국물에 부드러운 면, 고기 고명까지. 2011년 하얀 라면 바람의 한 축이었지만 3년을 넘기지 못했어요. 오뚜기는 2019년 기준 “5~6년 전에 단종됐다”고 확인했습니다.",
+          en:"White broth, soft noodles, a little meat garnish — one leg of the 2011 white-ramyun boom, gone inside three years. Ottogi confirmed in 2019 it had been discontinued 'five or six years' earlier."}
+  },
+  {
+    id:"uyu", name:{ko:"우유라면",en:"Milk Ramyun"},
+    brand:{ko:"삼양",en:"Samyang"}, years:"1980–", status:"off", seed:9240, tone:"#E8DCC8",
+    posterUrl:"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wgARCAFAAUADASIAAhEBAxEB/8QAGwAAAQUBAQAAAAAAAAAAAAAAAAECAwQFBgf/xAAZAQEBAQEBAQAAAAAAAAAAAAAAAQIDBAX/2gAMAwEAAhADEAAAAd4DWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcowlCIlQjJVIScICwFcsKViyi1yyFYsolcsKtYsoVywFcsIQE4kBO0iJUIx6DRUAFFex45UWQo3+Mmujf5yuN+jv83F9Lk8wU9Qd5aHqbvKg9UXymQ9SPMJK9LPPIU9JPOYz0pPNQ9LTzIPTE8yeekt87U9CTz2NPRWRy9MxjkRAB74GJaWq+LGRddL5q56cPQK50rSQliSZqwsniqNHtEFS0FUYqgORyK4VEHAxHtG6Wd1esdI2BnbhZbAlTEDyZ8biVrFkVUVeJzOx5Dh3c5XY6NVxDWvgoijFEUVBRUHOIyxJZSdfkuaC6klzkJ0NlOVTt5rOD9KqWNYeleHUuIxyNWRlgx9YxurS1z2i2U3mtldAq88dEkuBLtoYiby2Yi7amVPeCo+yET3FjXIIgiKI2ImjSGWSBzYgWGeGK+kSWMPbVK1nK1Ll6tdh0scw4UsVFQUFERMTc3XYNbeepXnoa6U5a5W0mTXNiDPgs3YaZjUjsGbpnUKsPPWi3H0aqx26Vibdazw2tPUjxYJlWivZq0tqpYysT1HVZWtGXCuhZKqFrl9Cl6ObrEKdM2IYpSW/m18XZy5GK1kkupFIkUSNekNgnSWKd6klG4/FGxyS32xrz0CKEKtsWWq7GrKwxS2HC0xRIdVtV2xHK1HK5bEZMqMePSJHxtOcOSN6KJHKxImWUarMuNK8dxpXLDUhstVka8uWtsQ6lJMfn8XvHcQ/Ou2l4yQ7I42A7s4mY7F3KqdSctDZ2EnN5tdszkpTrKHG5+p6RZ81nPQW8FrZdE/mmy9KvLtOqOWYdczkK9dozilO1g4qOO4ZxTDtn8Nv6jsfdyoika3NjzMpnTlr6PMsruF5roOfSxCRrg09C76uUDatgn36Ohx3wvSz4fbNPQRdSTpIJfNtzFi56e6NBXQyVI6u0sNjksZDbChFqRS4+7m6upLj6+ZEayx5vO0Otz+vPFj2Wds5vV17Pn25Qzrnm6mZ13cpRl1u6/P7XLPN2Oji68s/G0aGfRuX+OTn269vNbE5WiTN1xvS466ztLjZNdacxuxaOWj3Ori5uMudXy3XjcZjMWcZSzYNLKo9c9K2hY5atVSrqa0UU+N83YgvZ+jdi0Yr4+e0c6zPX01OeprwYNqroY+lqNsV9eDnpYbGffvcX26d/k8S3tuJ9HPZydvBOgkwbmbCa2FqbGXo083pujx9vjrN53us7UxKtxOO8nD6jF9HPOnWt1y9kqaOlvaPLcdayvl92WuomelbazS8tqOtBeEGZrunpxF15p0zdmFbwl5vZ5n0+O3S6O7qZmNefZt8l2uRz1jP6S5WFLeuYtnUrWS2krdTiLFS3w6Mz9GDWYq16Wspm/Wsy9OfMVDRsc+/NVtfInq1DXleajR3C55BVuZ90MPW81eVe5H05zWL1OX6/m6ZSjyzd7n+01Gcd0nNS9jSwb8ujtUtTlqxNBNuX3sp2YsOxz3LVmK/Hm0nXM3Utx4d/pl2L1OLuO3cva52Cropy6xLMMwtmauPNpNdExtqjcVL9ebeZHwzMztz9Iyb8ylNthpBHZsVHpVLOa6erPrNqOY0sZV0K2fsmbiP2AyTWEw27wZ77oubFrhnt0gxXbAZKa4YK7oYsuqGa7QDMmuhWWwETLAUqmwFC8pZSlsAAWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/xAAuEAACAgICAQMDBAICAwEAAAABAgADBBIRExQFECEgIjEVMDNBIzIkQAY0cEL/2gAIAQEAAQUC/wDpPE4ms4nHzrNZqJqJqJoJoJoJpNBNBNBNBNBNBNBNBNJoJpNJrNZqJrNZrOJx9Q+l8mlLfNx55dE8vHnk0TyKZ2pN0my/Tx/1h9PrFeuR+xyRN2gsad9s8q6Lm3iedcR5uSJ+oZOozLp5l88zInk3c+RdO62eRdBlXieZkTzMjjyLyaVKU/SPp9Uq7MX/ALfptXblfUW1nZO0TtSd1UDpYHXV/wBg/wDS9MWuqvuSd6TurndXO2uI6tBxPtnI9xPUq9MkfsH9ofX/AHX8Jz7fE+2arAAPfn6PUauykQfSzcTsnP1BGM6bOExr3ng5UHp2YZ+l5kX0rLMHo+RE9FeL6PXP0rHWV4VFbss4AmrxVCQ8EafHs7aq4ybGrHx1zqENCED0rG4/SqJ+k0wel0CfpmLP0rFn6Rhz9Lw5+l4cGBi8LiY4njUzoqmi/sczmEyxyqkxl5grmn3bptxOJ8cxx2NrEE4/a4+jj9jmc/MMEeN9s5jHVdjbXhV8X8wgGY9b1ExFCziKP2B+fo/sngV2LYvam9mTTW/nY0qvrulmUlbHMEoylue3LRbFyFZzkgZIsdzZlXLZ5TiV5tVjgNGXkPjK5rTVeJxLIg+RB+wY1l+TMbvpGP2n1LJWxsrqc2PS7+p3pdlNjpfjRkJ9WzEa92Z7Www9cyLbqjTc1YxAe/KVaXGj2X+NXevKmqu2oJdZktVWwrxWLY8PsJ/b/mv2X9lrHOb/AIp6ZvM0WG7jGmJWy32V02EUY86P+blVWNl9epxa2rystBaey+al7ctq7qRUUFtHarPW1NjslY4qsLiwYtwdPbicfPxLInMEBm02+NjN5uYXmxmS5VGtsCo5N1BsLta+hLisEl1ZVTq0pVF0KqEv/wBmrYl/4n5ICbB63YlT3qjKjI2tlXYj17WV1azRu2czmAzb72ie5PEDhxOTOfbu+97eCzKCCAduAT9jMOFf7EIYGz5D/cH5iv8Ad2GCyM/BQ7Pfb1wWR7DGZtWZhA7lWZgvYexLSX59lbmNGnPE2gaWqLlAAHtz7LTrBT91lOzNWWnVtGq5XrIGnwF4gr+7r+QkCcHQRV4DIOVr1LJtOtdWrE1E0WaLxoNdVYaD3UfEeWMFi2KZyJ8QPBbN5ss+JzOeJzN/jacmbHj25E8heVyKzA4M7F57U4765us7K5spjMNdlnImyzZTNhtuvHbXFvrhyEB82qLcls9V5n3TRjAtgP8Am5C38kXziwwcwbxS0LEgfjzFeztfbJzjjyvINte0yM6pD+oyv1CozOyOlMbIqtgAAJ+NjCWm7idjwdwBOTGsdYLVhYTYT45+IVE4E9K4nqY5gE4n+se8JHzmiZrSvJSyfZPj2st0GRmtYCr9eJmsJ6p/Jgpay3AtV/HaM6jW091+evXX6efujTn3/wD1/e02nKmaVmGkzVhOYSYZ6VPUBzNTG5EP4sYs/E55Ex7zXP6P4YLYjVUYz+ZTxYMZmusx7Bg6dEyb6a416vEvuSNlpYcc1mjmH3M/JAM+Z/cE2nJnMMtHz6ZPUJyRA0My6SGU6z43n+0T4T+hPUv5sd8cVh8KZbVE+mfwczOosFuLmJXV51PF7NmW4lXRUCJ+DtD8zhoOJuYGJmwmxnz7cn2tfrrXKe670+eoTmagw+z1bW+ON+lSuMutcH4/q+yuFhPzABKMjRVYFY1VbS5qa41jN7pa6Si0WjiNmVK3m1CefVKspbbcu+zvwGey/Is6qTn2meXe0qtfsvyXtX0yuYY4nqLolE4nELF660Kofb+lduUYML21plNZtYYtctxRxMOzV+RMizSqY9Xc4x0EsxqyplDcXXgmrgzg+3po+5zs3pY+PVG+zFo73vTptxaBbj3qEtxk66aBwn/kC7ShtqrG0TywB3U8d3Lp47qKquGFaGi3tur/APauXeviYtgrbbmPYqA/nHH+b8zKXmqYdi1vysuvVBMZdrTAfixta5V/j9OiWukzm2u9MGtdjbO95pXGTtyEGz1jieo45vFANbn5C7Vi5EKOmjc/HcxqLE+yWuk8i2V45vqfHsWakQVtExbGNWOtQ49r8f5II90x3aVIK1uOlXlWxsi11mb9mPWu9goqQ2Ns4usCYqdl+fVWg9Nr4THWVzXmeoopxoRLULLcnZWShEXiOADgAMDXRUPMnmTzDPMM8ueXKbhZGylB8lJ31zsogvqE8lJ5NczW/wCJMfERqVxa0Oef8/pybX2Lyq4CxMSjhVVJfQtzqAAg4WuJLQBVTzpG+BjAtHxq3JwUngLDgTHrOPY6bL4c8My+rqM8Qzw3mPR1R8M8xVLHotjKUKgsfGtmcvXRBmUqvnVy1t7PTV4qvbSosxia0VWZlYmNkG5qx90rlMyjxX/pm/iMNhQftuZ6xS4tSVXLa1iB0qyEWqqxbBM8ey/6+7fnDHNwEyf58Uc3zPoe0jCun6fbLcN6q5joEp9TPFXzFqtsiYNhmPWiJWPaqVGXrsPV6+F52EevY7lItlZnIm1VYuu5j2VtMX+WMqsvjVA8fHvbictRR1e2TT80hKp2cMbhtXcGdrEU3qHqrqx1l9nWFs3IZrILLFdteaBxWPgSmVfEudzBSbKMJWKGplnE4mfVvSmMDR6dWBOnWZic2VUPXbx78fHE4M0MKnnWFJlArj76KgDtQxqqCM9h5GMiOKRj6Pcj8mlrXrS5EajlEoXh3RR9xhVpj8xi/ADcq/xfT2WsHNYpyZ0ZPPTfOm2Gm2dOVBRlchLZrdCmREqyTBTZOiyDGv58W2dF08e6PjZJPjZMGNfOi2dNkbHLJ4pnQYKZ0wVLDQI+PPHuiYlOtnzOppUrL/8ASf/EACgRAAICAQMEAgEFAQAAAAAAAAABAhESAxAhEyAiMTBBBBRCUFFSYf/aAAgBAwEBPwH+eirMDpmBgYHTOmYMwZgzAwMDDuXHwV3S4XfB2vhbRkjJGSJclFbJWx7ejJmTLLLL+Ji7W6MjIyMjJl8GRbLLL3YvXbMXvZcbUfVbf9K253YvXZHH9x4HgeA8TwPEeB40JwouJlH+i4kq+tmL18OSLRx8DFs5GbE72q/Z9UJcHrZfAxbOJiRVbLQnLkf4sx6bh7K/oh+NOa5P0lfZPRlDksyQ5CZkjI+iLGXtZD3yTbUeBak7J8x5NOslZqNqPBGU74Jvx5HGxqhl8H1sxe9nuot+iHUiZy/yT6k/o6crohqakeGjqv8Ayaj1J/RO7MWz2ySMSuR9lIpC8TryNOWUbOvJC1ZXZKVRs0tVzdGrquDpE7k7LZEky32R3yJWRFJrd6smqFNw5RKbk+S/hssssssssssssssssv8Aiv/EACURAAICAQMEAgMBAAAAAAAAAAABAhESAyExEBMgIjBBMjNQUf/aAAgBAgEBPwH+9J0ZmZmZmZmZmZmZmZmZmfk/mjz5zVP4aZizFmLI7GRkIboXSrMUYoooor4lyS5F4RjkdrncWltydpbbnbVvcWnFowWVD0kkzGLVjgqtFJrZDjXVEuRMsss0f9G/VotpJDuTsTa+zPhF3LIuhOlSZkJpHrx1RLnx3Nzc3+NEufGxWxW+OmEmYyuh2uet+MeSXPRRHAaoQpV+KKqWSJy9j9m7RvaJu38EeSfPSEvpmSJdO4saI6kU7JSydncTVSFqRj+KHK3fRRb4O3IWm26HCnR2pHadjSUtia+xJswbKoURr4NPUwITzI8tmPvYncmK+WLdkt0J0acjZlkpxT3Q/PSiq3O5FcC9YWac0uR6q+hz9aF0YuDKSRnIftuV5I05JRMYGrsqNJbWYRXLHV7dZoRGm6HBJcmnianPhQlbMUikVW43bNjbouuKMUYmKMUYoxRijFGKMUYoxRijFGKKK/k//8QAPBAAAQMCAwYEAwYEBgMAAAAAAQACEQMhEjEyECIzQVGRYXGBoQQTICMwQEJSkjRDgrEUYnBywdFQU2P/2gAIAQEABj8C/wBUuf8A4PC54lcULitXFauKzuuKzutbe61t7rUO6t+Pa/8AUPubErUe61HuuI7uuI/uuI5cVwXGco+YuI/uuK7uuK/uuK/uuK/uuI/uuK/uuK/uuK5cQriP7pocZdFz92SM23/GN6Nv9xf++zUFqRaDKI6fi8btblqWpagtQWoLdMq4BWlq0tWlq0tXJE/qv+LEtbMdFpHZZDssm9lpb2WlvZWAH1k823+/s09lPy3x5LcpVD6L+HqdlwHeq4Y/cFdrB5uV30wt+s30C3qr+y/OfVYmtuOpU4nhfmPmVGa8V1UjaSVYGENnNEGbr+Z3Wb+61VFc1D6rS79yyf8AuXDd+5cL3XAHcr+HYrUKfZcGn+1cNn7Vpb2+7mECNpvmsLbnZBJjzRA5bAwGOf4/wV9mr0Ce/Notsgp7XXHI7LffwpOSxU3Bw8FgxDH0WGpUa13QrjNR+U8Ojoi0h5Pg2VajXP8AQnMDXAtzxI0w173jMNCDSHsdyDxEoUYuecqp8tgOExc5oU2Ck5/Rt4RHxDm0j5IAb/jhyWSutTh5FQMhtH3hZ8O002c6jv8AhNpPpYm/rDl8QWEQDfEpc2s+hGVM81T+QyvSg3NR/JVHYNyMySAvlu+yoDO93IU2hlWl1mCEyo27YzlRgrYQfy0x/dPol1cui7cDUKeCrh6uAEIkvoNZymUY+IaZM3Y4pzmV6Zc+7hhKNcVHUy6xgTKY6r8WH4bgWCpPpuAwnJl1Wp4QSTiA/UCvsqNJn9Up9M06Jw/qRp1KdNtOPylMJzj8FWD6tZlMZYVc/GHuqxfjibY1TkPd8P8AmDF/CVj/AElPe1hpUiNBKl7WuI6rh04TatMMFMdFjADmREY4ut74anPjWTnHC1pGkOlMcKjGuYbStfw/um1a1Rm4J3U5mMBYS6hYTenyWEuZ5U2Js4zg/MMwpEOjPEn1RT38OLV3VRjt31zQEBtsvqCt9ErPbnsnFF+64pbm6E3ed1w+iAJfDHb102pL8zP/AEoNjinfd7IkZmpaEXnA7ddI9eaazdDZBJ/uqbv/AKQCqltNUR7LE8w6DEZJzsAEtjK6cHAm5OHDmmxikc8MIiCJbGSyw4rOCBM5RYIYc/lx6qk1rZa3MSjZrXnNB3gQUMUO3YyTbjCJ8/pIy+rdy2ZbcOHsUREpwwj/ALVmNBieikNBnxR3ea04oKOBqmAojwUYVpURdab+avbzK9JlXBBhCyBgXVm8kHdU0g2PJDJT65IdPEKHfQLfThJgKB9Ivl4LPnKcZz8Fqj0QlywkmM0N6/VRJ2TPstRzWpc1mVBuPFCLQpBQlQbrnCHgrhZKEPBTefPbG0XAWd9ls1ednLutTe61BWhZhTZcu6zb3XLusvdclqWa01fPCtXeyzCzWYWoLUFrWa6q23MLNZrUrOCzCuUcBmFSgxmtRWo91Zxla7riKzgt58+RXPuue3xWAVbrNQ4uc48gg4ZHqrhQBid4K1G3+5b7MKZ8vNyaDUIqH8qznz2ZrNclk1ANLbLSt8Oasys1n9NWPBU/XbmVvFbo7reE+SAMSeRWgd1l7qziEScuqwss1B2CGdUGVTbk5M8kwtfhYDdODbEiyHzG5G4KyI8IR+UzPkvh6ZzDUwfIv/7Pursb2WkBboplXotK4HstPsslV9FTVtmaJOf0Br8j7bSx+RQxlzznkvzdlLS9vhCYJqAN8F9liInnsioA53SFufCs7St2g0eTEP8AEUJhD5Wjkr/gKnomeuy+zE3IrqOitpOyLoDoNrfJfatl3ktHsm/JA8bJ3+7Y6pBLSgx4Ijos3dkPl0zaywuIxG52SFvBbpV1n2Vgr7LLl9BceSa0NACqeip+v0yWy1EfL9U7cK0QZ+iHNDyrUqY9Fpb2Wlqwlgw+CBBtsOJjT6KKdJmLyV3HbZyvqHLYRJPkF+bssndkGtDk4B5gKC4kASnP6KwaFqj0WOo9xa26wmAE958gnLfcAZt47LbPmOmJwtaDCALsR6/RvNv0ClqcRsjJZuU0z6HZgzBXMJ0EydkchmrM7qwh2xvmnhucLIrLY955BE9Snu9ExvUyiJiEWNMwjidElOa0yAmt77Ph/wCr/hAou6IfMY9qcyZYb+S3ziE8ynODRA6rSI81Zxa6JjEru06fFPw5QJ804c9hxZFWhXPpsarlGORnYceRViF1OwdBfa49Bscebtm64hR+kQnvPNOd1KbSp5tFz4oT5lQjeU2M2p1N3mr5LDgFWnyHMJz/APDYR5oi2wU+SuZjZuOIWtybUJwuKynyVwVZp7LLD5qzpO2afZXttygeKgJ7ugWr2RBdbZSphNb1KxBgRd1KwB0NTRyzKxDW4ov6onZiHJfODd5hufDa5vIoVG6ohwXToI2Xz8VYyntcAR4rF8sLR7rR7rT7rT7rT7rT7qxg9FaSsir/ANlkOyt/ZZrM9lIycdjXOFyrASo6Kf0hETmt57lonzK3GhvkmlxMDkobkhsKq4xuubdQ7U3dOwk5J1Swa+8LeF/Ba3LWey3ancIirbFkeSIctfstY7ICZ2WcFqaiSZJRwkR47IbmtBUOEFADMrT7qlT8Z2BoxQPBZO7JzupRd1Kc7oFqJTWucBAW7LkRhgbSijaZtHVVGQAHZRsI6rAdTLFYg0OA7rE3YQybc0WnIpoqE4o6LcOxh2N+gr02P80zYws5LSO6zZ3Re4ttsY2OSAHMqysxxW/DVDPXaUU2+RlMrNiaefkp2SN145r7QerclZ7VmFmxqLGnDa85+iEU8hGaY4NhjhFuuyHCQtP0ywi/IokmTsNSfZNfdznaRCaHsc3EYCIa1zyP0hYSC13Ryhzmg+aILS4dAg5jS93IJthLjFyo+z7qaTRh6u5pzHNaThxCEHPBkXk59k22d9pRRP2gb5YfdVdwNxi05rBG+LQrjbNpCe7EMTemSqTBNluhkf5grFkhCMWBpy+48NmadLs1Ta3PDqIyV3uc+LSIAQpupvkdBMr5jhgDRac05uBptqjNMa3dtF0HUzH6p/MmlrWujkViqwIBAAQZ9mQOadvb7s3Hot4yOmQWoel1u5LNOlfZkBScJPV11vGT5JzhbogN0ujrCu5ndaqUL+Uv5St8uVnS7lfyfdfy/dfy1Z1PsvtKjB/tV6vsuL7I4q9uS45XFXEHZDDWaB5LjjsuMOy4i4vsi1z7HwQmqbeC4p7LiH9q4rv2hcR/YLiP7BblR3qFxAUMc4v8pQw2WYRxR/qT/8QAKRABAAICAQMDBAMBAQEAAAAAAQARITFBUWFxEIGRIKHB8NHh8bFwMP/aAAgBAQABPyH/ANIC5SB9Fe8rhKd5XvPNPN6TuM7jPJK9WdxncZ3GdxnknkneZ5pTqzySneU7yveV7zzSveU7ynX00lej9I9axR2dPQT+1n+nBpBNfDgph/bD+oTxMCOw+H09/iV6vE+0PoqVKlerGMT6561AYzvclwv6resNYeGP96gYq9RASI2dLc55eZdOGblJ1rMGSBa9ERWyj5xf+XAmyzzlOvkzRSP9jNTHHdyw88sjrGJ9HP6MX3iZgtfz6hKgSpUqVGP1nofRX0ZR1PtH6SDtzCuoHa3o4sn7x5jBWWElh7SQIECVKlSpXofrPQh9YdO9WidtHovQkpf7csaKbqfkQ1Cn8UKPxRbgh1vaYDgeCVJo+gEqVKlRI+h/+K+sFAFvBLBBRZGUXXL7I3/iROXwvRn2BCEIg3NmYPB6HT8fxz6letw4Te5l9NTYHxH3eXqO14VxvqN7X7CIlyj78Cfifnkv4jNTzsFseARFn3JKJ3DZUtpdoO4WKe9bMFbenME1a2wCaKTFDXiHoHGuJzOcmiHmM1KPKQ6sXMgU5gKfKcuDIKf4ot7BhCj8qZt/abW1vLhd/NAEf0PMFQp8QWge2f4qYK19kA0HsgGipQ+nMYhLIw9voMrEN1LIEpmaclS1WAIs6j6EB0ja7R4S7RfozdjKb5YePRVQGAz2PSmZ6ys7gPWW6ypUr0USvW5cWMsFiZpmWSrxEVtrQuYbBxL5lk2GkYOA0qJyxtqG1KJUVuquumdxVXVaJdVqUYAepgzFzR9CuWDqGdR8QTAl9ICIAyrxO9wVcPJ7PMx6y7I/6M78F0Qq16/oDB9doqcjKDqPhOfgSaoCyiUNVXBbmNVfM+5Gs04X8jzGbRYVQe5mlp3lRdK0kvS7nEMEpm8FUytAbdPUIfQ+mk43Gen2R0kms73bjNUpk1fEOaa1vdBpknGdlXmH5qFcQckWZJlR/pidhcAeZD6BogYwy5RtFjJyWmsJMTUBbHoDfBzLQbrafiBm3Ei17rANXxc0Qes+RKDJdaS0TyUW85jtJjmjuJSA3dpRM5uW+0xWlLmZHVt1jqYZgnqd/E2YYmcIbl2xYNse0LCNrkipqqpz9on4PJuA9WuveUU8yc33jwfsOsracLCvWuIKMVdhM/UN1OjwaHxMCzJzboF2GEtX9FL0fLcMrpEHSWucPkBddbjDaI2kHqdcYcxLYCnBZQiperhuJko2lT9pewMI5D+E7CQ1omJgSsDevcixCmUvUwwIm1Smk3WCKtts7qRZnNQquqHLFusAYxC3Mqp4Sj7L4iigmwtGquCHM1qhXUx/vsC/1lqV2VaDNED7lz0WDdGZUQpV4ou3VVCMSxjN6H9pcABi75I4qUFSneC3Mpw/GQKOAS94G+Zu/Ogyq1/Eo6iQl1aviNQvFRoH4iN7CUA3Ls0OhaBW95l8UGZ0rkqUFC6+r4QQDaKXRiYAwFbsHrMhAAXUYquoGfRpmWsdFvI1M+hmyNUmGnrGNVOc5hmHsgdWBFD1GvTLg15lm4HXc1ZLauyBgIPl6TRtBcHdDtisuoadgcdUGxGKV7yyvMFUMyA4daj7KXMIeXP6rpLsirrHH8QaArXrLW6ni9y5B5sdkv0DVjChKsVkmRHopUK8TABbHmKYoF7d9NQpey29MOCq4VnU6Azhm6ii0uxenP8AyGRd7cE/Ea0KeHB+8SiAW4qCYtQr1rrM8LVzBVQgd8yqzr2mNwBTQUSqnNRyxDMNITsYEBurwF/MJw68MTIGGuqKFtrOCs9YA5oquW7mAKiuHXtAlQEp463LF1rvb5gy/WRcNrMGP3rM1dqzfPeBJVQ378wUTsAiHwBKDGYSfYEIp1XYYUAqN5xKIFNKvZDGrlVzEFgFGZVXTcpQ07FuVBH3S9t8yLU3xBDoEoJxmYI7u5gwdlkC3qKq5OIA4XnEnyk0tqdaQZqh6Vl6/cgFpLvOWvzMS2HW5iMAetJvo7Tl1KjAsWOk+8xyoHikQWc6GjA8VegVDvzTSRfiJ3xTXydZddUVcyIBTvK2rLREVavcEBRnqx5MMsukxBlFkLRS/MSVgIsaVEJaiQau0p4PMZ7ojDa7HtMn8s6qj7wyG4utrOCSinso5CewhrjPq2lTh86gnN+8WBi40C0nmokbisYF6XOMhjm0OjEtbckZ5Bifr6+veG9D5I6CZ72RsP1OKhoGZ4X2mEqDFipl2+ZwJMQaeJcU/DL89NTkF94pM5EkZ08xTfylc2I/u4lHpKNz9B3n6rtBJRhWWbpDlErg3FcUG19yqP2GrZApj5kE9PhTm/c49RByjSx99WMsgxhuOWOiceZZV6j7xX6VL3nVRT7QXeBU+SUsPbZJyF8GOotVwekGC4tFY9F3HJNRqOxZclrNi7j2eIExHio/ZIEQbBDDieM22gr9OsDJbSpT4nVHhlqk+JXbLpK2eEUGeZpoWZEI4Z31Q3BmzFB5PYckImBTgQajhqpozuReK0LRQYxVWfS3OCP4axm/yKP3r/iD4nuEIiWFi2e0vXhjsjQOHWXdZIw1F3hyRBKvqK9UBdkwJadyX6yzVe9wMiCv26z9XtONmWOEpxFZW3HEddTa0ygLeTic9uYXjtjBWoLXLRKdYC7qHN1/OVPObyxOjfOUbAHCkf7OhHDpAE3uzNRxhjeVxLY7Q/VB+lhXkmzBFckRsaj0fkg/CYXaHvAFu/hKDSd4hSJXeZirKZ7RMHdim/QM2BdRk+c84hp/TmLP6cSmBJwHMCTJuLU7zUctVmrNdoOC4qi3PWGwgkd08y+07EuDNQcPEf8AkEaj/wBAhgR2ZfgWoPSE2/vDVwOdCNfEMEfRfNXRyRHpsigRKAMXZC9W3pEFIpupUcagIdXRCxSC3AHrP+Y1y5RV2EvQLhe3glaLN4l1L9sys+tSmogl2v1le86oU7iBru8yssZMG4ddZeZtTGUjKma7dZZyyc0NHpWTQysGZZ81AXKnuei2jo+8OY9yXjUC5cdLUVqGYE6i4i7Wmptncuvgzc/YRDYV2gjhPt6CaiiXvyMrXygm3bITG4tauHomt7xzTnh0j5sS3lnW6r8pVnO5z1VC0tmGXHoXiCQByKYgSUuqDAsw9BYo9oBCbLaUSd4KOjBC0v5hjqDkU26zC1k37do/RVktKedzpAC0jzLwN9EyT1jNfDc3gu9fQDOjvoyzKzzMOTjBuObYvXlmPn0Gf9r6edle+PQsDugxQVYVXXmcJlXsRHNoytCgJ8o2/LnVaHWNk+Oor3yNG+JYR0QCAtYSBx5AfY7woITN0qMqqujLYW10uNqlfmVN2gvj0wIb0Y3396ESPbjfeL8fXOOMB8ROzGaUdYaZHaka54nhllLe/wCMZoq7+hnX2mb8qOvPb1nWZK8ynh8JeHWyiV03Ge8PYjk8RK+6Zt4iNcjLWqNEevsPsErS93jvLXM4nglKvgnKWRsnQ9Hkyp/7KgPEEzgqKPaeSMRn2YdXz6HKwcOEoJYbNXMG9NCcYva5aB1QeBQtIcjuxcXBlUegDqQbY+0XN3zBO9F+Iw7fEt2EDZbIDMSy0N3bDrWc5Za+JCXL1Z7zocVAmZ4Aght7jDqC7KlNU1TmAgAYAlEnKFSk3RSntH/diYhGagLYuhhnPzLsoucIrRexP8NPOQrFFDme8HnUs6Hv6AItkL9HHavtP2GDQsbtULZ+BgxKalDL6ISPFYTeUUQd4eyZItsmBDEqVDFeQCW1/lPIBF8q7sWPAZZfZHYqNYgXdw0Zv1K7zMiRl5My4gsCizpK5QFdCpUcQVfmKdoi4M2U4plS7UbUxNbZPdVBcfotbOScdJ4bJ6ZeIgYcwPT7qeyJ9B37ae4rgweRoiXUXwe2C7CKZfgXn0UmQLiDmsjDK7WdIhabzUrFD8swHaaXVlVsuKKKF2zswQdXJhyp/n/sCA8wgkzoH89SNK3xX/SfZBdQf+aYAucCZYRJyKwp2QDFxOslq2zJUdC6DCxPk36FY9KpjocZQdAJjE1KrWltMoZinBlL5tAUS/ac82ZA95zy+jc7MIYotK+R8RVr52p56e81c4gDrK29t1bXuS6B4/8AIQ6xavD5g5S9eGaBognEUvfVzDBn44ssIR8L9yG96l5LurD7VrZvE/AE7/RgJZMvSZBgVa4YoNsZhkFcTT7zGgKkCv8AZbZ7Ix0uCJiUel75clEcuPtOX8JaPeGTPQigrccWW2FGX4erL3BCF8V1u6ZFuD1OWEbqG5t11uNbYCTk9pYnfXLy8xh/WcL7MCUKGtL5WChBod68RyoaQnwDpLynlAQf1Vxs+0qq1rTWyEJJy9IFirtS5RU/qU8E5d1ikSpYF7z7yuG0tC/aVnPei/iZV/NuddZ3uFbYPF5mWseT/EeH9jtA5L9/4Q4Xn7o/4WVWs+U+zIv/ALKXLLwSfe54BxKdfCfxDmv5P6n6b+J1qB+iHN8P+IBz8D+Ic5+IHAM7uJVbDhdq+8OX9PmVn40pEFtZJeOBOn4I3YF3KiqptboYb6QRt/JFNTFV/wCk/wD/2gAMAwEAAgADAAAAEP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/ANccfdcedMNeNONMdcdc+/FwDQPAY/zDUfTXcC3O0xe27dR9vNxENFpQtnh3baF7mAJxQefVkOlnlV5Acup1xNSNULhus4hUrj43tCHd/wCst9biSYak4D5NO1gumb6ZtCHNwYSdal+4nFseYD4N5RuOn+e/14Z4fICnyQR7auBxu0v5TIjCr+LaRm0wy2rboUvfcwQ3HZQijpCo36wuluTWDm5qEyThgj5F8iCrHPxe4KqqiZuw+NNThzP9uJqjph3wZeBhQ2rvTy1/lfmiMMUl2bAwEcabhkl+AQH6/LsG2IOyyw48+zz47x54y547z17/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/xAAnEQEBAQACAgIBAQkAAAAAAAABABEhMRBBUWEgUEBxgZGhscHh8f/aAAgBAwEBPxD9I22239hfALGz82Pmz8379v5tfNr5/CrduXb/AAe/C1scwWWeAs8Mssnw4zy+N8xngRgsmU+b5U/J5Jcct+KZcBYTLCF6X2X2S/bbPcv5tfNt3+PVqzxciOGz+AR68TyzLXPFrDjmQbfKGpZOMPcbQ8sb4t8dPAjZZZehDgzirYGZIPqxy3BGa/MmuiMc5Ise3np4s85C/wAEDwY6f7gnGgQZ/wCz3z/NocF/PsETmzDCBMeUe4m3T46T/BxZOEoctxY9zhpCurPGFllx463W2V6gO4RPXE6cpd0fEPUbjHmOHl/HrdZubSVdjwxg4+5BnEeBtjs1TwjLP7Iz2JB3fZAG2hslZyFdMHUggluz6SM/aQPe691jv9IIOmyV7yTp2DX0838AL1yAPmQwC4GXHUmxuSyyBSIE0sOv6o8XAjUDkgNbOfChMUEhi7DPTK9Qvd7PLuTm0cmuQRhfcgKeFsNa7kb62uEYjRXuxOrk7cmQ3RGhzPXhaZJs6GwlOJdp8Q+Dbbam8W5GmXMJh3iDC593MnE+Djq3b8NW7du3bt27cMt27cp7t/Sf/8QAJxEAAwACAgEDBAIDAAAAAAAAAAERITEQUUEgYXFQgZHwocEw0eH/2gAIAQIBAT8Q+lUpSlKUpSlKUpfUxKiuiy+j4nxPiT0QQR0R0R0R0R0J+mGoNwpSlKUpSl5ShNFXri8R85IxdQuQO0jrg1JKK0ysabHsHsCTojoSdcJ6G+cISpiGsCeh7bi8sVPBEr85ENG9l++f6Gh+CV+xiNI2hYbefP7B0pleM/8ADFHxv/QlKX+d/iCCI8efnI3yRFt3ItG0ycbjZCEiCCDBON4/dj2x57F0JjDhvMesFxqrUJkvsef6ZSKyNEqx9hasTY0cTevsJp3seDTlcm4uOXfAmmitsoorMipkzeIzInNig+Rc+KUvDwEK2JkdTjEtUhTMsiviFZWIXjJTQb+Wbg1hFckaVkJEIfuUZ9DcJj8j1Fhe+S25OV6IaDZxPoPOtj1zhSPcdG1BTU8ktWhncnuPsE6aELoLxgd3ReYWB4JAPQWVIaMSg1aO/gwN+CWuIIesCyxpEGo1B6NyD37Qt3GpeEOjeofIxMIzA7BeRCRYHBBDbawR9iiKiIghx2lHakHyPkoN8iiaUp2GPGDg0aCqJ4FtpWJZHOHxBpEGoJRUTZd7GiEg8wqdAt8QdGa0Ik2B4fgPUQqyQ1SGeEBCUyhqq/kayjEIro+gmuROujZ4aT3zUCR/gqokobN8XtcSVaEi+k//xAAoEAEAAgICAQQCAwEBAQEAAAABABEhMUFRYXGBkaGxwRDR8OHxcCD/2gAIAQEAAT8Q/wDpHManUtxW1Ig02Q5obNmqGeWMO4o2/KDGzHECr/3U4CyZv2Q7q+p/CZ6+0/if/dJ/7pEtvzP6nUuMF4H5k7/kjwN/UhXu3rPL8onz8plS48kPCw9sPYlO2eRiSNETwXDO4znAmDKjulqLCPWbLzNplGuf6j3d6wE4+V/U03umYpX+u4eSuz+yWsP4/wC0aBLXhPb2oYBnUG2kXvKOepXm2BS5ie6VZSvkQYzn0gVxE8Suy54CxvdjBZad9RRxKIj/AA8BlnZPWuKXV5lS28/xswxuKXL4mPOkHLU/SQUVsMFu+Zm75lO4ubrMVY6RV6yufVAlGt+//SZc+RCpTKrDj7QYreB7UNr495RGIoQFfWZQhr2Wjf1mZ6Qto7cXKGUcW2HIEfKWKmc7Qd2p/wBInn/B5lELt/0hUo/47ig2DtM22TENZ3efmCKZUA8sIZITa7P8AcgRMSoTsgF/xXMpW4FQAMMVmtfT8QMwMxayQ4V/De55kXxOUNH8NxjCZY51BiV/EIED5/gkTETGpR0G/Lu2D3ZbMqJHfiO83OULOehYXNvuhV99fEcdOeRQrzuUr7pGV8AYyOcDqqjbkX2a/gSdEP41ajjHeDMEqJKgSji4mZtmOXEMGJWIEaqIRiYYJeu8njPfcvvF6iSi18bG6n54hn54s1mq44HjJdXC7v8AiphD5sYy2AFzdZqWG8mPxLZg80SpUBZcUjXUM1VT1en/AHmA/iPD+JSF7/m7fwqIQCmB/wDhcwIJBIsuOYEuFaFF29RBogQoayE5Ea8I0tjPDJUX6eCVXzIX02+ayyzW6i5yizxK1QC1nEaoFnrKih92VRig3e5omre+D4/ENQShqbmIk5hTaRNKZ8x44MvzMcpLOz5l3Q/ECsntH9QVUS1+8qKkhv8AtEtBZF6C+X5WDNvjIfc4qXFr8okHxX60ZLwrv2k92f8A6UI5fLT+CWqxaLuwYVRdBg+kKYiYQi/Exq42LGu7mXgXoMfVzjECDgMnL/s5fwKVgsG14IUTq3CrebjyPAYcHpKSPSRuUM3PJRLu49wZvY8I3+I8VmqPvqWFs3ux+pfzew/AmAV8t0y1Amyr8QIWnfv1zDWzDANQe0KGDth9SF1y3aX5W5QxGTN+SKiNb3/XCtTNDT9RP4L+iEME6Cogpr0qBRlaiFt1AJdMTxqAWVCOCa8Iq6JuOfkqMrOc14j1gBnOcxnJi2lbYHgUTHW4tR4uQM1uHMA9DmU6EYBfhChKQNNpjn+HH331dVqZFSqqoRpojZuKWjMuZCKTBKbUoIWtUR7D4iNA5S18mVNp2OLKb9pltiaywFYT4mLf1K9sQOWNDm/mIrURaSkhOpRNw1BNUPvLOXPiBOwUlQcnaWPghUJCgV2vEGxyGDzEGIoYR5b3ZAkAkcltHj9y7YsdxmgyzkE7gEsi+GPIqpUGaRG1WYQ5Wob8+svXUwjmA3vEcsGCFaGPSVRqC3gl0MbBoIqXcLbC9xeX0zCgWvcj0gS6Oa9IRpVCgG24eT8FZfXrLNnXKcd3XpFQUFRadQ9twdC/UHY9R221dkpIzYM2XhCmXD1AZ+WXuvAWZqqtzAuNfyW6hhnUlBu2l8RrrDqC0tUZ4YYAFnA+I0Fnqx/Y1YvUwEfEZs51iwg8EE77DrV0Vl0+0AtmWFQTXq+A/uHHTORaq0PEdRCovaTJI5fuWIpjgjtZlEfWXOW4Hi//ACVqyC0hAy4IrtuDVcTr7jxuLNXqBhamOF4ygRbI5nVpNt+d+kxWYazpzPaE9Iy/FXA4gVadX5JEX/yUJXZLGw0pl6DonRpvd41CL3oCNVn/ADd6hBjQg132+5ZJ/wCCopLvklD1lsLsgKPUeULD583fnuVNEGtL2sp8xNCatlwVy9JeuCyjwLxAWnBRkQU/cr6Q/IBZ6bh10WspWQb51DhdHWL3xGUvMVeHLYWHg2fES7a3j5Qz8xhPZfdFXr+ZYcANhu7Pe4w6La3TA+4QDSvmbBRUVZgeor2mIodDUKWorIdS2HWJcFyxUE9SCjMo043Cw1QSkggbOYt0+IhGYsox1uPeZb7FFALG5YKTdo/ogmRIe1rt1cvZiqDz0EU19zCHd5ufdn1zIfgs/aFz41W3XSXiAXvjTRW7blyseb2NOhh2QwV0YNErDY6xHBXVaoe7aTHx5NpTec8RLhUNqcj7kT3emgN1Ub0VTha8lswy6H+WHCUbcPERwqr04FI5/MvoKjBZY2phGYhXqFR33m6cF2S9nqVgMYG32nCrViOFYw951uMZXiHi8lRAOFbcGEwacYuBW8MRZnw6ioap3KXWEUos82ZJkwadRDqF2XLAt5IIJYenU3Fjgpl5bWIajBuZSxddRDbvsmKvcbLXeGoeBqkTNrE4PeIWAVMAgBnZb8uBl9Sq+Sg0qq31cWoETbY1Xs5Z3fW4abdVWq2y0VFUwMxyYto8RdyqXhCo8j3qNZBRpQZmVa04xEyU+2cgKB4yYMS4j8AZRMKM+CIpdKYs2r7i+YJoJQFU8aZgfJAyKPSvlFtYQBQUFi33jMNSCDmsgQupnY3phJQ8bvuU3W6gKZho0Ghphnsw46KFbbseKhgASrtPByVS57hqMN9BljJdsqIHpwBpBmwjBIUmuYPRI2W1NlrdnhqD3ZkjSp61eSKLrFZjpZ6xBoJhLiXBcho9kMOwt/U8/UeUXKrgB3taPlmsMxLVdJhgN37TJUlq3j3VQRTBAD7ImugFeBWs1rFvtLHWUTQJ1y03ALiWlkIErwb7h+WbaFuteI6eAKdWqM1n1iUUtukWheu4hxVqyDnOudQsYoVS5Q3g8xTBQNDbxffvFZzAo2Yy8Mt8y1RVCwmaUnLGpWNZQimixsszUarMu0XqHmVCWHW7lXXLCAswAzrD1vHcV4ClOaSz73Bc5hIsZtQus1i/MTKVKoqvQhKgIxZNOC/zA9oIJazQld4zUSytYVlZ77IxnLMdhC15Y+F1E2oDvy9yJxSZXk96wzBpbVgrObeM/KJSiFluDTzw5QilVjxGSuAzNu50Uw+8sLFmnDGyiY0y16x7/aAoYvXUYvRE9GOcVTCEBANAcSy0zfRzAsdvmBCtmNhqB4UhYtEymXbDbWy2td+VeIBQAOZAVQsUKRLBTTdW8eILFYqt1lDrrUTAOICiDfhbrmpxL1HOV37o1aXIUKUFX7S7LIr0W6j0kcitTGC2D5g1oiJTnK1vWYMtjErgBDHulYSSFlZbt58amdQKKZW3u5g4XAstAGfaLgAJMAWVriJwbu8QHWtR8QvWA3xSJxB3MAgpbrFFS0QMhjZdPiGQVAFWF7/NRrgwCmiqloMiUtc5/uUKsERwTywuCGjITjcUGVKvgu6gZN1ziNYFoH/RcweU1cec73HL4tAjCr36y/UA4M/TFzMWsmfuCLAGsFQ9JUkAwFB9styD3H5gRJoKxLrmXh0BGBLk1dbfTAA3ODYeuZbOY7IRvJWLRVR7RCHkRh63FYPSpuAA/wA/aZR1QQJReVvglDfYsu38Rs51W+Cow5xQ26i8EqPkEPJBG4ovD0S4EdhYAbO4haM8PTcu0sc1M9Tzq3UEqkDorDBr5VjrLUPH3uBDFUQKOC+YzrQaC6ZRyo2dQJZ8s6jpIbLqD0eNNMMx4hdxpVTnMsTEstT8ynSW0szRseG40DQJG6u6/DF1DdiFKzO4Ki1MmTUJJxg6RLFoMlomS38cS00hmmSDYZhLWe4QC4FCYj1RbRZ+agfMGaBllXnJXPqczOtqMNX0OpTNF13iKSn0uCZ3Mq3dYzB5RyamuVe53/kVSYr1IsC7N2/1DGWVdD1X/FysKzt/1EHjy1+V2fEXhmpZQQbC+bnKcgI5WSvM0QuFg9oKMoUIS0Vro0mTYPV3A+xUUhjCbwUuaBcFY1M4u3KB/cQFhzSkQ4C8tzdjoZTDewpmvwMyOE8wCqtWKxVo+k7DvZN2+iZNB5jUvuEq3uCRkJTQq/EYb1dCrs9CW6wGEK/MMmwAtPcxGXt+U/crg38f9wwbRw3GV4fbkx2RNhqXD+jxBNiSktyrtPOog4O46C68xKd7ny/czG4knNwZ89w8+lCkR0nE4VBye8w7DwCvkalfbqgq1S4wXM/og1dl16QQyhMG6znJXjcSptB4ZRyHMDmlrguWyrMQJv6jyNF4L3BzDfmswbhHvmAAX2c3FoFeUREEDNhV7SmHmwfxI/mX/rSvxFKa8UjcavFFe9TKlHvqOk86zitAwFpo+O4ZkHuV7yjErDGMdV3CnCbUVrGoEQgMPD7wbUvQBrka3xO1XU38awlDr2iQour7ipSnMaw34E3ZKqSFFF0WDvEHngyXK63CjG4Me1uPuZUAZEoMq+I3CLKgYYxxqZsceIAIrUmHlcRYHO1n0CL7XvJfELR9AhfKvzC2oEC8+RHN2yuFOA1MBDxpkjM0BGlhxEOTWcRiWb8xTQK8xOl8TYCrxGBQvuDAGYhjR4g3K+I2tq2NsO+TXiY0pd4/iEWSAlSOmc9o8yxUV4mU6CFV8+0C4MMHyf3sievCzkHFPkgKOgeguY4iVC1r6OMxquJb0I0Lc+sUalqrZRQoH6X9wWcm5bcM3MZQ9f74MZUFdxW5UwCL2wr1ely8kSbbWk3xuCbhBgF7SxuX4d0Z+WY7AqM1d3oPmO8A5kVQHocwkLfRGLbZ3Wn2llgXtqJTL4a+4Oi8yaiFYN2P3AAKjeTDdxvBLgc9WxUUwGf7iI95+EmcAHQRyw73BGFeCXMCXtUytym1Bg6aaXxfD8/EpAvWIr9NMKxEKVeql1BTYaqnA0dxowrjAT1OGHGuGvF1/wAQFWB32O02as8XKX5cRxYfYl4o6hH5ePaJNS+t9xbvZBEtuEumtwsDVuqntOYRTcEuQTUfLleG/kiLHpYV6ztlmQcJR6BibZz6wa1j0ZfO6ez2YKHtGE7PEKQxfUzl0UF85gGYK6/9SgATvA/LFY8pACi28xAjTNGDP3LoAxhdH2/UFBSwwpqNYDwvyZgTyVP1DJAp4pij1fqOEUULbWrWB4Ij8/pN9Uh8X/cALuegNIey+YXNwXyVXE1dW9xva0wXgSy5gtAycv8AUsFm3cXqstRtrS1GoIMl81sD0faHxup0jyJw+ImNVE6Vq/4pNFbLo9OWVPuVPwIqF14vgkFrCie064qnXc9dQKa/IBgmBL6WLzjxcd7czUzAq/AXzLVRM/lGHAUcG3ScxAgIGmMQ0I8w4j5pWPdai6KYIsqAhp4EzI0wxsYvly/RF3r5FuZ9Fy9Mv5JfUKh6BR9sAJub2VVR+NAUrItPuKjDqw1j8WsXBOtYGdeYNdR9YsstDYF6svUSuE/zqWWUvdMQbArfJqGDctqO4uoIlZbrsRyJHYUArbtKZqPheKB671LDaLABO9xMgWHR1ZJh0UBuwbGGg43EF0FaLoe8E9tUO0yShSnneJhEEMeH6l+PyIGP2SYQVYlsBS0eYh3u+9ARw2JnBK0oVatSkfzLGBEBAegcX8xJeegMoNF/bK1HZNqsfAoVLQOPlmyxZ4iJVEY1fKqsZrE9dxcKtnqp9DE4CBWjZjK+PMfWwTQZf2YOEAt4Lft+pag/KXEokiJfYBra5gnYm3YZ+2pmextpdB4i1u1Vxb8wjVywhyo50QfQoKlawlccQYxLGkeIPD6IP1YHUtvqQt+2a8x0U62QBG42jB9SMQWuwyLsF6gZomTdOiacwpSFpgXuIsJOQH6ik4WKs8I4sziW9ocn4bI49BLJ8iA/6gIJduFe24uIWtp4OiGyh5ERBQqOpqysqnv+kclGwUwrohUBV4BcHt7Z+DbK0q5Pt+fEI1RL6D7YGDVz/wAI4YdAF/UUtC1gPMas0IP8bWbjPYbz9XOzJ0+y2bLPmWEbpFQWO7dwzIHoMmfx7yr2prUbVfHzNmT+8938TPZv/t+p+n9znDe1I4+pXAlgoYF8Bb2h7yZQUyd+L3rXzEUgE3zD9xhXCoQ6M8zbnMCONXbBd5OZTS0u2nIFyh3DpFEDS2MYu2tdnAC1CxpVxdP1NFlnJ/xONDz/AMTKKf8APEt2+v8AwlKrR4/4ljAaHju+oR1tVAPpbKD4E/hlOodWzcb+/wDzHsTGtP4JRsPrhsV6okmQr5t/Eq2VgG7Sgoda8TZUgsHpcq5v3Lt/MKx37dLB+5rELc2WS3UBr+wj/qbuPuo/RNg29ZY+Rasr3xDOqaAJauUMtczT2/uUDHV2w+sJou7R93K0M6HNtv0+8rqszB0rwAXHk1hrYx4lx/uk1v6gmANC1Qt2kLR9ji+RlUyAtrbjo+GpblXI2Jpg7X8n9ysbv8L+4XfHIVWar+BCGF5ZLBT3z+kpxCwFDkdxavOwB11LjkYYca1oPEVpvc/uKFCFrcFkaAtW+spCR20fmKxZHaWv+yzDgcX1FJRlCYCu4tso9H9xn7zZ9XiciKyusPysFJq4evH3KcwwCtsOmkmpXnHrcMGVwUPlmLJ8TzVf7qYFAylVqXqrjt9n7gWzjXvBqYClCABeC2JZj2KSnLNYfiLWDHkyF7lQMIz0JgdiZGGVKyQDlCqSH8GUORNkamaA3AMPy08QYCtoPR4faYTLVFRaDfoS2o9FeoQtRVNxBE0s84YmH0iFU2/iJTsX5g4zTByiXmoPnfmODv8AqP3BAwFR3Lr6AIgsYWXgWM7YafcCi27L3Pyeg98iv6hmRmRKWgMRMYNQlOeay5ftgu3bigsPl+oQQKWIcM7PsvPuy/scX9Zj7jKtVuUd36QhgtxqOEsfb+4mGUUnG4L2h69WfzUXw7TRsFb2YYi7AVySm6uYtIHFDofQxAGO63qb93zBQLTw/RqaRfb/AHB4ArRH0DbLDuhCEtEzactQ9qAy8GroidKzjFLUXa4vMCJZx3LWg0TIvWQYfEpT1nvEQojkm73HYhYHC9JxCBmYcBBCLlrqFSGcKO9cY5ikx6mV7ovrl1Ao24i4DbECsKjYOlYuAaspUR2JhlhbarjE/kW6oyW7mSQgbA8GirzF7pAGoWl6I6iAshUbQC5bBlLQeQZry1EPQcKGqDrMDeIXh8iP0FdzYykW22t7zKw6JhbFb/jmOMlALRbzODBQEHlV+CW0BuX5TKbqtdwrRdhojPtYR4XR6XBmQnqTQqAQD2qk029ZH2ifagEg1t2OWN7UCghS4YFlitg3zQNnrqCZN7VaQDKsmXsJYKkE1KUG87XBEC4mQpFkurmeJeZY0UrqcIfIwLZJvKKlA8RVNMwtrd1iJtitOrgWCpEqeD7hhWCkgFOAu1HGJnojgUqigHO9yxmqUu9E5fMEXVoZDPEBwQuFcQmwZZJrnccJZGmGa0u+5bSLZq7fvEM+aA3pbAzXksKaeQ1wSmTDC01Y595qAqTRuprDV9xgsPyaDfusuV0QXwY0HXrFQIljUowhuDFNp6xSs8K95/S+k0PfNYHrEQPYiALCqQ+CrY9z4dAQbw7a50SoTCrGu8FC5cGsuiEWcRUU13bUssZFIM/qNC8c3xecdym4zgR6vKPMXyy2QpVbvbr9CNlxM3RfvOFnJVrtaIm+PX/AfmU9rTNHfzK9J8SKZtNvus3BPP3ggZw+mHLXxI8vdhfYjrXxINVHJVcI/FP9QYKUeH9TGwRi39xEuQ8M0l7eZTCkdGAqcnX9sf8AAfmbbPASzpW0EwTM9v8AxCGj+Z9DKActp3Y5CZDwVOK9KjWinFq/xCRJbCvN3Z6f/Sf/2Q==",
+    posterFrom:"1980년대 삼양 우유라면 박스 실물 사진",
+    desc:{ko:"면 반죽에 우유를 섞어 국물이 부드럽게 우러나는 순한 라면. 신라면 이후 매운맛이 대세가 되면서 1980년대에 자리를 잃었어요.",
+          en:"A mild ramyun with milk in the dough, so the broth turned creamy. When heat became the trend after Shin Ramyun, it lost its place in the 1980s."}
+  },
+  {
+    id:"donramyeon", name:{ko:"돈라면",en:"Don Ramyeon"},
+    brand:{ko:"삼양",en:"Samyang"}, years:"2012–2013", status:"off", seed:4120, tone:"#C98B8B",
+    posterUrl:"data:image/jpeg;base64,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",
+    posterFrom:"삼양 돈라면 봉지 실물 사진",
+    desc:{ko:"돼지 사골과 로스팅 마늘을 밀어붙인 돈코츠 스타일. 진한 마늘 맛이 호불호를 갈랐고 2013년 단종됐어요. 지금은 팔도 상남자라면이 이 계보를 잇고 있습니다.",
+          en:"Pork-bone and roasted garlic, pushed hard — a tonkotsu-style bowl. The heavy garlic split opinions and it was discontinued in 2013. Paldo's Sangnamja carries the torch now."}
+  },
+  {
+    id:"maeunkong", name:{ko:"매운콩라면",en:"Spicy Bean Ramyun"},
+    brand:{ko:"빙그레",en:"Binggrae"}, years:"1998–2003", status:"off", seed:3760, tone:"#8A6B3A",
+    posterUrl:"data:image/jpeg;base64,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",
+    posterFrom:"빙그레 매운콩라면 옛 봉지 실물 사진",
+    desc:{ko:"빙그레가 100% 콩기름을 앞세워 라면 시장에 들고 나온 매운 콩 국물. 2003년 빙그레가 라면 사업을 접으면서 같이 역사로 갔어요.",
+          en:"Binggrae's spicy bean-broth entry, fronted by 100% soy oil. When Bingrae quit the ramyun business in 2003, this went with it."}
+  },
+  {
+    id:"ppalgaenmyeon", name:{ko:"빨개면",en:"Ppalgaenmyeon"},
+    brand:{ko:"오뚜기",en:"Ottogi"}, years:{ko:"2000년대 초",en:"early 2000s"}, status:"off", seed:2450, tone:"#D6202F",
+    posterUrl:"data:image/jpeg;base64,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",
+    posterFrom:"오뚜기 빨개면(김치볶음면) 옛 봉지 실물 사진",
+    desc:{ko:"2000년대 초 매운맛을 앞세웠던 오뚜기의 도전. 열라면·불닭으로 이어지는 매운 라면 계보의 잊힌 한 페이지예요.",
+          en:"Ottogi's early-2000s push on heat — a forgotten page in the spicy-ramyun lineage that leads to Yeol Ramyun and Buldak."}
+  },
+  {
+    id:"walsunma", name:{ko:"왈순마",en:"Walsunma"},
+    brand:{ko:"롯데공업(현 농심)",en:"Lotte Industrial (now Nongshim)"}, years:"1968–", status:"off", seed:1580, tone:"#7A4B2A",
+    posterUrl:"data:image/jpeg;base64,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",
+    posterFrom:"왈순마 옛 광고 속 포장 이미지(수집가 아카이브)",
+    desc:{ko:"농심의 전신 롯데공업이 야심 차게 내놓은 라면. 만화 ‘왈순아지매’와의 상표 분쟁으로 법원에서 사용금지 결정을 받고 사라졌어요. 베트남전 군수 물자로도 나갔습니다.",
+          en:"The ambitious first ramyun of Lotte Industrial, Nongshim's predecessor. A trademark fight with the comic 'Walsun Ajimae' ended in a court ban, and it vanished. It was also shipped to Vietnam as military supplies."}
+  }
+];
+/* =========================================================
+   라면도감 · Ramen Dex  — v2 logic
+   ========================================================= */
+(function(){
+"use strict";
+
+/* ---------- i18n ---------- */
+const S = {
+  appTitle:["라면도감","Ramen Dex"],
+  appTag:["한국 라면, 한 봉지씩 뜯어보기","Korean ramen, bowl by bowl"],
+  tabDex:["도감","Dex"],
+  tabRank:["순위","Ranking"],
+  tabTop5:["내 TOP5","TOP 5"],
+  tabPrice:["가격","Price"],
+  searchPh:["라면 이름, 제조사로 검색","Search by name or brand"],
+  clear:["지우기","Clear"],
+  kicker:["오늘의 도전","TODAY'S PICK"],
+  hook:["늘 먹던 라면 말고 이거 어때요?","Tired of the usual? Try this one."],
+  heroView:["자세히 보기","View details"],
+  heroShuffle:["다른 라면 뽑기","Shuffle"],
+  picked:["새 라면을 뽑았어요","New pick, check it out"],
+  all:["전체","All"],
+  fNew:["신제품","New"],
+  fSoup:["국물","Soup"],
+  fStir:["볶음·비빔","Stir·Mix"],
+  fJjajang:["짜장","Black bean"],
+  fHot:["매운맛순","Hottest"],
+  catSoup:["국물","Soup"],
+  catStir:["볶음","Stir-fried"],
+  catMix:["비빔","Mixed"],
+  catJjajang:["짜장","Black bean"],
+  emptyT:["조건에 맞는 라면이 없어요","No ramen matches that"],
+  emptyP:["검색어를 바꾸거나 필터를 ‘전체’로 돌려보세요.","Try another word, or set the filter back to All."],
+  points:["매력 포인트","Why it works"],
+  taste:["맛 프로필 · 8각","Taste profile · 8 axes"],
+  spice:["맵기","Heat"],
+  reviews:["리뷰","Reviews"],
+  reviewUnit:["개"," reviews"],
+  me:["나","Me"],
+  mineShort:["내 리뷰","Mine"],
+  delete:["삭제","Delete"],
+  delConfirm:["내 리뷰를 삭제할까요?","Delete your review?"],
+  delDone:["삭제했어요","Review deleted"],
+  formTitle:["내 평가 남기기","Rate this ramen"],
+  formHint:["별점은 필수, 나머지는 자유롭게.","Stars are required — the rest is up to you."],
+  starLbl:["별점","Stars"],
+  starUnit:["점"," star"],
+  spiceLbl:["체감 맵기","Heat felt"],
+  taPh:["한줄평 (예: 국물이 진하고 면이 쫄깃해요)","One line (e.g. deep broth, chewy noodles)"],
+  taFoot:["한줄평은 선택이에요","The note is optional"],
+  submit:["평가 등록하기","Post my rating"],
+  note:["등록하면 평균 별점과 순위에 바로 반영되고 이 기기에 저장돼요.","Updates the average and ranking instantly, saved on this device."],
+  noStore:["이 브라우저에선 저장이 막혀 있어요. 새로고침하면 리뷰가 사라져요.","This browser blocked saving — reviews reset on reload."],
+  thanks:["평가를 등록했어요!","Your rating is in!"],
+  fmtBag:["봉지","Bag"],
+  fmtCup:["컵","Cup"],
+  fmtBothNote:["봉지·컵 두 가지로 나와요","Comes as both bag and cup"],
+  legendB:["비교","Compare"],
+  compareLbl:["비교할 라면","Compare with"],
+  compareNone:["비교 안 함","No comparison"],
+  colAxis:["지표","Axis"],
+  colDiff:["차이","Diff"],
+  close:["닫기","Close"],
+  cmpEmpty:["다른 라면을 고르면 8각형이 겹쳐서 나와요. 아래 표에서 항목별 차이도 볼 수 있어요.","Pick another ramen to overlay its octagon — the table below shows the gap per axis."],
+  price:["가격","Price"],
+  posterMall:["공식 판매몰 상품 이미지","Brand store image"],
+  posterNone:["포스터 준비 중","Poster coming"],
+  posterSlot:["제조사 공식 포스터 등록","Maker poster slot"],
+  posterToast:["제조사가 공식 포스터를 주면 이 틀에 그대로 걸리도록 자리를 비워 뒀어요.","When a maker sends an official poster, it drops into this frame."],
+  posterAlt:["제품 포스터","Product poster"],
+  priceConv:["편의점 기준가","Convenience-store price"],
+  rrpNote:["라면은 오픈프라이스 대상이라 희망소비자가격 표기가 의무가 아니에요. 그래서 제품에 가격이 찍혀 나오지 않고, 편의점 판매가를 기준가로 씁니다.","Ramen falls under Korea's open-price system, so a printed recommended retail price is not required. The convenience-store price stands in as the reference."],
+  lowest:["최저가","Lowest"],
+  unitSort:["환산가순","unit price, lowest first"],
+  perBag:["봉당","per bag"],
+  perCup:["개당","per cup"],
+  perBagShort:["봉","bag"],
+  perCupShort:["개","cup"],
+  priceNote:["가격은 프로토타입 예시 데이터예요. 실제 판매가와 다를 수 있어요.","Prices are prototype sample data — not live prices."],
+  priceTitle:["최저가 비교","Lowest price"],
+  priceSub:["같은 라면이라도 봉지·컵, 구성(몇 입)에 따라 값이 달라서 봉당·개당 가격으로 줄을 세웠어요.","Prices differ by bag or cup and pack size, so everything is ranked by unit price."],
+  priceTabNotice:["희망소비자가격 대신 편의점 기준가를 쓰고, 구매 사이트 최저가는 예시 데이터로 채웠어요.","We use convenience-store prices as the reference and fill purchase-site lows with sample data."],
+  rankTitle:["평가 순위","Ranking"],
+  rankSub:["사람들이 남긴 평가를 모아 일간·주간·월간으로 정리했어요. 순위를 누르면 바로 상세로 갑니다.","Ratings gathered into daily, weekly and monthly charts. Tap a row to open it."],
+  rankDay:["일간","Daily"],
+  rankWeek:["주간","Weekly"],
+  rankMonth:["월간","Monthly"],
+  colNo:["순위","#"],
+  colRamen:["라면","Ramen"],
+  colScore:["점수","Score"],
+  colDelta:["변동","Change"],
+  rankNote:["점수는 평균 별점·리뷰 수·기간별 흐름에 내 TOP 5 가중 점수를 더한 예시 값이에요. 실제 집계가 아닙니다.","Each score mixes average stars, review count and a period trend, plus your TOP 5 points. Sample data, not a real tally."],
+  rankReviews:["리뷰","reviews"],
+  rankAll:["전체","All"],
+  rankSoup:["국물라면","Soup"],
+  rankStir:["볶음·비빔면","Stir-fry·Bibim"],
+  rankSpicy:["맵기 순","Spiciness"],
+  rankHeatCol:["매운맛","Heat"],
+  rankHeatOf:["매운맛 {v}/5","Heat {v}/5"],
+  rankSubSoup:["국물라면만 모아 1위부터 다시 매겼어요. 내 TOP 5 가중 점수도 그대로 더해집니다.","Soup ramen only, re-ranked from #1. Your TOP 5 points still count."],
+  rankSubStir:["볶음·비빔·짜장처럼 국물 없는 면만 모아 1위부터 다시 매겼어요. 내 TOP 5 가중 점수도 그대로 더해집니다.","Only brothless noodles — stir-fry, bibim and black bean — from #1. Your TOP 5 points still count."],
+  rankSubSpicy:["기간과 상관없이 매운맛 수치로만 줄을 세운 순위예요. 기간 선택은 잠시 꺼집니다.","Ordered by heat alone, whatever the period — the period tabs are off while you are here."],
+  rankSpicyNote:["맵기 순은 8각 맛 지표의 매운맛 수치(1~5)로 줄을 세웁니다. 동점이면 순위 점수·평균 별점 순이고, 기간은 쓰지 않아요.","Spiciness order sorts on the Heat value (1–5) from the 8-axis profile. Ties go to ranking score, then average stars, and no period applies."],
+  rankCatNote:["점수는 평균 별점·리뷰 수·기간별 흐름에 내 TOP 5 가중 점수를 더한 예시 값이에요. 이 목록은 고른 분류 안에서만 1위부터 다시 매긴 순위입니다.","Scores mix average stars, review count and a period trend plus your TOP 5 points. This list is re-ranked from #1 within the chosen category only."],
+  /* --- discontinued petition --- */
+  tabPetition:["단종 청원","Petition"],
+  petTitle:["단종·재출시 청원","Discontinued · Petition"],
+  petSub:["사라진 라면에 공감을 눌러 재출시 청원을 모아 보세요. 공감이 많은 순서로 줄을 세우고, 추억 한마디도 남길 수 있어요.","Add your cheer to a ramyun that is gone. The list ranks by cheers, and you can leave a line of memory."],
+  petSumMine:["내 공감 <b>{n}</b>곳","Your cheers <b>{n}</b>"],
+  petSumTotal:["전체 <b>{n}</b>표","<b>{n}</b> cheers total"],
+  petSort:["공감 많은 순","Most cheered"],
+  petCheer:["재출시 공감","Cheer"],
+  petCheered:["공감했어요. 청원 순위가 다시 매겨집니다.","Cheered — the petition re-ranks."],
+  petUncheered:["공감을 취소했어요","Cheer removed"],
+  petMemo:["추억 한마디","A memory"],
+  petMemoPh:["이 라면의 추억을 한 줄로 (최대 60자)","One line of memory (max 60)"],
+  petMemoSend:["남기기","Post"],
+  petMemoSaved:["추억을 남겼어요","Memory saved"],
+  petMemoEmpty:["한마디를 먼저 적어 주세요","Write something first"],
+  petMemos:["내 추억","My memory"],
+  petNoMemo:["아직 남긴 추억이 없어요","No memory left yet"],
+  petNote:["공감 수는 예시로 채운 값이고, 내 공감과 추억 한마디는 이 기기에 저장돼요. 단종 라면은 지금 팔지 않아 최저가 비교와 현역 TOP 5 대상이 아니에요.","Cheer counts are sample figures; your cheers and memories are saved on this device. Discontinued ramyun are not sold, so they stay out of the price list and TOP 5."],
+  petBackTitle:["이미 돌아온 라면","Already back"],
+  petBackBody:["청원이 실제로 이뤄진 사례도 있어요. 보글보글 찌개면이 1999년 출시 뒤 2011년 단종됐다가 2016년 보글보글 부대찌개면으로 다시 나와 지금도 팔리고, 삼양라면 골드는 1982년 제품이 2020년 한정판으로 돌아왔습니다. 꼬꼬면도 2015년 무렵 매대에서 사라졌다가 2025년 봄 새 포장으로 돌아와서, 청원 목록에서 빼고 현역 도감으로 옮겼어요.","Petitions have worked before: Bogle Bogle Jjigae Myeon (1999) was discontinued in 2011 and came back in 2016 as Bogle Bogle Budae-jjigae Myeon, still sold today; Samyang Ramyun Gold (1982) returned as a limited run in 2020. Kokomen vanished around 2015 too and came back in spring 2025 in a new pack, so it moved out of this list and into the live dex."],
+  petStatusOff:["단종","Discontinued"],
+  petStatusOrig:["오리지널 종료","Original retired"],
+  tfTitle:["8지표로도 평가하기","Rate the 8 axes too"],
+  tfHint:["선택","optional"],
+  globalTitle:["해외 구매 · 제조사 입점 예정","Global orders · brand stores coming"],
+  globalSub:["해외 라면과 해외 유저까지 넓힐 준비 중이에요","Stretching to global ramen and global eaters"],
+  globalToast:["해외 라면 확장과 제조사 직접 구매(커머스)를 준비 중인 단계예요.","We're building toward global ramen and buying direct from makers."],
+  visionTitle:["지금은 1단계 — 한국 라면 도감","Step 1 today — the Korean ramen dex"],
+  visionBody:["먹던 것만 먹지 않도록 라면을 하나씩 설명하고, 제품 포스터와 8각 맛 지표·가격·사람들의 평가를 한 화면에 모으는 중이에요. 데이터가 쌓이면 해외 라면으로 넓히고, 제조사가 자기 제품 포스터를 직접 올리고 구매까지 이어지는 단계로 갈 계획이에요.","We explain each bowl and gather its product poster, 8-axis profile, price and real ratings in one place, so you stop eating only the usual. As data builds we widen to global ramen — then to makers posting their own posters and selling direct."],
+  step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
+  step2:["해외 라면 확장","Global ramen"],
+  step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
+  foot:["Ramen Dex · v9","Ramen Dex · v9"],
+  footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
+
+  /* --- my top 5 --- */
+  t5Title:["나만의 TOP 5","My TOP 5"],
+  t5Sub:["먹어 본 라면 중 최대 5개를 골라 순서를 정해 보세요. 1위 5점부터 5위 1점까지 순위 탭 점수에 그대로 더해집니다.","Pick up to five favourites and rank them. 1st is worth 5 points down to 1 for 5th — added straight into the ranking."],
+  t5LegendRank:["{n}위 {p}점","#{n} = {p} pt"],
+  t5Count:["{n}/5 담김","{n} of 5 picked"],
+  t5Live:["순위에 반영됨","counted in the ranking"],
+  t5Add:["라면 담기","Add ramen"],
+  t5Save:["저장","Save"],
+  t5Saved:["저장했어요 · 순위에 반영됐어요","Saved — ranking updated"],
+  t5Clear:["전체 비우기","Clear all"],
+  t5ClearConfirm:["내 TOP 5를 비울까요? 순위에 더해지던 점수도 함께 빠져요.","Clear your TOP 5? The bonus points leave the ranking too."],
+  t5Cleared:["TOP 5를 비웠어요","TOP 5 cleared"],
+  t5EmptySlot:["아직 비어 있어요","Still empty"],
+  t5Pick:["담기","Pick"],
+  t5Picked:["{name} · {n}위에 담았어요","{name} added at #{n}"],
+  t5Removed:["{name} 뺐어요","Removed {name}"],
+  t5Moved:["순서를 바꿨어요","Order changed"],
+  t5Already:["이미 담겨 있어요","Already in your TOP 5"],
+  t5Full:["TOP 5가 다 찼어요. 하나를 빼고 담아 주세요.","Your TOP 5 is full — remove one first."],
+  t5MoveUp:["위로","Move up"],
+  t5MoveDown:["아래로","Move down"],
+  t5Remove:["빼기","Remove"],
+  t5PickTitle:["담을 라면 고르기","Pick a ramen"],
+  t5SearchPh:["라면 이름, 제조사로 찾기","Find by name or brand"],
+  t5PickerEmpty:["담을 수 있는 라면이 없어요","No ramen left to pick"],
+  t5BadgeOn:["내 TOP 5 반영 중","Your TOP 5 is counted"],
+  t5BadgeOff:["내 TOP 5가 비어 있어요","Your TOP 5 is empty"],
+  t5BadgeOffSub:["담으면 순위에 점수가 바로 더해져요. 1위 5점·5위 1점.","Pick a few and the points land in the ranking — 5 for 1st, 1 for 5th."],
+  t5Edit:["수정","Edit"],
+  t5Make:["TOP 5 만들기","Build your TOP 5"],
+  t5RankFlag:["내 {n}위 {p}","Mine #{n} {p}"],
+  t5SheetAdd:["내 TOP 5에 담기","Add to my TOP 5"],
+  t5SheetAt:["내 TOP 5 {n}위 · 빼기","My TOP 5 #{n} · remove"],
+  t5Pts:["점","pt"],
+  badgeNew:["신제품","NEW"],
+  userTag:["이용자 제보","User report"],
+  releasedOn:["출시 {d}","Released {d}"],
+  rpOpen:["라면 추가 제보","Report a ramen"],
+  adOpen:["관리자 검수","Admin review"],
+  adBadgeAria:["대기 {n}건","{n} pending"],
+  rpTitle:["라면 추가 제보","Report a ramen"],
+  rpSub:["제보한 라면은 바로 도감에 올라가지 않고 관리자 승인 대기열로 들어갑니다.","Your report does not go live immediately — it waits in the admin approval queue."],
+  rpName:["라면 이름","Ramen name"],
+  rpNamePh:["예: 사천짜파게티","e.g. Sacheon Jjapagetti"],
+  rpBrand:["제조사","Maker"],
+  rpBrandPh:["예: 농심","e.g. Nongshim"],
+  rpForms:["형태","Format"],
+  rpCat:["종류","Type"],
+  rpDate:["출시일","Release date"],
+  rpOpt:["선택","optional"],
+  rpDesc:["한줄 특징","One line"],
+  rpDescPh:["예: 마라 향을 더한 매운 짜장","e.g. spicy black bean with mala"],
+  rpImg:["이미지 URL","Image URL"],
+  rpNote:["이미지는 제조사 공식몰·공식 페이지 주소만 넣어 주세요. 비워 두면 브랜드 색 포스터로 대신 나옵니다.","Use an official store or brand page image address. Leave it blank and a brand-colour poster stands in."],
+  rpSubmit:["관리자 승인 요청","Send for approval"],
+  rpFoot:["제보는 이 기기에 저장되고, 관리자 검수에서 승인하면 도감에 올라갑니다.","Reports are saved on this device and join the dex once an admin approves them."],
+  rpDone:["관리자 승인 대기열에 올렸어요","Added to the admin approval queue"],
+  rpNeed:["라면 이름과 제조사를 적어 주세요","Please fill in the name and maker"],
+  rpNeedFmt:["형태를 하나 이상 골라 주세요","Pick at least one format"],
+  rpBadImg:["이미지 URL은 http(s)로 시작해야 해요","The image URL must start with http(s)"],
+  adTitle:["관리자 검수","Admin review"],
+  adPin:["관리자 PIN","Admin PIN"],
+  adPinSub:["대기 중인 제보를 확인하려면 PIN을 입력하세요.","Enter the PIN to review pending reports."],
+  adPinHint:["프로토타입 체험용 PIN은 0000입니다.","The prototype PIN is 0000."],
+  adPinGo:["확인","Unlock"],
+  adPinWrong:["PIN이 맞지 않아요","That PIN is not right"],
+  adPinOk:["관리자 모드를 열었어요","Admin mode unlocked"],
+  adPinFoot:["이 PIN은 프로토타입용 자리표시자이고, 실제 서비스에서는 계정 권한으로 대체됩니다.","This PIN is a prototype placeholder; a real service would use account permissions."],
+  adSkip:["PIN 없이 바로 열기 (체험용)","Skip the PIN (prototype)"],
+  adListSub:["대기 중인 제보 {n}건을 승인하거나 반려할 수 있어요.","Approve or reject the {n} pending report(s)."],
+  adEmpty:["대기 중인 제보가 없어요","No reports waiting"],
+  adApprove:["승인해서 도감에 올리기","Approve and add to dex"],
+  adReject:["반려","Reject"],
+  adApproved:["{name} 승인 완료 · 도감 {n}종","Approved {name} — {n} ramyun in the dex"],
+  adRejected:["{name} 반려했어요","Rejected {name}"],
+  adFoot:["승인하면 검색·순위·TOP 5·상세 화면에 바로 반영되고 이 기기에 저장됩니다.","Approved items work in search, ranking, TOP 5 and detail at once, and are saved on this device."],
+  t5Note:["순위 점수 = 평균 별점·리뷰 수·기간별 흐름에 내 TOP 5 가중 점수를 더한 값이에요. TOP 5를 바꾸면 순위와 등락이 그 자리에서 다시 계산됩니다.","Score = average stars, review count and a period trend, plus your TOP 5 points. Change your TOP 5 and the ranking and its movement are recalculated on the spot."],
+  /* --- ramen olympics (이상형 월드컵) --- */
+  tabOlympics:["올림픽","Olympics"],
+  olyTitle:["라면 올림픽","Ramen Olympics"],
+  olySub:["종목과 강수를 고르면 토너먼트 대진이 짜여요. 한 경기씩 눌러 우승 라면을 가려 보세요.","Pick an event and a bracket size, then tap through one match at a time until one bowl is left."],
+  olyCatLbl:["종목","Event"],
+  olySizeLbl:["강수","Bracket"],
+  olyAll:["전체 라면","All ramen"],
+  olySoup:["국물라면","Soup ramen"],
+  olyStir:["볶음·비빔면","Stir-fry · Bibim"],
+  olyAllShort:["전체","All"],
+  olySoupShort:["국물","Soup"],
+  olyStirShort:["볶음·비빔","Stir"],
+  olyCnt:["{n}종","{n} bowls"],
+  olyHintFull:["{n}종 중 {s} 대진을 뽑아요. 한 경기씩 눌러 결승까지 가면 우승 라면이 정해져요.","{s} bowls are drawn from {n} — tap through every match to the final."],
+  olyHintStir:["볶음·비빔면은 {n}종이라 가장 큰 대진이 {s}예요. 32강은 잠겨 있어요.","Only {n} brothless noodles, so the biggest bracket is {s} — Top 32 stays locked."],
+  olyStart:["올림픽 시작하기","Start the bracket"],
+  olyMatchOf:["{a} / {b} 경기","Match {a} of {b}"],
+  olyPickHint:["이거 선택","Pick this"],
+  olyPickAria:["{name} 선택","Pick {name}"],
+  olyAdvance:["{name} · {round} 진출","{name} through to the {round}"],
+  olyQuit:["그만두기","Quit bracket"],
+  olyQuitToast:["올림픽을 그만뒀어요","Bracket abandoned"],
+  olyWinKicker:["우승","Champion"],
+  olyWinMeta:["{cat} · {size} 우승","{cat} · {size} champion"],
+  olyWinComment:["{ax} {v}/5가 무기였어요. {n}경기를 버티고 마지막에 남은 한 그릇.","{ax} at {v}/5 was the weapon — {n} matches later, this is the bowl left standing."],
+  olyMore:["자세히 보기","See details"],
+  olyAgain:["다시 하기","Run it again"],
+  olyOther:["다른 종목 고르기","Pick another event"],
+  olyRunner:["준우승 · {name}","Runner-up · {name}"],
+  olyHistTitle:["역대 우승 기록","Past champions"],
+  olyHistCount:["총 {n}회","{n} runs"],
+  olyHistCount1:["총 {n}회","{n} run"],
+  olyHistEmpty:["아직 우승 기록이 없어요. 첫 올림픽을 시작해 보세요.","No champion yet — start your first bracket."],
+  olyChampCount:["{n}회 우승","{n} wins"],
+  olyChampCount1:["{n}회 우승","{n} win"],
+  olyClear:["기록 지우기","Clear history"],
+  olyClearConfirm:["올림픽 우승 기록을 모두 지울까요?","Clear every past champion?"],
+  olyCleared:["우승 기록을 지웠어요","Champion history cleared"],
+  olyNote:["대진과 우승 기록은 이 기기에 저장되고, 기록은 최근 40회까지 남아요. 우승 라면은 8각 맛 지표가 가장 높은 항목으로 코멘트를 붙입니다.","Draws and champions are saved on this device, up to the last 40 runs. The winning note quotes the bowl's highest 8-axis score."],
+  olyShort:["{n}종뿐이라 이 강수는 열 수 없어요","Only {n} bowls — this bracket cannot open"]
+};
+const LS3 = "ramenDex:v3";
+const LS2 = "ramenDex:v2";
+const LS1 = "ramenDex:v1";
+/* ---------- v9 계정·클라우드 문구 ---------- */
+Object.assign(S, {
+  acctLogin:["로그인","Log in"],
+  acctOff:["로컬 모드","Local"],
+  acctOpen:["내 계정 · {name}","My account · {name}"],
+  authTitle:["계정","Account"],
+  authSubCloud:["구글·카카오 로그인이나 이메일 매직링크로 시작하면 리뷰, 내 TOP5, 청원 공감, 올림픽 기록이 계정에 저장되고 모든 이용자의 순위에 함께 반영돼요.",
+    "Sign in with Google, Kakao or an email magic link. Your reviews, TOP 5, cheers and draws live in your account and count toward everyone's ranking."],
+  authSubLocal:["지금은 로컬 미리보기 모드예요. config.js에 Supabase 주소와 anon key를 넣으면 계정 기능이 켜집니다.",
+    "This is the local preview. Add your Supabase URL and anon key to config.js to switch accounts on."],
+  authLocalNote:["Supabase 설정이 비어 있어 리뷰·TOP5·청원·제보가 이 브라우저에만 저장됩니다.",
+    "No Supabase config yet, so reviews, TOP 5, petitions and reports stay in this browser."],
+  authLocalFoot:["배포하려면 config.js의 두 값을 채우고 supabase/schema.sql, supabase/seed.sql을 실행하세요. (DEPLOY.md 참고)",
+    "To deploy, fill the two values in config.js and run supabase/schema.sql and supabase/seed.sql. See DEPLOY.md."],
+  authGoogle:["Google로 계속하기","Continue with Google"],
+  authKakao:["카카오로 계속하기","Continue with Kakao"],
+  authOr:["또는","or"],
+  authEmailLbl:["이메일 매직링크","Email magic link"],
+  authEmailPh:["you@example.com","you@example.com"],
+  authEmailGo:["매직링크 보내기","Send magic link"],
+  authSending:["보내는 중…","Sending…"],
+  authEmailHint:["메일로 온 링크를 누르면 바로 로그인돼요. 처음이면 계정이 만들어집니다.",
+    "Tap the link in the mail and you are in. A new account is created on first use."],
+  authLinkSent:["{email}로 로그인 링크를 보냈어요. 메일함을 확인해 주세요.","Sent a login link to {email}. Check your inbox."],
+  authNeedEmail:["이메일 주소를 확인해 주세요","Please check the email address"],
+  authSignedIn:["로그인했어요 · {name}","Signed in · {name}"],
+  authSignedOut:["로그아웃했어요. 이 기기 저장으로 돌아갑니다.","Signed out — back to this device's storage."],
+  authSignOut:["로그아웃","Sign out"],
+  authAdmin:["검수 대기열 열기","Open review queue"],
+  authAdminBadge:["관리자","Admin"],
+  authStats:["내 리뷰 {r}개 · TOP5 {t}/5 · 청원 공감 {c}개","My reviews {r} · TOP 5 {t}/5 · cheers {c}"],
+  authError:["동기화 오류: {msg}","Sync error: {msg}"],
+  linkSent:["로그인 링크를 보냈어요","Login link sent"],
+  cloudOff:["Supabase 설정이 비어 있어 계정 기능이 꺼져 있어요","Accounts are off until Supabase is configured"],
+  syncFail:["서버 저장에 실패했어요. 잠시 후 다시 시도해 주세요.","Could not reach the server. Please try again."],
+  rpFail:["제보를 보내지 못했어요. 잠시 후 다시 시도해 주세요.","Could not send the report. Please try again."],
+  adApproveFail:["승인하지 못했어요. 관리자 권한과 연결을 확인해 주세요.","Approval failed. Check your admin rights and connection."],
+  adRejectFail:["반려하지 못했어요. 잠시 후 다시 시도해 주세요.","Rejection failed. Please try again."],
+  adSignSub:["관리자 검수는 로그인한 계정의 권한으로 열립니다.","Admin review opens with the rights of your signed-in account."],
+  adSignHint:["먼저 로그인한 뒤, admin_users에 등록된 계정인지 확인합니다.","Sign in first — we then check whether the account is listed in admin_users."],
+  adSignIn:["로그인하기","Sign in"],
+  adNoAdmin:["이 계정에는 관리자 권한이 없어요.","This account has no admin rights."],
+  adNoAdminFoot:["admin_users 테이블에 {email}을(를) 추가하면 검수 대기열이 열립니다.","Add {email} to the admin_users table to open the review queue."]
+});
+
+const CAT = {soup:"catSoup", stir:"catStir", mix:"catMix", jjajang:"catJjajang"};
+const FILTERS = [
+  {id:"all", key:"all"},
+  {id:"new", key:"fNew"},
+  {id:"soup", key:"fSoup"},
+  {id:"stir", key:"fStir"},
+  {id:"jjajang", key:"fJjajang"},
+  {id:"hot", key:"fHot", hot:true}
+];
+const RANK_CATS = [
+  {id:"all",   key:"rankAll"},
+  {id:"soup",  key:"rankSoup"},
+  {id:"stir",  key:"rankStir"},
+  {id:"spicy", key:"rankSpicy", spicy:true}
+];
+const PERIODS = [
+  {id:"day", key:"rankDay", w:4},
+  {id:"week", key:"rankWeek", w:2.5},
+  {id:"month", key:"rankMonth", w:1.5}
+];
+const SITES = [
+  {ko:"쿠팡", en:"Coupang", f:0.82, pack:{bag:20, cup:16}},
+  {ko:"네이버쇼핑", en:"Naver", f:0.88, pack:{bag:5, cup:6}},
+  {ko:"G마켓", en:"Gmarket", f:0.90, pack:{bag:5, cup:4}},
+  {ko:"11번가", en:"11st", f:0.97, pack:{bag:1, cup:1}}
+];
+
+/* ---------- state ---------- */
+const store = {lang:"ko", reviews:{}, top5:[], petition:{cheers:{}, memos:{}, counts:{}},
+  olympics:{history:[]}, peerReviews:{}, t5Agg:{},
+  pending:[], approved:[], rejected:[], adminOk:false, adminSkip:false};
+const ui = {
+  q:"", filter:"all", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", priceFmt:"bag", t5q:"",
+  petMemo:null, petDraft:"",
+  compareId:"", form:{stars:0, spice:1, taste:null, base:null, touched:false}
+};
+let openId = null, lastFocus = null, uid = 0, toastTimer = null, shuffling = false, firstList = true;
+
+/* ---------- tiny helpers ---------- */
+const $ = (s, root) => (root || document).querySelector(s);
+const $$ = (s, root) => Array.prototype.slice.call((root || document).querySelectorAll(s));
+const lang = () => (store.lang === "en" ? 1 : 0);
+const t = k => (S[k] ? S[k][lang()] : k);
+const fm = v => (Math.round(v * 10) / 10).toFixed(1);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+const money = n => (store.lang === "en" ? "\u20A9" : "") + num(n) + (store.lang === "en" ? "" : "원");
+const find = id => RAMEN.filter(r => r.id === id)[0] || null;
+const packLabel = n => (store.lang === "en" ? (n === 1 ? "single" : n + "-pack") : (n === 1 ? "낱개" : n + "입"));
+const perUnit = f => t(f === "cup" ? "perCup" : "perBag");
+function hash32(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+  return h >>> 0;
+}
+
+/* =========================================================
+   Supabase 클라우드 레이어
+   ---------------------------------------------------------
+   config.js 의 RAMEN_CONFIG.SUPABASE_URL / SUPABASE_ANON_KEY 가
+   채워져 있으면 계정 로그인과 리뷰·TOP5·청원·제보·올림픽 기록을
+   Supabase에 저장·조회한다.
+   두 값이 비어 있으면(로컬 미리보기) 이 블록은 아무 일도 하지 않고
+   v8과 똑같이 localStorage로만 동작한다.
+   ========================================================= */
+const CFG = (typeof window !== "undefined" && window.RAMEN_CONFIG) ? window.RAMEN_CONFIG : {};
+const SUPA_URL = String(CFG.SUPABASE_URL || "").trim().replace(/\/+$/, "");
+const SUPA_KEY = String(CFG.SUPABASE_ANON_KEY || "").trim();
+const CLOUD_ON = /^https?:\/\//i.test(SUPA_URL) && SUPA_KEY.length >= 20;
+const SDK_SRC = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js";
+const CLOUD = {
+  on: CLOUD_ON, ready: false, admin: false, busy: false,
+  email: "", sentTo: "", linkSent: false, error: ""
+};
+let sb = null;
+let session = null;
+let localSnapshot = null;
+let lastSyncToast = 0;
+const cloudLive = () => (CLOUD.on && CLOUD.ready && !!sb);
+const cloudUser = () => (session && session.user ? session.user : null);
+
+function authorName() {
+  const u = cloudUser();
+  if (!u) return store.lang === "ko" ? "손님" : "Guest";
+  const m = u.user_metadata || {};
+  let raw = m.full_name || m.name || m.preferred_username || m.user_name || m.nickname || "";
+  if (!raw && u.email) raw = String(u.email).split("@")[0];
+  const name = String(raw || "").trim();
+  if (!name) return store.lang === "ko" ? "이용자" : "User";
+  return name.slice(0, 20);
+}
+function authRedirect() {
+  const fallback = (typeof location !== "undefined") ? location.origin + location.pathname : "";
+  return String(CFG.SITE_URL || fallback).replace(/#.*$/, "");
+}
+function syncFail(err) {
+  CLOUD.error = (err && err.message) ? err.message : String(err || "sync error");
+  const now = Date.now();
+  if (now - lastSyncToast > 4000) {
+    lastSyncToast = now;
+    if (el.toast) toast(t("syncFail"));
+  }
+  if (window.console && console.warn) console.warn("[ramen] supabase:", CLOUD.error);
+  renderAccount();
+}
+
+/* ---------- SDK · 세션 ---------- */
+function loadSDK() {
+  return new Promise((resolve, reject) => {
+    if (window.supabase && typeof window.supabase.createClient === "function") { resolve(window.supabase); return; }
+    const tag = document.createElement("script");
+    tag.src = SDK_SRC;
+    tag.async = true;
+    tag.crossOrigin = "anonymous";
+    tag.onload = () => {
+      if (window.supabase && typeof window.supabase.createClient === "function") resolve(window.supabase);
+      else reject(new Error("supabase SDK를 불러오지 못했어요"));
+    };
+    tag.onerror = () => reject(new Error("supabase SDK를 불러오지 못했어요 (CDN 차단·오프라인)"));
+    document.head.appendChild(tag);
+  });
+}
+async function cloudStart() {
+  if (!CLOUD.on) { renderAccount(); paintAll(); return; }
+  if ((typeof navigator !== "undefined") && navigator.onLine === false) {
+    syncFail(new Error("offline"));
+    paintAll();
+    return;
+  }
+  try {
+    const sdk = await loadSDK();
+    sb = sdk.createClient(SUPA_URL, SUPA_KEY, {
+      auth: {
+        persistSession: true,
+        autoRefreshToken: true,
+        detectSessionInUrl: true,
+        flowType: "implicit",
+        storageKey: "ramenDex.auth"
+      }
+    });
+    const got = await sb.auth.getSession();
+    session = (got && got.data && got.data.session) ? got.data.session : null;
+    sb.auth.onAuthStateChange((evt, next) => {
+      const prevId = cloudUser() ? cloudUser().id : null;
+      session = next || null;
+      const nextId = cloudUser() ? cloudUser().id : null;
+      if (prevId === nextId) { renderAccount(); renderAuth(); return; }
+      if (nextId) cloudAfterSignIn();
+      else cloudAfterSignOut();
+    });
+    CLOUD.ready = true;
+    await pullAll();
+    await maybeMigrate();
+    applyCloudCopy();
+  } catch (e) {
+    CLOUD.ready = false;
+    syncFail(e);
+  }
+  renderAccount();
+  paintAll();
+}
+let signingIn = false;
+async function cloudAfterSignIn() {
+  if (signingIn) return;
+  signingIn = true;
+  CLOUD.linkSent = false;
+  renderAuth();
+  try {
+    await pullAll();
+    await maybeMigrate();
+    applyCloudCopy();
+    paintAll();
+    if (el.authSheet && el.authSheet.classList.contains("open")) closeAuth();
+    toast(t("authSignedIn").replace("{name}", authorName()));
+  } finally {
+    signingIn = false;
+  }
+}
+function cloudAfterSignOut() {
+  clearLocalCache();
+  resetUserData();
+  applyCloudCopy();
+  renderAuth();
+  paintAll();
+  pullAll().then(paintAll).catch(syncFail);
+  toast(t("authSignedOut"));
+}
+function resetUserData() {
+  store.reviews = {};
+  store.top5 = [];
+  store.peerReviews = {};
+  store.t5Agg = {};
+  store.petition = {cheers:{}, memos:{}, counts:{}};
+  store.olympics = {history:[]};
+  store.pending = [];
+  store.approved = [];
+  store.rejected = [];
+  store.adminOk = false;
+  store.adminSkip = false;
+  CLOUD.admin = false;
+  CLOUD.email = "";
+}
+function clearLocalCache() {
+  [LS3, LS2, LS1].forEach(k => { try { localStorage.removeItem(k); } catch (e) {} });
+}
+
+/* ---------- 읽기 ---------- */
+async function pullAll() {
+  if (!sb) return;
+  const u = cloudUser();
+  const uid = u ? u.id : null;
+  try {
+    const jobs = [
+      sb.from("ramen_items").select("*").order("sort_no", {ascending:true}).order("created_at", {ascending:true}),
+      sb.from("ramen_reviews").select("id,item_id,user_id,author_name,stars,heat,body,taste,created_at").order("created_at", {ascending:false}).limit(5000),
+      sb.from("user_top5").select("user_id,item_id,rank,weight"),
+      sb.from("discontinued_vote_counts").select("disc_id,votes"),
+      sb.from("discontinued_memos").select("disc_id,author_name,body,created_at").order("created_at", {ascending:true}).limit(2000)
+    ];
+    if (uid) jobs.push(sb.from("discontinued_votes").select("disc_id").eq("user_id", uid));
+    if (uid) jobs.push(sb.from("olympics_history").select("winner_id,winner_name_ko,winner_name_en,cat,size,created_at").eq("user_id", uid).order("created_at", {ascending:false}).limit(40));
+    const out = await Promise.all(jobs);
+    const itemsR = out[0], revsR = out[1], t5R = out[2], votesR = out[3], memosR = out[4];
+    const mineVotesR = uid ? out[5] : null;
+    const olyR = uid ? out[6] : null;
+    if (itemsR.error) throw itemsR.error;
+    applyItems(itemsR.data || []);
+    if (!revsR.error) applyReviews(revsR.data || [], uid);
+    else syncFail(revsR.error);
+    if (!t5R.error) applyTop5(t5R.data || [], uid);
+    if (!votesR.error) applyVoteCounts(votesR.data || []);
+    if (!memosR.error) applyMemos(memosR.data || []);
+    if (mineVotesR && !mineVotesR.error) applyMyVotes(mineVotesR.data || []);
+    if (olyR && !olyR.error) applyOlympics(olyR.data || []);
+    CLOUD.ready = true;
+    CLOUD.error = "";
+    await loadAdmin();
+  } catch (e) {
+    syncFail(e);
+  }
+}
+function applyItems(rows) {
+  if (!rows || !rows.length) return;
+  const list = [];
+  rows.forEach(r => { const it = rowToItem(r); if (it) list.push(it); });
+  if (!list.length) return;
+  RAMEN.length = 0;
+  list.forEach(it => RAMEN.push(it));
+}
+function rowToItem(r) {
+  if (!r || !r.id) return null;
+  const cat = REPORT_CATS.indexOf(r.cat) >= 0 ? r.cat : "soup";
+  const fmts = (Array.isArray(r.formats) ? r.formats : []).filter(f => f === "bag" || f === "cup");
+  const dflt = DEFAULT_TASTE[cat] || DEFAULT_TASTE.soup;
+  const taste = {};
+  AXES.forEach(ax => {
+    const raw = (r.taste && typeof r.taste === "object") ? Number(r.taste[ax.k]) : NaN;
+    taste[ax.k] = isFinite(raw) ? Math.max(0, Math.min(5, Math.round(raw))) : (dflt[ax.k] || 3);
+  });
+  const price = {};
+  if (r.price && typeof r.price === "object") {
+    ["bag", "cup"].forEach(f => {
+      const v = Number(r.price[f]);
+      if (isFinite(v) && v > 0) price[f] = Math.round(v);
+    });
+  }
+  const pts = (r.points && typeof r.points === "object") ? r.points : {};
+  const seeds = Array.isArray(r.reviews_seed) ? r.reviews_seed : [];
+  return {
+    id: String(r.id),
+    name: {ko: String(r.name_ko || ""), en: String(r.name_en || r.name_ko || "")},
+    brand: {ko: String(r.brand_ko || ""), en: String(r.brand_en || r.brand_ko || "")},
+    cat: cat,
+    formats: fmts.length ? fmts : ["bag"],
+    posterUrl: String(r.poster_url || ""),
+    posterFrom: String(r.poster_from || ""),
+    posterFit: r.poster_fit ? String(r.poster_fit) : undefined,
+    tone: String(r.tone || "#222226"),
+    taste: taste,
+    price: price,
+    desc: {ko: String(r.desc_ko || ""), en: String(r.desc_en || r.desc_ko || "")},
+    points: {ko: Array.isArray(pts.ko) ? pts.ko : [], en: Array.isArray(pts.en) ? pts.en : []},
+    reviews: seeds.map(s => ({
+      u: String(s && s.u ? s.u : ""),
+      s: Number(s && s.s) || 0,
+      sp: Number(s && s.sp) || 1,
+      t: {
+        ko: String(s && s.t && s.t.ko ? s.t.ko : ""),
+        en: String(s && s.t && (s.t.en || s.t.ko) ? (s.t.en || s.t.ko) : "")
+      }
+    })),
+    releasedAt: r.released_at ? String(r.released_at).slice(0, 10) : "",
+    user: r.source === "submission"
+  };
+}
+function applyReviews(rows, uid) {
+  if (uid) store.reviews = {};
+  store.peerReviews = {};
+  rows.forEach(r => {
+    if (!r || !r.item_id) return;
+    const id = String(r.item_id);
+    const stars = Math.max(0, Math.min(5, Math.round(Number(r.stars) || 0)));
+    const heat = Math.max(0, Math.min(5, Math.round(Number(r.heat) || 0)));
+    const at = Date.parse(r.created_at) || 0;
+    if (uid && r.user_id === uid) {
+      const own = store.reviews[id] || (store.reviews[id] = []);
+      own.push({
+        id: String(r.id), s: stars, sp: heat, t: String(r.body || ""),
+        taste: (r.taste && typeof r.taste === "object") ? r.taste : undefined, at: at
+      });
+    } else {
+      const peers = store.peerReviews[id] || (store.peerReviews[id] = []);
+      peers.push({
+        u: String(r.author_name || (store.lang === "en" ? "Someone" : "어떤 이")),
+        s: stars, sp: heat, t: {ko: String(r.body || ""), en: String(r.body || "")}, peer: true, at: at
+      });
+    }
+  });
+}
+function applyTop5(rows, uid) {
+  const agg = {};
+  rows.forEach(r => {
+    if (!r || !r.item_id) return;
+    const id = String(r.item_id);
+    agg[id] = (agg[id] || 0) + (Number(r.weight) || 0);
+  });
+  store.t5Agg = agg;
+  if (!uid) return;
+  const mine = rows.filter(r => r && r.user_id === uid)
+    .sort((a, b) => (Number(a.rank) || 9) - (Number(b.rank) || 9))
+    .map(r => String(r.item_id));
+  store.top5 = mine.filter(id => !!find(id)).slice(0, 5);
+}
+function applyVoteCounts(rows) {
+  const counts = {};
+  rows.forEach(r => {
+    if (!r || !r.disc_id) return;
+    counts[String(r.disc_id)] = Number(r.votes) || 0;
+  });
+  store.petition.counts = counts;
+}
+function applyMyVotes(rows) {
+  const cheers = {};
+  rows.forEach(r => {
+    if (r && r.disc_id && DISC.some(d => d.id === r.disc_id)) cheers[String(r.disc_id)] = true;
+  });
+  store.petition.cheers = cheers;
+}
+function applyMemos(rows) {
+  const map = {};
+  rows.forEach(r => {
+    if (!r || !r.disc_id) return;
+    const id = String(r.disc_id);
+    if (!DISC.some(d => d.id === id)) return;
+    const list = map[id] || (map[id] = []);
+    list.push({
+      t: String(r.body || "").slice(0, 60),
+      d: String(r.created_at || "").slice(0, 10),
+      u: String(r.author_name || "")
+    });
+  });
+  const cur = (store.petition.memos && typeof store.petition.memos === "object") ? store.petition.memos : {};
+  Object.keys(cur).forEach(id => {
+    if (!map[id]) map[id] = [];
+    map[id] = map[id].concat(cur[id] || []);
+  });
+  Object.keys(map).forEach(id => {
+    const seen = {};
+    const out = [];
+    map[id].forEach(m => {
+      const key = String(m.t || "") + "|" + String(m.d || "");
+      if (!m || !m.t || seen[key]) return;
+      seen[key] = 1;
+      out.push({t: String(m.t).slice(0, 60), d: String(m.d || "").slice(0, 10), u: String(m.u || "")});
+    });
+    map[id] = out.slice(-5);
+  });
+  store.petition.memos = map;
+}
+function applyOlympics(rows) {
+  const list = [];
+  rows.forEach(r => {
+    if (!r || !r.winner_id) return;
+    list.push({
+      w: String(r.winner_id),
+      n: {ko: String(r.winner_name_ko || ""), en: String(r.winner_name_en || r.winner_name_ko || "")},
+      c: ["all", "soup", "stir"].indexOf(r.cat) >= 0 ? r.cat : "all",
+      s: Number(r.size) || 8,
+      at: Date.parse(r.created_at) || Date.now()
+    });
+  });
+  store.olympics.history = list.slice(0, 40);
+}
+
+/* ---------- 관리자 ---------- */
+function rowToReport(r) {
+  if (!r) return null;
+  const fmts = (Array.isArray(r.formats) ? r.formats : []).filter(f => f === "bag" || f === "cup");
+  return {
+    id: String(r.id || ""),
+    name: String(r.name || "").slice(0, 24),
+    brand: String(r.brand || "").slice(0, 12),
+    formats: fmts.length ? fmts : ["bag"],
+    cat: REPORT_CATS.indexOf(r.cat) >= 0 ? r.cat : "soup",
+    releasedAt: r.released_at ? String(r.released_at).slice(0, 10) : "",
+    desc: String(r.desc || "").slice(0, 80),
+    posterUrl: /^https?:\/\//i.test(String(r.poster_url || "")) ? String(r.poster_url) : "",
+    at: Date.parse(r.created_at) || Date.now()
+  };
+}
+async function loadAdmin() {
+  const u = cloudUser();
+  CLOUD.email = (u && u.email) ? String(u.email) : "";
+  CLOUD.admin = false;
+  if (!u) { store.pending = []; return; }
+  try {
+    const res = await sb.rpc("is_admin");
+    CLOUD.admin = !res.error && res.data === true;
+    if (res.error && window.console) console.warn("[ramen] is_admin:", res.error.message);
+  } catch (e) {
+    CLOUD.admin = false;
+  }
+  if (CLOUD.admin) await loadPending();
+  else store.pending = [];
+}
+async function loadPending() {
+  if (!cloudLive() || !CLOUD.admin) return;
+  const res = await sb.from("ramen_submissions").select("*").eq("status", "pending").order("created_at", {ascending:false});
+  if (res.error) { syncFail(res.error); return; }
+  const list = [];
+  (res.data || []).forEach(r => { const rep = rowToReport(r); if (rep && rep.id) list.push(rep); });
+  store.pending = list;
+  renderAdminBadge();
+  if (el.adminSheet && el.adminSheet.classList.contains("open")) renderAdminShell();
+}
+async function cloudApprove(id) {
+  const rep = store.pending.filter(r => r.id === id)[0] || null;
+  if (!cloudLive() || !CLOUD.admin) { toast(t("adNoAdmin")); return; }
+  const res = await sb.rpc("approve_submission", {p_id:id});
+  if (res.error) { toast(t("adApproveFail")); syncFail(res.error); return; }
+  await pullAll();
+  if (!ui.heroId) pickHero();
+  refreshAfterApproval();
+  renderAdmin();
+  toast(t("adApproved").replace("{name}", rep ? rep.name : "").replace("{n}", String(RAMEN.length)));
+}
+async function cloudReject(id) {
+  const rep = store.pending.filter(r => r.id === id)[0] || null;
+  if (!cloudLive() || !CLOUD.admin) { toast(t("adNoAdmin")); return; }
+  const res = await sb.rpc("reject_submission", {p_id:id});
+  if (res.error) { toast(t("adRejectFail")); syncFail(res.error); return; }
+  await loadPending();
+  renderAdmin();
+  toast(t("adRejected").replace("{name}", rep ? rep.name : ""));
+}
+
+/* ---------- 쓰기 ---------- */
+async function cloudUpsertReview(itemId, rec) {
+  const u = cloudUser();
+  if (!cloudLive() || !u) return;
+  const row = {
+    id: String(rec.id), item_id: String(itemId), user_id: u.id, author_name: authorName(),
+    stars: rec.s, heat: rec.sp, body: String(rec.t || "").slice(0, 200),
+    taste: rec.taste || null, created_at: new Date(rec.at || Date.now()).toISOString()
+  };
+  const res = await sb.from("ramen_reviews").upsert(row, {onConflict:"id"});
+  if (res.error) syncFail(res.error);
+}
+async function cloudDeleteReview(id) {
+  const u = cloudUser();
+  if (!cloudLive() || !u) return;
+  const res = await sb.from("ramen_reviews").delete().eq("id", String(id)).eq("user_id", u.id);
+  if (res.error) syncFail(res.error);
+}
+async function cloudSaveTop5(list) {
+  const u = cloudUser();
+  if (!cloudLive() || !u) return;
+  const ids = (list || []).filter(id => !!find(id)).slice(0, 5);
+  const del = await sb.from("user_top5").delete().eq("user_id", u.id);
+  if (del.error) { syncFail(del.error); return; }
+  if (ids.length) {
+    const rows = ids.map((id, i) => ({user_id: u.id, item_id: id, rank: i + 1, weight: T5W[i]}));
+    const ins = await sb.from("user_top5").insert(rows);
+    if (ins.error) { syncFail(ins.error); return; }
+  }
+  const all = await sb.from("user_top5").select("user_id,item_id,rank,weight");
+  if (!all.error) applyTop5(all.data || [], u.id);
+  renderRank();
+  renderTop5Badge();
+}
+async function cloudSetCheer(id, on) {
+  const u = cloudUser();
+  if (!cloudLive() || !u) return;
+  if (on) {
+    const res = await sb.from("discontinued_votes").upsert({disc_id:id, user_id:u.id}, {onConflict:"disc_id,user_id"});
+    if (res.error) syncFail(res.error);
+  } else {
+    const res = await sb.from("discontinued_votes").delete().eq("disc_id", id).eq("user_id", u.id);
+    if (res.error) syncFail(res.error);
+  }
+  const counts = await sb.from("discontinued_vote_counts").select("disc_id,votes");
+  if (!counts.error) { applyVoteCounts(counts.data || []); renderPetition(); }
+}
+async function cloudAddMemo(id, txt) {
+  const u = cloudUser();
+  if (!cloudLive() || !u) return;
+  const res = await sb.from("discontinued_memos").insert({disc_id:id, user_id:u.id, author_name:authorName(), body:String(txt).slice(0, 60)});
+  if (res.error) { syncFail(res.error); return; }
+  const rows = await sb.from("discontinued_memos").select("disc_id,author_name,body,created_at").order("created_at", {ascending:true}).limit(2000);
+  if (!rows.error) { applyMemos(rows.data || []); renderPetition(); }
+}
+async function cloudAddOlympic(rec) {
+  const u = cloudUser();
+  if (!cloudLive() || !u || !rec) return;
+  const res = await sb.from("olympics_history").insert({
+    user_id: u.id, winner_id: rec.w,
+    winner_name_ko: rec.n ? rec.n.ko : "", winner_name_en: rec.n ? rec.n.en : "",
+    cat: rec.c, size: rec.s
+  });
+  if (res.error) syncFail(res.error);
+}
+async function cloudClearOlympics() {
+  const u = cloudUser();
+  if (!cloudLive() || !u) return;
+  const res = await sb.from("olympics_history").delete().eq("user_id", u.id);
+  if (res.error) syncFail(res.error);
+}
+async function cloudSubmitReport(rec) {
+  if (!sb) return;
+  const u = cloudUser();
+  const res = await sb.from("ramen_submissions").insert({
+    name: rec.name, brand: rec.brand, formats: rec.formats, cat: rec.cat,
+    released_at: rec.releasedAt ? rec.releasedAt : null,
+    desc: rec.desc, poster_url: rec.posterUrl || "",
+    user_id: u ? u.id : null, reporter_name: authorName(), status: "pending"
+  });
+  if (res.error) { toast(t("rpFail")); syncFail(res.error); return; }
+  closeReport();
+  toast(t("rpDone"));
+  if (CLOUD.admin) loadPending();
+}
+
+/* ---------- 처음 로그인 시 기기 저장분 올리기 ---------- */
+async function maybeMigrate() {
+  const u = cloudUser();
+  if (!cloudLive() || !u || !localSnapshot) return;
+  const key = "ramenDex:cloudMigrated:" + u.id;
+  try { if (localStorage.getItem(key)) return; } catch (e) {}
+  const revIds = Object.keys(localSnapshot.reviews || {});
+  const localTop = localSnapshot.top5 || [];
+  const localCheers = localSnapshot.cheers || [];
+  const haveLocal = revIds.length > 0 || localTop.length > 0 || localCheers.length > 0;
+  const remoteEmpty = myCount() === 0 && (store.top5 || []).length === 0 && Object.keys(store.petition.cheers || {}).length === 0;
+  if (!haveLocal || !remoteEmpty) {
+    try { localStorage.setItem(key, "1"); } catch (e) {}
+    return;
+  }
+  const rows = [];
+  revIds.forEach(itemId => {
+    if (!find(itemId)) return;
+    (localSnapshot.reviews[itemId] || []).forEach(r => {
+      if (!r || typeof r.s !== "number" || r.s < 1) return;
+      rows.push({
+        id: "m" + Math.random().toString(36).slice(2, 10),
+        item_id: itemId, user_id: u.id, author_name: authorName(),
+        stars: Math.max(1, Math.min(5, Math.round(r.s))),
+        heat: Math.max(0, Math.min(5, Math.round(r.sp || 1))),
+        body: String(r.t || "").slice(0, 200),
+        taste: r.taste || null,
+        created_at: new Date(r.at || Date.now()).toISOString()
+      });
+    });
+  });
+  if (rows.length) {
+    const res = await sb.from("ramen_reviews").upsert(rows, {onConflict:"id"});
+    if (res.error) { syncFail(res.error); return; }
+  }
+  const top = localTop.filter(id => !!find(id));
+  if (top.length) await cloudSaveTop5(top);
+  const cheers = localCheers.filter(id => DISC.some(d => d.id === id));
+  if (cheers.length) {
+    const res = await sb.from("discontinued_votes").upsert(cheers.map(id => ({disc_id:id, user_id:u.id})), {onConflict:"disc_id,user_id"});
+    if (res.error) syncFail(res.error);
+  }
+  try { localStorage.setItem(key, "1"); } catch (e) {}
+  await pullAll();
+}
+
+/* ---------- 계정 UI ---------- */
+function renderAccount() {
+  if (!el.acctTxt) return;
+  const u = cloudUser();
+  let label;
+  if (!CLOUD.on) label = t("acctOff");
+  else if (!u) label = t("acctLogin");
+  else label = authorName();
+  el.acctTxt.textContent = label;
+  if (el.acctAv) el.acctAv.textContent = u ? String(authorName()).slice(0, 1) : "·";
+  if (el.acctBtn) {
+    el.acctBtn.classList.toggle("on", !!u);
+    el.acctBtn.classList.toggle("off", !CLOUD.on);
+    el.acctBtn.setAttribute("aria-label", u ? t("acctOpen").replace("{name}", authorName()) : t("authTitle"));
+  }
+}
+function openAuth() {
+  if (!el.authSheet) return;
+  renderAuth();
+  el.authSheet.classList.add("open");
+  el.authSheet.setAttribute("aria-hidden", "false");
+  syncScrollLock();
+  if (el.authInner) el.authInner.scrollTop = 0;
+}
+function closeAuth() {
+  if (!el.authSheet) return;
+  el.authSheet.classList.remove("open");
+  el.authSheet.setAttribute("aria-hidden", "true");
+  syncScrollLock();
+}
+function authHTML() {
+  const u = cloudUser();
+  let head = '<div class="rp-head">' +
+    '<button class="d-close" type="button" data-authclose aria-label="' + esc(t("close")) + '">' + XICON + '</button>' +
+    '<h2 id="auTitle">' + esc(t("authTitle")) + '</h2>' +
+    '<p>' + esc(CLOUD.on ? t("authSubCloud") : t("authSubLocal")) + '</p>' +
+  '</div>';
+  let body = '<div class="rp-body auth-body">';
+  if (!CLOUD.on) {
+    body += '<div class="auth-note">' + esc(t("authLocalNote")) + '</div>' +
+      '<pre class="auth-code">SUPABASE_URL = "https://xxxx.supabase.co"\nSUPABASE_ANON_KEY = "eyJhbGciOi..."</pre>' +
+      '<p class="rp-foot">' + esc(t("authLocalFoot")) + '</p>';
+  } else if (u) {
+    const meta = u.user_metadata || {};
+    const provider = (u.app_metadata && u.app_metadata.provider) ? String(u.app_metadata.provider) : (meta.provider || "email");
+    const myReviews = myCount();
+    const myTop = top5List().length;
+    const myCheers = myCheerCount();
+    body += '<div class="auth-user">' +
+      '<span class="auth-av">' + esc(String(authorName()).slice(0, 1)) + '</span>' +
+      '<span class="auth-who"><b>' + esc(authorName()) + '</b>' +
+        '<span>' + esc(u.email || provider) + '</span></span>' +
+      (CLOUD.admin ? '<span class="auth-badge adm">' + esc(t("authAdminBadge")) + '</span>' : '<span class="auth-badge">' + esc(provider) + '</span>') +
+    '</div>' +
+    '<div class="auth-stats">' + esc(t("authStats").replace("{r}", String(myReviews)).replace("{t}", String(myTop)).replace("{c}", String(myCheers))) + '</div>' +
+    (CLOUD.error ? '<div class="auth-err">' + esc(t("authError").replace("{msg}", CLOUD.error)) + '</div>' : '') +
+    '<button class="auth-btn ghost" type="button" data-auth="signout">' + esc(t("authSignOut")) + '</button>' +
+    (CLOUD.admin ? '<button class="auth-btn ghost" type="button" data-auth="admin">' + esc(t("authAdmin")) + '</button>' : '');
+  } else {
+    body +=
+      '<button class="auth-btn google" type="button" data-auth="google">' +
+        '<span class="auth-ico" aria-hidden="true">G</span>' + esc(t("authGoogle")) + '</button>' +
+      '<button class="auth-btn kakao" type="button" data-auth="kakao">' +
+        '<span class="auth-ico" aria-hidden="true">K</span>' + esc(t("authKakao")) + '</button>' +
+      '<div class="auth-or"><span>' + esc(t("authOr")) + '</span></div>' +
+      '<label class="rp-field"><span class="rp-lab">' + esc(t("authEmailLbl")) + '</span>' +
+        '<input class="rp-in" id="authEmail" type="email" inputmode="email" autocomplete="email" placeholder="' + esc(t("authEmailPh")) + '" value="' + esc(CLOUD.email) + '"></label>' +
+      '<button class="auth-btn mail" type="button" data-auth="email"' + (CLOUD.busy ? " disabled" : "") + '>' + esc(CLOUD.busy ? t("authSending") : t("authEmailGo")) + '</button>' +
+      '<p class="rp-hint">' + esc(t("authEmailHint")) + '</p>' +
+      (CLOUD.linkSent ? '<div class="auth-ok">' + esc(t("authLinkSent").replace("{email}", CLOUD.sentTo || CLOUD.email)) + '</div>' : '') +
+      (CLOUD.error ? '<div class="auth-err">' + esc(t("authError").replace("{msg}", CLOUD.error)) + '</div>' : '');
+  }
+  body += '</div>';
+  return head + body;
+}
+function renderAuth() {
+  if (!el.authInner) return;
+  el.authInner.innerHTML = authHTML();
+}
+async function signInOAuth(provider) {
+  if (!cloudLive()) { toast(t(CLOUD.on ? "cloudFail" : "cloudOff")); return; }
+  const res = await sb.auth.signInWithOAuth({provider: provider, options: {redirectTo: authRedirect()}});
+  if (res && res.error) { toast(res.error.message); syncFail(res.error); }
+}
+async function sendMagicLink() {
+  if (!cloudLive()) { toast(t(CLOUD.on ? "cloudFail" : "cloudOff")); return; }
+  const email = String(CLOUD.email || "").trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { toast(t("authNeedEmail")); return; }
+  CLOUD.busy = true;
+  renderAuth();
+  const res = await sb.auth.signInWithOtp({email: email, options: {emailRedirectTo: authRedirect(), shouldCreateUser: true}});
+  CLOUD.busy = false;
+  if (res.error) { toast(res.error.message); syncFail(res.error); renderAuth(); return; }
+  CLOUD.linkSent = true;
+  CLOUD.sentTo = email;
+  renderAuth();
+  toast(t("linkSent"));
+}
+async function signOutNow() {
+  if (!sb) return;
+  const res = await sb.auth.signOut();
+  if (res && res.error) { toast(res.error.message); return; }
+  renderAuth();
+}
+
+function renderAdminCloud() {
+  if (!el.adminInner) return;
+  if (!CLOUD.on) { renderAdminPin(); return; }
+  const u = cloudUser();
+  if (!u) {
+    el.adminInner.innerHTML = adminHead(t("adSignSub")) +
+      '<div class="rp-body">' +
+        '<p class="rp-hint">' + esc(t("adSignHint")) + '</p>' +
+        '<button class="auth-btn mail" type="button" data-auth="adminlogin">' + esc(t("adSignIn")) + '</button>' +
+      '</div>';
+    return;
+  }
+  if (!CLOUD.admin) {
+    el.adminInner.innerHTML = adminHead(t("adTitle")) +
+      '<div class="rp-body">' +
+        '<p class="rp-hint">' + esc(t("adNoAdmin")) + '</p>' +
+        '<p class="rp-foot">' + esc(t("adNoAdminFoot").replace("{email}", CLOUD.email || "-")) + '</p>' +
+      '</div>';
+    return;
+  }
+  renderAdmin();
+}
+function wireCloud() {
+  if (el.acctBtn) el.acctBtn.addEventListener("click", () => openAuth());
+  if (el.adminInner) {
+    el.adminInner.addEventListener("click", e => {
+      if (e.target.closest("[data-auth]")) { closeAdmin(); openAuth(); }
+    });
+  }
+  if (el.authSheet) {
+    el.authSheet.addEventListener("click", e => {
+      if (e.target === el.authSheet) { closeAuth(); return; }
+      if (e.target.closest("[data-authclose]")) { closeAuth(); return; }
+      const btn = e.target.closest("[data-auth]");
+      if (!btn) return;
+      const act = btn.dataset.auth;
+      if (act === "google") signInOAuth("google");
+      else if (act === "kakao") signInOAuth("kakao");
+      else if (act === "email") sendMagicLink();
+      else if (act === "signout") signOutNow();
+      else if (act === "admin") { closeAuth(); openAdmin(); }
+    });
+  }
+  if (el.authInner) {
+    el.authInner.addEventListener("input", e => {
+      if (e.target && e.target.id === "authEmail") CLOUD.email = e.target.value;
+    });
+    el.authInner.addEventListener("keydown", e => {
+      if (e.key === "Enter" && e.target && e.target.id === "authEmail") { e.preventDefault(); sendMagicLink(); }
+    });
+  }
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && el.authSheet && el.authSheet.classList.contains("open")) closeAuth();
+  });
+}
+function cacheCloud() {
+  el.acctBtn = $("#acctBtn");
+  el.acctTxt = $("#acctTxt");
+  el.acctAv = $("#acctAv");
+  el.authSheet = $("#authSheet");
+  el.authInner = $("#authInner");
+}
+function paintAll() {
+  if (!el.grid) return;
+  renderChrome();
+  renderChips();
+  renderHero();
+  renderList();
+  renderRank();
+  renderPrice();
+  renderTop5();
+  renderTop5Badge();
+  renderPetition();
+  renderAccount();
+  renderAdminBadge();
+  if (openId) renderSheet(true);
+  if (el.adminSheet && el.adminSheet.classList.contains("open")) renderAdminShell();
+  if (ui.tab === "olympics") renderOlympics();
+}
+function applyCloudCopy() {
+  if (!cloudLive()) return;
+  S.foot = ["Ramen Dex · Vercel + Supabase", "Ramen Dex · Vercel + Supabase"];
+  S.footSub = [
+    "리뷰·TOP5·청원·제보·올림픽 기록은 로그인한 계정에 저장되고, 모든 이용자의 평가와 TOP5 가중치가 순위에 함께 합산됩니다.",
+    "Reviews, TOP 5, petitions, reports and draws live in your account; every logged-in user's ratings and TOP 5 weights count toward the ranking."
+  ];
+  S.note = [
+    "등록하면 계정에 저장되고 모든 이용자의 평균 별점과 순위에 바로 반영돼요.",
+    "Saved to your account and counted toward everyone's average and ranking."
+  ];
+  S.petNote = [
+    "공감 수는 모든 이용자의 공감이 합산된 값이에요. 단종 라면은 지금 팔지 않아 최저가 비교와 현역 TOP 5 대상이 아니에요.",
+    "Cheer counts add up every user's cheer. Discontinued ramyun are not sold, so they stay out of the price list and TOP 5."
+  ];
+  S.rpFoot = [
+    "제보는 검수 대기열에 올라가고, 관리자가 승인하면 도감에 등록됩니다.",
+    "Reports go to the review queue and join the dex once an admin approves them."
+  ];
+  S.adFoot = [
+    "승인하면 검색·순위·TOP 5·상세 화면에 바로 반영되고 모든 이용자에게 보입니다.",
+    "Approved items show up in search, ranking, TOP 5 and detail for every user."
+  ];
+  S.olyNote = [
+    "대진과 우승 기록은 계정에 저장되고, 최근 40회까지 남아요. 우승 라면은 8각 맛 지표가 가장 높은 항목으로 코멘트를 붙입니다.",
+    "Draws and champions are saved to your account, up to the last 40 runs. The winning note quotes the bowl's highest 8-axis score."
+  ];
+  if (!cloudUser()) {
+    S.note = [
+      "지금은 이 기기에만 저장돼요. 로그인하면 모든 이용자의 평균과 순위에 반영됩니다.",
+      "Saved on this device only. Sign in to count toward everyone's average and ranking."
+    ];
+  }
+}
+
+/* ---------- persistence ---------- */
+function loadStore() {
+  const read = key => {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return null;
+      const p = JSON.parse(raw);
+      return p && typeof p === "object" ? p : null;
+    } catch (e) { return null; }
+  };
+  let p = read(LS3);
+  if (!p) p = read(LS2);
+  if (!p) p = read(LS1);
+  if (!p) { seedPending(); return; }
+  if (p.lang === "en" || p.lang === "ko") store.lang = p.lang;
+  if (p.reviews && typeof p.reviews === "object") store.reviews = p.reviews;
+  if (Array.isArray(p.top5)) store.top5 = p.top5.filter(id => typeof id === "string").slice(0, 5);
+  if (p.petition && typeof p.petition === "object") {
+    const pt = p.petition;
+    if (pt.cheers && typeof pt.cheers === "object") {
+      Object.keys(pt.cheers).forEach(k => { if (pt.cheers[k] && DISC.some(d => d.id === k)) store.petition.cheers[k] = true; });
+    }
+    if (pt.memos && typeof pt.memos === "object") {
+      Object.keys(pt.memos).forEach(k => {
+        if (!DISC.some(d => d.id === k) || !Array.isArray(pt.memos[k])) return;
+        store.petition.memos[k] = pt.memos[k]
+          .filter(m => m && typeof m.t === "string")
+          .map(m => ({t:String(m.t).slice(0, 60), d:String(m.d || "").slice(0, 10)}))
+          .slice(-5);
+      });
+    }
+  }
+  if (p.olympics && Array.isArray(p.olympics.history)) {
+    store.olympics.history = p.olympics.history.filter(h => h && typeof h.w === "string" &&
+      ["all", "soup", "stir"].indexOf(h.c) >= 0 && OLY_SIZES.indexOf(h.s) >= 0)
+      .map(h => ({
+        w: h.w,
+        n: {ko: String((h.n && h.n.ko) || "").slice(0, 40), en: String((h.n && h.n.en) || "").slice(0, 60)},
+        c: h.c, s: h.s, at: typeof h.at === "number" ? h.at : Date.now()
+      })).slice(0, 40);
+  }
+  if (Array.isArray(p.pending)) {
+    store.pending = p.pending.map(cleanReport).filter(Boolean);
+  } else {
+    seedPending();
+  }
+  if (Array.isArray(p.approved)) store.approved = p.approved.map(cleanReport).filter(Boolean);
+  if (Array.isArray(p.rejected)) {
+    store.rejected = p.rejected.filter(x => x && typeof x.id === "string")
+      .map(x => ({id: x.id, name: String(x.name || "").slice(0, 24), at: typeof x.at === "number" ? x.at : Date.now()}));
+  }
+  if (p.adminOk === true) store.adminOk = true;
+  if (p.adminSkip === true) store.adminSkip = true;
+  store.approved.forEach(r => { if (r && !find(r.id)) RAMEN.push(reportToItem(r)); });
+}
+function seedPending() {
+  store.pending = seedReports().map(cleanReport).filter(Boolean);
+}
+let storageWarned = false;
+function save() {
+  try {
+    localStorage.setItem(LS3, JSON.stringify({
+      lang: store.lang, reviews: store.reviews, top5: store.top5,
+      petition: {cheers: store.petition.cheers, memos: store.petition.memos},
+      olympics: store.olympics,
+      pending: store.pending, approved: store.approved, rejected: store.rejected,
+      adminOk: store.adminOk, adminSkip: store.adminSkip
+    }));
+  }
+  catch (e) {
+    if (!storageWarned) {
+      storageWarned = true;
+      if (el.toast) toast(t("noStore"));
+    }
+  }
+}
+function mineOf(id) {
+  const list = store.reviews[id];
+  if (!Array.isArray(list)) return [];
+  return list.filter(r => r && typeof r.s === "number" && r.s >= 1 && r.s <= 5);
+}
+function myCount() {
+  return Object.keys(store.reviews).reduce((n, k) => n + mineOf(k).length, 0);
+}
+function peerOf(id) {
+  const list = (store.peerReviews && store.peerReviews[id]) ? store.peerReviews[id] : [];
+  return list.filter(r => r && typeof r.s === "number");
+}
+function allReviews(item) {
+  const base = item.reviews.map(r => ({u:r.u, s:r.s, sp:r.sp, t:r.t, base:true}));
+  return mineOf(item.id).concat(peerOf(item.id)).concat(base);
+}
+function avgOf(item) {
+  const rs = allReviews(item);
+  if (!rs.length) return 0;
+  return rs.reduce((a, r) => a + r.s, 0) / rs.length;
+}
+
+/* ---------- taste axes ---------- */
+const axName = ax => (lang() ? ax.en : ax.ko);
+const axShort = ax => (lang() ? ax.se : ax.sk);
+function tasteCopy(t2) {
+  const o = {};
+  AXES.forEach(a => { o[a.k] = t2[a.k]; });
+  return o;
+}
+function tasteDiffers(a, b) {
+  if (!a || !b) return false;
+  for (let i = 0; i < AXES.length; i++) if (a[AXES[i].k] !== b[AXES[i].k]) return true;
+  return false;
+}
+
+/* ---------- icons & illustration ---------- */
+const FLAME = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.1c0 0-6.7 6.7-6.7 12a6.7 6.7 0 0 0 13.4 0C18.7 8.8 12 2.1 12 2.1Zm0 7c0 0-2.9 3.1-2.9 5.4a2.9 2.9 0 0 0 5.8 0c0-2.3-2.9-5.4-2.9-5.4Z"/></svg>';
+const XICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const GLOBE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 2.6 15 0 18-2.6-3-2.6-15.5 0-18Z"/></svg>';
+const INFO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>';
+const CHEV = '<svg class="chev" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+const BAG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10c1.15 0 1.9 1.05 1.7 2.1l-1.4 8.6A2 2 0 0 1 15.32 20H8.68a2 2 0 0 1-1.98-1.3L5.3 10.1C5.1 9.05 5.85 8 7 8Z"/><path d="M6.4 8 8 3.6h8L17.6 8"/><path d="M9.2 12.4c1.7 1 3.9 1 5.6 0"/></svg>';
+const CUP_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M6.2 7h11.6l-1.1 12.1a1.8 1.8 0 0 1-1.8 1.6H9.1a1.8 1.8 0 0 1-1.8-1.6L6.2 7Z"/><path d="M5 5.5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1V7H5V5.5Z"/><path d="M9.4 11.4h5.2"/></svg>';
+const EMPTY = '<svg viewBox="0 0 120 120" fill="none" stroke="#C9CDD4" stroke-width="3" stroke-linecap="round"><path d="M18 62h84c0 23-18 36-42 36S18 85 18 62Z" fill="#F4F5F7"/><ellipse cx="60" cy="62" rx="42" ry="10" fill="#ECEEF1"/><path d="M40 52c-6-6 6-9 0-15M60 48c-6-6 6-9 0-15M80 52c-6-6 6-9 0-15"/></svg>';
+
+const BROTH = {
+  soup:    ["#B8112C", "#E2543F"],
+  stir:    ["#9E3317", "#D9612C"],
+  mix:     ["#AE1F2B", "#DF4A40"],
+  jjajang: ["#4F311C", "#8A5A34"]
+};
+function bowl(item, size) {
+  const c = BROTH[item.cat] || BROTH.soup;
+  const k = "k" + (++uid);
+  const s = size || 70;
+  return '<svg viewBox="0 0 120 120" width="' + s + '" height="' + s + '" aria-hidden="true">' +
+    '<defs>' +
+      '<linearGradient id="rim' + k + '" x1="0" y1="0" x2="0.3" y2="1">' +
+        '<stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EFDDC7"/></linearGradient>' +
+      '<linearGradient id="br' + k + '" x1="0.1" y1="0" x2="0.9" y2="1">' +
+        '<stop offset="0" stop-color="' + c[1] + '"/><stop offset="1" stop-color="' + c[0] + '"/></linearGradient>' +
+    '</defs>' +
+    '<g stroke="#C99565" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.5">' +
+      '<path d="M44 30c-6-6 6-10 0-17"/><path d="M60 26c-6-6 6-10 0-17"/><path d="M76 30c-6-6 6-10 0-17"/></g>' +
+    '<ellipse cx="60" cy="106" rx="31" ry="5" fill="#7A4A2A" opacity="0.14"/>' +
+    '<path d="M16 58h88c0 24-19 39-44 39S16 82 16 58Z" fill="url(#rim' + k + ')"/>' +
+    '<path d="M16 58h88c0 4-0.7 7.7-1.9 11H17.9C16.7 65.7 16 62 16 58Z" fill="#F7EADB"/>' +
+    '<ellipse cx="60" cy="58" rx="44" ry="12" fill="#FFFCF7"/>' +
+    '<ellipse cx="60" cy="58" rx="40" ry="10" fill="url(#br' + k + ')"/>' +
+    '<g stroke="#F7D79C" stroke-width="3" fill="none" stroke-linecap="round">' +
+      '<path d="M28 56c6-4 12 3 18-1s12 3 18-1 12 3 18-1"/>' +
+      '<path d="M31 62c6-4 12 3 18-1s12 3 18-1 11 3 17-1"/>' +
+      '<path d="M37 68c7-3 12 2 19-2s12 3 17-1"/></g>' +
+    '<ellipse cx="45" cy="55" rx="10" ry="8" fill="#FFFDF3" stroke="#F0DEC0" stroke-width="1.4"/>' +
+    '<circle cx="45" cy="55" r="4.4" fill="#F2A13A"/>' +
+    '<g fill="#4E9A4F">' +
+      '<rect x="65" y="49" width="9" height="3" rx="1.5" transform="rotate(-14 69 50)"/>' +
+      '<rect x="72" y="57" width="8" height="3" rx="1.5" transform="rotate(20 76 58)"/>' +
+      '<rect x="33" y="64" width="7" height="3" rx="1.5" transform="rotate(-22 36 65)"/></g>' +
+    '<path d="M62 63c5-2 9 0 10 3-4 2-8 1-10-3Z" fill="#C4122F"/>' +
+    '<g stroke="#C9A176" stroke-width="2.6" stroke-linecap="round" opacity="0.85">' +
+      '<path d="M100 10 84 46"/><path d="M108 15 92 48"/></g>' +
+    '</svg>';
+}
+/* ---------- poster ---------- */
+const ONERR = "onerror=\"this.closest('.poster').classList.add('p-fail')\"";
+function posterHTML(item, opts) {
+  const o = opts || {};
+  const tone = item.tone || "#222226";
+  const name = item.name[store.lang];
+  const cls = "poster" + (o.cls ? " " + o.cls : "") + (item.posterUrl ? "" : " p-fail");
+  let h = '<span class="' + cls + '" style="--tone:' + esc(tone) + '">' +
+    '<span class="p-art" aria-hidden="true"><span class="p-initial">' + esc(name) + '</span></span>';
+  if (item.posterUrl) {
+    const fit = item.posterFit === "contain" ? "contain" : "cover";
+    h += '<img class="p-img" style="object-fit:' + fit + '" src="' + esc(item.posterUrl) + '" alt="' + esc(name + " " + t("posterAlt")) +
+      '" loading="lazy" decoding="async" referrerpolicy="no-referrer" ' + ONERR + '>';
+  }
+  if (isNewItem(item) && o.newTag !== false) h += '<span class="p-new">' + esc(t("badgeNew")) + '</span>';
+  return h + '</span>';
+}
+function flames(n) {
+  let out = "";
+  for (let i = 1; i <= 5; i++) out += '<span style="color:' + (i <= n ? "#E0492D" : "#EADCCB") + '">' + FLAME + '</span>';
+  return out;
+}
+function starRow(v) {
+  const pct = Math.max(0, Math.min(100, (v / 5) * 100));
+  return '<span style="position:relative;display:inline-block;color:#DCDFE4;letter-spacing:1px;font-size:12px;line-height:1">' +
+    '★★★★★<span style="position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:#F2A33C;width:' + pct.toFixed(1) + '%">★★★★★</span></span>';
+}
+function fmtPills(item, big) {
+  const cls = "fmt-pill" + (big ? " big" : "");
+  let out = '<span class="fmt">';
+  if (item.formats.indexOf("bag") >= 0) out += '<span class="' + cls + ' bag">' + BAG_ICON + '<span>' + t("fmtBag") + '</span></span>';
+  if (item.formats.indexOf("cup") >= 0) out += '<span class="' + cls + ' cup">' + CUP_ICON + '<span>' + t("fmtCup") + '</span></span>';
+  return out + '</span>';
+}
+
+/* ---------- price offers (sample) ---------- */
+function offersFor(item, fmt) {
+  const base = item.price[fmt];
+  if (!base) return [];
+  const out = SITES.map(s => {
+    const jitter = 0.96 + (hash32(item.id + fmt + s.ko) % 7) / 100;
+    const unit = Math.max(200, Math.round(base * s.f * jitter / 10) * 10);
+    const count = s.pack[fmt];
+    return {site: lang() ? s.en : s.ko, count: count, unit: unit, price: unit * count};
+  });
+  out.sort((a, b) => a.unit - b.unit);
+  return out;
+}
+function bestOffer(item, fmt) {
+  const o = offersFor(item, fmt);
+  return o.length ? o[0] : null;
+}
+function cheapest(item) {
+  let best = null;
+  item.formats.forEach(f => {
+    const o = bestOffer(item, f);
+    if (o && (!best || o.unit < best.unit)) best = {unit:o.unit, fmt:f, site:o.site, count:o.count, price:o.price};
+  });
+  return best;
+}
+
+/* ---------- my top 5 ---------- */
+const T5W = [5, 4, 3, 2, 1];
+function top5List() {
+  const raw = Array.isArray(store.top5) ? store.top5 : [];
+  const out = [];
+  for (let i = 0; i < raw.length && out.length < 5; i++) {
+    const id = raw[i];
+    if (!find(id)) continue;
+    if (out.indexOf(id) >= 0) continue;
+    out.push(id);
+  }
+  return out;
+}
+function top5Rank(id) {
+  const i = top5List().indexOf(id);
+  return i < 0 ? 0 : i + 1;
+}
+function top5Weight(id) {
+  const r = top5Rank(id);
+  return r ? T5W[r - 1] : 0;
+}
+
+/* ---------- ranking (sample) ---------- */
+function baseScore(item, periodId) {
+  const p = PERIODS.filter(x => x.id === periodId)[0] || PERIODS[0];
+  const avg = avgOf(item), n = allReviews(item).length;
+  const noise = (hash32(item.id + ":" + periodId) % 1000) / 1000;
+  return avg * 10 + Math.min(n, 30) * 0.3 + noise * p.w;
+}
+/* 클라우드 모드에서는 모든 이용자의 TOP5 가중치 합계가 점수에 더해진다 */
+function top5AggWeight(id) {
+  if (cloudLive()) return ((store.t5Agg && store.t5Agg[id]) || 0) + (session ? 0 : top5Weight(id));
+  return top5Weight(id);
+}
+function scoreOf(item, periodId) {
+  return baseScore(item, periodId) + top5AggWeight(item.id);
+}
+function rankRows(periodId, catId) {
+  const cat = catId || "all";
+  const byScore = (a, b) => (b.score - a.score) || (avgOf(b.it) - avgOf(a.it)) || (a.it.name.ko < b.it.name.ko ? -1 : 1);
+  const pool = RAMEN.filter(it => inRankCat(it, cat));
+  const rows = pool.map(it => ({it:it, score:scoreOf(it, periodId)}));
+  rows.sort(byScore);
+  const prev = pool.map(it => ({it:it, score:baseScore(it, periodId + "p")}));
+  prev.sort(byScore);
+  const prevRank = {};
+  prev.forEach((r, i) => { prevRank[r.it.id] = i + 1; });
+  return rows.map((r, i) => ({it:r.it, rank:i + 1, score:r.score, weight:top5Weight(r.it.id),
+    t5:top5Rank(r.it.id), heat:r.it.taste.heat, delta:(prevRank[r.it.id] || 0) - (i + 1)}));
+}
+/* 국물라면 = cat "soup", 볶음·비빔면 = 국물 없는 면(볶음·비빔·짜장) */
+function inRankCat(item, catId) {
+  if (catId === "soup") return item.cat === "soup";
+  if (catId === "stir") return item.cat === "stir" || item.cat === "mix" || item.cat === "jjajang";
+  return true;
+}
+/* 맵기 순: 8각 지표의 매운맛(spicy = taste.heat) 내림차순, 동점이면 순위 점수 → 평균 별점 */
+function heatRows(periodId) {
+  const rows = RAMEN.map(it => ({it:it, heat:it.taste.heat, score:scoreOf(it, periodId),
+    weight:top5Weight(it.id), t5:top5Rank(it.id)}));
+  rows.sort((a, b) => (b.heat - a.heat) || (b.score - a.score) || (avgOf(b.it) - avgOf(a.it)) ||
+    (a.it.name.ko < b.it.name.ko ? -1 : 1));
+  return rows.map((r, i) => ({it:r.it, rank:i + 1, heat:r.heat, score:r.score, weight:r.weight, t5:r.t5, delta:0}));
+}
+/* 매운맛 5칸 게이지 */
+function heatBar(v) {
+  let s = '<span class="heat-bar" aria-hidden="true">';
+  for (let i = 1; i <= 5; i++) s += '<i class="' + (i <= v ? "on" : "") + '"></i>';
+  return s + '</span>';
+}
+function priceRows(fmt) {
+  return RAMEN.filter(it => !!it.price[fmt])
+    .map(it => ({it:it, offer:bestOffer(it, fmt)}))
+    .filter(r => !!r.offer)
+    .sort((a, b) => (a.offer.unit - b.offer.unit) || (b.it.taste.heat - a.it.taste.heat));
+}
+
+/* ---------- radar chart ---------- */
+const RADAR = {w:300, h:244, cx:150, cy:124, r:74};
+const ALL5 = {heat:5, salt:5, savor:5, nutty:5, sweet:5, body:5, noodle:5, arom:5};
+function axisPoint(i, v) {
+  const ang = (-90 + i * 45) * Math.PI / 180;
+  const rr = RADAR.r * (v / 5);
+  return [RADAR.cx + rr * Math.cos(ang), RADAR.cy + rr * Math.sin(ang)];
+}
+function polyPoints(taste) {
+  const pts = [];
+  for (let i = 0; i < AXES.length; i++) {
+    const p = axisPoint(i, taste[AXES[i].k]);
+    pts.push(p[0].toFixed(1) + "," + p[1].toFixed(1));
+  }
+  return pts.join(" ");
+}
+function radarSVG(a, b) {
+  const C = RADAR;
+  let s = '<svg class="radar-svg" viewBox="0 0 ' + C.w + ' ' + C.h + '" role="img" aria-label="' + esc(t("taste")) + '">';
+  s += '<polygon points="' + polyPoints(ALL5) + '" fill="#FFFCF5" stroke="#E8D5BC" stroke-width="1"/>';
+  for (let l = 2; l <= 4; l++) {
+    const ring = {};
+    AXES.forEach(ax => { ring[ax.k] = l; });
+    s += '<polygon points="' + polyPoints(ring) + '" fill="none" stroke="#F1E4D1" stroke-width="0.8"/>';
+  }
+  for (let i = 0; i < AXES.length; i++) {
+    const p = axisPoint(i, 5);
+    s += '<line x1="' + C.cx + '" y1="' + C.cy + '" x2="' + p[0].toFixed(1) + '" y2="' + p[1].toFixed(1) + '" stroke="#F1E4D1" stroke-width="0.8"/>';
+  }
+  if (b) {
+    s += '<polygon points="' + polyPoints(b) + '" fill="rgba(44,110,143,0.17)" stroke="#2C6E8F" stroke-width="1.7" stroke-linejoin="round"/>';
+    for (let i = 0; i < AXES.length; i++) {
+      const p = axisPoint(i, b[AXES[i].k]);
+      s += '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="2.1" fill="#2C6E8F"/>';
+    }
+  }
+  s += '<polygon points="' + polyPoints(a) + '" fill="rgba(196,18,47,0.20)" stroke="#C4122F" stroke-width="1.9" stroke-linejoin="round"/>';
+  for (let i = 0; i < AXES.length; i++) {
+    const p = axisPoint(i, a[AXES[i].k]);
+    s += '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="2.4" fill="#C4122F"/>';
+  }
+  for (let i = 0; i < AXES.length; i++) {
+    const p = axisPoint(i, 5);
+    const ang = (-90 + i * 45) * Math.PI / 180;
+    const lx = C.cx + (C.r + 16) * Math.cos(ang);
+    const ly = C.cy + (C.r + 15) * Math.sin(ang);
+    const anchor = Math.cos(ang) > 0.35 ? "start" : (Math.cos(ang) < -0.35 ? "end" : "middle");
+    s += '<text x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) + '" text-anchor="' + anchor +
+      '" dy="0.34em" font-size="10" font-weight="700" fill="#7B6555">' + esc(axShort(AXES[i])) + '</text>';
+  }
+  s += '</svg>';
+  return s;
+}
+function cmpTableHTML(item, b) {
+  if (!b) {
+    return '<table class="ctable"><tbody>' + AXES.map(ax =>
+      '<tr><td class="lbl">' + esc(axName(ax)) + '</td><td class="v">' +
+        '<span class="dot a"></span>' + item.taste[ax.k] + '</td></tr>'
+    ).join("") + '</tbody></table>';
+  }
+  return '<table class="ctable"><thead><tr>' +
+      '<th class="lbl">' + esc(t("colAxis")) + '</th>' +
+      '<th>A</th><th>B</th><th>' + esc(t("colDiff")) + '</th></tr></thead><tbody>' +
+    AXES.map(ax => {
+      const va = item.taste[ax.k], vb = b.taste[ax.k], d = va - vb;
+      const dCls = d > 0 ? "d-pos" : (d < 0 ? "d-neg" : "d-zero");
+      const dTxt = d > 0 ? "+" + d : (d < 0 ? String(d) : "–");
+      return '<tr><td class="lbl">' + esc(axName(ax)) + '</td>' +
+        '<td class="v"><span class="dot a"></span>' + va + '</td>' +
+        '<td class="v"><span class="dot b"></span>' + vb + '</td>' +
+        '<td class="d ' + dCls + '">' + dTxt + '</td></tr>';
+    }).join("") + '</tbody></table>';
+}
+function tasteHTML(item) {
+  const b = ui.compareId ? find(ui.compareId) : null;
+  const opts = RAMEN.filter(r => r.id !== item.id)
+    .slice().sort((x, y) => (x.name[store.lang] < y.name[store.lang] ? -1 : 1))
+    .map(r => '<option value="' + r.id + '"' + (ui.compareId === r.id ? " selected" : "") + '>' + esc(r.name[store.lang]) + '</option>').join("");
+  return '<div class="radar-card">' +
+    '<div class="radar-top"><div class="legend">' +
+      '<span class="a"><i></i>' + esc(shortName(item.name[store.lang])) + '</span>' +
+      '<span class="b" id="legendB"><i></i>' + esc(b ? shortName(b.name[store.lang]) : t("legendB")) + '</span>' +
+    '</div></div>' +
+    '<div id="chartWrap">' + radarSVG(item.taste, b ? b.taste : null) + '</div>' +
+    '<div class="cmp-row"><label for="cmpSel">' + esc(t("compareLbl")) + '</label>' +
+      '<select class="sel" id="cmpSel"><option value="">' + esc(t("compareNone")) + '</option>' + opts + '</select></div>' +
+    '<div id="tblWrap">' + cmpTableHTML(item, b) + '</div>' +
+    '<p class="cmp-empty" id="cmpEmpty"' + (b ? ' hidden' : '') + '>' + esc(t("cmpEmpty")) + '</p>' +
+  '</div>';
+}
+function shortName(n) {
+  const str = String(n);
+  return str.length > 14 ? str.slice(0, 13) + "…" : str;
+}
+function unitShort(f) {
+  return t(f === "cup" ? "perCupShort" : "perBagShort");
+}
+
+/* ---------- 신제품 판정 (출시 90일) ---------- */
+const NEW_DAYS = 90;
+function refNow() {
+  const ov = (typeof window !== "undefined" && window.RAMEN_TODAY) ? String(window.RAMEN_TODAY) : "";
+  if (ov) {
+    const d0 = new Date(ov + "T00:00:00");
+    if (!isNaN(d0.getTime())) return d0;
+  }
+  return new Date();
+}
+function parseReleased(s) {
+  if (!s) return null;
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(String(s).trim());
+  if (!m) return null;
+  const d = new Date(Number(m[1]), Number(m[2]) - 1, m[3] ? Number(m[3]) : 1);
+  return isNaN(d.getTime()) ? null : d;
+}
+function daysSinceRelease(item) {
+  const d = parseReleased(item && item.releasedAt);
+  if (!d) return Infinity;
+  const now = refNow();
+  const a = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  const b = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  return Math.round((b - a) / 86400000);
+}
+function isNewItem(item) {
+  const n = daysSinceRelease(item);
+  return n >= 0 && n <= NEW_DAYS;
+}
+function fmtReleased(s) {
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(String(s == null ? "" : s).trim());
+  if (!m) return "";
+  return m[1] + "." + m[2] + (m[3] ? "." + m[3] : "");
+}
+
+/* ---------- 이용자 제보 · 관리자 승인 ---------- */
+const REPORT_CATS = ["soup", "stir", "mix", "jjajang"];
+const DEFAULT_TASTE = {
+  soup:    {heat:3, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:3},
+  stir:    {heat:4, salt:3, savor:3, nutty:2, sweet:3, body:4, noodle:4, arom:3},
+  mix:     {heat:3, salt:4, savor:3, nutty:2, sweet:3, body:3, noodle:4, arom:3},
+  jjajang: {heat:1, salt:4, savor:4, nutty:3, sweet:3, body:4, noodle:4, arom:2}
+};
+const BRAND_TONE = {"농심":"#C8102F","오뚜기":"#D8431C","삼양":"#17181A","팔도":"#215F9A","풀무원":"#5C7A55","하림":"#B03A2A"};
+
+function seedReports() {
+  return [
+    {id:"seed-sacheon", name:"사천짜파게티", brand:"농심", formats:["bag"], cat:"jjajang",
+     releasedAt:"2022-03", desc:"짜파게티에 사천식 마라 향과 고추기름을 더한 매운 짜장. 출시 당시 ‘마라짜장’ 유행을 만든 제품.",
+     posterUrl:"", at: Date.now() - 3600 * 1000 * 26},
+    {id:"seed-rolyeol", name:"로열라면", brand:"오뚜기", formats:["bag", "cup"], cat:"stir",
+     releasedAt:"2026-05-18", desc:"열라면 30주년 기념 볶음면. 열라면을 우유·치즈로 끓이던 레시피를 제품으로 옮긴 K-로제 스타일.",
+     posterUrl:"", at: Date.now() - 3600 * 1000 * 5}
+  ];
+}
+function cleanReport(r) {
+  if (!r || typeof r !== "object") return null;
+  const name = String(r.name || "").trim().slice(0, 24);
+  if (!name) return null;
+  const fmts = (Array.isArray(r.formats) ? r.formats : []).filter(f => f === "bag" || f === "cup");
+  const cat = REPORT_CATS.indexOf(r.cat) >= 0 ? r.cat : "soup";
+  const img = String(r.posterUrl || "").trim();
+  return {
+    id: String(r.id || ("r" + Math.random().toString(36).slice(2, 8))),
+    name: name,
+    brand: String(r.brand || "").trim().slice(0, 12),
+    formats: fmts.length ? fmts : ["bag"],
+    cat: cat,
+    releasedAt: parseReleased(r.releasedAt) ? String(r.releasedAt).slice(0, 10) : "",
+    desc: String(r.desc || "").trim().slice(0, 80),
+    posterUrl: /^https?:\/\//i.test(img) ? img : "",
+    at: typeof r.at === "number" ? r.at : Date.now()
+  };
+}
+function reportToItem(r) {
+  const cat = REPORT_CATS.indexOf(r.cat) >= 0 ? r.cat : "soup";
+  const fmts = r.formats.slice();
+  const brand = r.brand || (store.lang === "ko" ? "기타" : "Other");
+  const line = r.desc || (store.lang === "ko"
+    ? "이용자가 제보하고 관리자가 승인한 라면입니다."
+    : "A ramyun reported by a user and approved by the admin.");
+  const p1 = store.lang === "ko" ? "이용자 제보 · 관리자 승인으로 등록" : "Added by user report · approved by admin";
+  const p2 = store.lang === "ko" ? "맛 지표와 가격은 기본값이니 리뷰로 채워 주세요" : "Taste and price start at defaults — fill them with reviews";
+  return {
+    id: r.id,
+    name: {ko: r.name, en: r.name},
+    brand: {ko: brand, en: brand},
+    cat: cat,
+    formats: fmts,
+    releasedAt: r.releasedAt || "",
+    posterUrl: r.posterUrl || "",
+    posterFrom: store.lang === "ko" ? "이용자 제보 이미지" : "User-submitted image",
+    tone: BRAND_TONE[r.brand] || "#4A4E57",
+    taste: tasteCopy(DEFAULT_TASTE[cat] || DEFAULT_TASTE.soup),
+    price: {},
+    desc: {ko: line, en: line},
+    points: {ko: [p1, p2], en: [p1, p2]},
+    reviews: [],
+    user: true
+  };
+}
+function pendingCount() { return store.pending.length; }
+function renderAdminBadge() {
+  if (!el.adminBadge) return;
+  const n = pendingCount();
+  el.adminBadge.textContent = n > 9 ? "9+" : String(n);
+  el.adminBadge.hidden = n === 0;
+  if (el.openAdmin) el.openAdmin.classList.toggle("has", n > 0);
+  if (el.addReportTxt) el.addReportTxt.textContent = t("rpOpen");
+  if (el.adminTxt) el.adminTxt.textContent = t("adOpen");
+  if (el.adminBadge) el.adminBadge.setAttribute("aria-label", t("adBadgeAria").replace("{n}", String(n)));
+}
+
+function syncScrollLock() {
+  const any = !!openId ||
+    (el.reportSheet && el.reportSheet.classList.contains("open")) ||
+    (el.authSheet && el.authSheet.classList.contains("open")) ||
+    (el.adminSheet && el.adminSheet.classList.contains("open"));
+  document.body.style.overflow = any ? "hidden" : "";
+}
+
+/* ---------- 제보 시트 ---------- */
+function openReport() {
+  ui.rfmt = {bag: true, cup: false};
+  renderReport();
+  el.reportSheet.classList.add("open");
+  el.reportSheet.setAttribute("aria-hidden", "false");
+  syncScrollLock();
+  el.reportInner.scrollTop = 0;
+  const n = $("#rpName", el.reportInner);
+  if (n && n.focus) n.focus({preventScroll: true});
+}
+function closeReport() {
+  el.reportSheet.classList.remove("open");
+  el.reportSheet.setAttribute("aria-hidden", "true");
+  syncScrollLock();
+}
+function rpField(label, hint, inner) {
+  return '<label class="rp-field"><span class="rp-lab">' + esc(label) +
+    (hint ? '<i class="rp-opt">' + esc(hint) + '</i>' : '') + '</span>' + inner + '</label>';
+}
+function renderReport() {
+  const maxD = (function () {
+    const d = refNow();
+    const p = n => (n < 10 ? "0" + n : String(n));
+    return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+  })();
+  const catOpts = REPORT_CATS.map(c =>
+    '<option value="' + c + '"' + (ui.rcat === c ? " selected" : "") + '>' + esc(t(CAT[c])) + '</option>').join("");
+  el.reportInner.innerHTML =
+    '<div class="rp-head">' +
+      '<button class="d-close" type="button" data-rclose aria-label="' + esc(t("close")) + '">' + XICON + '</button>' +
+      '<h2 id="rpTitle">' + esc(t("rpTitle")) + '</h2>' +
+      '<p>' + esc(t("rpSub")) + '</p>' +
+    '</div>' +
+    '<div class="rp-body">' +
+      rpField(t("rpName"), "", '<input class="rp-in" id="rpName" maxlength="24" autocomplete="off" placeholder="' + esc(t("rpNamePh")) + '">') +
+      rpField(t("rpBrand"), "", '<input class="rp-in" id="rpBrand" maxlength="12" autocomplete="off" placeholder="' + esc(t("rpBrandPh")) + '">') +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("rpForms")) + '</span>' +
+        '<span class="rp-chips">' +
+          '<button class="chip' + (ui.rfmt.bag ? " on" : "") + '" type="button" data-rfmt="bag" aria-pressed="' + (!!ui.rfmt.bag) + '">' + esc(t("fmtBag")) + '</button>' +
+          '<button class="chip' + (ui.rfmt.cup ? " on" : "") + '" type="button" data-rfmt="cup" aria-pressed="' + (!!ui.rfmt.cup) + '">' + esc(t("fmtCup")) + '</button>' +
+        '</span></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("rpCat")) + '</span>' +
+        '<select class="rp-in rp-sel" id="rpCat">' + catOpts + '</select></div>' +
+      rpField(t("rpDate"), t("rpOpt"), '<input class="rp-in" id="rpDate" type="date" min="1963-09-01" max="' + maxD + '">') +
+      rpField(t("rpDesc"), t("rpOpt"), '<input class="rp-in" id="rpDesc" maxlength="80" autocomplete="off" placeholder="' + esc(t("rpDescPh")) + '">') +
+      rpField(t("rpImg"), t("rpOpt"), '<input class="rp-in" id="rpImg" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://">') +
+      '<p class="rp-note">' + esc(t("rpNote")) + '</p>' +
+      '<button class="submit" type="button" id="rpSubmit">' + esc(t("rpSubmit")) + '</button>' +
+      '<p class="rp-foot">' + esc(t("rpFoot")) + '</p>' +
+    '</div>';
+}
+function rpVal(sel) {
+  const n = $(sel, el.reportInner);
+  return n ? String(n.value || "").trim() : "";
+}
+function submitReport() {
+  const name = rpVal("#rpName"), brand = rpVal("#rpBrand");
+  if (!name || !brand) { toast(t("rpNeed")); return; }
+  const fmts = ["bag", "cup"].filter(f => ui.rfmt[f]);
+  if (!fmts.length) { toast(t("rpNeedFmt")); return; }
+  const img = rpVal("#rpImg");
+  if (img && !/^https?:\/\//i.test(img)) { toast(t("rpBadImg")); return; }
+  const rec = cleanReport({
+    id: "r" + Date.now().toString(36),
+    name: name, brand: brand, formats: fmts,
+    cat: rpVal("#rpCat"), releasedAt: rpVal("#rpDate"),
+    desc: rpVal("#rpDesc"), posterUrl: img, at: Date.now()
+  });
+  if (!rec) { toast(t("rpNeed")); return; }
+  if (cloudLive()) { cloudSubmitReport(rec); return; }
+  store.pending.push(rec);
+  save();
+  renderAdminBadge();
+  closeReport();
+  toast(t("rpDone"));
+}
+
+/* ---------- 관리자 검수 시트 ---------- */
+const ADMIN_PIN = "0000";
+function openAdmin() {
+  renderAdminShell();
+  el.adminSheet.classList.add("open");
+  el.adminSheet.setAttribute("aria-hidden", "false");
+  syncScrollLock();
+  el.adminInner.scrollTop = 0;
+}
+function closeAdmin() {
+  el.adminSheet.classList.remove("open");
+  el.adminSheet.setAttribute("aria-hidden", "true");
+  syncScrollLock();
+}
+function renderAdminShell() {
+  if (CLOUD.on) { renderAdminCloud(); return; }
+  if (store.adminOk) renderAdmin();
+  else renderAdminPin();
+}
+function adminHead(sub) {
+  return '<div class="rp-head">' +
+    '<button class="d-close" type="button" data-aclose aria-label="' + esc(t("close")) + '">' + XICON + '</button>' +
+    '<h2 id="adTitle">' + esc(t("adTitle")) + '</h2>' +
+    '<p>' + esc(sub) + '</p>' +
+  '</div>';
+}
+function renderAdminPin() {
+  el.adminInner.innerHTML = adminHead(t("adPinSub")) +
+    '<div class="rp-body">' +
+      '<label class="rp-field"><span class="rp-lab">' + esc(t("adPin")) + '</span>' +
+        '<input class="rp-in rp-pin" id="adPin" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="••••"></label>' +
+      '<p class="rp-hint">' + esc(t("adPinHint")) + '</p>' +
+      '<button class="submit" type="button" id="adPinGo">' + esc(t("adPinGo")) + '</button>' +
+      '<label class="rp-check"><input type="checkbox" id="adSkip"' + (store.adminSkip ? " checked" : "") + '>' +
+        '<span>' + esc(t("adSkip")) + '</span></label>' +
+      '<p class="rp-foot">' + esc(t("adPinFoot")) + '</p>' +
+    '</div>';
+}
+function adminTryPin() {
+  const inp = $("#adPin", el.adminInner);
+  const v = inp ? String(inp.value || "").trim() : "";
+  if (v === ADMIN_PIN) {
+    store.adminOk = true;
+    save();
+    renderAdmin();
+    toast(t("adPinOk"));
+  } else {
+    toast(t("adPinWrong"));
+    if (inp && inp.focus) { inp.value = ""; inp.focus(); }
+  }
+}
+function renderAdmin() {
+  const list = store.pending;
+  const head = adminHead(t("adListSub").replace("{n}", String(list.length)));
+  let body = '<div class="rp-body">';
+  if (!list.length) {
+    body += '<div class="ad-empty">' + EMPTY + '<p>' + esc(t("adEmpty")) + '</p></div>';
+  } else {
+    body += list.slice().sort((a, b) => b.at - a.at).map(r => {
+      const fm = r.formats.map(f => f === "cup" ? t("fmtCup") : t("fmtBag")).join(" · ");
+      return '<div class="ad-card" data-rcard="' + esc(r.id) + '">' +
+        '<div class="ad-card-top"><span class="ad-name">' + esc(r.name) + '</span>' +
+          '<span class="ad-brand">' + esc(r.brand) + '</span></div>' +
+        '<div class="ad-meta">' + esc(fm) + '<i>·</i>' + esc(t(CAT[r.cat] || "catSoup")) +
+          (r.releasedAt ? '<i>·</i>' + esc(t("releasedOn").replace("{d}", fmtReleased(r.releasedAt))) : '') + '</div>' +
+        (r.desc ? '<p class="ad-desc">' + esc(r.desc) + '</p>' : '') +
+        (r.posterUrl ? '<div class="ad-img"><img src="' + esc(r.posterUrl) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.style.display=\'none\'"></div>' : '') +
+        '<div class="ad-btns">' +
+          '<button class="btn btn-light" type="button" data-approve="' + esc(r.id) + '">' + esc(t("adApprove")) + '</button>' +
+          '<button class="btn btn-ghost" type="button" data-reject="' + esc(r.id) + '">' + esc(t("adReject")) + '</button>' +
+        '</div></div>';
+    }).join("");
+  }
+  body += '<p class="rp-foot">' + esc(t("adFoot")) + '</p></div>';
+  el.adminInner.innerHTML = head + body;
+}
+function refreshAfterApproval() {
+  if (!ui.heroId) pickHero();
+  renderHero();
+  renderList();
+  renderRank();
+  renderPrice();
+  renderTop5();
+  renderOlympics();
+  if (el.t5Picker && !el.t5Picker.hidden) renderTop5Picker();
+  renderAdminBadge();
+  if (el.adminSheet.classList.contains("open")) renderAdmin();
+}
+function approveReport(id) {
+  if (cloudLive()) { cloudApprove(id); return; }
+  const i = store.pending.findIndex(r => r.id === id);
+  if (i < 0) return;
+  const r = store.pending[i];
+  if (find(r.id)) { store.pending.splice(i, 1); save(); renderAdminBadge(); renderAdmin(); return; }
+  const item = reportToItem(r);
+  RAMEN.push(item);
+  store.approved.push(r);
+  store.pending.splice(i, 1);
+  save();
+  refreshAfterApproval();
+  toast(t("adApproved").replace("{name}", r.name).replace("{n}", String(RAMEN.length)));
+}
+function rejectReport(id) {
+  if (cloudLive()) { cloudReject(id); return; }
+  const i = store.pending.findIndex(r => r.id === id);
+  if (i < 0) return;
+  const r = store.pending[i];
+  store.rejected.push({id: r.id, name: r.name, at: Date.now()});
+  store.pending.splice(i, 1);
+  save();
+  renderAdminBadge();
+  renderAdmin();
+  toast(t("adRejected").replace("{name}", r.name));
+}
+
+/* ---------- render: static chrome ---------- */
+const el = {};
+function cache() {
+  el.appTitle = $("#app-title"); el.appTag = $("#appTag");
+  el.tabs = $("#tabs"); el.chips = $("#chips"); el.grid = $("#grid");
+  el.q = $("#q"); el.qClear = $("#qClear");
+  el.metaLeft = $("#metaLeft"); el.metaRight = $("#metaRight");
+  el.heroName = $("#heroName"); el.heroLine = $("#heroLine");
+  el.heroMeta = $("#heroMeta"); el.heroArt = $("#heroArt");
+  el.heroKicker = $("#heroKicker"); el.heroView = $("#heroView"); el.heroShuffle = $("#heroShuffle");
+  el.visionTitle = $("#visionTitle"); el.visionBody = $("#visionBody");
+  el.steps = $("#steps"); el.foot = $("#footNote"); el.footSub = $("#footSub");
+  el.rankTitle = $("#rankTitle"); el.rankSub = $("#rankSub"); el.rankList = $("#rankList");
+  el.rankNote = $("#rankNote"); el.segRank = $("#segRank"); el.colNo = $("#colNo");
+  el.rankChips = $("#rankChips"); el.rankWrap = $("#rankWrap");
+  el.colRamen = $("#colRamen"); el.colScore = $("#colScore"); el.colDelta = $("#colDelta");
+  el.priceTitle = $("#priceTitle"); el.priceSub = $("#priceSub"); el.priceList = $("#priceList");
+  el.priceNotice = $("#priceNotice"); el.priceNote = $("#priceNote"); el.segPrice = $("#segPrice");
+  el.tabDex = $("#tabDex"); el.tabRank = $("#tabRank"); el.tabPrice = $("#tabPrice"); el.tabTop5 = $("#tabTop5"); el.tabPetition = $("#tabPetition");
+  el.tabOlympics = $("#tabOlympics");
+  el.viewDex = $("#view-dex"); el.viewRank = $("#view-rank"); el.viewPrice = $("#view-price"); el.viewTop5 = $("#view-top5");
+  el.viewPetition = $("#view-petition"); el.viewOlympics = $("#view-olympics");
+  el.olyTitle = $("#olyTitle"); el.olySub = $("#olySub"); el.olyNote = $("#olyNote");
+  el.olyCatLbl = $("#olyCatLbl"); el.olySizeLbl = $("#olySizeLbl");
+  el.olyHome = $("#olyHome"); el.olyPlay = $("#olyPlay"); el.olyWin = $("#olyWin");
+  el.olyCats = $("#olyCats"); el.olySizes = $("#olySizes"); el.olyHint = $("#olyHint");
+  el.olyStart = $("#olyStart"); el.olyHist = $("#olyHist");
+  el.petTitle = $("#petTitle"); el.petSub = $("#petSub"); el.petList = $("#petList");
+  el.petSum = $("#petSum"); el.petBack = $("#petBack"); el.petNote = $("#petNote");
+  el.t5Badge = $("#t5Badge"); el.t5List = $("#t5List"); el.t5Legend = $("#t5Legend"); el.t5Sum = $("#t5Sum");
+  el.t5Picker = $("#t5Picker"); el.t5PickerList = $("#t5PickerList"); el.t5q = $("#t5q");
+  el.t5Title = $("#t5Title"); el.t5Sub = $("#t5Sub"); el.t5Add = $("#t5Add"); el.t5Save = $("#t5Save");
+  el.t5Clear = $("#t5Clear"); el.t5PickTitle = $("#t5PickTitle"); el.t5Note = $("#t5Note");
+  el.sheet = $("#sheet"); el.sheetInner = $("#sheetInner"); el.toast = $("#toast");
+  el.reportSheet = $("#reportSheet"); el.reportInner = $("#reportInner");
+  el.adminSheet = $("#adminSheet"); el.adminInner = $("#adminInner");
+  el.addReport = $("#addReport"); el.addReportTxt = $("#addReportTxt");
+  el.openAdmin = $("#openAdmin"); el.adminTxt = $("#adminTxt"); el.adminBadge = $("#adminBadge");
+}
+function renderChrome() {
+  document.documentElement.lang = store.lang;
+  document.title = t("appTitle") + " · Ramen Dex";
+  el.appTitle.textContent = t("appTitle");
+  el.appTag.textContent = t("appTag");
+  el.q.setAttribute("placeholder", t("searchPh"));
+  el.q.setAttribute("aria-label", t("searchPh"));
+  el.qClear.setAttribute("aria-label", t("clear"));
+  el.heroKicker.textContent = t("kicker");
+  el.heroView.textContent = t("heroView");
+  el.heroShuffle.textContent = t("heroShuffle");
+  el.visionTitle.textContent = t("visionTitle");
+  el.visionBody.textContent = t("visionBody");
+  el.foot.textContent = t("foot");
+  el.footSub.textContent = t("footSub");
+  el.tabDex.textContent = t("tabDex");
+  el.tabRank.textContent = t("tabRank");
+  el.tabPrice.textContent = t("tabPrice");
+  el.tabTop5.textContent = t("tabTop5");
+  el.tabPetition.textContent = t("tabPetition");
+  el.tabOlympics.textContent = t("tabOlympics");
+  el.olyCatLbl.textContent = t("olyCatLbl");
+  el.olySizeLbl.textContent = t("olySizeLbl");
+  el.petTitle.textContent = t("petTitle");
+  el.petSub.textContent = t("petSub");
+  el.t5Title.textContent = t("t5Title");
+  el.t5Sub.textContent = t("t5Sub");
+  el.t5Add.textContent = t("t5Add");
+  el.t5Save.textContent = t("t5Save");
+  el.t5Clear.textContent = t("t5Clear");
+  el.t5PickTitle.textContent = t("t5PickTitle");
+  el.t5q.setAttribute("placeholder", t("t5SearchPh"));
+  el.t5q.setAttribute("aria-label", t("t5SearchPh"));
+  el.t5Note.textContent = t("t5Note");
+  el.rankTitle.textContent = t("rankTitle");
+  el.rankSub.textContent = t("rankSub");
+  el.rankNote.textContent = t("rankNote");
+  el.colNo.textContent = t("colNo");
+  el.colRamen.textContent = t("colRamen");
+  el.colScore.textContent = t("colScore");
+  el.colDelta.textContent = t("colDelta");
+  el.priceTitle.textContent = t("priceTitle");
+  el.priceSub.textContent = t("priceSub");
+  el.priceNotice.textContent = t("priceTabNotice");
+  el.priceNote.textContent = t("priceNote");
+  el.steps.innerHTML = ["step1", "step2", "step3"].map((k, i) =>
+    '<li class="' + (i === 0 ? "on" : "") + '"><span class="n">' + (i + 1) + '</span><span>' + t(k) + '</span></li>'
+  ).join("");
+  $$(".lang-btn").forEach(b => {
+    b.classList.toggle("on", b.dataset.lang === store.lang);
+    b.setAttribute("aria-pressed", b.dataset.lang === store.lang ? "true" : "false");
+  });
+  renderSegs();
+  renderAdminBadge();
+  if (el.reportSheet && el.reportSheet.classList.contains("open")) renderReport();
+  if (el.adminSheet && el.adminSheet.classList.contains("open")) renderAdminShell();
+  const periodKey = {day:"rankDay", week:"rankWeek", month:"rankMonth"};
+  $$("[data-period]", el.segRank).forEach(b => { b.textContent = t(periodKey[b.dataset.period]); });
+  const fmtKey = {bag:"fmtBag", cup:"fmtCup"};
+  $$("[data-fmt]", el.segPrice).forEach(b => { b.textContent = t(fmtKey[b.dataset.fmt]); });
+}
+function renderSegs() {
+  const spicy = ui.rankCat === "spicy";
+  $$("[data-period]", el.segRank).forEach(b => {
+    const on = b.dataset.period === ui.rankPeriod;
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-selected", on ? "true" : "false");
+    b.disabled = spicy;
+    b.setAttribute("aria-disabled", spicy ? "true" : "false");
+  });
+  if (el.segRank && el.segRank.classList) el.segRank.classList.toggle("off", spicy);
+  $$("[data-fmt]", el.segPrice).forEach(b => {
+    const on = b.dataset.fmt === ui.priceFmt;
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-selected", on ? "true" : "false");
+  });
+}
+function renderChips() {
+  el.chips.innerHTML = FILTERS.map(f =>
+    '<button class="chip' + (ui.filter === f.id ? " on" : "") + '" type="button" data-filter="' + f.id + '" aria-pressed="' +
+    (ui.filter === f.id) + '">' + esc(t(f.key)) + (f.hot ? '<span class="hot">↑</span>' : '') + '</button>'
+  ).join("");
+}
+function renderRankChips() {
+  if (!el.rankChips) return;
+  el.rankChips.innerHTML = RANK_CATS.map(c =>
+    '<button class="chip' + (c.spicy ? " heat-chip" : "") + (ui.rankCat === c.id ? " on" : "") +
+    '" type="button" data-rankcat="' + c.id + '" aria-pressed="' + (ui.rankCat === c.id) + '">' +
+    esc(t(c.key)) + '</button>'
+  ).join("");
+}
+function setRankCat(id) {
+  if (!RANK_CATS.some(c => c.id === id)) return;
+  if (ui.rankCat === id) return;
+  ui.rankCat = id;
+  renderRank();
+}
+
+/* ---------- render: hero ---------- */
+function pickHero() {
+  const pool = RAMEN.filter(r => r.id !== ui.heroId);
+  const unseen = pool.filter(r => mineOf(r.id).length === 0);
+  const arr = unseen.length ? unseen : pool;
+  const pick = arr[Math.floor(Math.random() * arr.length)];
+  ui.heroId = pick.id;
+  return pick;
+}
+function renderHero() {
+  const item = find(ui.heroId) || pickHero();
+  el.heroName.style.opacity = "1";
+  el.heroName.textContent = item.name[store.lang];
+  el.heroLine.innerHTML = '<strong style="color:var(--ink);font-weight:800">' + esc(t("hook")) + '</strong><br>' + esc(item.desc[store.lang]);
+  el.heroArt.innerHTML = posterHTML(item);
+  const avg = avgOf(item), n = allReviews(item).length;
+  el.heroMeta.innerHTML = fmtPills(item, false) +
+    '<span class="pill-mini">' + esc(t(CAT[item.cat])) + '</span>' +
+    '<span class="pill-mini">' + t("spice") + ' ' + item.taste.heat + '/5</span>' +
+    '<span class="pill-mini">★ ' + fm(avg) + ' (' + n + ')</span>';
+}
+
+/* ---------- render: list ---------- */
+function matches(item, f) {
+  if (f === "new") return isNewItem(item);
+  if (f === "soup") return item.cat === "soup";
+  if (f === "stir") return item.cat === "stir" || item.cat === "mix";
+  if (f === "jjajang") return item.cat === "jjajang";
+  return true;
+}
+function visibleList() {
+  const q = ui.q.trim().toLowerCase();
+  let list = RAMEN.filter(r => matches(r, ui.filter));
+  if (q) {
+    list = list.filter(r => {
+      const hay = [r.name.ko, r.name.en, r.brand.ko, r.brand.en, r.desc.ko, r.desc.en]
+        .concat(r.points.ko, r.points.en).join(" ").toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+  }
+  if (ui.filter === "hot") {
+    list = list.slice().sort((a, b) => (b.taste.heat - a.taste.heat) || (avgOf(b) - avgOf(a)));
+  }
+  return list;
+}
+function renderList() {
+  const list = visibleList();
+  if (!list.length) {
+    el.grid.innerHTML = '<div class="empty">' + EMPTY + '<h3>' + esc(t("emptyT")) + '</h3><p>' + esc(t("emptyP")) + '</p></div>';
+  } else {
+    el.grid.innerHTML = list.map((item, i) => {
+      const rs = allReviews(item), mine = mineOf(item.id).length, best = cheapest(item), r5 = top5Rank(item.id);
+      return '<div class="card" role="button" tabindex="0" data-open="' + item.id + '" style="animation-delay:' + (i * 16) + 'ms">' +
+        '<span class="card-art">' + posterHTML(item, {cls:"card-poster"}) +
+          '<button class="card-t5' + (r5 ? " on" : "") + '" type="button" data-t5toggle="' + item.id + '" aria-pressed="' +
+            (r5 ? "true" : "false") + '" aria-label="' + esc(t(r5 ? "t5SheetAt" : "t5SheetAdd").replace("{n}", r5)) + '">' +
+            (r5 ? r5 : "★") + '</button>' +
+        '</span>' +
+        '<span class="card-body">' +
+          '<span class="card-top"><span class="card-name">' + esc(item.name[store.lang]) + '</span>' +
+            '<span class="card-brand">' + esc(item.brand[store.lang]) + '</span></span>' +
+          '<span class="card-sub"><span class="rate"><span class="st">★</span>' + fm(avgOf(item)) + '</span>' +
+            '<span class="cnt">' + rs.length + t("reviewUnit") + '</span><span style="color:#D5D8DE">·</span>' +
+            '<span>' + esc(t(CAT[item.cat])) + '</span>' +
+            (r5 ? '<span class="t5-flag">' + esc(t("t5RankFlag").replace("{n}", r5).replace("{p}", "+" + T5W[r5 - 1])) + '</span>' : '') +
+            (mine ? '<span class="mine-flag">' + esc(t("mineShort")) + '</span>' : '') + '</span>' +
+          '<span class="card-desc">' + esc(item.desc[store.lang]) + '</span>' +
+          '<span class="card-bottom">' + fmtPills(item, false) +
+            '<span class="card-tail"><span class="heats">' + flames(item.taste.heat) + '</span>' +
+            (best ? '<span class="card-price">' + esc(t("lowest")) + ' <b>' + money(best.unit) + '</b>/' + esc(unitShort(best.fmt)) + '</span>' : '') +
+            '</span>' +
+          '</span>' +
+        '</span></div>';
+    }).join("");
+  }
+  el.metaLeft.innerHTML = '<b>' + list.length + '</b>' + (store.lang === "ko" ? "종의 라면" : " ramen");
+  el.metaRight.textContent = (store.lang === "ko" ? "내 리뷰 " : "your reviews ") + myCount();
+  if (firstList) firstList = false;
+  else el.grid.classList.add("still");
+}
+
+/* ---------- render: ranking ---------- */
+const RANK_SUB = {all:"rankSub", soup:"rankSubSoup", stir:"rankSubStir", spicy:"rankSubSpicy"};
+const RANK_NOTE = {all:"rankNote", soup:"rankCatNote", stir:"rankCatNote", spicy:"rankSpicyNote"};
+function renderRank() {
+  renderSegs();
+  renderRankChips();
+  renderTop5Badge();
+  const spicy = ui.rankCat === "spicy";
+  el.rankSub.textContent = t(RANK_SUB[ui.rankCat] || "rankSub");
+  el.rankNote.textContent = t(RANK_NOTE[ui.rankCat] || "rankNote");
+  el.colScore.textContent = spicy ? t("rankHeatCol") : t("colScore");
+  if (el.rankWrap && el.rankWrap.classList) el.rankWrap.classList.toggle("spicy", spicy);
+  const rows = spicy ? heatRows(ui.rankPeriod) : rankRows(ui.rankPeriod, ui.rankCat);
+  el.rankList.innerHTML = rows.map(r => {
+    const it = r.it, n = allReviews(it).length;
+    let dCls = "flat", dTxt = "–";
+    if (!spicy) {
+      if (isNewItem(it)) { dCls = ""; dTxt = '<span class="new">' + esc(t("badgeNew")) + '</span>'; }
+      else if (r.delta > 0) { dCls = "up"; dTxt = "▲" + r.delta; }
+      else if (r.delta < 0) { dCls = "down"; dTxt = "▼" + Math.abs(r.delta); }
+    }
+    const flag = r.t5 ? '<span class="t5-flag">' +
+      esc(t("t5RankFlag").replace("{n}", r.t5).replace("{p}", "+" + r.weight)) + '</span>' : '';
+    const sub = spicy
+      ? fmtPills(it, false) + heatBar(r.heat) + '<span>' + esc(t(CAT[it.cat])) + '</span>' +
+        '<span>★' + fm(avgOf(it)) + ' · ' + t("rankReviews") + ' ' + n + '</span>' + flag
+      : fmtPills(it, false) + '<span>' + esc(t(CAT[it.cat])) + '</span>' + flag;
+    const score = spicy
+      ? '<span class="rank-score heat"><span class="sc"><span class="fl" aria-hidden="true">🌶️</span>' + r.heat + '</span>' +
+        '<small class="heat-lbl">' + esc(t("rankHeatOf").replace("{v}", r.heat)) + '</small></span>'
+      : '<span class="rank-score"><span class="sc">' + fm(r.score) + '</span>' +
+        '<small><span style="color:#DE8B1A">★</span>' + fm(avgOf(it)) + ' · ' + t("rankReviews") + ' ' + n + '</small></span>';
+    return '<button class="rank-row' + (spicy ? " heat-row" : "") + (r.rank <= 3 ? " top" + r.rank : "") +
+      (r.t5 ? " has-t5" : "") + '" type="button" data-open="' + it.id + '">' +
+      '<span class="rank-no">' + r.rank + '</span>' +
+      '<span class="rank-main"><span class="rank-name">' + esc(it.name[store.lang]) + '</span>' +
+        '<span class="rank-sub">' + sub + '</span></span>' +
+      score +
+      '<span class="rank-delta ' + dCls + '">' + dTxt + '</span></button>';
+  }).join("");
+}
+
+/* ---------- render: discontinued petition ---------- */
+function petCount(d) {
+  if (!cloudLive()) return d.seed + (store.petition.cheers[d.id] ? 1 : 0);
+  const counts = store.petition.counts || {};
+  const extra = (!session && store.petition.cheers[d.id]) ? 1 : 0;
+  return d.seed + (counts[d.id] || 0) + extra;
+}
+function myCheerCount() { return DISC.reduce((n, d) => n + (store.petition.cheers[d.id] ? 1 : 0), 0); }
+function totalCheers() { return DISC.reduce((n, d) => n + petCount(d), 0); }
+function memosOf(id) { return Array.isArray(store.petition.memos[id]) ? store.petition.memos[id] : []; }
+/* 공감 수 내림차순 = 청원 랭킹 (동점이면 기본 공감 수, 이름순) */
+function petRows() {
+  return DISC.slice()
+    .sort((a, b) => (petCount(b) - petCount(a)) || (a.seed - b.seed) || (a.name.ko < b.name.ko ? -1 : 1))
+    .map((d, i) => ({d:d, rank:i + 1, count:petCount(d)}));
+}
+function petRowHTML(r) {
+  const d = r.d, on = !!store.petition.cheers[d.id], memoOpen = ui.petMemo === d.id, memos = memosOf(d.id);
+  const yrs = typeof d.years === "string" ? d.years : d.years[store.lang];
+  const form = memoOpen
+    ? '<span class="pet-memoform"><input class="pet-input" id="petInput" type="text" maxlength="60" value="' + esc(ui.petDraft) +
+      '" placeholder="' + esc(t("petMemoPh")) + '" aria-label="' + esc(t("petMemoPh")) + '">' +
+      '<button class="pet-send" type="button" data-petsend="' + d.id + '">' + esc(t("petMemoSend")) + '</button></span>'
+    : '';
+  const memoTail = memos.length
+    ? '<span class="pet-memos">' + memos.slice(-2).reverse().map(m =>
+        '<span class="pet-memo"><b>' + esc(t("petMemos")) + '</b>' + esc(m.t) + '</span>').join("") + '</span>'
+    : '';
+  return '<article class="pet-card' + (on ? " mine" : "") + (r.rank <= 3 ? " top" + r.rank : "") + '" data-pet="' + d.id + '">' +
+    '<span class="pet-rank">' + r.rank + '</span>' +
+    '<span class="pet-thumb">' + posterHTML(d, {cls:"pet-poster", newTag:false}) + '</span>' +
+    '<span class="pet-main">' +
+      '<span class="pet-top"><b class="pet-name">' + esc(d.name[store.lang]) + '</b>' +
+        '<span class="pet-brand">' + esc(d.brand[store.lang]) + '</span></span>' +
+      '<span class="pet-meta"><span class="pet-status ' + d.status + '">' +
+        esc(t(d.status === "orig" ? "petStatusOrig" : "petStatusOff")) + '</span>' +
+        '<span class="pet-years">' + esc(yrs) + '</span>' +
+        (memos.length ? '<span class="pet-years">· ' + esc(t("petMemos")) + ' ' + memos.length + '</span>' : '') + '</span>' +
+      '<span class="pet-desc">' + esc(d.desc[store.lang]) + '</span>' +
+      '<span class="pet-foot">' +
+        '<button class="pet-cheer' + (on ? " on" : "") + '" type="button" data-cheer="' + d.id + '" aria-pressed="' + on + '">' +
+          '<span class="emo" aria-hidden="true">👍</span><span>' + esc(t("petCheer")) + '</span>' +
+          '<span class="cnt">' + num(r.count) + '</span></button>' +
+        '<button class="pet-memobtn' + (memoOpen ? " on" : "") + '" type="button" data-memo="' + d.id + '">✎ ' + esc(t("petMemo")) + '</button>' +
+      '</span>' + form + memoTail +
+    '</span></article>';
+}
+function renderPetition() {
+  if (!el.petList) return;
+  el.petSum.innerHTML = '<span>' + t("petSumMine").replace("{n}", myCheerCount()) + '</span>' +
+    '<span class="dotsep">·</span><span>' + t("petSumTotal").replace("{n}", num(totalCheers())) + '</span>' +
+    '<span class="sortpill">▲ ' + esc(t("petSort")) + '</span>';
+  el.petList.innerHTML = petRows().map(petRowHTML).join("");
+  el.petBack.innerHTML = '<b>' + esc(t("petBackTitle")) + '</b><p>' + esc(t("petBackBody")) + '</p>';
+  el.petNote.textContent = t("petNote");
+}
+function toggleCheer(id) {
+  const d = DISC.filter(x => x.id === id)[0];
+  if (!d) return;
+  const on = !!store.petition.cheers[id];
+  if (on) delete store.petition.cheers[id]; else store.petition.cheers[id] = true;
+  if (cloudLive() && session) {
+    const counts = store.petition.counts || (store.petition.counts = {});
+    counts[id] = Math.max(0, (counts[id] || 0) + (on ? -1 : 1));
+  }
+  save();
+  if (cloudLive()) cloudSetCheer(id, !on);
+  renderPetition();
+  toast(t(on ? "petUncheered" : "petCheered"));
+}
+function openPetMemo(id) {
+  if (!DISC.some(d => d.id === id)) return;
+  ui.petMemo = ui.petMemo === id ? null : id;
+  ui.petDraft = "";
+  renderPetition();
+  const inp = $("#petInput");
+  if (ui.petMemo && inp && inp.focus) inp.focus();
+}
+function savePetMemo(id) {
+  if (!DISC.some(d => d.id === id)) return;
+  const txt = String(ui.petDraft || "").trim().slice(0, 60);
+  if (!txt) { toast(t("petMemoEmpty")); return; }
+  const list = memosOf(id).slice();
+  list.push({t:txt, d:new Date().toISOString().slice(0, 10)});
+  store.petition.memos[id] = list.slice(-5);
+  ui.petDraft = "";
+  if (cloudLive()) cloudAddMemo(id, txt);
+  ui.petMemo = null;
+  save();
+  renderPetition();
+  toast(t("petMemoSaved"));
+}
+
+/* ---------- render: my top 5 ---------- */
+function renderTop5Badge() {
+  if (!el.t5Badge) return;
+  const list = top5List();
+  if (!list.length) {
+    el.t5Badge.innerHTML = '<div class="t5-badge off">' +
+      '<div class="t5-badge-top"><span class="dot" style="background:#C3C8CF"></span><b>' + esc(t("t5BadgeOff")) + '</b></div>' +
+      '<p>' + esc(t("t5BadgeOffSub")) + '</p>' +
+      '<button class="btn btn-light t5-make" type="button" data-tab="top5">' + esc(t("t5Make")) + '</button></div>';
+    return;
+  }
+  const chips = list.map((id, i) => '<span class="t5-chip"><b>' + (i + 1) + '</b>' + esc(find(id).name[store.lang]) +
+    '<i>+' + T5W[i] + '</i></span>').join("");
+  el.t5Badge.innerHTML = '<div class="t5-badge on">' +
+    '<div class="t5-badge-top"><span class="dot"></span><b>' + esc(t("t5BadgeOn")) + '</b>' +
+      '<span class="cnt">' + list.length + '/5</span>' +
+      '<button class="t5-edit" type="button" data-tab="top5">' + esc(t("t5Edit")) + '</button></div>' +
+    '<div class="t5-chips">' + chips + '</div></div>';
+}
+function renderTop5() {
+  if (!el.t5List) return;
+  const list = top5List();
+  const rows = [];
+  for (let i = 0; i < 5; i++) {
+    const id = list[i];
+    const rk = '<span class="t5-rk"><span class="n">' + (i + 1) + '</span><span class="p">' +
+      T5W[i] + esc(t("t5Pts")) + '</span></span>';
+    if (id) {
+      const it = find(id);
+      rows.push('<div class="t5-row" data-t5row="' + it.id + '">' + rk +
+        '<span class="t5-thumb">' + posterHTML(it, {cls:"t5-poster", newTag:false}) + '</span>' +
+        '<span class="t5-main"><span class="t5-name">' + esc(it.name[store.lang]) + '</span>' +
+          '<span class="t5-sub">' + esc(it.brand[store.lang]) + ' · ★' + fm(avgOf(it)) + '</span></span>' +
+        '<span class="t5-btns">' +
+          '<button class="t5-ib" type="button" data-t5up="' + it.id + '" aria-label="' + esc(t("t5MoveUp")) +
+            '"' + (i === 0 ? " disabled" : "") + '>▲</button>' +
+          '<button class="t5-ib" type="button" data-t5down="' + it.id + '" aria-label="' + esc(t("t5MoveDown")) +
+            '"' + (i === list.length - 1 ? " disabled" : "") + '>▼</button>' +
+          '<button class="t5-ib del" type="button" data-t5del="' + it.id + '" aria-label="' + esc(t("t5Remove")) + '">✕</button>' +
+        '</span></div>');
+    } else {
+      rows.push('<div class="t5-row t5-blank">' + rk +
+        '<span class="t5-main"><span class="t5-empty">' + esc(t("t5EmptySlot")) + '</span></span>' +
+        '<button class="t5-addbtn" type="button" data-t5open="1">' + esc(t("t5Pick")) + '</button></div>');
+    }
+  }
+  el.t5List.innerHTML = rows.join("");
+  el.t5Legend.innerHTML = T5W.map((p, i) => '<span class="t5-w' + (list.length > i ? "" : " off") + '">' +
+    esc(t("t5LegendRank").replace("{n}", i + 1).replace("{p}", p)) + '</span>').join("");
+  el.t5Sum.innerHTML = '<span class="cnt">' + esc(t("t5Count").replace("{n}", list.length)) + '</span>' +
+    (list.length ? '<span class="live"><i></i>' + esc(t("t5Live")) + '</span>' : '');
+}
+function renderTop5Picker() {
+  if (!el.t5PickerList) return;
+  const picked = top5List();
+  const q = (ui.t5q || "").trim().toLowerCase();
+  let list = RAMEN.filter(r => picked.indexOf(r.id) < 0);
+  if (q) list = list.filter(r => (r.name.ko + " " + r.name.en + " " + r.brand.ko + " " + r.brand.en)
+    .toLowerCase().indexOf(q) >= 0);
+  if (!list.length) {
+    el.t5PickerList.innerHTML = '<p class="t5-pk-empty">' + esc(t("t5PickerEmpty")) + '</p>';
+    return;
+  }
+  el.t5PickerList.innerHTML = list.map(it =>
+    '<button class="t5-pk" type="button" data-t5pick="' + it.id + '">' +
+      '<span class="t5-pk-th">' + posterHTML(it, {cls:"t5-poster", newTag:false}) + '</span>' +
+      '<span class="t5-pk-main"><span class="t5-pk-name">' + esc(it.name[store.lang]) + '</span>' +
+        '<span class="t5-pk-sub">' + esc(it.brand[store.lang]) + ' · ★' + fm(avgOf(it)) + '</span></span>' +
+      '<span class="t5-pk-add">' + esc(t("t5Pick")) + '</span></button>').join("");
+}
+
+/* ---------- render: price view ---------- */
+function renderPrice() {
+  renderSegs();
+  const rows = priceRows(ui.priceFmt);
+  if (!rows.length) {
+    el.priceList.innerHTML = '<div class="pr-empty">' + esc(t("emptyT")) + '</div>';
+    return;
+  }
+  el.priceList.innerHTML = rows.map((r, i) => {
+    const it = r.it, o = r.offer;
+    return '<button class="pr-row" type="button" data-open="' + it.id + '">' +
+      '<span class="pr-no">' + (i + 1) + '</span>' +
+      '<span class="pr-main"><span class="pr-name">' + esc(it.name[store.lang]) + '</span>' +
+        '<span class="pr-sub">' + (i === 0 ? '<span class="low-badge">' + esc(t("lowest")) + '</span>' : '') +
+          esc(o.site) + ' ' + esc(packLabel(o.count)) + ' · ' + esc(t("priceConv")) + ' ' + money(it.price[ui.priceFmt]) + '</span></span>' +
+      '<span class="pr-price"><b>' + money(o.unit) + '</b><span>' + esc(perUnit(ui.priceFmt)) + ' · ' + money(o.price) + '</span></span>' +
+      '</button>';
+  }).join("");
+}
+/* ---------- render: ramen olympics (이상형 월드컵) ---------- */
+const OLY_SIZES = [32, 16, 8];
+const OLY_CATS = [
+  {id:"all",  key:"olyAll",  short:"olyAllShort"},
+  {id:"soup", key:"olySoup", short:"olySoupShort"},
+  {id:"stir", key:"olyStir", short:"olyStirShort"}
+];
+/* 대진 상태: 종목·강수 선택(oly.cat/oly.size) → 진행 중(players·match·winners) → 결과(result) */
+const oly = {cat:"all", size:32, players:[], match:0, winners:[], result:null};
+
+function olyPool(catId) {
+  if (catId === "soup") return RAMEN.filter(r => r.cat === "soup");
+  if (catId === "stir") return RAMEN.filter(r => r.cat !== "soup");
+  return RAMEN.slice();
+}
+/* 종목별 보유 종 수에 맞는 강수만 남긴다 (볶음·비빔은 25종 → 16강·8강) */
+function olySizes(catId) {
+  const n = olyPool(catId).length;
+  return OLY_SIZES.filter(s => n >= s);
+}
+function olySizeLabel(n) {
+  if (n === 2) return store.lang === "en" ? "Final" : "결승";
+  if (n === 4) return store.lang === "en" ? "Semis" : "4강";
+  return store.lang === "en" ? "Top " + n : n + "강";
+}
+function olyCatLabel(catId) {
+  const c = OLY_CATS.filter(x => x.id === catId)[0];
+  return t(c ? c.key : "olyAll");
+}
+function olyCatShort(catId) {
+  const c = OLY_CATS.filter(x => x.id === catId)[0];
+  return t(c ? c.short : "olyAllShort");
+}
+function olyHistory() {
+  return (store.olympics && Array.isArray(store.olympics.history)) ? store.olympics.history : [];
+}
+/* 저장된 우승 라면 이름: 도감에 아직 있으면 현재 언어 이름을 쓴다 */
+function olyName(rec) {
+  if (!rec) return "";
+  const it = rec.w ? find(rec.w) : null;
+  if (it) return it.name[store.lang];
+  if (rec.n) return rec.n[store.lang] || rec.n.ko || "";
+  return "";
+}
+/* 통산 우승 횟수: 많이 이긴 순, 같으면 최근 우승순 */
+function olyChamps() {
+  const map = {};
+  olyHistory().forEach(h => {
+    if (!map[h.w]) map[h.w] = {w:h.w, n:h.n, c:0, at:0};
+    map[h.w].c++;
+    map[h.w].at = Math.max(map[h.w].at, h.at || 0);
+    if (h.n) map[h.w].n = h.n;
+  });
+  return Object.keys(map).map(k => map[k])
+    .sort((a, b) => (b.c - a.c) || (b.at - a.at));
+}
+function olyDate(at) {
+  const d = new Date(at || 0);
+  const p = n => (n < 10 ? "0" + n : String(n));
+  return p(d.getMonth() + 1) + "." + p(d.getDate());
+}
+
+function renderOlyHist() {
+  if (!el.olyHist) return;
+  const list = olyHistory();
+  if (!list.length) {
+    el.olyHist.innerHTML = '<div class="oly-histhead"><h3>' + esc(t("olyHistTitle")) + '</h3></div>' +
+      '<div class="oly-empty">' + esc(t("olyHistEmpty")) + '</div>';
+    return;
+  }
+  const champs = olyChamps().slice(0, 5);
+  let s = '<div class="oly-histhead"><h3>' + esc(t("olyHistTitle")) + '</h3>' +
+    '<span>' + esc(t(list.length === 1 ? "olyHistCount1" : "olyHistCount").replace("{n}", list.length)) + '</span></div>';
+  s += '<div class="oly-champs">' + champs.map(c =>
+    '<div class="oly-champ"><span class="cup" aria-hidden="true">🏆</span>' +
+    '<span class="nm">' + esc(olyName(c)) + '</span>' +
+    '<span class="ct">' + esc(t(c.c === 1 ? "olyChampCount1" : "olyChampCount").replace("{n}", c.c)) + '</span></div>'
+  ).join("") + '</div>';
+  s += '<div class="oly-recent">' + list.slice(0, 6).map(r =>
+    '<div class="oly-row"><span class="cat">' + esc(olyCatShort(r.c)) + ' · ' + esc(olySizeLabel(r.s)) + '</span>' +
+    '<span class="nm">' + esc(olyName(r)) + '</span>' +
+    '<span class="d">' + esc(olyDate(r.at)) + '</span></div>'
+  ).join("") + '</div>';
+  s += '<button class="oly-clear" type="button" data-olyclear>' + esc(t("olyClear")) + '</button>';
+  el.olyHist.innerHTML = s;
+}
+
+function renderOlyHome() {
+  if (!el.olyCats) return;
+  const pool = olyPool(oly.cat).length;
+  const avail = olySizes(oly.cat);
+  if (avail.indexOf(oly.size) < 0) oly.size = avail[0] || 0;
+  el.olyCatLbl.textContent = t("olyCatLbl");
+  el.olySizeLbl.textContent = t("olySizeLbl");
+  el.olyCats.innerHTML = OLY_CATS.map(c => {
+    const n = olyPool(c.id).length;
+    const on = oly.cat === c.id;
+    return '<button class="oly-cat' + (on ? " on" : "") + '" type="button" data-olycat="' + c.id +
+      '" aria-pressed="' + on + '">' +
+      '<span class="ico" aria-hidden="true">' + (c.id === "soup" ? "🍜" : (c.id === "stir" ? "🥢" : "🏁")) + '</span>' +
+      '<span class="nm">' + esc(t(c.key)) + '</span>' +
+      '<span class="ct">' + esc(t("olyCnt").replace("{n}", n)) + '</span></button>';
+  }).join("");
+  el.olySizes.innerHTML = OLY_SIZES.map(s => {
+    const ok = pool >= s;
+    const on = oly.size === s;
+    return '<button class="oly-size' + (on ? " on" : "") + '" type="button" data-olysize="' + s +
+      '" aria-pressed="' + on + '"' + (ok ? "" : ' disabled aria-disabled="true"') +
+      (ok ? "" : ' title="' + esc(t("olyShort").replace("{n}", pool)) + '"') + '>' +
+      esc(olySizeLabel(s)) + '</button>';
+  }).join("");
+  el.olyHint.textContent = (avail.length < OLY_SIZES.length)
+    ? t("olyHintStir").replace("{n}", pool).replace("{s}", olySizeLabel(avail[0] || 0))
+    : t("olyHintFull").replace("{n}", pool).replace("{s}", olySizeLabel(oly.size));
+  el.olyStart.innerHTML = '<span class="emo" aria-hidden="true">🏆</span><span>' + esc(t("olyStart")) + '</span>';
+  renderOlyHist();
+}
+
+function olyCardHTML(it) {
+  return '<button class="oly-card" type="button" data-oly="' + esc(it.id) + '" aria-label="' +
+    esc(t("olyPickAria").replace("{name}", it.name[store.lang])) + '">' +
+    '<span class="oly-art">' + posterHTML(it, {cls:"oly-poster"}) + '</span>' +
+    '<span class="oly-name">' + esc(it.name[store.lang]) + '</span>' +
+    '<span class="oly-brand">' + esc(it.brand[store.lang]) + '</span>' +
+    '<span class="oly-fmt">' + fmtPills(it, false) + '</span>' +
+    '<span class="oly-desc">' + esc(it.desc[store.lang]) + '</span>' +
+    '<span class="oly-pick">' + esc(t("olyPickHint")) + '</span></button>';
+}
+
+function renderOlyMatch() {
+  if (!el.olyPlay) return;
+  const players = oly.players;
+  if (players.length < 2) return;
+  const a = find(players[oly.match * 2]), b = find(players[oly.match * 2 + 1]);
+  if (!a || !b) { oly.players = []; oly.winners = []; oly.result = null; renderOlympics(); return; }
+  const matches = players.length / 2;
+  const pct = Math.round((oly.match / matches) * 100);
+  /* 키보드로 고른 경우 다음 경기의 첫 카드로 초점을 이어 준다 */
+  const kb = !!(document.activeElement && el.olyPlay.contains && el.olyPlay.contains(document.activeElement) &&
+    document.activeElement.matches && document.activeElement.matches(":focus-visible"));
+  el.olyPlay.innerHTML =
+    '<div class="oly-playhead">' +
+      '<span class="oly-round">' + esc(olySizeLabel(players.length)) + '</span>' +
+      '<span class="oly-catpill">' + esc(olyCatLabel(oly.cat)) + '</span>' +
+      '<span class="oly-prog">' + esc(t("olyMatchOf").replace("{a}", oly.match + 1).replace("{b}", matches)) + '</span>' +
+    '</div>' +
+    '<div class="oly-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct +
+      '" aria-label="' + esc(olySizeLabel(players.length)) + '"><i style="width:' + pct + '%"></i></div>' +
+    '<div class="oly-vs">' + olyCardHTML(a) +
+      '<span class="oly-vsbadge" aria-hidden="true">VS</span>' + olyCardHTML(b) + '</div>' +
+    '<div class="oly-foot"><button class="oly-quit" type="button" data-olyquit>' + esc(t("olyQuit")) + '</button></div>';
+  if (kb) {
+    const c = $(".oly-card", el.olyPlay);
+    if (c && c.focus) c.focus({preventScroll:true});
+  }
+}
+
+function renderOlyWin() {
+  if (!el.olyWin) return;
+  const r = oly.result;
+  const it = r ? find(r.winner) : null;
+  if (!it) { el.olyWin.innerHTML = ""; return; }
+  const top = AXES.map(ax => ({ax:ax, v:it.taste[ax.k]})).sort((x, y) => y.v - x.v)[0];
+  const comment = t("olyWinComment").replace("{ax}", axName(top.ax)).replace("{v}", top.v)
+    .replace("{n}", r.size - 1);
+  const runner = r.runner ? find(r.runner) : null;
+  el.olyWin.innerHTML =
+    '<div class="oly-trophy" aria-hidden="true">🏆</div>' +
+    '<p class="oly-wkicker">' + esc(t("olyWinKicker")) + '</p>' +
+    '<div class="oly-winposter">' + posterHTML(it, {cls:"win-poster"}) + '</div>' +
+    '<h3 class="oly-winname">' + esc(it.name[store.lang]) + '</h3>' +
+    '<p class="oly-winbrand">' + esc(it.brand[store.lang]) + '</p>' +
+    '<p class="oly-winmeta">' + esc(t("olyWinMeta").replace("{cat}", olyCatLabel(r.cat)).replace("{size}", olySizeLabel(r.size))) + '</p>' +
+    '<p class="oly-wincomment">' + esc(comment) + '</p>' +
+    '<div class="oly-acts">' +
+      '<button class="btn btn-light" type="button" data-olydetail>' + esc(t("olyMore")) + '</button>' +
+      '<button class="btn btn-ghost" type="button" data-olyagain>' + esc(t("olyAgain")) + '</button>' +
+      '<button class="btn btn-ghost" type="button" data-olyother>' + esc(t("olyOther")) + '</button>' +
+    '</div>' +
+    (runner ? '<p class="oly-runner">' + esc(t("olyRunner").replace("{name}", runner.name[store.lang])) + '</p>' : '');
+}
+
+function renderOlympics() {
+  if (!el.viewOlympics) return;
+  el.olyTitle.textContent = t("olyTitle");
+  el.olySub.textContent = t("olySub");
+  el.olyNote.textContent = t("olyNote");
+  const playing = oly.players.length >= 2 && !oly.result;
+  const done = !!oly.result;
+  el.olyHome.hidden = playing || done;
+  el.olyPlay.hidden = !playing;
+  el.olyWin.hidden = !done;
+  if (playing) { el.olyWin.innerHTML = ""; renderOlyMatch(); }
+  else if (done) { el.olyPlay.innerHTML = ""; renderOlyWin(); }
+  else { el.olyPlay.innerHTML = ""; el.olyWin.innerHTML = ""; renderOlyHome(); }
+}
+
+/* ---------- actions: ramen olympics ---------- */
+function startOly(cat, size) {
+  const avail = olySizes(cat);
+  let s = size;
+  if (avail.indexOf(s) < 0) s = avail[0] || 0;
+  if (!s) return;
+  oly.cat = cat;
+  oly.size = s;
+  const pool = olyPool(cat).slice();
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+  }
+  oly.players = pool.slice(0, s).map(r => r.id);
+  oly.match = 0;
+  oly.winners = [];
+  oly.result = null;
+  renderOlympics();
+  window.scrollTo(0, 0);
+}
+function finishOly(winnerId) {
+  const runner = oly.players.filter(id => id !== winnerId)[0] || null;
+  const r = {winner:winnerId, runner:runner, cat:oly.cat, size:oly.size};
+  const it = find(winnerId);
+  if (it) {
+    const list = olyHistory().slice();
+    list.unshift({w:winnerId, n:{ko:it.name.ko, en:it.name.en}, c:oly.cat, s:oly.size, at:Date.now()});
+    store.olympics.history = list.slice(0, 40);
+    save();
+    if (cloudLive()) cloudAddOlympic(list[0]);
+  }
+  oly.result = r;
+  oly.players = [];
+  oly.winners = [];
+  oly.match = 0;
+  if (el.toast) el.toast.classList.remove("show");
+  renderOlympics();
+}
+function olyPick(id) {
+  if (oly.result || oly.players.length < 2) return;
+  const pair = oly.players.slice(oly.match * 2, oly.match * 2 + 2);
+  if (pair.indexOf(id) < 0) return;
+  const matches = oly.players.length / 2;
+  const it = find(id);
+  oly.winners.push(id);
+  if (matches === 1) { finishOly(id); return; }
+  const next = olySizeLabel(matches);
+  if (oly.winners.length >= matches) {
+    oly.players = oly.winners.slice();
+    oly.winners = [];
+    oly.match = 0;
+  } else {
+    oly.match++;
+  }
+  renderOlyMatch();
+  if (it) toast(t("olyAdvance").replace("{name}", it.name[store.lang]).replace("{round}", next));
+}
+function quitOly() {
+  oly.players = []; oly.winners = []; oly.match = 0; oly.result = null;
+  renderOlympics();
+  toast(t("olyQuitToast"));
+}
+function clearOlyHistory() {
+  if (!olyHistory().length) return;
+  if (!window.confirm(t("olyClearConfirm"))) return;
+  store.olympics.history = [];
+  save();
+  if (cloudLive() && session) cloudClearOlympics();
+  renderOlyHist();
+  toast(t("olyCleared"));
+}
+
+/* ---------- render: detail sheet ---------- */
+function priceBlockHTML(item) {
+  const fmtVals = item.formats.map(f => '<span class="cv">' + esc(t(f === "cup" ? "fmtCup" : "fmtBag")) +
+    ' <b>' + money(item.price[f]) + '</b></span>').join("");
+  let s = '<div class="price-card">';
+  s += '<div class="conv"><div><div class="conv-k">' + esc(t("priceConv")) + '</div>' +
+    '<div class="conv-fmt">' + fmtVals + '</div></div></div>';
+  s += '<div class="rrp">' + INFO + '<p>' + esc(t("rrpNote")) + '</p></div>';
+  item.formats.forEach(f => {
+    const offs = offersFor(item, f);
+    if (!offs.length) return;
+    s += '<div class="offers"><div class="conv-k" style="padding:4px 0 5px">' +
+      esc(t(f === "cup" ? "fmtCup" : "fmtBag")) + ' · ' + esc(perUnit(f)) + ' ' + esc(t("unitSort")) + '</div>';
+    offs.forEach((o, idx) => {
+      s += '<div class="offer' + (idx === 0 ? " first" : "") + '">' +
+        '<span class="off-site">' + esc(o.site) + '</span>' +
+        '<span class="off-pack">' + esc(packLabel(o.count)) +
+          (idx === 0 ? ' <span class="low-badge">' + esc(t("lowest")) + '</span>' : '') + '</span>' +
+        '<span class="off-price"><b>' + money(o.unit) + '</b><span>' + esc(perUnit(f)) + ' · ' + money(o.price) + '</span></span>' +
+      '</div>';
+    });
+    s += '</div>';
+  });
+  s += '<p class="price-note">' + esc(t("priceNote")) + '</p></div>';
+  return s;
+}
+function tasteChips(tst) {
+  if (!tst) return "";
+  const top = AXES.map(ax => ({ax:ax, v:tst[ax.k]})).sort((a, b) => b.v - a.v).slice(0, 3);
+  return '<span class="rv-taste">' + top.map(o =>
+    '<span class="tchip">' + esc(axShort(o.ax)) + ' ' + o.v + '</span>').join("") + '</span>';
+}
+function rvHTML(r) {
+  const mine = !r.base && !r.peer;
+  const name = mine ? t("me") : r.u;
+  const txt = mine ? r.t : r.t[store.lang];
+  const stars = "★★★★★".slice(0, r.s) + '<span class="off">' + "★★★★★".slice(0, 5 - r.s) + '</span>';
+  return '<div class="rv' + (mine ? " mine" : "") + '">' +
+    '<span class="av">' + esc(String(name).slice(0, 1)) + '</span>' +
+    '<span class="rv-main"><span class="rv-top"><span class="rv-name">' + esc(name) + '</span>' +
+      '<span class="rv-stars">' + stars + '</span>' +
+      '<span class="rv-spice">' + t("spice") + ' ' + r.sp + '</span>' +
+      (mine ? '<button class="rv-del" type="button" data-del="' + esc(r.id) + '">' + t("delete") + '</button>' : '') +
+    '</span>' + (txt ? '<span class="rv-txt">' + esc(txt) + '</span>' : '') +
+    (mine ? tasteChips(r.taste) : '') + '</span></div>';
+}
+function formHTML(item) {
+  return '<div class="form">' +
+    '<h4>' + t("formTitle") + '</h4>' +
+    '<div class="hint">' + esc(t("formHint")) + '</div>' +
+    '<div class="f-row"><span class="f-label">' + t("starLbl") + '</span>' +
+      '<span class="star-row">' + [1,2,3,4,5].map(i =>
+        '<button class="star-btn" type="button" data-star="' + i + '" aria-label="' + i + esc(t("starUnit")) + '">★</button>'
+      ).join("") + '</span></div>' +
+    '<div class="f-row"><span class="f-label">' + t("spiceLbl") + '</span>' +
+      '<span class="spice-row">' + [1,2,3,4,5].map(i =>
+        '<button class="spice-btn" type="button" data-sp="' + i + '" aria-label="' + t("spice") + ' ' + i + '">' + FLAME + '</button>'
+      ).join("") + '</span><span class="spice-val" id="spiceVal"></span></div>' +
+    '<details class="tf"><summary>' + t("tfTitle") + '<span class="tf-hint">' + t("tfHint") + '</span>' + CHEV + '</summary>' +
+      AXES.map(ax => '<div class="tf-row"><span class="tf-lab">' + esc(axName(ax)) + '</span>' +
+        '<span class="dots">' + [1,2,3,4,5].map(v =>
+          '<button class="dotb" type="button" data-t="' + ax.k + ':' + v + '" aria-label="' + esc(axName(ax)) + ' ' + v + '"></button>'
+        ).join("") + '</span><span class="tf-val" id="tfv-' + ax.k + '"></span></div>').join("") +
+    '</details>' +
+    '<textarea class="ta" id="rvText" rows="2" maxlength="80" placeholder="' + esc(t("taPh")) + '"></textarea>' +
+    '<div class="ta-foot"><span>' + esc(t("taFoot")) + '</span><span id="taCnt">0/80</span></div>' +
+    '<button class="submit" type="button" id="submitReview" disabled>' + t("submit") + '</button>' +
+    '<p class="note">' + esc(t("note")) + '</p>' +
+  '</div>';
+}
+function renderSheet(keepDraft) {
+  const item = find(openId);
+  if (!item) return;
+  const prevTa = keepDraft ? $("#rvText", el.sheetInner) : null;
+  const draft = prevTa ? prevTa.value : "";
+  const rs = allReviews(item), avg = avgOf(item), both = item.formats.length > 1;
+  el.sheetInner.innerHTML =
+    '<div class="d-hero">' +
+      '<button class="d-close" type="button" data-close aria-label="' + esc(t("close")) + '">' + XICON + '</button>' +
+      '<div class="d-poster">' + posterHTML(item) + '</div>' +
+      '<div class="d-poster-meta">' +
+        '<span>' + esc(item.brand[store.lang]) + '</span><span class="dot"></span>' +
+        '<span>' + esc(item.posterUrl ? (store.lang === "ko" && item.posterFrom ? item.posterFrom : t("posterMall")) : t("posterNone")) + '</span>' +
+        '<button class="slot-btn" type="button" data-poster-slot>' + esc(t("posterSlot")) +
+          '<span class="soon">SOON</span></button>' +
+      '</div>' +
+      '<div class="d-head">' +
+        '<h2 id="dTitle">' + esc(item.name[store.lang]) + '</h2>' +
+        (item.name.en !== item.name.ko ? '<p class="d-en">' + esc(item.name[store.lang === "ko" ? "en" : "ko"]) + '</p>' : '') +
+        '<div class="d-forms">' + fmtPills(item, true) + '</div>' +
+        (both ? '<span class="d-forms-note">' + esc(t("fmtBothNote")) + '</span>' : '') +
+        '<div class="d-badges">' +
+          (isNewItem(item) ? '<span class="tag tag-new">' + esc(t("badgeNew")) + '</span>' : '') +
+          (item.releasedAt ? '<span class="tag tag-date">' + esc(t("releasedOn").replace("{d}", fmtReleased(item.releasedAt))) + '</span>' : '') +
+          (item.user ? '<span class="tag tag-user">' + esc(t("userTag")) + '</span>' : '') +
+          '<span class="tag tag-brand">' + esc(item.brand[store.lang]) + '</span>' +
+          '<span class="tag tag-cat">' + esc(t(CAT[item.cat])) + '</span>' +
+        '</div>' +
+        '<div class="d-t5">' + t5SheetBtn(item) + '</div>' +
+        '<div class="d-rate">' + starRow(avg) + '<span class="num">' + fm(avg) + '</span>' +
+          '<span style="color:#D5D8DE">·</span><span>' + rs.length + t("reviewUnit") + '</span></div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="d-body">' +
+      '<p class="d-desc">' + esc(item.desc[store.lang]) + '</p>' +
+      '<h3 class="sec-t">' + t("points") + '</h3>' +
+      '<ul class="points">' + item.points[store.lang].map(p => '<li>' + esc(p) + '</li>').join("") + '</ul>' +
+      '<h3 class="sec-t">' + t("taste") + '</h3>' +
+      '<div id="tasteWrap">' + tasteHTML(item) + '</div>' +
+      '<h3 class="sec-t">' + t("price") + '</h3>' +
+      '<div id="priceWrap">' + priceBlockHTML(item) + '</div>' +
+      '<h3 class="sec-t">' + t("reviews") + ' <span class="num">' + rs.length + '</span></h3>' +
+      '<div class="rvs">' + rs.map(rvHTML).join("") + '</div>' +
+      formHTML(item) +
+      '<div class="global" data-global role="button" tabindex="0">' +
+        '<span class="globe">' + GLOBE + '</span>' +
+        '<span class="g-txt"><span class="g-t">' + esc(t("globalTitle")) + '</span>' +
+          '<span class="g-s">' + esc(t("globalSub")) + '</span></span>' +
+        '<span class="soon">SOON</span>' +
+      '</div>' +
+    '</div>';
+  paintForm();
+  const ta = $("#rvText", el.sheetInner);
+  if (ta) {
+    if (draft) {
+      ta.value = draft;
+      const tc = $("#taCnt", el.sheetInner);
+      if (tc) tc.textContent = draft.length + "/80";
+    }
+    ta.addEventListener("input", () => { $("#taCnt").textContent = ta.value.length + "/80"; });
+  }
+}
+function t5SheetBtn(item) {
+  const r = top5Rank(item.id);
+  return '<button class="t5-sheetbtn' + (r ? " on" : "") + '" type="button" data-t5toggle="' + item.id +
+    '" aria-pressed="' + (r ? "true" : "false") + '"><span class="st">★</span>' +
+    esc(r ? t("t5SheetAt").replace("{n}", r) : t("t5SheetAdd")) + '</button>';
+}
+function paintForm() {
+  $$("[data-star]", el.sheetInner).forEach(b => { b.classList.toggle("on", Number(b.dataset.star) <= ui.form.stars); });
+  $$("[data-sp]", el.sheetInner).forEach(b => { b.classList.toggle("on", Number(b.dataset.sp) <= ui.form.spice); });
+  const sv = $("#spiceVal", el.sheetInner);
+  if (sv) sv.textContent = ui.form.spice + "/5";
+  $$("[data-t]", el.sheetInner).forEach(b => {
+    const parts = String(b.dataset.t).split(":");
+    const ax = parts[0], v = Number(parts[1]);
+    b.classList.toggle("on", !!ui.form.taste && v <= ui.form.taste[ax]);
+  });
+  AXES.forEach(ax => {
+    const v = $("#tfv-" + ax.k, el.sheetInner);
+    if (v) v.textContent = ui.form.taste ? ui.form.taste[ax.k] : "-";
+  });
+  const sub = $("#submitReview", el.sheetInner);
+  if (sub) sub.disabled = ui.form.stars < 1;
+}
+function refreshTaste() {
+  const item = find(openId);
+  if (!item) return;
+  const b = ui.compareId ? find(ui.compareId) : null;
+  const c = $("#chartWrap", el.sheetInner);
+  if (c) c.innerHTML = radarSVG(item.taste, b ? b.taste : null);
+  const tw = $("#tblWrap", el.sheetInner);
+  if (tw) tw.innerHTML = cmpTableHTML(item, b);
+  const lg = $("#legendB", el.sheetInner);
+  if (lg) lg.innerHTML = '<i></i>' + esc(b ? shortName(b.name[store.lang]) : t("legendB"));
+  const ce = $("#cmpEmpty", el.sheetInner);
+  if (ce) ce.hidden = !!b;
+}
+
+/* ---------- open / close ---------- */
+function openDetail(id) {
+  const item = find(id);
+  if (!item) return;
+  openId = id;
+  lastFocus = document.activeElement;
+  ui.compareId = "";
+  ui.form = {stars:0, spice:item.taste.heat, taste:tasteCopy(item.taste), base:tasteCopy(item.taste), touched:false};
+  renderSheet();
+  el.sheet.classList.add("open");
+  el.sheet.setAttribute("aria-hidden", "false");
+  syncScrollLock();
+  el.sheetInner.scrollTop = 0;
+  const c = $(".d-close", el.sheetInner);
+  if (c) c.focus({preventScroll:true});
+}
+function closeDetail() {
+  el.sheet.classList.remove("open");
+  el.sheet.setAttribute("aria-hidden", "true");
+  openId = null;
+  syncScrollLock();
+  if (lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
+  lastFocus = null;
+}
+
+/* ---------- actions ---------- */
+function toast(msg) {
+  el.toast.textContent = msg;
+  el.toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.toast.classList.remove("show"), 1900);
+}
+function submitReview() {
+  const item = find(openId);
+  if (!item || ui.form.stars < 1) return;
+  const ta = $("#rvText", el.sheetInner);
+  const text = (ta ? ta.value : "").trim().slice(0, 80);
+  const list = mineOf(item.id).slice();
+  const heat = ui.form.taste ? ui.form.taste.heat : ui.form.spice;
+  const rec = {id:"m" + Date.now().toString(36), s:ui.form.stars, sp:heat, t:text, at:Date.now()};
+  if (tasteDiffers(ui.form.taste, ui.form.base)) rec.taste = tasteCopy(ui.form.taste);
+  list.unshift(rec);
+  store.reviews[item.id] = list;
+  save();
+  cloudUpsertReview(item.id, rec);
+  ui.form = {stars:0, spice:item.taste.heat, taste:tasteCopy(item.taste), base:tasteCopy(item.taste), touched:false};
+  renderSheet();
+  renderList();
+  renderRank();
+  renderPrice();
+  const rvs = $(".rvs", el.sheetInner);
+  if (rvs) {
+    const top = rvs.getBoundingClientRect().top - el.sheetInner.getBoundingClientRect().top + el.sheetInner.scrollTop - 16;
+    el.sheetInner.scrollTo({top:Math.max(0, top), behavior:"smooth"});
+  }
+  toast(t("thanks"));
+}
+function deleteReview(rid) {
+  const item = find(openId);
+  if (!item) return;
+  if (!window.confirm(t("delConfirm"))) return;
+  store.reviews[item.id] = mineOf(item.id).filter(r => r.id !== rid);
+  save();
+  cloudDeleteReview(rid);
+  renderSheet();
+  renderList();
+  renderRank();
+  renderPrice();
+  toast(t("delDone"));
+}
+/* ---------- actions: my top 5 ---------- */
+function afterTop5() {
+  renderTop5();
+  renderTop5Badge();
+  renderRank();
+  renderList();
+  if (openId) renderSheet(true);
+}
+function t5Set(list, msg) {
+  store.top5 = list.slice(0, 5);
+  save();
+  cloudSaveTop5(store.top5);
+  afterTop5();
+  if (msg) toast(msg);
+}
+function addTop5(id) {
+  const item = find(id);
+  if (!item) return;
+  const list = top5List();
+  if (list.indexOf(id) >= 0) { toast(t("t5Already")); return; }
+  if (list.length >= 5) { toast(t("t5Full")); return; }
+  list.push(id);
+  t5Set(list, t("t5Picked").replace("{name}", item.name[store.lang]).replace("{n}", list.length));
+}
+function removeTop5(id) {
+  const item = find(id);
+  const list = top5List(), i = list.indexOf(id);
+  if (!item || i < 0) return;
+  list.splice(i, 1);
+  t5Set(list, t("t5Removed").replace("{name}", item.name[store.lang]));
+}
+function moveTop5(id, dir) {
+  const list = top5List(), i = list.indexOf(id), j = i + dir;
+  if (i < 0 || j < 0 || j >= list.length) return;
+  const swap = list[i]; list[i] = list[j]; list[j] = swap;
+  t5Set(list, t("t5Moved"));
+}
+function toggleTop5(id) {
+  if (top5Rank(id)) removeTop5(id);
+  else addTop5(id);
+}
+function clearTop5() {
+  if (!top5List().length) return;
+  if (!window.confirm(t("t5ClearConfirm"))) return;
+  t5Set([], t("t5Cleared"));
+}
+function saveTop5() {
+  save();
+  afterTop5();
+  toast(t("t5Saved"));
+}
+function openTop5Picker() {
+  if (top5List().length >= 5) { toast(t("t5Full")); return; }
+  el.t5Picker.hidden = false;
+  ui.t5q = "";
+  if (el.t5q) el.t5q.value = "";
+  renderTop5Picker();
+  if (el.t5q && el.t5q.focus) el.t5q.focus();
+}
+function closeTop5Picker() {
+  el.t5Picker.hidden = true;
+  ui.t5q = "";
+}
+function shuffleHero() {
+  if (shuffling) return;
+  shuffling = true;
+  pickHero();
+  let n = 0;
+  const iv = setInterval(() => {
+    const r = RAMEN[Math.floor(Math.random() * RAMEN.length)];
+    el.heroName.textContent = r.name[store.lang];
+    el.heroName.style.opacity = "0.5";
+    if (++n >= 7) {
+      clearInterval(iv);
+      shuffling = false;
+      el.heroName.style.opacity = "1";
+      renderHero();
+      toast(t("picked"));
+    }
+  }, 70);
+}
+function setLang(l) {
+  if (l !== "ko" && l !== "en") return;
+  if (store.lang === l) return;
+  store.lang = l;
+  save();
+  renderChrome();
+  renderChips();
+  renderHero();
+  renderList();
+  renderRank();
+  renderPetition();
+  renderPrice();
+  renderTop5();
+  renderOlympics();
+  if (el.t5Picker && !el.t5Picker.hidden) renderTop5Picker();
+  if (openId) renderSheet();
+  renderAccount();
+  if (el.authSheet && el.authSheet.classList.contains("open")) renderAuth();
+  if (el.adminSheet && el.adminSheet.classList.contains("open")) renderAdminShell();
+}
+function setTab(tab) {
+  if (["dex", "rank", "price", "top5", "petition", "olympics"].indexOf(tab) < 0) return;
+  ui.tab = tab;
+  $$("[data-tab]").forEach(b => {
+    const on = b.dataset.tab === tab;
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-selected", on ? "true" : "false");
+  });
+  el.viewDex.hidden = tab !== "dex";
+  el.viewRank.hidden = tab !== "rank";
+  el.viewPrice.hidden = tab !== "price";
+  el.viewTop5.hidden = tab !== "top5";
+  el.viewPetition.hidden = tab !== "petition";
+  el.viewOlympics.hidden = tab !== "olympics";
+  if (tab !== "top5") closeTop5Picker();
+  if (tab === "petition") renderPetition();
+  if (tab === "olympics") renderOlympics();
+  window.scrollTo(0, 0);
+}
+
+/* ---------- events ---------- */
+function wire() {
+  document.addEventListener("click", e => {
+    const langBtn = e.target.closest("[data-lang]");
+    if (langBtn) { setLang(langBtn.dataset.lang); return; }
+
+    const tabBtn = e.target.closest("[data-tab]");
+    if (tabBtn) { setTab(tabBtn.dataset.tab); return; }
+
+    const periodBtn = e.target.closest("[data-period]");
+    if (periodBtn) {
+      if (ui.rankCat === "spicy") return;   /* 맵기 순에서는 기간을 쓰지 않음 */
+      ui.rankPeriod = periodBtn.dataset.period;
+      renderRank();
+      return;
+    }
+
+    const catBtn = e.target.closest("[data-rankcat]");
+    if (catBtn) { setRankCat(catBtn.dataset.rankcat); return; }
+
+    const cheerBtn = e.target.closest("[data-cheer]");
+    if (cheerBtn) { toggleCheer(cheerBtn.dataset.cheer); return; }
+    const memoBtn = e.target.closest("[data-memo]");
+    if (memoBtn) { openPetMemo(memoBtn.dataset.memo); return; }
+    const petSend = e.target.closest("[data-petsend]");
+    if (petSend) { savePetMemo(petSend.dataset.petsend); return; }
+
+    const fmtBtn = e.target.closest("[data-fmt]");
+    if (fmtBtn) { ui.priceFmt = fmtBtn.dataset.fmt; renderPrice(); return; }
+
+    const chip = e.target.closest("[data-filter]");
+    if (chip) {
+      ui.filter = chip.dataset.filter;
+      renderChips();
+      renderList();
+      return;
+    }
+
+    const t5t = e.target.closest("[data-t5toggle]");
+    if (t5t) { toggleTop5(t5t.dataset.t5toggle); return; }
+    const t5u = e.target.closest("[data-t5up]");
+    if (t5u) { moveTop5(t5u.dataset.t5up, -1); return; }
+    const t5n = e.target.closest("[data-t5down]");
+    if (t5n) { moveTop5(t5n.dataset.t5down, 1); return; }
+    const t5d = e.target.closest("[data-t5del]");
+    if (t5d) { removeTop5(t5d.dataset.t5del); return; }
+    const t5p = e.target.closest("[data-t5pick]");
+    if (t5p) {
+      addTop5(t5p.dataset.t5pick);
+      if (top5List().length >= 5) closeTop5Picker();
+      else renderTop5Picker();
+      return;
+    }
+    if (e.target.closest("[data-t5open]") || e.target.closest("#t5Add")) { openTop5Picker(); return; }
+    if (e.target.closest("#t5Save")) { saveTop5(); return; }
+    if (e.target.closest("#t5Clear")) { clearTop5(); return; }
+    if (e.target.closest("#t5PickClose")) { closeTop5Picker(); return; }
+
+    const ocat = e.target.closest("[data-olycat]");
+    if (ocat) {
+      oly.cat = ocat.dataset.olycat;
+      const sizes = olySizes(oly.cat);
+      if (sizes.indexOf(oly.size) < 0) oly.size = sizes[0] || 0;
+      renderOlyHome();
+      return;
+    }
+    const osize = e.target.closest("[data-olysize]");
+    if (osize) {
+      if (osize.disabled) return;
+      oly.size = Number(osize.dataset.olysize);
+      renderOlyHome();
+      return;
+    }
+    if (e.target.closest("#olyStart")) { startOly(oly.cat, oly.size); return; }
+    const ocard = e.target.closest("[data-oly]");
+    if (ocard) { olyPick(ocard.dataset.oly); return; }
+    if (e.target.closest("[data-olyquit]")) { quitOly(); return; }
+    if (e.target.closest("[data-olydetail]")) { if (oly.result) openDetail(oly.result.winner); return; }
+    if (e.target.closest("[data-olyagain]")) { if (oly.result) startOly(oly.result.cat, oly.result.size); return; }
+    if (e.target.closest("[data-olyother]")) { oly.result = null; renderOlympics(); return; }
+    if (e.target.closest("[data-olyclear]")) { clearOlyHistory(); return; }
+
+    const openBtn = e.target.closest("[data-open]");
+    if (openBtn) { openDetail(openBtn.dataset.open); return; }
+
+    if (e.target.closest("#heroView")) { if (ui.heroId) openDetail(ui.heroId); return; }
+    if (e.target.closest("#heroShuffle")) { shuffleHero(); return; }
+    if (e.target.closest("#qClear")) { el.q.value = ""; ui.q = ""; el.qClear.hidden = true; renderList(); el.q.focus(); return; }
+
+    if (e.target.closest("#addReport")) { openReport(); return; }
+    if (e.target.closest("#openAdmin")) { openAdmin(); return; }
+    const rfmt = e.target.closest("[data-rfmt]");
+    if (rfmt) {
+      const f = rfmt.dataset.rfmt;
+      ui.rfmt[f] = !ui.rfmt[f];
+      rfmt.classList.toggle("on", !!ui.rfmt[f]);
+      rfmt.setAttribute("aria-pressed", String(!!ui.rfmt[f]));
+      return;
+    }
+  });
+
+  el.q.addEventListener("input", () => {
+    ui.q = el.q.value;
+    el.qClear.hidden = !el.q.value;
+    renderList();
+  });
+
+  if (el.t5q) el.t5q.addEventListener("input", () => {
+    ui.t5q = el.t5q.value;
+    renderTop5Picker();
+  });
+
+  if (el.petList) el.petList.addEventListener("input", e => {
+    if (e.target && e.target.id === "petInput") ui.petDraft = e.target.value;
+  });
+
+  /* sheet interactions */
+  el.sheet.addEventListener("click", e => {
+    if (e.target === el.sheet) { closeDetail(); return; }
+    if (e.target.closest("[data-close]")) { closeDetail(); return; }
+    const st = e.target.closest("[data-star]");
+    if (st) { ui.form.stars = Number(st.dataset.star); paintForm(); return; }
+    const sp = e.target.closest("[data-sp]");
+    if (sp) {
+      const v = Number(sp.dataset.sp);
+      ui.form.spice = v;
+      if (ui.form.taste) ui.form.taste.heat = v;
+      paintForm();
+      return;
+    }
+    const tp = e.target.closest("[data-t]");
+    if (tp) {
+      const parts = String(tp.dataset.t).split(":");
+      if (ui.form.taste) ui.form.taste[parts[0]] = Number(parts[1]);
+      paintForm();
+      return;
+    }
+    if (e.target.closest("#submitReview")) { submitReview(); return; }
+    const del = e.target.closest("[data-del]");
+    if (del) { deleteReview(del.dataset.del); return; }
+    if (e.target.closest("[data-global]")) { toast(t("globalToast")); return; }
+    if (e.target.closest("[data-poster-slot]")) { toast(t("posterToast")); return; }
+  });
+  el.reportSheet.addEventListener("click", e => {
+    if (e.target === el.reportSheet) { closeReport(); return; }
+    if (e.target.closest("[data-rclose]")) { closeReport(); return; }
+    if (e.target.closest("#rpSubmit")) { submitReport(); return; }
+  });
+  el.adminSheet.addEventListener("click", e => {
+    if (e.target === el.adminSheet) { closeAdmin(); return; }
+    if (e.target.closest("[data-aclose]")) { closeAdmin(); return; }
+    if (e.target.closest("#adPinGo")) { adminTryPin(); return; }
+    const ap = e.target.closest("[data-approve]");
+    if (ap) { approveReport(ap.dataset.approve); return; }
+    const rj = e.target.closest("[data-reject]");
+    if (rj) { rejectReport(rj.dataset.reject); return; }
+  });
+  el.adminInner.addEventListener("change", e => {
+    if (e.target && e.target.id === "adSkip") {
+      store.adminSkip = !!e.target.checked;
+      save();
+      if (store.adminSkip) { store.adminOk = true; renderAdmin(); }
+    }
+  });
+  el.adminInner.addEventListener("keydown", e => {
+    if (e.key === "Enter" && e.target && e.target.id === "adPin") { e.preventDefault(); adminTryPin(); }
+  });
+  el.sheetInner.addEventListener("change", e => {
+    if (e.target && e.target.id === "cmpSel") {
+      ui.compareId = e.target.value;
+      refreshTaste();
+    }
+  });
+  el.sheetInner.addEventListener("keydown", e => {
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-global]")) {
+      e.preventDefault(); toast(t("globalToast"));
+    }
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && openId) closeDetail();
+    if (e.key === "Escape" && el.t5Picker && !el.t5Picker.hidden) closeTop5Picker();
+    if (e.key === "Escape" && el.reportSheet && el.reportSheet.classList.contains("open")) closeReport();
+    if (e.key === "Escape" && el.adminSheet && el.adminSheet.classList.contains("open")) closeAdmin();
+    if ((e.key === "Enter" || e.key === " ") && e.target && e.target.closest) {
+      const card = e.target.closest("[data-open]");
+      if (card && card.dataset && card.dataset.open && !e.target.closest("[data-t5toggle]")) {
+        e.preventDefault(); openDetail(card.dataset.open);
+      }
+    }
+  });
+}
+
+/* ---------- boot ---------- */
+function boot() {
+  cache();
+  loadStore();
+  cacheCloud();
+  /* 클라우드 로그인 전 기기 저장분: 첫 로그인 때 계정으로 옮긴다 */
+  try {
+    localSnapshot = {
+      reviews: JSON.parse(JSON.stringify(store.reviews || {})),
+      top5: (store.top5 || []).slice(),
+      cheers: Object.keys(store.petition.cheers || {})
+    };
+  } catch (e) { localSnapshot = null; }
+  pickHero();
+  renderChrome();
+  renderChips();
+  renderHero();
+  renderList();
+  renderRank();
+  renderPrice();
+  renderTop5();
+  renderPetition();
+  setTab("dex");
+  wire();
+  wireCloud();
+  renderAccount();
+  /* Supabase 설정이 있으면 SDK를 불러와 계정·서버 데이터를 붙인다 */
+  if (CLOUD.on) cloudStart();
+}
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+else boot();
+})();
