@@ -8,12 +8,36 @@
   python3 tests/browser_test.py
 결과 PNG는 기본으로 <workspace>/browser/ 에 저장한다.
 """
-import http.server, json, os, socket, socketserver, sys, threading, time, functools
+import http.server, json, os, re, socket, socketserver, sys, threading, time, functools
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.dirname(HERE)
 SHOTS = os.environ.get("RAMEN_SHOTS", os.path.join(os.path.dirname(WEB), "browser"))
 os.makedirs(SHOTS, exist_ok=True)
+
+
+# 이번 확장(90 → 124종)에서 새로 넣은 항목. 포스터가 실제로 로드되는지 검증한다.
+def new_items_from_app():
+    src = open(os.path.join(WEB, "app.js"), encoding="utf-8").read()
+    out = []
+    for rid in NEW_ITEM_IDS:
+        m = re.search(r'id:"%s"' % re.escape(rid), src)
+        if not m:
+            continue
+        p = re.search(r'posterUrl:"([^"]+)"', src[m.end():m.end() + 600])
+        if p:
+            out.append({"id": rid, "poster": p.group(1)})
+    return out
+
+
+NEW_ITEM_IDS = ["shin-geonmyeon", "shin-geonmyeon-cup", "soon-veggie", "baehongdong-makguksu",
+                "neoguri-mayobokkeum", "rappokguri", "olive-jjapagetti", "noodlefit-saewootang",
+                "noodlefitw-maratang", "noodlefitw-jjamppong", "shin-toomba", "shin-tomyum",
+                "buldak-cheese", "buldak-extreme", "buldak-curry", "buldak-mala", "buldak-corn",
+                "buldak-yakisoba", "snackmyeon", "bodeul-cheese", "mayeol", "jjasullang",
+                "sunhuchu-sagol", "ari-bongole", "ari-truffle-bulgogi", "ari-gochujang-butter",
+                "ari-huchu-rabokki", "ari-gim-original", "ari-gim-spicy", "paldo-dosirak",
+                "volcano-kkokko", "mishi-eolkeun-cup", "mishi-dambak-cup", "mishi-ojingeo-cup"]
 
 from playwright.sync_api import sync_playwright
 
@@ -63,15 +87,40 @@ CONFIG_CLOUD = """window.RAMEN_CONFIG = {
 def run_local(browser, base):
     print("\n[1] 로컬 모드 (config 비어 있음)")
     ctx, page, errors = new_page(browser, cloud=False)
+    page.add_init_script("window.RAMEN_TODAY = '2026-12-01';")  # 신제품 배지 검사 고정 날짜
     page.goto(base + "/index.html", wait_until="load")
     page.wait_for_selector("#grid [data-open]", timeout=15000)
-    check("90종 렌더", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 90,
+    check("124종 렌더", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 124,
           page.eval_on_selector_all("#grid [data-open]", "els => els.length"))
     check("hero 표시", len(page.inner_text("#heroName")) > 1, page.inner_text("#heroName"))
-    check("순위 행", page.eval_on_selector_all("#rankList .rank-row", "e => e.length") == 90)
+    check("순위 행", page.eval_on_selector_all("#rankList .rank-row", "e => e.length") == 124)
     check("청원 7종", page.eval_on_selector_all("#petList .pet-card", "e => e.length") == 7)
     check("가격 행", page.eval_on_selector_all("#priceList .pr-row", "e => e.length") > 20)
     check("계정 버튼 = 로컬 모드", "로컬" in page.inner_text("#acctTxt"), page.inner_text("#acctTxt"))
+
+    # 신규 34종 포스터가 브라우저에서 실제로 로드되는지 (앱과 같은 referrerpolicy로)
+    posters = {it["id"]: it["poster"] for it in new_items_from_app() if it["id"] in NEW_ITEM_IDS}
+    check("신규 항목 포스터 URL 수집", len(posters) == len(NEW_ITEM_IDS), len(posters))
+    loaded = page.evaluate("""async (urls) => {
+        const out = [];
+        for (const u of urls) {
+          out.push(await new Promise((res) => {
+            const im = new Image();
+            im.referrerPolicy = 'no-referrer';
+            im.onload = () => res({ u, ok: im.naturalWidth > 0, w: im.naturalWidth });
+            im.onerror = () => res({ u, ok: false, w: 0 });
+            im.src = u;
+            setTimeout(() => res({ u, ok: false, w: -1 }), 15000);
+          }));
+        }
+        return out;
+    }""", list(posters.values()))
+    bad = [r for r in loaded if not r["ok"]]
+    check("신규 포스터 이미지 로드(34종)", len(bad) == 0, bad[:4])
+
+    # 출시 90일 이내 신제품 배지 (RAMEN_TODAY 고정)
+    check("신제품 배지", page.eval_on_selector_all('#grid [data-open="neoguri-mayobokkeum"] .p-new',
+                                               "e => e.length") == 1)
     page.screenshot(path=os.path.join(SHOTS, "ramen-local-dex.png"))
 
     # 리뷰 작성

@@ -11,7 +11,7 @@ ramen-web/
 ├─ vercel.json         정적 배포 + 보안 헤더 + SQL 경로 차단
 ├─ supabase/
 │  ├─ schema.sql       테이블·RLS·집계 뷰·관리자 RPC
-│  └─ seed.sql         기본 90종
+│  └─ seed.sql         기본 124종
 └─ tests/              검증 스크립트(배포에는 필요 없음, vercel.json이 /tests를 404로 막음)
 ```
 
@@ -26,7 +26,7 @@ python3 -m http.server 3000
 ```
 
 - config.js가 비어 있으면 **로컬 모드**: 리뷰·TOP5·청원·제보·올림픽 기록이 `localStorage`(`ramenDex:v3`)에만 저장됩니다.
-- 이 상태에서도 도감 90종, 8각 맛 비교, 순위, 최저가, 올림픽, 단종 청원, 제보/관리자 검수(PIN `0000`)가 v8과 똑같이 동작합니다.
+- 이 상태에서도 도감 124종, 8각 맛 비교, 순위, 최저가, 올림픽, 단종 청원, 제보/관리자 검수(PIN `0000`)가 v8과 똑같이 동작합니다.
 - 상단 계정 버튼은 "로컬 모드"로 표시되고, 누르면 설정 안내가 나옵니다.
 
 ---
@@ -41,7 +41,7 @@ python3 -m http.server 3000
 
 1. 좌측 **SQL Editor** → **New query**
 2. `supabase/schema.sql` 전체를 붙여넣고 **Run** (테이블 7개 + RLS + 뷰 3개 + 함수 4개)
-3. 이어서 `supabase/seed.sql` 전체를 붙여넣고 **Run** → 기본 90종
+3. 이어서 `supabase/seed.sql` 전체를 붙여넣고 **Run** → 기본 124종
 4. 확인:
 
 ```sql
@@ -150,7 +150,7 @@ vercel --prod     # production
 
 | 테이블 | 역할 | 쓰기 권한 |
 |---|---|---|
-| `ramen_items` | 기본 90종 + 승인된 제보 | 관리자 RPC만 |
+| `ramen_items` | 기본 124종 + 승인된 제보 | 관리자 RPC만 |
 | `ramen_reviews` | 이용자 리뷰(별점·맵기·한줄평·8각) | 본인 행만 |
 | `user_top5` | 이용자별 TOP5(순위·가중치 5·4·3·2·1) | 본인 행만 |
 | `ramen_submissions` | 제보 대기열 `pending/approved/rejected` | INSERT는 누구나(pending), 승인·반려는 관리자 RPC |
@@ -192,4 +192,4 @@ vercel --prod     # production
 | 카카오 로그인 `KOE205` | 카카오 앱의 Redirect URI가 `https://<ref>.supabase.co/auth/v1/callback`인지 |
 | 관리자 검수에 "권한이 없어요" | `admin_users`에 이메일이 있는지, `select public.is_admin();` 결과 |
 | 저장이 안 됨(토스트 "서버 저장 실패") | RLS 정책/로그인 상태, 브라우저 콘솔과 Supabase **Logs → API** |
-| 90종이 안 보임 | `seed.sql` 실행 여부 |
+| 124종이 안 보임 | `seed.sql` 실행 여부 |

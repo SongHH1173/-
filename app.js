@@ -1511,6 +1511,579 @@ const RAMEN = [
     reviews:[
       {u:"국물파", s:4, sp:3, t:{ko:"게 향이 은근히 좋아요. 매운맛은 약해요.",en:"The crab is subtle and good; the heat is mild."}},
       {u:"아이엄마", s:4, sp:2, t:{ko:"아이도 먹을 수 있는 짬뽕이에요.",en:"A jjamppong my kid can eat."}}]
+  },
+  {
+    id:"shin-geonmyeon", name:{ko:"신라면 건면",en:"Shin Ramyun Non-fried"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/67c37cc8cca331bca2fecab509565311.jpg",
+    posterFrom:"농심몰", tone:"#B3121F",
+    taste:{heat:4, salt:4, savor:4, nutty:3, sweet:1, body:3, noodle:3, arom:3},
+    price:{bag:1300},
+    desc:{ko:"신라면을 튀기지 않은 건면으로 다시 만든 버전. 쇠고기·고추 국물은 그대로 두고 면만 공기로 말려, 국물에 기름이 적고 뒷맛이 담백하다.",
+          en:"Shin Ramyun rebuilt on a non-fried noodle: the beef-and-chili broth is untouched, but the noodle is air-dried rather than fried, so the bowl stays light."},
+    points:{
+      ko:["국물은 신라면 그대로, 면만 담백하다","튀기지 않아 국물에 뜨는 기름이 적다","유탕면보다 끓이는 시간이 길고 면이 쉽게 불는다"],
+      en:["Same Shin broth, a lighter noodle","Far less oil floating on the soup","Needs a longer boil and softens quickly"]},
+    reviews:[
+      {u:"위가약한사람", s:4, sp:3, t:{ko:"밤에 먹어도 속이 덜 부대껴요.",en:"Easier on my stomach late at night."}},
+      {u:"신상헌터", s:4, sp:4, t:{ko:"면은 확실히 가벼운데 국물은 신라면 그대로예요.",en:"The noodle is lighter but the broth is pure Shin."}},
+      {u:"면치기장인", s:3, sp:4, t:{ko:"쫄깃함은 역시 유탕면이 낫더라고요.",en:"The fried noodle still wins on chew."}}]
+  },
+  {
+    id:"shin-geonmyeon-cup", name:{ko:"신라면 건면 사발",en:"Shin Ramyun Non-fried Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202607/92f5fd47bc6a11d00a06530ab4c49e0d.jpg",
+    posterFrom:"농심몰", tone:"#C8102F",
+    taste:{heat:4, salt:4, savor:4, nutty:3, sweet:1, body:3, noodle:3, arom:3},
+    price:{cup:1700},
+    desc:{ko:"신라면 건면을 사발에 담은 77g 컵버전. 양이 적어 가볍게 한 끼 하기 좋고, 물만 부으면 되는 조리 편의성은 그대로다.",
+          en:"The non-fried Shin in a 77g bowl — a lighter portion with the same pour-and-wait convenience."},
+    points:{
+      ko:["77g 소용량이라 야식으로 부담이 적다","건면이라 국물이 맑다"],
+      en:["A 77g portion that sits light as a late-night bowl","A clear broth thanks to the non-fried noodle"]},
+    reviews:[
+      {u:"야식탐험가", s:4, sp:3, t:{ko:"양이 적어서 오히려 잘 맞아요.",en:"The small portion actually suits me."}},
+      {u:"컵라면러", s:4, sp:4, t:{ko:"사발인데도 건면 특유의 담백함이 살아 있어요.",en:"Even in a bowl the non-fried character survives."}}]
+  },
+  {
+    id:"soon-veggie", name:{ko:"순라면",en:"Soon Veggie Ramyun"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202604/1e6c3871413729a75b11426156abf351.jpg",
+    posterFrom:"농심몰", tone:"#5C7A55",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:2},
+    price:{bag:1400},
+    desc:{ko:"고기·해물·유제품을 넣지 않고 만든 비건 라면. 야채 육수의 담백한 국물이 중심이고, 미국·유럽 비건 채널에서 먼저 알려진 뒤 국내에도 들어왔다.",
+          en:"A vegan ramyun with no meat, seafood or dairy: a vegetable broth at the centre, known first through vegan shelves in the US and Europe before reaching Korea."},
+    points:{
+      ko:["동물성 원료 없이 만든 비건 라면","야채 육수라 국물이 담백하고 맵기가 낮다","고기 국물을 기대하면 심심하게 느껴진다"],
+      en:["Vegan, with no animal ingredients","Light vegetable broth and low heat","Expect beef broth and it will feel thin"]},
+    reviews:[
+      {u:"해외친구", s:4, sp:2, t:{ko:"비건인 친구가 한국 라면 중 이걸 제일 좋아해요.",en:"My vegan friend rates this above every other Korean ramyun."}},
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"국물이 깔끔해서 자주 먹어요.",en:"So clean I eat it often."}},
+      {u:"국물파", s:3, sp:2, t:{ko:"맛은 좋은데 진한 맛을 원하면 부족해요.",en:"Good, but not if you want depth."}}]
+  },
+  {
+    id:"baehongdong-makguksu", name:{ko:"배홍동막국수",en:"Baehongdong Makguksu"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"mix", formats:["bag"],
+    releasedAt:"2026-02",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202602/3b911872d4ff47b16707f150f619ba31.jpg",
+    posterFrom:"농심몰", tone:"#7B4B3A",
+    taste:{heat:2, salt:3, savor:3, nutty:3, sweet:3, body:2, noodle:2, arom:3},
+    price:{bag:1500},
+    desc:{ko:"배홍동 비빔면 라인에 막국수를 더한 2026년 2월 제품. 메밀면에 동치미 양념장을 비벼, 비빔면보다 시원하고 산미가 앞선다.",
+          en:"The Baehongdong line's February 2026 addition: buckwheat noodles tossed in dongchimi dressing, cooler and more tart than the original bibimmyeon."},
+    points:{
+      ko:["메밀면이라 비빔면보다 거칠고 고소하다","동치미 양념장의 산미가 먼저 온다","매운맛은 낮은 편"],
+      en:["Buckwheat noodles, rougher and nuttier than bibimmyeon","Dongchimi tang leads","Low heat overall"]},
+    reviews:[
+      {u:"여름라면", s:5, sp:2, t:{ko:"겨울에 먹으라고 만든 건지 몰라도 여름에도 좋아요.",en:"Not sure it was made for winter — it works in summer too."}},
+      {u:"비빔면덕후", s:4, sp:2, t:{ko:"비빔면보다 산미가 있어서 질리지 않아요.",en:"Tarter than bibimmyeon, so it never cloys."}}]
+  },
+  {
+    id:"neoguri-mayobokkeum", name:{ko:"매콤마요 볶음너구리 큰사발면",en:"Neoguri Mayo Stir-fry Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    releasedAt:"2026-11",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202611/c45f6b55c7076e3b99d5f31c35dd1084.jpg",
+    posterFrom:"농심몰", tone:"#E0701A",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:3, body:5, noodle:3, arom:2},
+    price:{cup:1900},
+    desc:{ko:"너구리의 매운맛에 마요네즈 소스를 얹은 2026년 11월 볶음 큰사발면. 물을 버리고 비벼 마요 소스로 마무리해, 국물형 너구리와 전혀 다른 결이 난다.",
+          en:"A November 2026 big bowl: Neoguri's heat finished with a mayonnaise sauce, drained and tossed — a completely different register from the soup version."},
+    points:{
+      ko:["마요 소스가 매운맛을 감싸 부드럽게 만든다","너구리 특유의 굵은 면과 해물 향은 그대로","국물형을 기대하면 당황한다"],
+      en:["Mayo wraps the heat and softens it","Keeps Neoguri's thick noodle and seafood aroma","Surprising if you expected soup"]},
+    reviews:[
+      {u:"신상헌터", s:5, sp:4, t:{ko:"너구리인데 볶음이 되니까 완전 다른 라면이에요.",en:"It is Neoguri, yet a totally different ramyun."}},
+      {u:"크림러버", s:5, sp:3, t:{ko:"마요가 진짜 진해서 마지막 한 입까지 좋아요.",en:"The mayo is rich to the last bite."}},
+      {u:"국물파", s:3, sp:4, t:{ko:"저는 너구리는 국물이 좋아요.",en:"For me Neoguri means broth."}}]
+  },
+  {
+    id:"rappokguri", name:{ko:"라뽁구리 큰사발면",en:"Rappokguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    releasedAt:"2026-01",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202601/9cbc68fa8815c62ae81669074f02e196.jpg",
+    posterFrom:"농심몰", tone:"#B4171E",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:4, body:4, noodle:3, arom:2},
+    price:{cup:1700},
+    desc:{ko:"라볶이를 컵라면으로 옮긴 큰사발면. 떡볶이 양념의 단맛과 고추장의 매운맛이 겹치고, 라면 면발이 그 양념을 끌어올린다.",
+          en:"Tteokbokki-in-a-cup: sweet gochujang sauce over ramyun noodles, the ramyun version of rabokki."},
+    points:{
+      ko:["떡볶이 양념이라 단맛 다음에 매운맛이 온다","국물을 남기지 않고 비벼 먹는 방식"],
+      en:["Tteokbokki sauce: sweet first, then heat","Tossed, not slurped"]},
+    reviews:[
+      {u:"자취요리사", s:4, sp:3, t:{ko:"떡볶이 사러 갈 필요가 없어졌어요.",en:"No more trips out for tteokbokki."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"단맛이 꽤 강해서 호불호 갈릴 듯.",en:"Quite sweet — will divide people."}}]
+  },
+  {
+    id:"olive-jjapagetti", name:{ko:"올리브짜파게티",en:"Olive Jjapagetti"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["bag"],
+    releasedAt:"2026-08",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202608/e8df19d799527a839e3f296e218b2f79.jpg",
+    posterFrom:"농심몰", tone:"#6B4A2A",
+    taste:{heat:1, salt:4, savor:4, nutty:4, sweet:4, body:4, noodle:4, arom:2},
+    price:{bag:1200},
+    desc:{ko:"짜파게티에 올리브유를 더한 2026년 8월 제품. 춘장의 달큰함 위에 올리브 향이 얹혀 기존보다 조금 더 부드럽고, 면에 기름이 고르게 코팅된다.",
+          en:"Jjapagetti with olive oil added: the same sweet chunjang, a softer finish and an even coat of oil on the noodle."},
+    points:{
+      ko:["올리브 향이 춘장 위에 가볍게 얹힌다","기존 짜파게티보다 부드럽고 덜 텁텁하다","물 조절 실패하면 여전히 무너진다"],
+      en:["A light olive note over the chunjang","Softer and less cloying than the original","Still unforgiving about water"]},
+    reviews:[
+      {u:"짜장성애자", s:5, sp:1, t:{ko:"짜파게티 특유의 맛은 살아 있는데 훨씬 부드러워요.",en:"All the Jjapagetti character, far softer."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"올리브 향이 은근히 좋아요.",en:"The olive note is quietly good."}}]
+  },
+  {
+    id:"noodlefit-saewootang", name:{ko:"누들핏 새우탕맛",en:"Noodle Fit Saewoo-tang"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    releasedAt:"2026-09",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202609/15fb979280d5ed14edcabac44d6f96e8.jpg",
+    posterFrom:"농심몰", tone:"#D9756B",
+    taste:{heat:2, salt:4, savor:4, nutty:1, sweet:1, body:2, noodle:2, arom:3},
+    price:{cup:1500},
+    desc:{ko:"건면으로 만든 저칼로리 라인 '누들핏'의 새우탕맛. 36g 소용량으로 칼로리를 낮추고, 새우탕의 해물 국물은 그대로 살렸다.",
+          en:"The low-calorie Noodle Fit line in a saewoo-tang flavour: 36g, with the seafood broth kept intact."},
+    points:{
+      ko:["36g 소용량이라 칼로리가 낮다","새우탕 특유의 해물 향이 살아 있다","면이 가늘어 금방 불는다"],
+      en:["A 36g portion, low calories","Keeps the saewoo-tang seafood aroma","Thin noodles soften fast"]},
+    reviews:[
+      {u:"다이어트중", s:4, sp:3, t:{ko:"밤에 이 정도면 죄책감이 없어요.",en:"At this size a late-night bowl carries no guilt."}},
+      {u:"컵라면러", s:3, sp:3, t:{ko:"맛은 좋은데 양이 진짜 적어요.",en:"Good, but the portion is tiny."}}]
+  },
+  {
+    id:"noodlefitw-maratang", name:{ko:"누들핏W 사천마라탕",en:"Noodle Fit W Sichuan Malatang"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    releasedAt:"2026-11",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202611/00fe91303a3b2a4b6adec02ab1a3d1db.jpg",
+    posterFrom:"농심몰", tone:"#A8321F",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:1, body:2, noodle:2, arom:4},
+    price:{cup:1600},
+    desc:{ko:"누들핏의 'W' 라인으로 나온 사천마라탕맛. 29.1g 건면에 마라의 얼얼한 향과 고추기름을 얹어, 한 끼보다 간식에 가까운 무게로 만들었다.",
+          en:"The Noodle Fit 'W' line in Sichuan malatang: 29.1g of non-fried noodle with mala numbing aroma and chili oil — closer to a snack than a meal."},
+    points:{
+      ko:["화자오의 얼얼함이 매운맛 앞에 붙는다","29g이라 칼로리 부담이 거의 없다","국물이 진해 소용량인데도 자극적이다"],
+      en:["Numbing mala before the heat","Barely any calories at 29g","Rich enough to feel punchy for its size"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"이 크기에 이 정도 얼얼함이면 성공이에요.",en:"This much numbing at this size is a win."}},
+      {u:"맵찔이", s:2, sp:5, t:{ko:"작다고 얕봤다가 혼났어요.",en:"I underestimated it because it is small."}}]
+  },
+  {
+    id:"noodlefitw-jjamppong", name:{ko:"누들핏W 광동짬뽕",en:"Noodle Fit W Guangdong Jjamppong"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    releasedAt:"2026-11",
+    posterUrl:"https://m.nongshimmall.com/web/product/big/202611/2d0051c62df85dc14d04a2d177ffc6d9.jpg",
+    posterFrom:"농심몰", tone:"#B4472A",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:1, body:2, noodle:2, arom:3},
+    price:{cup:1600},
+    desc:{ko:"누들핏W의 광동식 짬뽕맛. 27.3g 건면에 불맛을 흉내 낸 해물 국물을 붙여, 적은 양에도 짬뽕의 진한 향을 남겼다.",
+          en:"Noodle Fit W in a Guangdong-style jjamppong: 27.3g with a smoky seafood broth that keeps the jjamppong aroma despite the size."},
+    points:{
+      ko:["불맛 나는 해물 국물","27g이라 가볍게 먹기 좋다","건더기는 거의 없다"],
+      en:["A smoky seafood broth","Light at 27g","Almost no solids"]},
+    reviews:[
+      {u:"해물러버", s:4, sp:3, t:{ko:"소용량인데 짬뽕 향이 제대로 나요.",en:"Small, but the jjamppong aroma is real."}},
+      {u:"다이어트중", s:4, sp:3, t:{ko:"점심 대용으로 딱이에요.",en:"Perfect as a stand-in lunch."}}]
+  },
+  {
+    id:"shin-toomba", name:{ko:"신라면 툼바",en:"Shin Ramyun Toomba"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    releasedAt:"2024-11",
+    posterUrl:"https://nongshimusa.com/html5/imgs/products/imgs/shin-toomba-bag.jpg",
+    posterFrom:"농심 USA", tone:"#1F1B1B",
+    taste:{heat:4, salt:4, savor:5, nutty:2, sweet:2, body:5, noodle:4, arom:3},
+    price:{cup:2200},
+    desc:{ko:"신라면에 표고·튀긴 마늘·청경채와 크림을 더해 '매콤 꾸덕한' 소스로 만든 볶음면. 2024년 말 미국에서 먼저 출시돼 현지 공장에서 생산됐고, 큰사발은 전자레인지 2분이면 완성된다.",
+          en:"Shin Ramyun as a creamy, sticky stir-fry with shiitake, fried garlic, bok choy and cream. It launched in the US in late 2024 and is made there; the big bowl takes two minutes in a microwave."},
+    points:{
+      ko:["크림이 매운맛을 감싸 소스가 꾸덕하게 붙는다","표고와 튀긴 마늘 향이 신라면 위에 얹힌다","면이 굵고 소스가 진해 물 조절이 중요하다"],
+      en:["Cream wraps the heat into a thick sauce","Shiitake and fried garlic over the Shin base","Thick noodle and heavy sauce — mind the water"]},
+    reviews:[
+      {u:"해외친구", s:5, sp:4, t:{ko:"미국 친구들이 이거 때문에 신라면을 다시 찾아요.",en:"My friends in the US came back to Shin because of this."}},
+      {u:"크림러버", s:5, sp:4, t:{ko:"까르보 계열과 비교해도 밀리지 않아요.",en:"Holds its own against the carbonara crowd."}},
+      {u:"매운맛연구소", s:4, sp:5, t:{ko:"매운맛은 신라면 그대로인데 크림이 붙었어요.",en:"The heat is pure Shin, with cream on top."}}]
+  },
+  {
+    id:"shin-tomyum", name:{ko:"신라면 똠얌",en:"Shin Ramyun Tom Yum"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    releasedAt:"2024-07",
+    posterUrl:"https://nongshimusa.com/html5/imgs/products/imgs/shin_tomyum_bag.jpg",
+    posterFrom:"농심 USA", tone:"#C0453A",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:4, noodle:3, arom:5},
+    price:{cup:2300},
+    desc:{ko:"태국 똠얌꿍의 향을 신라면에 얹은 수출 라인. 레몬그라스·카피르라임·고추의 향이 앞에 서고 신라면의 쇠고기 국물이 뒤를 받친다. 태국·동남아와 미국에서 큰사발로 판매된다.",
+          en:"Shin Ramyun with tom yum: lemongrass, kaffir lime and chili up front, beef broth behind. Sold as a big bowl in Thailand, Southeast Asia and the US."},
+    points:{
+      ko:["레몬그라스 향이 코로 확 올라온다","신라면 국물에 태국 향이 얹혀 이국적이다","향이 강해 호불호가 갈린다"],
+      en:["Lemongrass hits the nose first","Shin broth with a Thai accent","A strong aroma that splits people"]},
+    reviews:[
+      {u:"해외친구", s:5, sp:4, t:{ko:"태국에서 먹어보고 한국에 오면 아쉬워했는데 반가워요.",en:"I missed this after Thailand — glad it exists."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"신라면인데 똠얌이에요. 신기하게 잘 어울려요.",en:"It is Shin, but tom yum — and it works."}},
+      {u:"맵찔이", s:3, sp:4, t:{ko:"향이 너무 강해서 저는 한 번으로 충분.",en:"The aroma is too much for me; once is enough."}}]
+  },
+  {
+    id:"buldak-cheese", name:{ko:"치즈불닭볶음면",en:"Buldak Cheese"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2016-03",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20211119/20211119163601282452.jpg",
+    posterFrom:"삼양 브랜드관", tone:"#E8B23A",
+    taste:{heat:4, salt:3, savor:3, nutty:2, sweet:3, body:4, noodle:4, arom:2},
+    price:{bag:1400},
+    desc:{ko:"불닭에 체다·모짜렐라 치즈를 더한 2016년 3월 제품. 매운 치즈 액상스프에 모짜렐라 분말을 따로 붙여, 매운맛과 치즈 풍미가 동시에 온다. 불닭 시리즈의 입문 단계로 자리 잡았다.",
+          en:"Buldak plus cheddar and mozzarella, from March 2016: a spicy cheese sauce with a separate mozzarella packet, so heat and cheese arrive together. The entry point of the Buldak family."},
+    points:{
+      ko:["치즈가 매운맛을 절반쯤 감싼다","모짜렐라 분말이 별첨이라 진하다","불닭 입문용으로 가장 무난"],
+      en:["Cheese takes half the sting out","A separate mozzarella packet makes it rich","The safest first step into Buldak"]},
+    reviews:[
+      {u:"치즈한장", s:5, sp:4, t:{ko:"치즈 좋아하면 이게 불닭 중 최고예요.",en:"If you love cheese, this is the best Buldak."}},
+      {u:"맵찔이", s:4, sp:4, t:{ko:"저도 끝까지 먹을 수 있었어요.",en:"I actually finished the bowl."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"치즈가 매운맛을 많이 덮어요.",en:"The cheese covers a lot of the heat."}}]
+  },
+  {
+    id:"buldak-extreme", name:{ko:"핵불닭볶음면",en:"Extreme Buldak (2x)"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2017-01",
+    posterUrl:"https://www.samyangfoods.com/upload/product/20211119/20211119163420856440.jpg",
+    posterFrom:"삼양 브랜드관", tone:"#111111",
+    taste:{heat:5, salt:3, savor:3, nutty:1, sweet:3, body:3, noodle:4, arom:2},
+    price:{bag:1400},
+    desc:{ko:"불닭볶음면보다 두 배 매운 버전. 삼양 자체 측정 스코빌 지수 8,706으로, 2017년 1월 한정판으로 나왔다가 시리즈에 남았다. 매운맛 챌린지 콘텐츠의 단골이다.",
+          en:"Twice the heat of original Buldak: Samyang's own measure puts it at 8,706 SHU. A January 2017 limited release that stayed in the line, and a fixture of spice-challenge videos."},
+    points:{
+      ko:["불닭의 두 배 매운맛","단맛 뒤에 화력이 몰아친다","우유·치즈 없이는 끝까지 먹기 어렵다"],
+      en:["Double the original heat","Sweetness first, then a wall of fire","Hard to finish without milk or cheese"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"이건 진짜 도전이에요. 국물 한 숟갈도 무서워요.",en:"This is a genuine challenge — even a spoon of sauce is frightening."}},
+      {u:"숙취엔라면", s:3, sp:5, t:{ko:"먹고 나면 정신이 번쩍 들어요.",en:"It wakes you right up."}},
+      {u:"해외친구", s:5, sp:5, t:{ko:"외국에서 챌린지용으로 제일 유명해요.",en:"The most famous one abroad for challenges."}}]
+  },
+  {
+    id:"buldak-curry", name:{ko:"커리 불닭볶음면",en:"Buldak Curry"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"https://www.samyangfoods.com/upload/product/20211119/20211119163230417436.jpg",
+    posterFrom:"삼양 브랜드관", tone:"#C98A2E",
+    taste:{heat:4, salt:3, savor:3, nutty:2, sweet:2, body:3, noodle:4, arom:4},
+    price:{bag:1500},
+    desc:{ko:"불닭에 커리 향을 얹은 해외 중심 제품. 매운맛 사이로 커리 향신료가 지나가, 동남아·중동 수출 시장에서 꾸준히 팔린다.",
+          en:"Buldak with curry spice, sold mainly abroad: curry aromatics pass through the heat, a steady seller in Southeast Asian and Middle Eastern export markets."},
+    points:{
+      ko:["커리 향이 매운맛 앞에 먼저 온다","불닭 중 향이 가장 진한 편","국내 매장에서는 보기 어렵다"],
+      en:["Curry arrives before the heat","The most aromatic Buldak","Rare on Korean shelves"]},
+    reviews:[
+      {u:"해외친구", s:5, sp:4, t:{ko:"동남아 마트에서 늘 보이는 불닭이에요.",en:"The Buldak you always see in Southeast Asian stores."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"카레향이 매운맛을 부드럽게 만들어요.",en:"The curry softens the burn."}}]
+  },
+  {
+    id:"buldak-mala", name:{ko:"마라 불닭볶음면",en:"Buldak Mala"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"https://www.samyangfoods.com/upload/product/20211119/20211119163133601428.jpg",
+    posterFrom:"삼양 브랜드관", tone:"#8C1B12",
+    taste:{heat:4, salt:3, savor:4, nutty:1, sweet:2, body:3, noodle:4, arom:5},
+    price:{bag:1500},
+    desc:{ko:"마라를 더한 불닭. 화자오의 얼얼함이 매운맛 앞에 붙어, 중국·동남아 시장에서 마라 열풍과 함께 팔렸다.",
+          en:"Buldak with mala: Sichuan pepper's numbing tingle sits in front of the heat, and it rode the mala wave through China and Southeast Asia."},
+    points:{
+      ko:["화자오 얼얼함 + 불닭 매운맛","향이 강해 첫 입에 놀랄 수 있다","해외 마라 수요를 겨냥한 제품"],
+      en:["Numbing Sichuan pepper plus Buldak heat","Strong aroma that shocks on the first bite","Built for overseas mala demand"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"얼얼함이랑 매운맛이 따로 놀지 않고 붙어 있어요.",en:"The numbing and the heat actually move together."}},
+      {u:"해외친구", s:4, sp:5, t:{ko:"중국 친구들이 이 맛을 제일 좋아해요.",en:"My Chinese friends pick this one first."}}]
+  },
+  {
+    id:"buldak-corn", name:{ko:"콘 불닭볶음면",en:"Buldak Corn"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"https://www.samyangfoods.com/upload/product/20211119/20211119161928926400.jpg",
+    posterFrom:"삼양 브랜드관", tone:"#F0C43A",
+    taste:{heat:3, salt:2, savor:3, nutty:3, sweet:5, body:3, noodle:4, arom:2},
+    price:{bag:1500},
+    desc:{ko:"옥수수 단맛을 얹어 불닭의 매운맛을 끌어내린 버전. 해외에서 매운맛에 익숙하지 않은 입문자용으로 팔린다.",
+          en:"Buldak with corn sweetness pulled over the top, sold overseas as the gentle way into the line."},
+    points:{
+      ko:["옥수수 단맛이 매운맛보다 앞선다","불닭 중 매운맛이 가장 낮은 축","단맛 호불호가 갈린다"],
+      en:["Corn sweetness leads","Among the mildest Buldak","Sweet enough to divide people"]},
+    reviews:[
+      {u:"아이엄마", s:4, sp:3, t:{ko:"아이가 불닭을 먹고 싶다길래 이걸로 줬어요.",en:"My kid wanted Buldak, so this was the one."}},
+      {u:"맵찔이", s:5, sp:3, t:{ko:"드디어 끝까지 먹을 수 있는 불닭이에요.",en:"Finally a Buldak I can finish."}}]
+  },
+  {
+    id:"buldak-yakisoba", name:{ko:"야키소바 불닭볶음면",en:"Buldak Yakisoba"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/100008_2023072614564801.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#3E5C3A",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:4, body:4, noodle:4, arom:4},
+    price:{bag:1700},
+    desc:{ko:"불닭 소스에 야키소바의 단짠 소스와 가쓰오 향을 더한 볶음면. 일본식 볶음면의 결에 불닭의 매운맛을 얹어, 매운맛을 낮추고 향을 올린 쪽이다.",
+          en:"Buldak sauce with yakisoba's sweet-savoury base and bonito aroma: the Japanese stir-fry register with Buldak heat, tuned milder and more aromatic."},
+    points:{
+      ko:["가쓰오 향이 불닭 위에 올라온다","단짠 소스라 매운맛이 낮아진다","면이 굵고 소스가 잘 붙는다"],
+      en:["Bonito aroma over Buldak","Sweet-savoury sauce keeps the heat low","Thick noodle that holds sauce"]},
+    reviews:[
+      {u:"면치기장인", s:5, sp:3, t:{ko:"불닭인데 야키소바 먹는 기분이에요.",en:"Buldak that eats like yakisoba."}},
+      {u:"해외친구", s:4, sp:3, t:{ko:"일본에서도 이 맛이 제일 팔려요.",en:"This flavour sells best in Japan too."}}]
+  },
+  {
+    id:"snackmyeon", name:{ko:"스낵면",en:"Snackmyeon"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/1782267469255xfR5K.1hbljf17f2bmt.jpg",
+    posterFrom:"오뚜기몰", tone:"#E4B21E",
+    taste:{heat:3, salt:4, savor:3, nutty:1, sweet:1, body:2, noodle:2, arom:4},
+    price:{bag:700, cup:1300},
+    desc:{ko:"오뚜기의 장수 라면. 얇은 면과 후추 향이 도드라지는 맑은 국물로, 유탕면 특유의 가벼운 식감이 이름값을 한다. 값이 싸서 컵까지 오래 살아남았다.",
+          en:"Ottogi's long-runner: thin noodles and a clear broth where black pepper does the work. Light, cheap, and still here in both bag and cup."},
+    points:{
+      ko:["후추 향이 매운맛을 대신한다","얇은 면이라 금방 익고 빨리 분다","가격이 낮아 부담이 없다"],
+      en:["Pepper stands in for chili","Thin noodles cook fast and soften fast","Cheap enough to keep on the shelf"]},
+    reviews:[
+      {u:"추억의맛", s:5, sp:2, t:{ko:"어릴 때 먹던 그 후추 향이에요.",en:"That is the pepper aroma from my childhood."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"계란 하나 넣으면 완성이에요.",en:"One egg and it is done."}},
+      {u:"국물파", s:3, sp:3, t:{ko:"요즘 입맛엔 조금 심심해요.",en:"A bit plain for today's palate."}}]
+  },
+  {
+    id:"bodeul-cheese", name:{ko:"보들보들 치즈볶음면 매운맛",en:"Bodeulbodeul Cheese Stir-fry Spicy"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20250328/1796088008833Xjirz.ubmdbrjyh4qc.jpg",
+    posterFrom:"오뚜기몰", tone:"#E8C04A",
+    taste:{heat:3, salt:3, savor:3, nutty:2, sweet:4, body:5, noodle:4, arom:2},
+    price:{cup:1980},
+    desc:{ko:"부드러운 치즈 소스로 비벼 먹는 볶음면. 순한 '보들보들 치즈라면'은 생산이 끝나고 지금은 매운맛 용기 제품만 남아, 치즈의 진한 맛에 매운맛을 얹은 형태로 명맥을 잇는다.",
+          en:"A stir-fry built on soft cheese sauce. The mild original has gone out of production; the spicy cup is what remains, keeping the cheese and adding heat."},
+    points:{
+      ko:["치즈 소스가 진하고 꾸덕하다","매운맛은 치즈에 감겨 낮게 느껴진다","순한 원조는 단종되어 지금은 매운맛만"],
+      en:["Thick, clingy cheese sauce","Cheese hides most of the heat","The mild original is discontinued"]},
+    reviews:[
+      {u:"크림러버", s:5, sp:3, t:{ko:"치즈가 진짜 보들보들해요. 이름이 아깝지 않아요.",en:"The cheese really is soft — the name earns itself."}},
+      {u:"치즈한장", s:4, sp:4, t:{ko:"매운맛이라도 치즈 덕에 부담이 없어요.",en:"Even the spicy one is easy thanks to the cheese."}}]
+  },
+  {
+    id:"mayeol", name:{ko:"마열라면",en:"Maeyeol Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20230901/1782098668430krhzq.rl52i5s6qhq1.jpg",
+    posterFrom:"오뚜기몰", tone:"#D2281C",
+    taste:{heat:4, salt:4, savor:3, nutty:1, sweet:1, body:3, noodle:3, arom:5},
+    price:{bag:1000, cup:1400},
+    desc:{ko:"열라면 계열의 매운 국물에 마늘 향을 앞세운 제품. 이름처럼 마늘과 열(매운맛)이 같이 오고, 향이 코로 올라와 국물 한 숟갈부터 강하다.",
+          en:"The Yeol Ramyun style of hot broth pushed with garlic: garlic and heat together, an aroma that climbs the nose from the first spoon."},
+    points:{
+      ko:["마늘 향이 국물 전체를 장악한다","열라면보다 매운맛이 둥글다","마늘 좋아하면 대체 불가"],
+      en:["Garlic dominates the broth","Rounder heat than Yeol Ramyun","Irreplaceable if you love garlic"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"마늘 향이 진짜 세요. 다음 날도 냄새가 남아요.",en:"The garlic is serious — it lingers into tomorrow."}},
+      {u:"숙취엔라면", s:5, sp:5, t:{ko:"해장으로 이만한 게 없어요.",en:"Nothing beats it for a hangover."}}]
+  },
+  {
+    id:"jjasullang", name:{ko:"짜슐랭",en:"Jjachelin"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"jjajang", formats:["bag","cup"],
+    releasedAt:"2022-04",
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20240930/1793147937858ZcBxl.1hrmifuv6fmn9.jpg",
+    posterFrom:"오뚜기몰", tone:"#4C3220",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:4, body:4, noodle:4, arom:3},
+    price:{bag:1500, cup:1800},
+    desc:{ko:"물을 버리지 않고 국물을 자작하게 졸이는 '복작복작' 조리법으로 나온 짜장라면. 고온 로스팅한 춘장에 파기름과 양파기름을 따로 붙여, 단맛보다 진한 풍미가 앞선다.",
+          en:"A jjajang ramyun built on Ottogi's no-drain 'bopjak' method: high-roasted chunjang with separate scallion and onion oils, so depth leads instead of sweetness."},
+    points:{
+      ko:["물을 버리지 않아 건더기 손실이 없다","파기름·양파기름이 향을 받쳐준다","짜파게티보다 덜 달고 진하다"],
+      en:["No draining, so nothing is lost","Scallion and onion oils carry the aroma","Less sweet and deeper than Jjapagetti"]},
+    reviews:[
+      {u:"짜장성애자", s:5, sp:1, t:{ko:"덜 달아서 좋아요. 짜장맛이 진짜 진해요.",en:"Less sweet, and the chunjang is genuinely deep."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"물 버리는 번거로움이 없어서 자주 먹어요.",en:"No draining hassle, so I eat it often."}},
+      {u:"면치기장인", s:4, sp:1, t:{ko:"면이 찰져서 소스가 잘 붙어요.",en:"The noodle is sticky enough to hold the sauce."}}]
+  },
+  {
+    id:"sunhuchu-sagol", name:{ko:"순후추라면 사골곰탕맛",en:"Soon Huchu Sagol Gomtang"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/18110102_1.jpg",
+    posterFrom:"오뚜기몰", tone:"#9C8B6E",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:4},
+    price:{cup:1600},
+    desc:{ko:"후추를 앞세운 '순후추라면' 라인의 사골곰탕맛. 사골 국물의 뽀얀 맛에 후추 향이 얹혀, 매운맛보다 향으로 따뜻한 쪽이다.",
+          en:"The pepper-forward Soon Huchu line in a sagol gomtang flavour: milky beef-bone broth with black pepper on top — warmth through aroma rather than heat."},
+    points:{
+      ko:["사골 국물의 뽀얀 맛이 중심","후추 향이 은은하게 올라온다","매운맛이 낮아 아침에도 무난"],
+      en:["Milky beef-bone broth at the centre","A soft lift of black pepper","Low heat, easy in the morning"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:2, t:{ko:"후추 향이 해장에 딱이에요.",en:"The pepper is exactly what a hangover needs."}},
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"국물이 부드러워서 좋아요.",en:"The broth is gentle, which suits me."}}]
+  },
+  {
+    id:"ari-bongole", name:{ko:"아리 모던누들 봉골레",en:"ARIH Modern Noodle Bongole"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2026-06-01",
+    posterUrl:"https://www.paldofood.co.kr/data/product/103538_noodle-053.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#2E4A5C", posterFit:"contain",
+    taste:{heat:1, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:4, arom:3},
+    price:{bag:2500},
+    desc:{ko:"팔도·hy가 방탄소년단과 함께 기획한 브랜드 '아리'의 볶음면. 페투치니 스타일로 넓힌 면에 올리브오일·마늘·조개 감칠맛의 봉골레 소스를 붙였다. 2026년 4월 미국 월마트에서 먼저 나가 3일 만에 베스트셀러 배지를 받았고, 국내에는 6월에 들어왔다.",
+          en:"From ARIH, the Paldo-hy brand planned with BTS: a fettuccine-wide noodle with a bongole sauce of olive oil, garlic and clam. It hit US Walmart in April 2026 and took a bestseller badge within three days before launching in Korea that June."},
+    points:{
+      ko:["면이 라면보다 5mm 넓은 페투치니 스타일","조개·마늘 감칠맛이 액상소스에 진하게 배어 있다","매운맛이 거의 없어 파스타처럼 먹힌다"],
+      en:["A noodle about 5mm wider than standard, fettuccine style","Clam and garlic deep in the liquid sauce","Almost no heat — it eats like pasta"]},
+    reviews:[
+      {u:"파스타러", s:5, sp:1, t:{ko:"라면인데 포크로 먹는 기분이에요.",en:"It is ramyun, but it feels like a fork dish."}},
+      {u:"해외친구", s:5, sp:1, t:{ko:"월마트에서 먼저 봤는데 한국에도 들어왔네요.",en:"Saw it at Walmart first — good to see it here."}},
+      {u:"신상헌터", s:4, sp:2, t:{ko:"값이 있지만 면발이 진짜 다릅니다.",en:"Pricey, but the noodle is genuinely different."}}]
+  },
+  {
+    id:"ari-truffle-bulgogi", name:{ko:"아리 모던누들 트러플불고기",en:"ARIH Modern Noodle Truffle Bulgogi"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2026-06-01",
+    posterUrl:"https://www.paldofood.co.kr/data/product/103711_noodle-058.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#4A3B2A", posterFit:"contain",
+    taste:{heat:1, salt:3, savor:4, nutty:3, sweet:2, body:4, noodle:4, arom:5},
+    price:{bag:2500},
+    desc:{ko:"아리 모던누들의 트러플불고기맛. 짭짤한 불고기 간장 소스에 송로버섯 향을 얹어, 향이 앞서고 단맛은 낮춘 쪽이다.",
+          en:"ARIH Modern Noodle in truffle bulgogi: a savoury soy-bulgogi base lifted with truffle, aroma first and sweetness kept down."},
+    points:{
+      ko:["송로버섯 향이 소스 위에 뚜렷하게 남는다","불고기 간장의 짭짤함이 중심","향이 강해 호불호이 갈린다"],
+      en:["Truffle stays clear above the sauce","Savoury bulgogi soy at the centre","A strong aroma that splits people"]},
+    reviews:[
+      {u:"파스타러", s:5, sp:1, t:{ko:"트러플 향이 진짜 나요. 이 값이면 납득해요.",en:"The truffle is real — worth the price."}},
+      {u:"고소한게좋아", s:4, sp:2, t:{ko:"향은 좋은데 조금 인공적이에요.",en:"Good aroma, slightly artificial."}}]
+  },
+  {
+    id:"ari-gochujang-butter", name:{ko:"아리 모던누들 고추장버터",en:"ARIH Modern Noodle Gochujang Butter"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2026-06-01",
+    posterUrl:"https://www.paldofood.co.kr/data/product/103803_noodle-055.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#9C3A24", posterFit:"contain",
+    taste:{heat:2, salt:3, savor:4, nutty:2, sweet:3, body:4, noodle:4, arom:2},
+    price:{bag:2500},
+    desc:{ko:"고추장에 버터를 섞은 아리 모던누들. 고추장의 짭짤한 단맛을 버터가 부드럽게 감싸, K소스를 서양식 면에 얹은 구성이다.",
+          en:"ARIH Modern Noodle with gochujang and butter: the salty-sweet of gochujang softened by butter — a Korean sauce on a Western noodle."},
+    points:{
+      ko:["고추장의 단맛을 버터가 감싼다","매운맛은 낮고 진한 맛이 강하다","면이 넓어 소스가 두껍게 붙는다"],
+      en:["Butter wraps gochujang's sweetness","Low heat, heavy body","The wide noodle takes a thick coat"]},
+    reviews:[
+      {u:"자취요리사", s:5, sp:2, t:{ko:"고추장에 버터를 넣을 생각을 하다니요.",en:"Gochujang with butter — who thought of this."}},
+      {u:"맵찔이", s:4, sp:1, t:{ko:"매운맛이 거의 없어서 좋았어요.",en:"Almost no heat, which I liked."}}]
+  },
+  {
+    id:"ari-huchu-rabokki", name:{ko:"아리 모던누들 후추라볶이",en:"ARIH Modern Noodle Pepper Rabokki"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2026-06-01",
+    posterUrl:"https://www.paldofood.co.kr/data/product/103920_noodle-059.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#B23A2A", posterFit:"contain",
+    taste:{heat:3, salt:4, savor:3, nutty:1, sweet:4, body:4, noodle:4, arom:3},
+    price:{bag:2500},
+    desc:{ko:"떡볶이를 재해석한 아리 모던누들. 떡볶이 양념의 단맛에 후추를 더해, 라볶이를 서양식 넓은 면으로 옮긴 맛이다.",
+          en:"ARIH's take on tteokbokki: tteokbokki sauce with black pepper, rabokki moved onto a wide Western noodle."},
+    points:{
+      ko:["떡볶이 양념의 단맛이 먼저 온다","후추가 뒤에서 매운맛을 받친다","떡은 없고 면으로만 만든 라볶이"],
+      en:["Tteokbokki sweetness first","Pepper holds the heat from behind","No rice cakes — rabokki by noodle alone"]},
+    reviews:[
+      {u:"비빔면덕후", s:4, sp:2, t:{ko:"떡이 없어서 아쉽지만 양념은 진짜 떡볶이예요.",en:"Miss the rice cakes; the sauce is real tteokbokki."}},
+      {u:"야식탐험가", s:4, sp:3, t:{ko:"후추가 의외로 잘 어울려요.",en:"The pepper works better than expected."}}]
+  },
+  {
+    id:"ari-gim-original", name:{ko:"아리 모던누들 김볶음면 오리지널",en:"ARIH Modern Noodle Seaweed Original"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2026-06-01",
+    posterUrl:"https://www.paldofood.co.kr/data/product/104010_noodle-057.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#2F4A34", posterFit:"contain",
+    taste:{heat:1, salt:4, savor:3, nutty:4, sweet:2, body:3, noodle:4, arom:3},
+    price:{bag:2500},
+    desc:{ko:"김을 활용한 아리 모던누들의 대표 맛. 볶은 김과 참기름의 고소함이 소스의 중심이고, 매운맛은 거의 없다. 해외에서 인기가 높은 김이 소재다.",
+          en:"The seaweed flavour at the centre of ARIH Modern Noodle: roasted gim and sesame oil carry the sauce, with essentially no heat — seaweed being the ingredient that sells abroad."},
+    points:{
+      ko:["볶은 김과 참기름의 고소함이 중심","매운맛이 없어 아이도 먹을 만하다","면이 넓어 김가루가 잘 붙는다"],
+      en:["Roasted gim and sesame lead","No heat at all","The wide noodle catches the seaweed"]},
+    reviews:[
+      {u:"고소한게좋아", s:5, sp:1, t:{ko:"김 향이 진짜 좋아요. 밥에 비벼도 맛있을 듯.",en:"The seaweed aroma is lovely — would work on rice too."}},
+      {u:"해외친구", s:4, sp:1, t:{ko:"김이 해외에서 인기라더니 이런 맛이군요.",en:"So this is why seaweed sells abroad."}}]
+  },
+  {
+    id:"ari-gim-spicy", name:{ko:"아리 모던누들 김볶음면 매운맛",en:"ARIH Modern Noodle Seaweed Spicy"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2026-06-01",
+    posterUrl:"https://www.paldofood.co.kr/data/product/104103_noodle-056.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#7A2B1E", posterFit:"contain",
+    taste:{heat:3, salt:4, savor:3, nutty:4, sweet:2, body:4, noodle:4, arom:3},
+    price:{bag:2500},
+    desc:{ko:"김볶음면 오리지널에 고추를 더한 버전. 김의 고소함은 그대로 두고 매운맛만 올려, 같은 라인의 두 제품이 확실히 갈린다.",
+          en:"The seaweed noodle with chili added: same roasted gim, more heat, so the two versions of the line clearly split."},
+    points:{
+      ko:["김의 고소함 위에 고추가 얹힌다","오리지널보다 진하고 매운맛이 살아 있다","매운맛은 중간 정도"],
+      en:["Chili over roasted seaweed","Deeper and hotter than the original","Medium heat"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"김 향에 고추가 잘 붙었어요.",en:"The chili sits well on the seaweed."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"오리지널보다 이게 더 좋아요.",en:"I prefer this to the original."}}]
+  },
+  {
+    id:"paldo-dosirak", name:{ko:"팔도 도시락",en:"Paldo Doshirak"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://www.paldofood.co.kr/data/product/141312_noodle-022.png.png",
+    posterFrom:"팔도 공식 홈페이지", tone:"#D8322A", posterFit:"contain",
+    taste:{heat:2, salt:4, savor:3, nutty:1, sweet:1, body:3, noodle:2, arom:2},
+    price:{cup:1000},
+    desc:{ko:"컵라면 초기에 나온 팔도의 장수 제품. 러시아·CIS에서는 '도시락'이라는 이름 그대로 오래 팔려 현지의 국민 라면으로 불린다. 매운맛이 낮은 담백한 국물이 특징이다.",
+          en:"One of Paldo's oldest cups. In Russia and the CIS it has sold for decades under the same name and is treated as a national noodle, with a mild, clean broth."},
+    points:{
+      ko:["매운맛이 낮아 누구나 먹는다","해외에서 '도시락'으로 통하는 이름","면이 얇아 금방 불지만 값이 싸다"],
+      en:["Mild enough for anyone","Known abroad simply as Doshirak","Thin noodles, cheap price"]},
+    reviews:[
+      {u:"해외친구", s:5, sp:1, t:{ko:"러시아 친구들이 이걸 국민라면이라고 불러요.",en:"My Russian friends call this the national ramyun."}},
+      {u:"추억의맛", s:4, sp:1, t:{ko:"가격 대비 이만한 게 없어요.",en:"Nothing beats it for the price."}}]
+  },
+  {
+    id:"volcano-kkokko", name:{ko:"볼케이노 꼬꼬볶음면",en:"Volcano Kokko Stir-fry"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2017-01",
+    posterUrl:"https://img06.weeecdn.com/item/image/545/313/22B2DB9994919B3B.jpg",
+    posterFrom:"Weee! (미국 아시안마트)", tone:"#B01018",
+    taste:{heat:5, salt:3, savor:4, nutty:2, sweet:3, body:4, noodle:4, arom:4},
+    price:{bag:1400},
+    desc:{ko:"2017년 꼬꼬면 계열로 나온 매운 볶음면. 국내에서는 2019년 단종됐지만 수출 전용으로 남아 대만·캄보디아 등 20여 개국에서 팔린다. 해외 이름은 'Volcano Chicken Noodle'이고, 카레 향이 매운맛 위에 얹힌다.",
+          en:"A hot stir-fry launched in 2017 off the Kokko-myeon line, discontinued in Korea in 2019 but kept for export in about 20 countries including Taiwan and Cambodia. Sold abroad as Volcano Chicken Noodle, with curry over the heat."},
+    points:{
+      ko:["카레 향이 매운맛과 같이 온다","불닭보다 날카롭고 가벼운 매운맛","국내에서는 단종, 해외에서만 판매"],
+      en:["Curry rides with the heat","Sharper, lighter burn than Buldak","Gone from Korea, alive abroad"]},
+    reviews:[
+      {u:"해외친구", s:5, sp:5, t:{ko:"대만 편의점에서 늘 사 먹던 맛이에요.",en:"The one I always buy in Taiwanese convenience stores."}},
+      {u:"매운맛연구소", s:4, sp:5, t:{ko:"불닭 미투라고 무시했는데 매운맛은 진짜예요.",en:"Dismissed as a Buldak copy — the heat is real."}}]
+  },
+  {
+    id:"mishi-eolkeun-cup", name:{ko:"더미식 장인라면 얼큰한맛 소컵",en:"The Mishi Jangin Ramyun Spicy Cup"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://m.the-mishik.com/web/product/big/202611/d5f226834fc827dc4790df414cb5c7a8.jpg",
+    posterFrom:"더미식 공식몰", tone:"#B03A2A",
+    taste:{heat:4, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:4, arom:3},
+    price:{cup:1700},
+    desc:{ko:"더미식 장인라면 얼큰한맛을 소컵으로 옮긴 제품. 봉지의 닭 육수와 고추 국물을 그대로 담고 양만 줄여, 프리미엄 라면을 한 끼 가볍게 먹을 수 있게 했다.",
+          en:"The spicy Jangin Ramyun in a small cup: same chicken-and-chili broth as the bag, just a smaller portion."},
+    points:{
+      ko:["닭 육수 국물이 소컵에서도 진하다","양이 적어 가볍게 먹기 좋다","값은 일반 컵라면보다 높다"],
+      en:["The chicken broth stays deep in the small cup","A light portion","Pricier than a standard cup"]},
+    reviews:[
+      {u:"국물파", s:5, sp:4, t:{ko:"소컵인데 국물이 봉지랑 같아요.",en:"Small cup, but the broth is the bag's."}},
+      {u:"컵라면러", s:4, sp:4, t:{ko:"점심에 딱 좋은 양이에요.",en:"Just the right amount for lunch."}}]
+  },
+  {
+    id:"mishi-dambak-cup", name:{ko:"더미식 장인라면 담백한맛 소컵",en:"The Mishi Jangin Ramyun Light Cup"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://m.the-mishik.com/web/product/big/202611/c9f092a6beeb5100fc6667d76179232e.jpg",
+    posterFrom:"더미식 공식몰", tone:"#C8B48C",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:3, noodle:4, arom:2},
+    price:{cup:1700},
+    desc:{ko:"장인라면 담백한맛의 소컵. 고추를 빼고 맑은 닭 육수만 남긴 구성이라, 매운맛 없이 프리미엄 라면을 먹고 싶을 때 쓴다.",
+          en:"The light Jangin Ramyun in a small cup: no chili, just clear chicken broth — a premium bowl with zero heat."},
+    points:{
+      ko:["매운맛이 전혀 없다","닭 육수라 국물이 맑고 깔끔하다","심심하다고 느낄 수 있다"],
+      en:["No heat whatsoever","Clear, clean chicken broth","May read as plain"]},
+    reviews:[
+      {u:"아이엄마", s:5, sp:1, t:{ko:"아이도 먹을 수 있어서 좋아요.",en:"My kid can eat it, which is the point."}},
+      {u:"위가약한사람", s:5, sp:1, t:{ko:"속이 편하고 맛은 진해요.",en:"Easy on the stomach, still deep."}}]
+  },
+  {
+    id:"mishi-ojingeo-cup", name:{ko:"더미식 오징어라면 컵",en:"The Mishi Squid Ramyun Cup"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://m.the-mishik.com/web/product/big/202512/b9b2b9a47b7853524f1645c8cffc5338.jpg",
+    posterFrom:"더미식 공식몰", tone:"#7A5A44",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:1, body:4, noodle:4, arom:4},
+    price:{cup:1900},
+    desc:{ko:"더미식 오징어라면의 컵버전. 오징어 향이 진한 검은빛 국물을 그대로 담아, 봉지보다 조리만 간단해졌다.",
+          en:"The cup version of The Mishi squid ramyun: same dark, squid-heavy broth, simpler to make."},
+    points:{
+      ko:["오징어 향이 컵에서도 진하다","국물 색이 검어 보기에도 진하다","값이 높은 편"],
+      en:["Squid aroma survives in the cup","A dark, deep-looking broth","On the expensive side"]},
+    reviews:[
+      {u:"해물러버", s:4, sp:3, t:{ko:"오징어 향이 진짜 나요.",en:"The squid is really there."}},
+      {u:"컵라면러", s:4, sp:4, t:{ko:"봉지 안 사고 이걸로 만족해요.",en:"I skip the bag and take this."}}]
   }
 ];
 /* =========================================================

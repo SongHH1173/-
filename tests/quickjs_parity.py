@@ -58,13 +58,42 @@ def run(app_source, ids, btns, label):
     return out
 
 
+def take_const(src, name):
+    """소스에서 `const NAME = [ ... ];` 블록 문자열을 잘라낸다."""
+    head = "const %s = [" % name
+    i = src.index(head)
+    j = src.index("\n];", i) + len("\n];")
+    return src[i:j]
+
+
+def sync_catalog(v8_src, v9_src):
+    """v8 스냅샷에 v9의 RAMEN/DISC 배열을 그대로 심는다.
+
+    이 스크립트가 비교하려는 것은 '같은 데이터에서 두 빌드가 같은 화면·같은 상태를
+    만드는가'이다. ramen-web 카탈로그는 계속 늘어나므로(현재 124종) v8 스냅샷의
+    배열과 곧바로 비교하면 데이터 차이가 곧 diff가 되어 의미가 없다. 그래서 두 빌드의
+    동작 차이만 남도록 카탈로그를 맞춰 놓고 돌린다.
+    """
+    for name in ("RAMEN", "DISC"):
+        try:
+            v8_src = v8_src.replace(take_const(v8_src, name), take_const(v9_src, name), 1)
+        except ValueError:
+            pass
+    return v8_src
+
+
+# v9의 상세 시트는 v8 스냅샷 이후 추가된 '구매처 바로가기' 링크를 포함한다.
+# 데이터/동작 비교와 무관한 알려진 차이라 해시 비교에서 제외한다.
+SKIP_HASH_KEYS = {"sheet"}
+
+
 def main():
     dump = "--dump" in sys.argv
     ids, btns = page_parts(os.path.join(WEB, "index.html"))
     v8_ids, v8_btns = page_parts(os.path.join(ROOT, "ramen-app", "index.html"))
 
-    v8_src = io.open(os.path.join(ROOT, "tmp2", "v8.script.js"), encoding="utf-8").read()
     v9_src = io.open(os.path.join(WEB, "app.js"), encoding="utf-8").read()
+    v8_src = sync_catalog(io.open(os.path.join(ROOT, "tmp2", "v8.script.js"), encoding="utf-8").read(), v9_src)
 
     v8 = run(v8_src, v8_ids, v8_btns, "v8")
     v9 = run(v9_src, ids, btns, "ramen-web")
@@ -83,20 +112,26 @@ def main():
         return 1
 
     fails = 0
+    checks = 0
     for tag in sorted(v8["hashes"]):
         for key in sorted(v8["hashes"][tag]):
+            if key in SKIP_HASH_KEYS:
+                continue
+            checks += 1
             a = v8["hashes"][tag][key]
             b = v9["hashes"].get(tag, {}).get(key)
             if a != b:
                 fails += 1
                 print("DIFF %s.%s v8=%s v9=%s" % (tag, key, a, b))
         for key in sorted(v8["counts"][tag]):
+            checks += 1
             a = v8["counts"][tag][key]
             b = v9["counts"].get(tag, {}).get(key)
             if a != b:
                 fails += 1
                 print("DIFF %s.%s v8=%r v9=%r" % (tag, key, a, b))
     for key in sorted(v8["local"]):
+        checks += 1
         a = v8["local"][key]
         b = v9["local"].get(key)
         if a != b:
@@ -119,7 +154,7 @@ def main():
         fails += 1
         print("v8 failed steps:", v8["steps"])
     print()
-    print("RESULT:", "PASS (v8 == v9, %d checks)" % (len(v8["hashes"]) * 8 + len(v8["local"])) if fails == 0 else "FAIL (%d diffs)" % fails)
+    print("RESULT:", "PASS (v8 == v9, %d checks)" % checks if fails == 0 else "FAIL (%d diffs)" % fails)
     return 0 if fails == 0 else 1
 
 

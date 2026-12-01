@@ -9,7 +9,7 @@ cd ramen-web
 python3 -m http.server 3000      # http://localhost:3000
 ```
 
-`config.js`가 비어 있으면 **로컬 모드**로 v8과 똑같이 동작합니다(브라우저 localStorage).
+`config.js`가 비어 있으면 **로컬 모드**로 동작합니다(브라우저 localStorage). 카탈로그는 2026년 12월 기준 124종입니다.
 
 ## 배포
 
@@ -31,7 +31,7 @@ python3 -m http.server 3000      # http://localhost:3000
 | `config.js` | `SUPABASE_URL` / `SUPABASE_ANON_KEY` (비우면 로컬 모드) |
 | `vercel.json` | 정적 배포, 보안 헤더(CSP 등), `/supabase`·`/tests` 차단 |
 | `supabase/schema.sql` | 테이블 7개 + RLS + 집계 뷰 3개 + 관리자 RPC |
-| `supabase/seed.sql` | 기본 90종 |
+| `supabase/seed.sql` | 기본 124종 (2026-12 확장) |
 | `tests/` | 검증 스크립트 (배포에는 쓰이지 않음) |
 
 ## 검증
