@@ -8,6 +8,8 @@
 --   * 공개 읽기: 라면 목록, 리뷰, TOP5 가중치, 단종 청원 공감 수
 --   * 로그인 사용자: 자기 리뷰 / TOP5 / 공감 / 한마디 / 올림픽 기록만 쓰기
 --   * 제보: 누구나 INSERT(status='pending'), 승인·반려는 관리자 RPC만
+--   * 라면 수정: 관리자 RPC(approve_submission, update_ramen_item)만
+--   * 개발자에게 한마디: 누구나 INSERT, 관리자(is_admin)만 SELECT
 --   * 관리자: admin_users(이메일 또는 UID)에 등록된 계정
 -- =============================================================
 
@@ -213,6 +215,9 @@ create table if not exists public.ramen_submissions (
   released_at   text check (released_at is null or released_at ~ '^\d{4}-\d{2}(-\d{2})?$'),
   "desc"        text not null default '' check (char_length("desc") <= 200),
   poster_url    text not null default '',
+  -- v11 간편 제보: 한 줄 메모와 첨부 사진(리사이즈된 data URL)
+  memo          text not null default '' check (char_length(memo) <= 140),
+  photo_data    text not null default '',
   user_id       uuid references auth.users(id) on delete set null,
   reporter_name text not null default '',
   status        text not null default 'pending' check (status in ('pending','approved','rejected')),
@@ -221,6 +226,17 @@ create table if not exists public.ramen_submissions (
   reviewed_at   timestamptz,
   created_at    timestamptz not null default now()
 );
+
+-- 이미 만들어진 테이블에도 v11 열을 더한다 (재실행해도 안전)
+alter table public.ramen_submissions add column if not exists memo       text not null default '';
+alter table public.ramen_submissions add column if not exists photo_data text not null default '';
+do $$
+begin
+  begin
+    alter table public.ramen_submissions add constraint ramen_submissions_memo_len check (char_length(memo) <= 140);
+  exception when duplicate_object then null; when others then null;
+  end;
+end $$;
 
 create index if not exists ramen_submissions_status_idx on public.ramen_submissions (status, created_at desc);
 
@@ -255,7 +271,13 @@ as $$
   end;
 $$;
 
-create or replace function public.approve_submission(p_id uuid)
+-- 승인: 대기열 행을 ramen_items 로 옮기고 approved 로 표시 (관리자만).
+--   p_patch 로 관리자가 고친 값(이름·제조사·카테고리·가격·설명·포스터·맛 지표)을 넘기면
+--   그 값으로 등록한다. 넘기지 않으면 예전처럼 제보 내용 그대로.
+--   인자를 늘리므로 예전 1인자 함수는 지운다 (이름이 겹치면 호출이 모호해진다).
+drop function if exists public.approve_submission(uuid);
+
+create or replace function public.approve_submission(p_id uuid, p_patch jsonb default '{}'::jsonb)
 returns text
 language plpgsql
 security definer
@@ -266,6 +288,10 @@ declare
   new_id text;
   brand_ko text;
   brand_en text;
+  patch jsonb := coalesce(p_patch, '{}'::jsonb);
+  v_poster text;
+  v_formats text[];
+  v_cat text;
 begin
   if not public.is_admin() then
     raise exception 'admin only' using errcode = '42501';
@@ -279,24 +305,45 @@ begin
   end if;
 
   new_id := 'user-' || substr(replace(s.id::text, '-', ''), 1, 10);
-  brand_ko := coalesce(nullif(btrim(s.brand), ''), '기타');
-  brand_en := coalesce(nullif(btrim(s.brand), ''), 'Other');
+
+  -- 관리자가 남긴 값이 있으면 그것을, 없으면 제보 내용을 쓴다.
+  brand_ko := coalesce(nullif(btrim(coalesce(patch->>'brand_ko', '')), ''), nullif(btrim(s.brand), ''), '기타');
+  brand_en := coalesce(nullif(btrim(coalesce(patch->>'brand_en', '')), ''), nullif(btrim(s.brand), ''), 'Other');
+  v_poster := coalesce(nullif(coalesce(patch->>'poster_url', ''), ''), nullif(s.poster_url, ''), nullif(s.photo_data, ''), '');
+  v_cat    := case when coalesce(patch->>'cat', '') in ('soup','stir','mix','jjajang') then patch->>'cat' else s.cat end;
+
+  if patch ? 'formats' then
+    select coalesce(array_agg(distinct t.f), array['bag']::text[]) into v_formats
+      from jsonb_array_elements_text(patch->'formats') as t(f)
+     where t.f in ('bag', 'cup');
+  else
+    v_formats := s.formats;
+  end if;
 
   insert into public.ramen_items (
     id, name_ko, name_en, brand_ko, brand_en, cat, formats, poster_url, poster_from,
     poster_fit, tone, taste, price, desc_ko, desc_en, points, reviews_seed,
     released_at, source, sort_no
   ) values (
-    new_id, s.name, s.name, brand_ko, brand_en, s.cat, s.formats, s.poster_url,
-    case when s.poster_url <> '' then '이용자 제보 이미지' else '' end,
-    null, '#4A4E57', public.default_taste(s.cat), '{}'::jsonb,
-    case when s."desc" <> '' then s."desc" else '이용자가 제보하고 관리자가 승인한 라면입니다.' end,
-    case when s."desc" <> '' then s."desc" else 'A ramyun reported by a user and approved by the admin.' end,
+    new_id,
+    coalesce(nullif(btrim(coalesce(patch->>'name_ko', '')), ''), s.name),
+    coalesce(nullif(btrim(coalesce(patch->>'name_en', '')), ''), nullif(btrim(coalesce(patch->>'name_ko', '')), ''), s.name),
+    brand_ko, brand_en, v_cat, v_formats, v_poster,
+    case when v_poster <> '' then '이용자 제보 이미지' else '' end,
+    null, '#4A4E57',
+    case when jsonb_typeof(patch->'taste') = 'object' then patch->'taste' else public.default_taste(v_cat) end,
+    case when jsonb_typeof(patch->'price') = 'object' then patch->'price' else '{}'::jsonb end,
+    coalesce(nullif(btrim(coalesce(patch->>'desc_ko', '')), ''),
+             case when s."desc" <> '' then s."desc" else '이용자가 제보하고 관리자가 승인한 라면입니다.' end),
+    coalesce(nullif(btrim(coalesce(patch->>'desc_en', '')), ''),
+             case when s."desc" <> '' then s."desc" else 'A ramyun reported by a user and approved by the admin.' end),
     jsonb_build_object(
       'ko', jsonb_build_array('이용자 제보 · 관리자 승인으로 등록', '맛 지표와 가격은 기본값이니 리뷰로 채워 주세요'),
       'en', jsonb_build_array('Added by user report · approved by admin', 'Taste and price start at defaults — fill them with reviews')
     ),
-    '[]'::jsonb, s.released_at, 'submission', 900
+    '[]'::jsonb,
+    coalesce(nullif(patch->>'released_at', ''), s.released_at),
+    'submission', 900
   )
   on conflict (id) do nothing;
 
@@ -328,9 +375,105 @@ begin
 end;
 $$;
 
+-- 이미 도감에 올라간 라면 수정 (관리자만) — 사진 추가·교체, 이름·가격·맛 지표 수정
+create or replace function public.update_ramen_item(p_id text, p_patch jsonb)
+returns boolean
+language plpgsql
+security definer
+set search_path = public, auth, pg_temp
+as $$
+declare
+  patch jsonb := coalesce(p_patch, '{}'::jsonb);
+  v_formats text[];
+begin
+  if not public.is_admin() then
+    raise exception 'admin only' using errcode = '42501';
+  end if;
+  if not exists (select 1 from public.ramen_items where id = p_id) then
+    raise exception 'item not found' using errcode = 'P0002';
+  end if;
+
+  if patch ? 'formats' then
+    select coalesce(array_agg(distinct t.f), array['bag']::text[]) into v_formats
+      from jsonb_array_elements_text(patch->'formats') as t(f)
+     where t.f in ('bag', 'cup');
+  end if;
+
+  update public.ramen_items set
+    name_ko     = coalesce(nullif(btrim(coalesce(patch->>'name_ko', '')), ''), name_ko),
+    name_en     = case when patch ? 'name_en'
+                       then coalesce(nullif(btrim(coalesce(patch->>'name_en', '')), ''),
+                                     nullif(btrim(coalesce(patch->>'name_ko', '')), ''), name_en)
+                       else name_en end,
+    brand_ko    = coalesce(nullif(btrim(coalesce(patch->>'brand_ko', '')), ''), brand_ko),
+    brand_en    = case when patch ? 'brand_en'
+                       then coalesce(nullif(btrim(coalesce(patch->>'brand_en', '')), ''),
+                                     nullif(btrim(coalesce(patch->>'brand_ko', '')), ''), brand_en)
+                       else brand_en end,
+    cat         = case when coalesce(patch->>'cat', '') in ('soup','stir','mix','jjajang')
+                       then patch->>'cat' else cat end,
+    formats     = coalesce(v_formats, formats),
+    poster_url  = case when patch ? 'poster_url' then coalesce(patch->>'poster_url', '') else poster_url end,
+    poster_from = case when patch ? 'poster_url' and coalesce(patch->>'poster_url', '') <> ''
+                       then '관리자 등록 이미지' else poster_from end,
+    price       = case when jsonb_typeof(patch->'price') = 'object' and patch->'price' <> '{}'::jsonb
+                       then patch->'price' else price end,
+    taste       = case when jsonb_typeof(patch->'taste') = 'object' then patch->'taste' else taste end,
+    desc_ko     = coalesce(nullif(btrim(coalesce(patch->>'desc_ko', '')), ''), desc_ko),
+    desc_en     = case when patch ? 'desc_en'
+                       then coalesce(nullif(btrim(coalesce(patch->>'desc_en', '')), ''),
+                                     nullif(btrim(coalesce(patch->>'desc_ko', '')), ''), desc_en)
+                       else desc_en end,
+    released_at = case when coalesce(patch->>'released_at', '') ~ '^\d{4}-\d{2}(-\d{2})?$'
+                       then patch->>'released_at' else released_at end
+  where id = p_id;
+
+  return true;
+end;
+$$;
+
 grant execute on function public.is_admin() to anon, authenticated;
-grant execute on function public.approve_submission(uuid) to authenticated;
+grant execute on function public.approve_submission(uuid, jsonb) to authenticated;
 grant execute on function public.reject_submission(uuid) to authenticated;
+grant execute on function public.update_ramen_item(text, jsonb) to authenticated;
+
+-- -------------------------------------------------------------
+-- 4-b. 개발자에게 한마디 (앱 피드백)
+--   누구나(익명 포함) INSERT, 읽기는 관리자(is_admin)만.
+-- -------------------------------------------------------------
+create table if not exists public.app_feedback (
+  id          uuid primary key default gen_random_uuid(),
+  user_id     uuid references auth.users(id) on delete set null,
+  author_name text not null default '' check (char_length(author_name) <= 60),
+  contact     text not null default '' check (char_length(contact) <= 80),
+  body        text not null check (char_length(btrim(body)) between 1 and 1000),
+  lang        text not null default 'ko' check (char_length(lang) <= 5),
+  country     text not null default 'KR' check (country ~ '^[A-Z]{2}$'),
+  status      text not null default 'new' check (status in ('new','read','archived')),
+  created_at  timestamptz not null default now()
+);
+
+create index if not exists app_feedback_created_idx on public.app_feedback (created_at desc);
+
+alter table public.app_feedback enable row level security;
+
+-- 보내는 사람: 누구나. 로그인했다면 자기 UID로만.
+drop policy if exists app_feedback_insert_any on public.app_feedback;
+create policy app_feedback_insert_any on public.app_feedback
+  for insert to anon, authenticated
+  with check (user_id is null or auth.uid() = user_id);
+
+-- 읽기·상태 변경: 관리자만
+drop policy if exists app_feedback_read_admin on public.app_feedback;
+create policy app_feedback_read_admin on public.app_feedback
+  for select to authenticated using (public.is_admin());
+
+drop policy if exists app_feedback_update_admin on public.app_feedback;
+create policy app_feedback_update_admin on public.app_feedback
+  for update to authenticated using (public.is_admin()) with check (public.is_admin());
+
+grant insert on public.app_feedback to anon, authenticated;
+grant select, update on public.app_feedback to authenticated;
 
 -- -------------------------------------------------------------
 -- 5. 단종 라면 청원 — 공감 · 추억 한마디

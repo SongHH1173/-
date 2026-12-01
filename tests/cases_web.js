@@ -1,0 +1,155 @@
+/* =========================================================
+   v11 신규 기능 전용 점검 (ramen-web 전용, v8에는 없는 화면)
+   - 간편 제보(사진 없이 한 줄만), 필수값 검사
+   - 관리자 검수: 제보를 열어 값 고친 뒤 승인
+   - 이미 승인된 라면의 포스터 교체 저장
+   - 개발자에게 한마디 제출 → 관리자 피드백 탭에서 확인
+   - 로컬 모드 PIN 0000 경로가 그대로인지
+   결과는 __RESULT2 로 넘긴다.
+   ========================================================= */
+(function () {
+  var R = { steps: [], fails: [], info: {} };
+  function q(sel) { return document.querySelector(sel); }
+  function all(sel, r) { return r ? r.querySelectorAll(sel) : document.querySelectorAll(sel); }
+  function step(name, fn) {
+    try { fn(); R.steps.push(name + ":ok"); }
+    catch (e) { R.steps.push(name + ":FAIL " + (e && e.message ? e.message : String(e))); R.fails.push(name); }
+  }
+  function store() {
+    try { return JSON.parse(localStorage.getItem("ramenDex:v3") || "{}"); } catch (e) { return {}; }
+  }
+  function feedbackStore() {
+    try { return JSON.parse(localStorage.getItem("ramenDex:feedback:v1") || "[]"); } catch (e) { return []; }
+  }
+  function need(cond, msg) { if (!cond) throw new Error(msg); }
+  function isHidden(el) { return !el || el.getAttribute("hidden") !== null; }
+
+  step("boot", function () {
+    need(q("#grid").innerHTML, "grid empty");
+    need(q("#adminBadge").textContent === "2", "badge " + q("#adminBadge").textContent);
+    need(!q("#openAdmin").hidden, "admin button hidden in local mode");
+  });
+
+  step("simpleReport", function () {
+    document.dispatch("click", q("#addReport"));
+    var memo = q("#rpMemo");
+    need(memo, "memo field missing");
+    need(q("#rpPhotoBox"), "photo box missing");
+    memo.value = "옛날에 먹던 옛날라면 찾아주세요";
+    document.dispatch("input", memo);
+    need(isHidden(q("#rpMore")), "detail fold should start hidden");
+    document.dispatch("click", q("#rpSubmit"));
+    var p = store().pending || [];
+    need(p.length === 3, "pending " + p.length);
+    var rec = p[p.length - 1];
+    need(rec.memo === "옛날에 먹던 옛날라면 찾아주세요", "memo not saved: " + rec.memo);
+    need(rec.name === "옛날에 먹던 옛날라면 찾아주세요", "name from memo: " + rec.name);
+    need(!rec.photoData, "photo should be empty");
+  });
+
+  step("reportNeedsOne", function () {
+    document.dispatch("click", q("#addReport"));
+    document.dispatch("click", q("#rpSubmit"));
+    need((store().pending || []).length === 3, "empty report was accepted");
+    need(String(q("#toast").textContent).indexOf("사진이나") >= 0, "no warning toast: " + q("#toast").textContent);
+    document.dispatch("click", q("[data-rclose]"));
+  });
+
+  step("detailToggle", function () {
+    document.dispatch("click", q("#addReport"));
+    var memo = q("#rpMemo");
+    memo.value = "접기 테스트";
+    document.dispatch("input", memo);
+    document.dispatch("click", q("[data-rmore]"));
+    need(!isHidden(q("#rpMore")), "detail fold did not open");
+    need(q("#rpMemo").value === "접기 테스트", "memo lost on toggle: " + q("#rpMemo").value);
+    document.dispatch("click", q("[data-rmore]"));
+    need(isHidden(q("#rpMore")), "detail fold did not close");
+    document.dispatch("click", q("[data-rclose]"));
+  });
+
+  step("adminPin", function () {
+    document.dispatch("click", q("#openAdmin"));
+    var pin = q("#adPin");
+    need(pin, "pin field missing");
+    pin.value = "0000";
+    document.dispatch("click", q("#adPinGo"));
+    need(q('[data-adtab="queue"]'), "queue tab missing");
+    need(q('[data-adtab="dex"]'), "dex tab missing");
+    need(q('[data-adtab="fb"]'), "feedback tab missing");
+    need(all(".ad-card", q("#adminInner")).length === 3, "queue cards " + all(".ad-card", q("#adminInner")).length);
+  });
+
+  step("reviewEditApprove", function () {
+    var edit = q('[data-adedit="seed-rolyeol"]');
+    need(edit, "review button missing");
+    document.dispatch("click", edit);
+    need(q("#adNameKo"), "editor missing");
+    q("#adNameKo").value = "로열라면 수정";
+    q("#adBrandKo").value = "오뚜기";
+    q("#adDescKo").value = "관리자가 고친 설명";
+    q("#adPriceBag").value = "1500";
+    q("#adAx-heat").value = "5";
+    q("#adCat").value = "stir";
+    document.dispatch("click", q("#adApprove"));
+    need(q("#grid").innerHTML.indexOf("로열라면 수정") >= 0, "approved item not in dex");
+    var st = store();
+    need(st.pending.length === 2, "pending after approve " + st.pending.length);
+    need(st.approved.length === 1, "approved " + st.approved.length);
+    need(st.itemEdits && Object.keys(st.itemEdits).length === 1, "itemEdits not saved");
+  });
+
+  step("approvedItemEdit", function () {
+    document.dispatch("click", q('[data-adtab="dex"]'));
+    var row = q('[data-aditem="shin"]');
+    need(row, "dex edit row missing");
+    document.dispatch("click", row);
+    need(q("#adPosterUrl"), "item editor missing");
+    q("#adPosterUrl").value = "https://example.com/shin-poster.jpg";
+    q("#adNameEn").value = "Shin Ramyun Fixed";
+    document.dispatch("click", q("#adSave"));
+    need(q("#grid").innerHTML.indexOf("example.com/shin-poster.jpg") >= 0, "poster not applied to grid");
+    var st = store();
+    need(st.itemEdits && st.itemEdits.shin, "item edit not persisted");
+    need(st.itemEdits.shin.poster_url === "https://example.com/shin-poster.jpg", "poster url patch wrong");
+    need(st.itemEdits.shin.name_en === "Shin Ramyun Fixed", "name_en patch wrong");
+  });
+
+  step("feedback", function () {
+    document.dispatch("click", q("[data-aclose]"));
+    document.dispatch("click", q("#fbOpen"));
+    need(q("#fbBody"), "feedback form missing");
+    document.dispatch("click", q("#fbSubmit"));
+    need(feedbackStore().length === 0, "empty feedback was accepted");
+    q("#fbContact").value = "테스터";
+    q("#fbBody").value = "컵라면만 모아 보는 필터를 만들어 주세요";
+    document.dispatch("click", q("#fbSubmit"));
+    var fb = feedbackStore();
+    need(fb.length === 1, "feedback not saved: " + fb.length);
+    need(fb[0].body.indexOf("컵라면") >= 0, "feedback body wrong");
+    need(String(q("#fbInner").innerHTML).indexOf("고마워요") >= 0, "thanks screen missing");
+    document.dispatch("click", q("[data-fbclose]"));
+  });
+
+  step("feedbackInAdmin", function () {
+    document.dispatch("click", q("#openAdmin"));
+    document.dispatch("click", q('[data-adtab="fb"]'));
+    var html = q("#adminInner").innerHTML;
+    need(html.indexOf("컵라면만 모아 보는 필터") >= 0, "feedback not shown to admin");
+    need(html.indexOf("테스터") >= 0, "feedback author not shown");
+  });
+
+  step("rejectFlow", function () {
+    document.dispatch("click", q('[data-adtab="queue"]'));
+    var rj = q('[data-reject="seed-sacheon"]');
+    need(rj, "reject button missing");
+    document.dispatch("click", rj);
+    var st = store();
+    need(st.pending.length === 1, "pending after reject " + st.pending.length);
+    need(st.rejected.length === 1, "rejected " + st.rejected.length);
+  });
+
+  R.info.adminVisible = !q("#openAdmin").hidden;
+  R.info.pending = (store().pending || []).length;
+  globalThis.__RESULT2 = JSON.stringify(R);
+})();

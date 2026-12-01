@@ -14,6 +14,7 @@ ROOT = os.path.dirname(WEB)
 
 SHIM = io.open(os.path.join(HERE, "dom_shim.js"), encoding="utf-8").read()
 CASES = io.open(os.path.join(HERE, "cases_local.js"), encoding="utf-8").read()
+WEB_CASES = io.open(os.path.join(HERE, "cases_web.js"), encoding="utf-8").read()
 
 
 def page_parts(path):
@@ -58,6 +59,30 @@ def run(app_source, ids, btns, label):
     return out
 
 
+def run_web_extra(app_source, ids, btns, label):
+    """ramen-web에만 있는 v11 기능(간편 제보·관리자 편집·피드백)을 로컬 모드로 점검한다."""
+    ctx = quickjs.Context()
+    ctx.eval("globalThis.__IDS__ = %s; globalThis.__BTNS__ = %s;" %
+             (json.dumps(json.dumps(ids, ensure_ascii=False)),
+              json.dumps(json.dumps(btns, ensure_ascii=False))))
+    ctx.set_memory_limit(512 * 1024 * 1024)
+    ctx.eval(SHIM)
+    try:
+        ctx.eval(app_source)
+    except Exception as e:
+        return {"label": label, "error": "app eval: %s" % e, "steps": []}
+    try:
+        ctx.eval(WEB_CASES)
+    except Exception as e:
+        return {"label": label, "error": "cases_web: %s" % e, "steps": []}
+    try:
+        out = json.loads(ctx.get("__RESULT2"))
+    except Exception as e:
+        return {"label": label, "error": "no result: %s" % e, "steps": []}
+    out["label"] = label
+    return out
+
+
 def take_const(src, name):
     """소스에서 `const NAME = [ ... ];` 블록 문자열을 잘라낸다."""
     head = "const %s = [" % name
@@ -84,7 +109,10 @@ def sync_catalog(v8_src, v9_src):
 
 # v9의 상세 시트는 v8 스냅샷 이후 추가된 '구매처 바로가기' 링크를 포함한다.
 # 데이터/동작 비교와 무관한 알려진 차이라 해시 비교에서 제외한다.
-SKIP_HASH_KEYS = {"sheet"}
+# 'admin'은 v11에서 검수 화면을 탭(검수·도감 편집·피드백)과 편집기로 다시 만든 화면이라
+# 마크업이 다른 것이 정상이다. 그 화면이 만들어 내는 결과(badge·grid·local)는 계속 비교하고,
+# v11 전용 동작은 tests/cases_web.js 에서 따로 검증한다.
+SKIP_HASH_KEYS = {"sheet", "admin"}
 
 # v10부터 영어 모드의 구매 링크는 국내 몰이 아니라 Amazon·Yamibuy·YesStyle로 바뀐다.
 # 그래서 영어 전환 뒤의 목록·가격 화면은 v8과 다른 것이 정상이다.
@@ -102,8 +130,14 @@ def main():
     v8 = run(v8_src, v8_ids, v8_btns, "v8")
     v9 = run(v9_src, ids, btns, "ramen-web")
 
+    extra = run_web_extra(v9_src, ids, btns, "v11 extra")
+
     if dump:
-        print(json.dumps({"v8": v8, "v9": v9}, ensure_ascii=False, indent=2))
+        print(json.dumps({"v8": v8, "v9": v9, "extra": extra}, ensure_ascii=False, indent=2))
+
+    print("[v11 extra] steps:", ", ".join(extra.get("steps") or []) or "(none)")
+    if extra.get("error"):
+        print("  ERROR:", extra["error"])
 
     for r in (v8, v9):
         print("[%s] steps: %s" % (r["label"], ", ".join(r["steps"]) or "(none)"))
@@ -150,6 +184,10 @@ def main():
     print("v9   counts:", json.dumps(v9["counts"], ensure_ascii=False))
     print("v8   local :", json.dumps(v8["local"], ensure_ascii=False))
     print("v9   local :", json.dumps(v9["local"], ensure_ascii=False))
+    extra_fails = [s for s in (extra.get("steps") or []) if not s.endswith(":ok")]
+    if extra.get("error") or extra_fails:
+        fails += 1 + len(extra_fails)
+        print("v11 extra failed steps:", extra_fails or extra.get("error"))
     bad_steps = [s for s in v9["steps"] if s.endswith(":ok") is False]
     if bad_steps:
         print("v9 failed steps:", bad_steps)

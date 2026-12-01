@@ -1,6 +1,6 @@
 # 라면도감 · Ramen Dex (Vercel + Supabase)
 
-`ramen-app/index.html` v8(90종 도감 · 8각 맛 비교 · 순위 · 내 TOP5 · 라면 올림픽 · 단종 청원 · 제보/관리자 검수)을 빌드 없는 정적 사이트로 옮기고, Supabase 계정·DB를 붙인 배포용 프로젝트입니다. **v10에서 7개 언어(ko/en/zh/ja/th/vi/es)와 나라별 인기 순위(9개 국가 필터)를 더했습니다.**
+`ramen-app/index.html` v8(90종 도감 · 8각 맛 비교 · 순위 · 내 TOP5 · 라면 올림픽 · 단종 청원 · 제보/관리자 검수)을 빌드 없는 정적 사이트로 옮기고, Supabase 계정·DB를 붙인 배포용 프로젝트입니다. v10에서 7개 언어(ko/en/zh/ja/th/vi/es)와 나라별 인기 순위(9개 국가 필터)를, **v11에서 간편 제보(사진·한 줄) · 관리자 검수/편집 · 개발자에게 한마디 · 관리자 보안 강화**를 더했습니다.
 
 ## 바로 보기
 
@@ -30,16 +30,16 @@ python3 -m http.server 3000      # http://localhost:3000
 | `app.js` | v8 로직 + Supabase 연동(로컬 폴백 포함) |
 | `config.js` | `SUPABASE_URL` / `SUPABASE_ANON_KEY` (비우면 로컬 모드) |
 | `vercel.json` | 정적 배포, 보안 헤더(CSP 등), `/supabase`·`/tests` 차단 |
-| `i18n.js` | zh·ja·th·vi·es 번역 사전(UI 304키 + 라면 이름 48종 현지 표기). 없으면 영어로 fallback |
-| `supabase/schema.sql` | 테이블 7개 + RLS + 집계 뷰 6개(국가별 3개 포함) + 관리자 RPC |
+| `i18n.js` | zh·ja·th·vi·es 번역 사전(UI 370여 키 + 라면 이름 48종 현지 표기). 없으면 영어로 fallback |
+| `supabase/schema.sql` | 테이블 8개 + RLS + 집계 뷰 6개(국가별 3개 포함) + 관리자 RPC 4개 |
 | `supabase/seed.sql` | 기본 124종 (2026-12 확장) |
 | `tests/` | 검증 스크립트 (배포에는 쓰이지 않음) |
 
 ## 검증
 
 ```bash
-python3 tests/quickjs_parity.py   # v8과 로컬 모드 100% 동일한지 (해시 비교)
-python3 tests/browser_test.py     # 헤드리스 Chromium: 로컬 + 클라우드(가짜 SDK) 81개 검사
+python3 tests/quickjs_parity.py   # v8과 로컬 모드 동일성(해시) + v11 신규 기능(cases_web.js)
+python3 tests/browser_test.py     # 헤드리스 Chromium: 로컬 + 클라우드(가짜 SDK) 122개 검사
 ```
 
 ## 다국어 · 나라별 순위
@@ -49,5 +49,12 @@ python3 tests/browser_test.py     # 헤드리스 Chromium: 로컬 + 클라우드
 - **내 국가**: 리뷰 폼과 TOP5 화면에서 고르며, 접속 언어·타임존으로 기본값이 잡힙니다. 저장되는 리뷰·TOP5 행에 `country`가 함께 들어가 Supabase 집계 뷰(`user_top5_country_weights`, `ramen_review_country_stats`, `ramen_country_rank_input`)로 모입니다.
 - **구매처**: 한국어 모드는 쿠팡·네이버쇼핑·G마켓·11번가, 그 외 언어는 Amazon·Yamibuy·YesStyle 검색 링크를 씁니다.
 - 기존 배포 DB는 `supabase/schema.sql`을 다시 실행하면 `alter table ... add column if not exists country`로 열과 뷰만 추가됩니다(데이터 보존).
+
+## v11 · 간편 제보 · 관리자 편집 · 피드백
+
+- **간편 제보**: `+ 라면 추가 제보` → 사진 한 장(브라우저에서 900px·JPEG 0.72로 줄여 data URL 저장) 또는 한 줄 메모 하나면 접수됩니다. 이름·제조사·가격 같은 자세한 항목은 "상세 정보 직접 입력하기(선택)"로 접혀 있습니다.
+- **관리자 검수·편집**: 검수 대기 탭에서 이용자가 올린 사진·메모를 보며 이름(한/영)·제조사·카테고리·봉지/컵·가격·설명·포스터·8축 맛 지표를 고친 뒤 승인합니다. 도감 편집 탭에서는 이미 승인된 라면(포스터가 없거나 틀린 항목)을 열어 사진 추가·교체와 내용 수정을 저장합니다.
+- **개발자에게 한마디**: 앱 하단 버튼 → 닉네임/이메일(선택) + 내용. `app_feedback` 테이블(누구나 INSERT, 관리자만 SELECT)에 쌓이고 관리자 화면의 "유저 피드백" 탭에서 봅니다. 로컬 모드는 `localStorage`(`ramenDex:feedback:v1`).
+- **보안**: `config.js`에 Supabase 값이 들어간 배포 모드에서는 PIN `0000` 로그인을 없애고, `admin_users`에 등록된 계정(`is_admin()`)으로 로그인했을 때만 관리자 버튼·탭이 보입니다. 로컬 미리보기에서는 기존처럼 PIN `0000`으로 체험합니다.
 
 `tests/browser_test.py`는 Playwright(Chromium)가 필요합니다: `pip install playwright && playwright install chromium`.

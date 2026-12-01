@@ -216,16 +216,44 @@
           if (!isAdmin()) return { data: null, error: { message: "admin only" } };
           var sub = DB.ramen_submissions.filter(function (s) { return s.id === args.p_id && s.status === "pending"; })[0];
           if (!sub) return { data: null, error: { message: "not pending" } };
+          var patch = args.p_patch || {};
           var itemId = "user-" + sub.id;
+          var nameKo = (patch.name_ko && String(patch.name_ko).trim()) || sub.name;
           DB.ramen_items.push({
-            id: itemId, name_ko: sub.name, name_en: sub.name, brand_ko: sub.brand || "기타", brand_en: sub.brand || "Other",
-            cat: sub.cat, formats: sub.formats, poster_url: sub.poster_url, poster_from: "", poster_fit: null,
-            tone: "#4A4E57", taste: TASTE, price: {}, desc_ko: sub.desc, desc_en: sub.desc,
-            points: {ko: [], en: []}, reviews_seed: [], released_at: sub.released_at,
+            id: itemId, name_ko: nameKo,
+            name_en: (patch.name_en && String(patch.name_en).trim()) || nameKo,
+            brand_ko: (patch.brand_ko && String(patch.brand_ko).trim()) || sub.brand || "기타",
+            brand_en: (patch.brand_en && String(patch.brand_en).trim()) || sub.brand || "Other",
+            cat: patch.cat || sub.cat,
+            formats: (patch.formats && patch.formats.length) ? patch.formats : sub.formats,
+            poster_url: patch.poster_url || sub.poster_url || sub.photo_data || "",
+            poster_from: "", poster_fit: null,
+            tone: "#4A4E57", taste: patch.taste || TASTE, price: patch.price || {},
+            desc_ko: patch.desc_ko || sub.desc, desc_en: patch.desc_en || sub.desc,
+            points: {ko: [], en: []}, reviews_seed: [], released_at: patch.released_at || sub.released_at,
             source: "submission", sort_no: 900, created_at: new Date(now).toISOString()
           });
           sub.status = "approved"; sub.item_id = itemId; sub.reviewed_by = session.user.id;
           return { data: itemId, error: null };
+        }
+        if (name === "update_ramen_item") {
+          if (!isAdmin()) return { data: null, error: { message: "admin only" } };
+          var item = DB.ramen_items.filter(function (i) { return i.id === args.p_id; })[0];
+          if (!item) return { data: null, error: { message: "item not found" } };
+          var p = args.p_patch || {};
+          if (p.name_ko) { item.name_ko = p.name_ko; item.name_en = p.name_en || p.name_ko; }
+          else if (p.name_en) item.name_en = p.name_en;
+          if (p.brand_ko) { item.brand_ko = p.brand_ko; item.brand_en = p.brand_en || p.brand_ko; }
+          else if (p.brand_en) item.brand_en = p.brand_en;
+          if (["soup", "stir", "mix", "jjajang"].indexOf(p.cat) >= 0) item.cat = p.cat;
+          if (p.formats && p.formats.length) item.formats = p.formats;
+          if (typeof p.poster_url === "string") item.poster_url = p.poster_url;
+          if (p.price && Object.keys(p.price).length) item.price = p.price;
+          if (p.taste && Object.keys(p.taste).length) item.taste = p.taste;
+          if (p.desc_ko) { item.desc_ko = p.desc_ko; item.desc_en = p.desc_en || p.desc_ko; }
+          else if (p.desc_en) item.desc_en = p.desc_en;
+          if (p.released_at) item.released_at = p.released_at;
+          return { data: true, error: null };
         }
         if (name === "reject_submission") {
           if (!isAdmin()) return { data: null, error: { message: "admin only" } };

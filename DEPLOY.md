@@ -40,7 +40,8 @@ python3 -m http.server 3000
 ## 2. 스키마와 시드 넣기
 
 1. 좌측 **SQL Editor** → **New query**
-2. `supabase/schema.sql` 전체를 붙여넣고 **Run** (테이블 7개 + RLS + 집계 뷰 6개·국가별 3개 포함 + 함수 4개). v9로 이미 배포했다면 같은 파일을 다시 Run — `country` 열과 국가별 뷰만 추가되고 데이터는 그대로 남습니다.
+2. `supabase/schema.sql` 전체를 붙여넣고 **Run** (테이블 8개 + RLS + 집계 뷰 6개·국가별 3개 포함 + 함수 6개). v9·v10으로 이미 배포했다면 같은 파일을 다시 Run — `country` 열, 국가별 뷰, v11의 `ramen_submissions.memo`·`photo_data` 열과 `app_feedback` 테이블, `approve_submission(uuid, jsonb)`·`update_ramen_item` 함수만 추가되고 데이터는 그대로 남습니다.
+   (v11에서 `approve_submission`이 인자를 하나 더 받도록 바뀌었기 때문에, 재실행하면 예전 1인자 함수는 지우고 새 함수로 교체합니다.)
 3. 이어서 `supabase/seed.sql` 전체를 붙여넣고 **Run** → 기본 124종
 4. 확인:
 
@@ -115,6 +116,16 @@ select public.is_admin();   -- 관리자 계정으로 로그인한 세션에서 
 
 관리자로 로그인하면 헤더의 **관리자 검수** 버튼에 대기 건수가 뜨고, 승인 시 `ramen_items`로 승격 + `status='approved'`, 반려 시 `status='rejected'`가 됩니다.
 
+> **v11 보안 변경** — `config.js`에 Supabase 값이 들어간 실제 배포 모드에서는 PIN `0000` 로그인이 완전히 사라졌습니다. `admin_users`에 등록된 계정으로 로그인해 `is_admin()`이 true일 때만 관리자 버튼·검수/편집/피드백 탭이 화면에 나타나고, 일반 이용자에게는 버튼 자체가 보이지 않습니다. PIN `0000`은 `config.js`가 비어 있는 로컬 미리보기에서만 동작합니다.
+
+관리자 화면은 세 탭입니다.
+
+| 탭 | 하는 일 |
+|---|---|
+| 검수 대기 | 이용자가 올린 사진·메모를 보며 이름(한/영)·제조사·카테고리·봉지/컵·가격·설명·포스터·8축 맛 지표를 고친 뒤 승인 (또는 그대로 승인/반려) |
+| 도감 편집 | 이미 승인된 라면(포스터가 없거나 틀린 항목)을 열어 사진 추가·교체와 내용 수정 저장 |
+| 유저 피드백 | 앱 하단 "개발자에게 한마디"로 들어온 요청 목록 |
+
 ## 6. Vercel 배포
 
 **방법 A — CLI**
@@ -142,7 +153,11 @@ vercel --prod     # production
 - [ ] 내 TOP5 저장 → `user_top5` 5행, 순위 점수가 전체 가중치 합으로 올라감
 - [ ] 청원 공감/한마디 → `discontinued_votes` / `discontinued_memos`
 - [ ] 올림픽 우승 → `olympics_history`(본인 것만 조회)
-- [ ] 제보 → `ramen_submissions` `pending`, 관리자 계정에서 승인 → 도감에 등장
+- [ ] 제보(사진 또는 한 줄) → `ramen_submissions` `pending`에 `photo_data`·`memo`가 함께 저장
+- [ ] 관리자 검수에서 값을 고쳐 승인 → 고친 이름·가격·맛 지표·사진이 `ramen_items`에 그대로 등장
+- [ ] 관리자 도감 편집에서 기존 라면 포스터 교체 → 새로고침 후에도 유지(`update_ramen_item`)
+- [ ] "개발자에게 한마디" 전송 → `app_feedback`에 행 생성, 관리자 피드백 탭에 표시
+- [ ] 관리자가 아닌 계정(또는 로그아웃 상태)에서 **관리자 버튼이 보이지 않음**
 
 ---
 
@@ -150,10 +165,11 @@ vercel --prod     # production
 
 | 테이블 | 역할 | 쓰기 권한 |
 |---|---|---|
-| `ramen_items` | 기본 124종 + 승인된 제보 | 관리자 RPC만 |
+| `ramen_items` | 기본 124종 + 승인된 제보 | 관리자 RPC(`approve_submission`, `update_ramen_item`)만 |
 | `ramen_reviews` | 이용자 리뷰(별점·맵기·한줄평·8각) | 본인 행만 |
 | `user_top5` | 이용자별 TOP5(순위·가중치 5·4·3·2·1) | 본인 행만 |
-| `ramen_submissions` | 제보 대기열 `pending/approved/rejected` | INSERT는 누구나(pending), 승인·반려는 관리자 RPC |
+| `ramen_submissions` | 제보 대기열 `pending/approved/rejected` (+ 한 줄 메모·첨부 사진) | INSERT는 누구나(pending), 승인·반려는 관리자 RPC |
+| `app_feedback` | 개발자에게 한마디(기능·개선 요청) | INSERT는 누구나, 읽기는 관리자만 |
 | `discontinued_votes` | 단종 청원 공감 | 본인 행만 |
 | `discontinued_memos` | 단종 라면 추억 한마디(60자) | 본인 행만 |
 | `olympics_history` | 라면 올림픽 우승 기록 | 본인 행 읽기/쓰기 |
@@ -171,9 +187,12 @@ vercel --prod     # production
 
 ## RLS 요약
 
-- 읽기: 라면·리뷰·TOP5·공감·한마디 공개 / 올림픽 기록·제보는 본인(관리자는 전체)
+- 읽기: 라면·리뷰·TOP5·공감·한마디 공개 / 올림픽 기록·제보·`app_feedback`은 본인(관리자는 전체)
 - 쓰기: 모든 개인 데이터는 `auth.uid() = user_id`
 - 제보: `status='pending'`으로만 INSERT, `UPDATE` 정책 없음 → 승인/반려는 `SECURITY DEFINER` 함수(`approve_submission`, `reject_submission`)에서만, 그 안에서 `is_admin()` 확인
+- 라면 수정: `ramen_items`에는 쓰기 정책이 없고 `SECURITY DEFINER` 함수(`approve_submission`, `update_ramen_item`)만 `is_admin()`을 확인한 뒤 씁니다
+- 피드백: INSERT만 허용(익명 포함), SELECT는 `is_admin()`
+- 관리자 화면 자체: 배포 모드에서는 `is_admin()`이 true가 아니면 클라이언트가 관리자 버튼·탭을 렌더하지 않고, 모든 관리자 RPC가 서버에서 한 번 더 권한을 검사합니다
 
 ## 보안 메모
 
@@ -191,5 +210,7 @@ vercel --prod     # production
 | 매직링크 메일이 안 옴 | 스팸함, SMTP 미설정(무료 발송 제한), 이메일 오타 |
 | 카카오 로그인 `KOE205` | 카카오 앱의 Redirect URI가 `https://<ref>.supabase.co/auth/v1/callback`인지 |
 | 관리자 검수에 "권한이 없어요" | `admin_users`에 이메일이 있는지, `select public.is_admin();` 결과 |
+| 배포 사이트에서 관리자 버튼이 안 보임 | v11부터 정상입니다 — `admin_users`에 등록된 계정으로 로그인해야 보입니다 (PIN 0000은 로컬 모드 전용) |
+| 피드백 탭에 "불러오지 못했어요" | `schema.sql`을 다시 실행해 `app_feedback` 테이블·정책이 만들어졌는지 확인 |
 | 저장이 안 됨(토스트 "서버 저장 실패") | RLS 정책/로그인 상태, 브라우저 콘솔과 Supabase **Logs → API** |
 | 124종이 안 보임 | `seed.sql` 실행 여부 |

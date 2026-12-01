@@ -850,7 +850,7 @@ svg{display:block}
 .ad-img{margin-top:8px;border-radius:10px;overflow:hidden;border:1px solid var(--line);height:140px;background:#fff}
 .ad-img img{width:100%;height:140px;object-fit:cover;display:block}
 .ad-btns{display:flex;gap:6px;margin-top:10px}
-.ad-btns .btn{flex:1}
+.ad-btns .btn{flex:1;padding:8px 6px;font-size:11.5px}
 
 @media (prefers-reduced-motion:reduce){
   *{animation:none !important;transition-duration:.01ms !important}
@@ -950,3 +950,75 @@ svg{display:block}
   .rank-wrap.ctry .c-delta,.rank-wrap.ctry .rank-delta{width:50px;flex:0 0 50px}
   .rank-wrap.ctry .c-score,.rank-wrap.ctry .rank-score{width:48px;flex:0 0 48px}
 }
+
+/* =========================================================
+   v11 · 간편 제보 · 관리자 편집 · 개발자 피드백
+   ========================================================= */
+/* 개발자에게 한마디 (앱 하단) */
+.foot{display:flex;flex-direction:column;align-items:center;gap:6px}
+.fb-open{border:1px solid var(--line2);background:#fff;color:var(--ink2);font-size:11px;font-weight:800;
+  padding:8px 14px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.fb-open:active{transform:scale(.98)}
+.fb-open::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);display:block}
+
+/* 제보 시트: 사진 한 장 + 한 줄 */
+.rp-photo{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.rp-photo-box{width:74px;height:74px;flex:0 0 74px;border-radius:12px;border:1px dashed var(--line2);
+  background:var(--tint2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.rp-photo-box.has{border-style:solid;border-color:var(--line)}
+.rp-photo-box img{width:100%;height:100%;object-fit:cover;display:block}
+.rp-photo-ic{width:26px;height:26px;color:var(--muted2)}
+.rp-photo-ic svg{width:26px;height:26px}
+.rp-photo-btns{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.rp-photo-btns .btn{width:100%}
+.rp-more{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;
+  border:1px solid var(--line);background:var(--tint2);border-radius:11px;padding:10px 12px;
+  font-size:11.5px;font-weight:800;color:var(--ink2);cursor:pointer;margin:2px 0 10px;text-align:left}
+.rp-more .chev{transition:transform .2s}
+.rp-more[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.rp-morebody{border-top:1px dashed var(--line2);padding-top:10px;margin-bottom:2px}
+
+/* 관리자: 탭 · 검수 카드 · 편집기 */
+.ad-tabs{display:flex;gap:6px;margin-bottom:12px;position:sticky;top:0;background:#fff;padding:2px 0 8px;z-index:2}
+.ad-tab{flex:1;border:1px solid var(--line2);background:#fff;border-radius:10px;padding:8px 4px;
+  font-size:11px;font-weight:800;color:var(--muted);cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ad-tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.ad-memo{font-size:11.5px;font-weight:700;color:var(--ink2);line-height:1.45;margin-top:7px;
+  background:#FFFBF2;border:1px solid #F0E4C8;border-radius:9px;padding:7px 9px;word-break:keep-all}
+.ad-list{display:flex;flex-direction:column;gap:6px;margin-bottom:6px}
+.ad-item{display:flex;align-items:center;gap:9px;width:100%;text-align:left;border:1px solid var(--line);
+  background:#fff;border-radius:12px;padding:8px;cursor:pointer}
+.ad-item-poster{width:38px;height:38px;flex:0 0 38px;border-radius:8px;background:var(--tint);
+  border:1px solid var(--line);overflow:hidden;display:block}
+.ad-item-poster img{width:100%;height:100%;object-fit:cover;display:block}
+.ad-item-txt{flex:1;min-width:0;display:flex;flex-direction:column;text-align:left}
+.ad-item-txt b{font-size:12.5px;font-weight:800;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ad-item-txt i{font-style:normal;font-size:9.5px;font-weight:700;color:var(--muted2);margin-top:2px}
+.ad-item-go{font-size:10px;font-weight:800;color:var(--muted);flex:0 0 auto}
+.ad-item-go.warn{color:var(--red)}
+.ad-rep{border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:12px;background:var(--tint2)}
+.ad-rep-photo{border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--line);margin:6px 0 7px}
+.ad-rep-photo img{width:100%;max-height:190px;object-fit:contain;display:block;background:#fff}
+.ad-rep .btn{width:100%}
+.ad-poster{border:1px solid var(--line);border-radius:11px;background:var(--tint2);min-height:76px;
+  display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ad-poster img{width:100%;max-height:190px;object-fit:contain;display:block;background:#fff}
+.ad-poster-ph{font-size:10.5px;font-weight:700;color:var(--muted2);padding:22px 0}
+.ad-poster-btns{margin-top:7px}
+.ad-prices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ad-ax{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.ad-ax-n{flex:0 0 82px;font-size:10.5px;font-weight:700;color:var(--ink2)}
+.ad-range{flex:1;accent-color:var(--red);height:20px}
+.ad-ax b{flex:0 0 14px;text-align:right;font-size:11px;font-weight:800;color:var(--ink)}
+.ad-cancel{width:100%;margin-top:8px}
+.ad-fb{border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:8px;background:#fff}
+.ad-fb-top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.ad-fb-top b{font-size:12px;font-weight:800}
+.ad-fb-top i{font-style:normal;font-size:9.5px;color:var(--muted2);margin-left:auto}
+.ad-fb-body{font-size:12px;color:var(--ink2);line-height:1.55;margin-top:6px;white-space:pre-wrap;word-break:break-word}
+.fb-done{text-align:center;padding:18px 6px 4px;color:var(--muted)}
+.fb-done svg{width:54px;height:54px;margin:0 auto 10px;opacity:.5}
+.fb-done p{font-size:13px;font-weight:800;color:var(--ink2)}
+.rp-area{min-height:84px;resize:vertical;line-height:1.5;padding-top:9px}
+.ad-back{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;color:var(--muted);
+  font-size:11px;font-weight:800;padding:2px 0 10px;cursor:pointer}

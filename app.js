@@ -2295,7 +2295,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v10","Ramen Dex · v10"],
+  foot:["Ramen Dex · v11","Ramen Dex · v11"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -2419,6 +2419,9 @@ const S = {
 const LS3 = "ramenDex:v3";
 const LS2 = "ramenDex:v2";
 const LS1 = "ramenDex:v1";
+/* 로컬 모드에서 개발자에게 온 한마디를 쌓아 두는 키 (도감 저장분과 분리) */
+const LSFB = "ramenDex:feedback:v1";
+const FB_MAX = 200;
 /* ---------- v9 계정·클라우드 문구 ---------- */
 Object.assign(S, {
   acctLogin:["로그인","Log in"],
@@ -2494,6 +2497,91 @@ Object.assign(S, {
   rvCountry:["평가 국가","Reviewing as"],
   priceNoteGl:["가격은 프로토타입 예시 값이고, 링크는 해외 몰 검색으로 연결됩니다. 실제 판매가·배송비는 다를 수 있어요.",
     "Prices are prototype samples; links open overseas store searches. Real prices and shipping differ."]
+});
+
+/* ---------- v11 간편 제보 · 관리자 편집 · 개발자 피드백 문구 ---------- */
+Object.assign(S, {
+  rpSub:["사진 한 장이나 한 줄이면 충분해요. 자세한 내용은 아는 만큼만 밑에서 채워 주세요.",
+    "A photo or one line is enough. Fill in the rest below only if you know it."],
+  rpPhotoLbl:["라면 사진","Ramen photo"],
+  rpPhotoPick:["사진 선택","Choose a photo"],
+  rpPhotoChange:["사진 바꾸기","Change"],
+  rpPhotoDel:["사진 빼기","Remove"],
+  rpPhotoHint:["봉지·컵 앞면이 보이게 찍은 사진이면 충분해요. 크기는 자동으로 줄여서 저장합니다.",
+    "A shot of the front of the pack or cup is enough. The photo is resized automatically."],
+  rpMemoLbl:["한 줄 제보","One line"],
+  rpMemoPh:["예: 옛날에 먹던 ㅇㅇ라면 찾아주세요 / 편의점에서 본 신상이에요",
+    "e.g. Looking for a ramen I ate as a kid / saw a new one at the store"],
+  rpNeed2:["사진이나 한 줄 제보 중 하나는 있어야 해요","Add a photo or a one-line note"],
+  rpPhotoFail:["사진을 읽지 못했어요. 다른 사진으로 다시 시도해 주세요.","Could not read that photo. Please try another one."],
+  rpMoreOpen:["상세 정보 직접 입력하기 (선택)","Add details (optional)"],
+  rpMoreClose:["상세 정보 접기","Hide details"],
+  rpDetailNote:["이름·제조사를 적어 두면 관리자 검토가 빨라져요.","Adding the name and maker helps the admin review go faster."],
+  rpPhotoOnlyName:["사진 제보","Photo report"],
+  rpSubmit:["제보 보내기","Send report"],
+  adTabQueue:["검수 대기 {n}","Queue {n}"],
+  adTabDex:["도감 편집","Edit dex"],
+  adTabFb:["유저 피드백 {n}","Feedback {n}"],
+  adEdit:["검토·수정","Review"],
+  adApproveNow:["그대로 승인","Approve"],
+  adEditorTitle:["제보 검토·수정","Review report"],
+  adEditorItemTitle:["라면 정보 수정","Edit ramen"],
+  adEditorSub:["값을 고친 뒤 승인하면 그 내용 그대로 도감에 올라갑니다.","Edit the values first — the bowl joins the dex exactly as saved here."],
+  adEditorItemSub:["사진을 넣거나 교체하고, 이름·가격·맛 지표를 고쳐 저장하세요.","Add or replace the photo, fix the name, price and taste, then save."],
+  adRepPhoto:["제보 사진","Reported photo"],
+  adRepMemo:["제보 메모","Reporter note"],
+  adUsePhoto:["이 사진을 포스터로 쓰기","Use as poster"],
+  adNoRepPhoto:["제보 사진 없음","No photo attached"],
+  adNameKo:["이름 · 한국어","Name · Korean"],
+  adNameEn:["이름 · 영어","Name · English"],
+  adBrandKo:["제조사 · 한국어","Maker · Korean"],
+  adBrandEn:["제조사 · 영어","Maker · English"],
+  adCatLbl:["종류","Type"],
+  adDateLbl:["출시일","Release date"],
+  adDescKo:["설명 · 한국어","Description · Korean"],
+  adDescEn:["설명 · 영어","Description · English"],
+  adPosterLbl:["포스터","Poster"],
+  adPosterUrlLbl:["포스터 이미지 URL","Poster image URL"],
+  adPosterUrlPh:["https:// (제조사 공식 이미지)","https:// (official brand image)"],
+  adPosterFile:["파일에서 고르기","Choose a file"],
+  adPriceBag:["봉지 기준가","Bag price"],
+  adPriceCup:["컵 기준가","Cup price"],
+  adPricePh:["예: 1200","e.g. 1200"],
+  adTasteLbl:["8축 맛 지표","8-axis taste"],
+  adSaveApprove:["저장하고 승인","Save & approve"],
+  adSaveItem:["저장","Save"],
+  adCancel:["취소","Cancel"],
+  adNeedName:["라면 이름을 적어 주세요","Add the ramen name"],
+  adSavedApprove:["{name} 승인했어요 · 도감 {n}종","Approved {name} — {n} ramyun in the dex"],
+  adSavedItem:["{name} 정보를 저장했어요","Saved {name}"],
+  adSaveFail:["저장하지 못했어요. 관리자 권한과 연결을 확인해 주세요.","Could not save. Check your admin rights and connection."],
+  adDexSearch:["수정할 라면 찾기","Find a ramen to edit"],
+  adDexEmpty:["찾는 라면이 없어요","No ramen found"],
+  adNoPoster:["포스터 없음","No poster"],
+  adNeedPoster:["사진을 넣을 라면을 고르세요","Pick a ramen to add a photo to"],
+  adNoEdit:["수정할 항목을 찾지 못했어요","That entry could not be found"],
+  adBack:["‹ 목록으로","‹ Back to list"],
+  adFbTitle:["유저 피드백","User feedback"],
+  adFbSub:["이용자가 보낸 기능 요청과 한마디는 관리자만 볼 수 있어요.","Feature requests and notes from users are visible to admins only."],
+  adFbEmpty:["아직 받은 피드백이 없어요","No feedback yet"],
+  adFbAnon:["익명","Anonymous"],
+  adFbCount:["{n}건","{n}"],
+  adFbLoad:["불러오는 중…","Loading…"],
+  adFbFail:["피드백을 불러오지 못했어요. app_feedback 테이블과 권한을 확인해 주세요.",
+    "Could not load feedback. Check the app_feedback table and its policies."],
+  fbOpen:["개발자에게 한마디","Message the developer"],
+  fbTitle:["개발자에게 한마디","Message the developer"],
+  fbSub:["불편한 점이나 원하는 기능을 편하게 적어 주세요. 적어 주신 내용은 관리자 화면으로 바로 전달됩니다.",
+    "Tell us what is awkward or what you want next. Your note goes straight to the admin screen."],
+  fbContact:["닉네임 또는 이메일","Nickname or email"],
+  fbContactPh:["선택 · 답장 받을 주소가 있으면 적어 주세요","Optional · leave a way to reply"],
+  fbBody:["하고 싶은 말","Your message"],
+  fbBodyPh:["예: 컵라면만 모아 보는 필터가 있으면 좋겠어요","e.g. A filter that shows cup ramyun only"],
+  fbSubmit:["보내기","Send"],
+  fbDone:["잘 받았어요. 고마워요!","Got it — thank you!"],
+  fbNeed:["내용을 한 줄이라도 적어 주세요","Write at least a line"],
+  fbFoot:["보내 주신 글은 관리자 화면에서만 확인해요.","Your note is only visible on the admin screen."],
+  fbFail:["보내지 못했어요. 잠시 후 다시 시도해 주세요.","Could not send it. Please try again."]
 });
 
 const CAT = {soup:"catSoup", stir:"catStir", mix:"catMix", jjajang:"catJjajang"};
@@ -2607,12 +2695,18 @@ function setCountry(id, quiet) {
 /* ---------- state ---------- */
 const store = {lang:"ko", country:"KR", countryPicked:false, reviews:{}, top5:[], petition:{cheers:{}, memos:{}, counts:{}},
   olympics:{history:[]}, peerReviews:{}, t5Agg:{}, cAgg:{cRev:{}, cTop:{}},
-  pending:[], approved:[], rejected:[], adminOk:false, adminSkip:false};
+  pending:[], approved:[], rejected:[], adminOk:false, adminSkip:false,
+  /* v11: 관리자가 고친 라면 정보(item id -> patch), 개발자에게 온 한마디 */
+  itemEdits:{}, feedback:[]};
 const ui = {
   q:"", filter:"all", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
   priceFmt:"bag", t5q:"", langOpen:false,
   petMemo:null, petDraft:"",
-  compareId:"", form:{stars:0, spice:1, taste:null, base:null, touched:false}
+  compareId:"", form:{stars:0, spice:1, taste:null, base:null, touched:false},
+  /* v11 간편 제보 · 관리자 편집 · 피드백 */
+  rphoto:"", rmore:false, rfmt:{bag:true, cup:false},
+  adTab:"queue", adEdit:null, adSearch:"", adFmt:{bag:true, cup:false}, adPhoto:"",
+  adFbLoaded:false, adFbErr:false, fbSent:false
 };
 let openId = null, lastFocus = null, uid = 0, toastTimer = null, shuffling = false, firstList = true;
 
@@ -3056,6 +3150,7 @@ function applyOlympics(rows) {
 function rowToReport(r) {
   if (!r) return null;
   const fmts = (Array.isArray(r.formats) ? r.formats : []).filter(f => f === "bag" || f === "cup");
+  const photo = String(r.photo_data || "");
   return {
     id: String(r.id || ""),
     name: String(r.name || "").slice(0, 24),
@@ -3065,6 +3160,8 @@ function rowToReport(r) {
     releasedAt: r.released_at ? String(r.released_at).slice(0, 10) : "",
     desc: String(r.desc || "").slice(0, 80),
     posterUrl: /^https?:\/\//i.test(String(r.poster_url || "")) ? String(r.poster_url) : "",
+    memo: String(r.memo || "").trim().slice(0, 140),
+    photoData: /^data:image\//i.test(photo) ? photo : "",
     at: Date.parse(r.created_at) || Date.now()
   };
 }
@@ -3072,7 +3169,7 @@ async function loadAdmin() {
   const u = cloudUser();
   CLOUD.email = (u && u.email) ? String(u.email) : "";
   CLOUD.admin = false;
-  if (!u) { store.pending = []; return; }
+  if (!u) { store.pending = []; ui.adEdit = null; return; }
   try {
     const res = await sb.rpc("is_admin");
     CLOUD.admin = !res.error && res.data === true;
@@ -3081,7 +3178,7 @@ async function loadAdmin() {
     CLOUD.admin = false;
   }
   if (CLOUD.admin) await loadPending();
-  else store.pending = [];
+  else { store.pending = []; ui.adEdit = null; }
 }
 async function loadPending() {
   if (!cloudLive() || !CLOUD.admin) return;
@@ -3093,16 +3190,26 @@ async function loadPending() {
   renderAdminBadge();
   if (el.adminSheet && el.adminSheet.classList.contains("open")) renderAdminShell();
 }
-async function cloudApprove(id) {
+async function cloudApprove(id, patch) {
   const rep = store.pending.filter(r => r.id === id)[0] || null;
   if (!cloudLive() || !CLOUD.admin) { toast(t("adNoAdmin")); return; }
-  const res = await sb.rpc("approve_submission", {p_id:id});
+  const res = await sb.rpc("approve_submission", {p_id:id, p_patch: patch || {}});
   if (res.error) { toast(t("adApproveFail")); syncFail(res.error); return; }
+  ui.adEdit = null;
+  ui.adTab = "queue";
   await pullAll();
   if (!ui.heroId) pickHero();
   refreshAfterApproval();
   renderAdmin();
-  toast(t("adApproved").replace("{name}", rep ? rep.name : "").replace("{n}", String(RAMEN.length)));
+  toast(t("adApproved").replace("{name}", rep ? (patch && patch.name_ko ? patch.name_ko : rep.name) : "").replace("{n}", String(RAMEN.length)));
+}
+async function cloudSaveItem(id, patch) {
+  if (!cloudLive() || !CLOUD.admin) { toast(t("adNoAdmin")); return false; }
+  const res = await sb.rpc("update_ramen_item", {p_id:id, p_patch: patch || {}});
+  if (res.error) { toast(t("adSaveFail")); syncFail(res.error); return false; }
+  await pullAll();
+  refreshAfterApproval();
+  return true;
 }
 async function cloudReject(id) {
   const rep = store.pending.filter(r => r.id === id)[0] || null;
@@ -3194,12 +3301,48 @@ async function cloudSubmitReport(rec) {
     name: rec.name, brand: rec.brand, formats: rec.formats, cat: rec.cat,
     released_at: rec.releasedAt ? rec.releasedAt : null,
     desc: rec.desc, poster_url: rec.posterUrl || "",
+    memo: rec.memo || "", photo_data: rec.photoData || "",
     user_id: u ? u.id : null, reporter_name: authorName(), status: "pending"
   });
   if (res.error) { toast(t("rpFail")); syncFail(res.error); return; }
   closeReport();
   toast(t("rpDone"));
   if (CLOUD.admin) loadPending();
+}
+async function cloudSubmitFeedback(rec) {
+  if (!cloudLive()) return false;
+  const u = cloudUser();
+  const res = await sb.from("app_feedback").insert({
+    user_id: u ? u.id : null,
+    author_name: String(rec.name || (u ? authorName() : "")).slice(0, 60),
+    contact: String(rec.contact || "").slice(0, 80),
+    body: String(rec.body || "").slice(0, 1000),
+    lang: store.lang,
+    country: normCountry(store.country),
+    status: "new"
+  });
+  if (res.error) { toast(t("fbFail")); syncFail(res.error); return false; }
+  return true;
+}
+async function loadFeedbackCloud() {
+  if (!cloudLive() || !CLOUD.admin) return;
+  const res = await sb.from("app_feedback").select("*").order("created_at", {ascending:false}).limit(FB_MAX);
+  ui.adFbLoaded = true;
+  if (res.error) {
+    ui.adFbErr = true;
+    if (window.console) console.warn("[ramen] app_feedback:", res.error.message);
+  } else {
+    ui.adFbErr = false;
+    store.feedback = (res.data || []).map(r => ({
+      id: String(r.id || ""),
+      name: String(r.author_name || ""),
+      contact: String(r.contact || ""),
+      body: String(r.body || ""),
+      lang: String(r.lang || ""),
+      at: Date.parse(r.created_at) || 0
+    })).filter(x => x.body);
+  }
+  if (el.adminSheet && el.adminSheet.classList.contains("open") && ui.adTab === "fb") renderAdmin();
 }
 
 /* ---------- 처음 로그인 시 기기 저장분 올리기 ---------- */
@@ -3527,22 +3670,32 @@ function loadStore() {
   }
   if (p.adminOk === true) store.adminOk = true;
   if (p.adminSkip === true) store.adminSkip = true;
-  store.approved.forEach(r => { if (r && !find(r.id)) RAMEN.push(reportToItem(r)); });
+  if (p.itemEdits && typeof p.itemEdits === "object") {
+    Object.keys(p.itemEdits).forEach(k => {
+      const patch = p.itemEdits[k];
+      if (k && patch && typeof patch === "object") store.itemEdits[k] = patch;
+    });
+  }
+  loadFeedback();
+  store.approved.forEach(r => { if (r && !find(r.id)) RAMEN.push(reportToItem(r, store.itemEdits[r.id])); });
 }
 function seedPending() {
   store.pending = seedReports().map(cleanReport).filter(Boolean);
 }
 let storageWarned = false;
 function save() {
+  const rec = {
+    lang: store.lang, country: store.country, countryPicked: store.countryPicked,
+    reviews: store.reviews, top5: store.top5,
+    petition: {cheers: store.petition.cheers, memos: store.petition.memos},
+    olympics: store.olympics,
+    pending: store.pending, approved: store.approved, rejected: store.rejected,
+    adminOk: store.adminOk, adminSkip: store.adminSkip
+  };
+  /* 관리자가 고친 항목이 있을 때만 저장해 둔다 (없으면 예전과 같은 모양) */
+  if (Object.keys(store.itemEdits || {}).length) rec.itemEdits = store.itemEdits;
   try {
-    localStorage.setItem(LS3, JSON.stringify({
-      lang: store.lang, country: store.country, countryPicked: store.countryPicked,
-      reviews: store.reviews, top5: store.top5,
-      petition: {cheers: store.petition.cheers, memos: store.petition.memos},
-      olympics: store.olympics,
-      pending: store.pending, approved: store.approved, rejected: store.rejected,
-      adminOk: store.adminOk, adminSkip: store.adminSkip
-    }));
+    localStorage.setItem(LS3, JSON.stringify(rec));
   }
   catch (e) {
     if (!storageWarned) {
@@ -3550,6 +3703,35 @@ function save() {
       if (el.toast) toast(t("noStore"));
     }
   }
+}
+/* ---------- 개발자에게 온 한마디 (로컬 모드 저장분) ---------- */
+function loadFeedback() {
+  const list = [];
+  try {
+    const raw = localStorage.getItem(LSFB);
+    const arr = raw ? JSON.parse(raw) : null;
+    if (Array.isArray(arr)) {
+      arr.forEach(r => {
+        if (!r || !r.body) return;
+        list.push({
+          id: String(r.id || ""),
+          name: String(r.name || "").slice(0, 60),
+          contact: String(r.contact || "").slice(0, 80),
+          body: String(r.body || "").slice(0, 1000),
+          at: typeof r.at === "number" ? r.at : Date.now()
+        });
+      });
+    }
+  } catch (e) {}
+  store.feedback = list.slice(0, FB_MAX);
+}
+function saveFeedback() {
+  try { localStorage.setItem(LSFB, JSON.stringify((store.feedback || []).slice(0, FB_MAX))); } catch (e) {}
+}
+function addLocalFeedback(rec) {
+  store.feedback.unshift(rec);
+  store.feedback = store.feedback.slice(0, FB_MAX);
+  saveFeedback();
 }
 function mineOf(id) {
   const list = store.reviews[id];
@@ -3971,7 +4153,9 @@ function cleanReport(r) {
   const fmts = (Array.isArray(r.formats) ? r.formats : []).filter(f => f === "bag" || f === "cup");
   const cat = REPORT_CATS.indexOf(r.cat) >= 0 ? r.cat : "soup";
   const img = String(r.posterUrl || "").trim();
-  return {
+  const memo = String(r.memo || "").trim().slice(0, 140);
+  const photo = String(r.photoData || "");
+  const out = {
     id: String(r.id || ("r" + Math.random().toString(36).slice(2, 8))),
     name: name,
     brand: String(r.brand || "").trim().slice(0, 12),
@@ -3982,24 +4166,68 @@ function cleanReport(r) {
     posterUrl: /^https?:\/\//i.test(img) ? img : "",
     at: typeof r.at === "number" ? r.at : Date.now()
   };
+  /* 간편 제보에서만 붙는 값. 비어 있으면 예전 제보와 똑같은 모양으로 둔다. */
+  if (memo) out.memo = memo;
+  if (/^data:image\//i.test(photo)) out.photoData = photo;
+  return out;
 }
-function reportToItem(r) {
+/* 관리자가 고친 값(patch)을 라면 항목에 덮어쓴다. patch가 없으면 그대로 둔다. */
+function applyItemPatch(item, patch) {
+  if (!item || !patch || typeof patch !== "object") return item;
+  const s = (v, n) => String(v == null ? "" : v).trim().slice(0, n);
+  const nk = s(patch.name_ko, 24);
+  const ne = s(patch.name_en, 60);
+  if (nk) item.name = Object.assign({}, item.name, {ko: nk, en: ne || nk});
+  else if (ne) item.name = Object.assign({}, item.name, {en: ne});
+  const bk = s(patch.brand_ko, 12);
+  const be = s(patch.brand_en, 30);
+  if (bk) item.brand = Object.assign({}, item.brand, {ko: bk, en: be || bk});
+  else if (be) item.brand = Object.assign({}, item.brand, {en: be});
+  if (REPORT_CATS.indexOf(patch.cat) >= 0) item.cat = patch.cat;
+  if (Array.isArray(patch.formats)) {
+    const fm = patch.formats.filter(f => f === "bag" || f === "cup").slice(0, 2);
+    if (fm.length) item.formats = fm;
+  }
+  if (typeof patch.poster_url === "string") item.posterUrl = patch.poster_url;
+  if (patch.price && typeof patch.price === "object") {
+    const price = {};
+    ["bag", "cup"].forEach(f => {
+      const v = Number(patch.price[f]);
+      if (isFinite(v) && v > 0) price[f] = Math.round(v);
+    });
+    if (Object.keys(price).length) item.price = price;
+  }
+  if (patch.taste && typeof patch.taste === "object") {
+    const taste = {};
+    AXES.forEach(ax => {
+      const v = Number(patch.taste[ax.k]);
+      taste[ax.k] = isFinite(v) ? Math.max(0, Math.min(5, Math.round(v))) : 3;
+    });
+    item.taste = taste;
+  }
+  const dk = s(patch.desc_ko, 200);
+  const de = s(patch.desc_en, 200);
+  if (dk || de) item.desc = {ko: dk, en: de || dk};
+  if (typeof patch.released_at === "string" && parseReleased(patch.released_at)) item.releasedAt = patch.released_at.slice(0, 10);
+  return item;
+}
+function reportToItem(r, patch) {
   const cat = REPORT_CATS.indexOf(r.cat) >= 0 ? r.cat : "soup";
   const fmts = r.formats.slice();
   const brand = r.brand || (isKO() ? "기타" : "Other");
-  const line = r.desc || (isKO()
+  const line = r.desc || r.memo || (isKO()
     ? "이용자가 제보하고 관리자가 승인한 라면입니다."
     : "A ramyun reported by a user and approved by the admin.");
   const p1 = isKO() ? "이용자 제보 · 관리자 승인으로 등록" : "Added by user report · approved by admin";
   const p2 = isKO() ? "맛 지표와 가격은 기본값이니 리뷰로 채워 주세요" : "Taste and price start at defaults — fill them with reviews";
-  return {
+  const item = {
     id: r.id,
     name: {ko: r.name, en: r.name},
     brand: {ko: brand, en: brand},
     cat: cat,
     formats: fmts,
     releasedAt: r.releasedAt || "",
-    posterUrl: r.posterUrl || "",
+    posterUrl: r.posterUrl || r.photoData || "",
     posterFrom: isKO() ? "이용자 제보 이미지" : "User-submitted image",
     tone: BRAND_TONE[r.brand] || "#4A4E57",
     taste: tasteCopy(DEFAULT_TASTE[cat] || DEFAULT_TASTE.soup),
@@ -4009,23 +4237,35 @@ function reportToItem(r) {
     reviews: [],
     user: true
   };
+  return patch ? applyItemPatch(item, patch) : item;
 }
 function pendingCount() { return store.pending.length; }
+function pendingCount() { return store.pending.length; }
+/* 실제 배포 모드(CLOUD.on)에서 관리자가 아니면 관리자 화면 자체를 열지 않는다.
+   로컬 미리보기(CLOUD.on === false)는 예전처럼 PIN 0000으로 체험한다. */
+function adminGated() { return CLOUD.on && !CLOUD.admin; }
 function renderAdminBadge() {
   if (!el.adminBadge) return;
   const n = pendingCount();
+  const gated = adminGated();
   el.adminBadge.textContent = n > 9 ? "9+" : String(n);
-  el.adminBadge.hidden = n === 0;
-  if (el.openAdmin) el.openAdmin.classList.toggle("has", n > 0);
+  el.adminBadge.hidden = n === 0 || gated;
+  if (el.openAdmin) {
+    el.openAdmin.classList.toggle("has", n > 0 && !gated);
+    el.openAdmin.hidden = gated;
+    el.openAdmin.setAttribute("aria-hidden", gated ? "true" : "false");
+  }
   if (el.addReportTxt) el.addReportTxt.textContent = t("rpOpen");
   if (el.adminTxt) el.adminTxt.textContent = t("adOpen");
   if (el.adminBadge) el.adminBadge.setAttribute("aria-label", t("adBadgeAria").replace("{n}", String(n)));
+  if (gated && el.adminSheet && el.adminSheet.classList.contains("open")) closeAdmin();
 }
 
 function syncScrollLock() {
   const any = !!openId ||
     (el.reportSheet && el.reportSheet.classList.contains("open")) ||
     (el.authSheet && el.authSheet.classList.contains("open")) ||
+    (el.fbSheet && el.fbSheet.classList.contains("open")) ||
     (el.adminSheet && el.adminSheet.classList.contains("open"));
   document.body.style.overflow = any ? "hidden" : "";
 }
@@ -4033,12 +4273,15 @@ function syncScrollLock() {
 /* ---------- 제보 시트 ---------- */
 function openReport() {
   ui.rfmt = {bag: true, cup: false};
+  ui.rphoto = "";
+  ui.rmore = false;
+  ui.rcat = "soup";
   renderReport();
   el.reportSheet.classList.add("open");
   el.reportSheet.setAttribute("aria-hidden", "false");
   syncScrollLock();
   el.reportInner.scrollTop = 0;
-  const n = $("#rpName", el.reportInner);
+  const n = $("#rpMemo", el.reportInner);
   if (n && n.focus) n.focus({preventScroll: true});
 }
 function closeReport() {
@@ -4050,14 +4293,30 @@ function rpField(label, hint, inner) {
   return '<label class="rp-field"><span class="rp-lab">' + esc(label) +
     (hint ? '<i class="rp-opt">' + esc(hint) + '</i>' : '') + '</span>' + inner + '</label>';
 }
+function catOptionsHTML(cur) {
+  return REPORT_CATS.map(c =>
+    '<option value="' + c + '"' + (cur === c ? " selected" : "") + '>' + esc(t(CAT[c])) + '</option>').join("");
+}
+function todayISO() {
+  const d = refNow();
+  const p2 = n => (n < 10 ? "0" + n : String(n));
+  return d.getFullYear() + "-" + p2(d.getMonth() + 1) + "-" + p2(d.getDate());
+}
+/* 간편 제보: 사진 한 장이나 한 줄이면 올라간다. 자세한 입력은 접어 둔다. */
+function rpPhotoInner() {
+  const photo = ui.rphoto;
+  return '<div class="rp-photo-box' + (photo ? " has" : "") + '">' +
+      (photo
+        ? '<img src="' + esc(photo) + '" alt="" loading="lazy">'
+        : '<span class="rp-photo-ic" aria-hidden="true">' + BAG_ICON + '</span>') +
+    '</div>' +
+    '<span class="rp-photo-btns">' +
+      '<button class="btn btn-ghost" type="button" data-rphoto>' + esc(t(photo ? "rpPhotoChange" : "rpPhotoPick")) + '</button>' +
+      (photo ? '<button class="btn btn-ghost" type="button" data-rphotodel>' + esc(t("rpPhotoDel")) + '</button>' : '') +
+    '</span>';
+}
 function renderReport() {
-  const maxD = (function () {
-    const d = refNow();
-    const p = n => (n < 10 ? "0" + n : String(n));
-    return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
-  })();
-  const catOpts = REPORT_CATS.map(c =>
-    '<option value="' + c + '"' + (ui.rcat === c ? " selected" : "") + '>' + esc(t(CAT[c])) + '</option>').join("");
+  const maxD = todayISO();
   el.reportInner.innerHTML =
     '<div class="rp-head">' +
       '<button class="d-close" type="button" data-rclose aria-label="' + esc(t("close")) + '">' + XICON + '</button>' +
@@ -4065,41 +4324,80 @@ function renderReport() {
       '<p>' + esc(t("rpSub")) + '</p>' +
     '</div>' +
     '<div class="rp-body">' +
-      rpField(t("rpName"), "", '<input class="rp-in" id="rpName" maxlength="24" autocomplete="off" placeholder="' + esc(t("rpNamePh")) + '">') +
-      rpField(t("rpBrand"), "", '<input class="rp-in" id="rpBrand" maxlength="12" autocomplete="off" placeholder="' + esc(t("rpBrandPh")) + '">') +
-      '<div class="rp-field"><span class="rp-lab">' + esc(t("rpForms")) + '</span>' +
-        '<span class="rp-chips">' +
-          '<button class="chip' + (ui.rfmt.bag ? " on" : "") + '" type="button" data-rfmt="bag" aria-pressed="' + (!!ui.rfmt.bag) + '">' + esc(t("fmtBag")) + '</button>' +
-          '<button class="chip' + (ui.rfmt.cup ? " on" : "") + '" type="button" data-rfmt="cup" aria-pressed="' + (!!ui.rfmt.cup) + '">' + esc(t("fmtCup")) + '</button>' +
-        '</span></div>' +
-      '<div class="rp-field"><span class="rp-lab">' + esc(t("rpCat")) + '</span>' +
-        '<select class="rp-in rp-sel" id="rpCat">' + catOpts + '</select></div>' +
-      rpField(t("rpDate"), t("rpOpt"), '<input class="rp-in" id="rpDate" type="date" min="1963-09-01" max="' + maxD + '">') +
-      rpField(t("rpDesc"), t("rpOpt"), '<input class="rp-in" id="rpDesc" maxlength="80" autocomplete="off" placeholder="' + esc(t("rpDescPh")) + '">') +
-      rpField(t("rpImg"), t("rpOpt"), '<input class="rp-in" id="rpImg" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://">') +
-      '<p class="rp-note">' + esc(t("rpNote")) + '</p>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("rpPhotoLbl")) + '<i class="rp-opt">' + esc(t("rpOpt")) + '</i></span>' +
+        '<div class="rp-photo" id="rpPhotoBox">' + rpPhotoInner() + '</div>' +
+        '<p class="rp-hint">' + esc(t("rpPhotoHint")) + '</p></div>' +
+      rpField(t("rpMemoLbl"), t("rpOpt"), '<input class="rp-in" id="rpMemo" maxlength="120" autocomplete="off" placeholder="' + esc(t("rpMemoPh")) + '">') +
+      '<button class="rp-more" type="button" data-rmore aria-expanded="' + (ui.rmore ? "true" : "false") + '">' +
+        '<span>' + esc(t(ui.rmore ? "rpMoreClose" : "rpMoreOpen")) + '</span>' + CHEV +
+      '</button>' +
+      '<div class="rp-morebody" id="rpMore"' + (ui.rmore ? "" : " hidden") + '>' +
+        '<p class="rp-hint">' + esc(t("rpDetailNote")) + '</p>' +
+        rpField(t("rpName"), t("rpOpt"), '<input class="rp-in" id="rpName" maxlength="24" autocomplete="off" placeholder="' + esc(t("rpNamePh")) + '">') +
+        rpField(t("rpBrand"), t("rpOpt"), '<input class="rp-in" id="rpBrand" maxlength="12" autocomplete="off" placeholder="' + esc(t("rpBrandPh")) + '">') +
+        '<div class="rp-field"><span class="rp-lab">' + esc(t("rpForms")) + '</span>' +
+          '<span class="rp-chips">' +
+            '<button class="chip' + (ui.rfmt.bag ? " on" : "") + '" type="button" data-rfmt="bag" aria-pressed="' + (!!ui.rfmt.bag) + '">' + esc(t("fmtBag")) + '</button>' +
+            '<button class="chip' + (ui.rfmt.cup ? " on" : "") + '" type="button" data-rfmt="cup" aria-pressed="' + (!!ui.rfmt.cup) + '">' + esc(t("fmtCup")) + '</button>' +
+          '</span></div>' +
+        '<div class="rp-field"><span class="rp-lab">' + esc(t("rpCat")) + '</span>' +
+          '<select class="rp-in rp-sel" id="rpCat">' + catOptionsHTML(ui.rcat) + '</select></div>' +
+        rpField(t("rpDate"), t("rpOpt"), '<input class="rp-in" id="rpDate" type="date" min="1963-09-01" max="' + maxD + '">') +
+        rpField(t("rpDesc"), t("rpOpt"), '<input class="rp-in" id="rpDesc" maxlength="80" autocomplete="off" placeholder="' + esc(t("rpDescPh")) + '">') +
+        rpField(t("rpImg"), t("rpOpt"), '<input class="rp-in" id="rpImg" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://">') +
+        '<p class="rp-note">' + esc(t("rpNote")) + '</p>' +
+      '</div>' +
       '<button class="submit" type="button" id="rpSubmit">' + esc(t("rpSubmit")) + '</button>' +
       '<p class="rp-foot">' + esc(t("rpFoot")) + '</p>' +
-    '</div>';
+    '</div>' +
+    '<input type="file" id="rpPhotoFile" accept="image/*" hidden>';
+}
+function paintReportPhoto() {
+  const box = $("#rpPhotoBox", el.reportInner);
+  if (box) box.innerHTML = rpPhotoInner();
+}
+function toggleReportMore() {
+  const ids = ["rpMemo", "rpName", "rpBrand", "rpCat", "rpDate", "rpDesc", "rpImg"];
+  const snap = {};
+  ids.forEach(id => {
+    const n = $("#" + id, el.reportInner);
+    if (n) snap[id] = String(n.value || "");
+  });
+  ui.rmore = !ui.rmore;
+  renderReport();
+  ids.forEach(id => {
+    const n = $("#" + id, el.reportInner);
+    if (n && snap[id] !== undefined) n.value = snap[id];
+  });
 }
 function rpVal(sel) {
   const n = $(sel, el.reportInner);
   return n ? String(n.value || "").trim() : "";
 }
 function submitReport() {
-  const name = rpVal("#rpName"), brand = rpVal("#rpBrand");
-  if (!name || !brand) { toast(t("rpNeed")); return; }
-  const fmts = ["bag", "cup"].filter(f => ui.rfmt[f]);
-  if (!fmts.length) { toast(t("rpNeedFmt")); return; }
+  const memo = rpVal("#rpMemo").slice(0, 120);
+  const nameIn = rpVal("#rpName");
+  const brand = rpVal("#rpBrand");
   const img = rpVal("#rpImg");
   if (img && !/^https?:\/\//i.test(img)) { toast(t("rpBadImg")); return; }
+  if (!ui.rphoto && !memo && !nameIn) { toast(t("rpNeed2")); return; }
+  const fmts = ["bag", "cup"].filter(f => ui.rfmt[f]);
+  if (!fmts.length) { toast(t("rpNeedFmt")); return; }
+  const cat = rpVal("#rpCat");
   const rec = cleanReport({
     id: "r" + Date.now().toString(36),
-    name: name, brand: brand, formats: fmts,
-    cat: rpVal("#rpCat"), releasedAt: rpVal("#rpDate"),
-    desc: rpVal("#rpDesc"), posterUrl: img, at: Date.now()
+    name: nameIn || memo || t("rpPhotoOnlyName"),
+    brand: brand,
+    formats: fmts,
+    cat: cat,
+    releasedAt: rpVal("#rpDate"),
+    desc: rpVal("#rpDesc") || (memo ? memo.slice(0, 80) : ""),
+    memo: memo,
+    photoData: ui.rphoto,
+    posterUrl: img,
+    at: Date.now()
   });
-  if (!rec) { toast(t("rpNeed")); return; }
+  if (!rec) { toast(t("rpNeed2")); return; }
   if (cloudLive()) { cloudSubmitReport(rec); return; }
   store.pending.push(rec);
   save();
@@ -4108,9 +4406,59 @@ function submitReport() {
   toast(t("rpDone"));
 }
 
-/* ---------- 관리자 검수 시트 ---------- */
+/* ---------- 사진: 파일 -> 리사이즈된 dataURL ----------
+   요청받은 사진은 브라우저에서 긴 변 900px, JPEG 품질 0.72로 줄여
+   data URL 하나로 저장한다 (DB에는 text, 로컬에는 localStorage). */
+const PHOTO_MAX = 900;
+const PHOTO_LIMIT = 1400 * 1024;
+function shrinkImage(img) {
+  try {
+    let w = Math.round(Number(img.naturalWidth || img.width) || 0);
+    let h = Math.round(Number(img.naturalHeight || img.height) || 0);
+    if (!w || !h) return "";
+    const sc = Math.min(1, PHOTO_MAX / Math.max(w, h));
+    w = Math.max(1, Math.round(w * sc));
+    h = Math.max(1, Math.round(h * sc));
+    const cv = document.createElement("canvas");
+    cv.width = w;
+    cv.height = h;
+    const ctx = cv.getContext && cv.getContext("2d");
+    if (!ctx) return "";
+    ctx.drawImage(img, 0, 0, w, h);
+    const out = String(cv.toDataURL("image/jpeg", 0.72) || "");
+    return out.indexOf("data:image/jpeg") === 0 ? out : "";
+  } catch (e) { return ""; }
+}
+function readPhoto(file, done) {
+  const cb = typeof done === "function" ? done : function () {};
+  if (!file || !/^image\//i.test(String(file.type || ""))) { cb(""); return; }
+  if (typeof FileReader !== "function" || typeof Image !== "function") { cb(""); return; }
+  const fr = new FileReader();
+  fr.onload = () => {
+    const raw = String(fr.result || "");
+    if (!raw) { cb(""); return; }
+    const img = new Image();
+    img.onload = () => {
+      const out = shrinkImage(img);
+      cb(out && out.length <= PHOTO_LIMIT ? out : "");
+    };
+    img.onerror = () => cb("");
+    img.src = raw;
+  };
+  fr.onerror = () => cb("");
+  fr.readAsDataURL(file);
+}
+
+/* ---------- 관리자 검수 시트 ----------
+   로컬 미리보기: PIN 0000 (체험용, 예전과 같음)
+   실제 배포(CLOUD.on): PIN 없음. admin_users에 등록된 계정으로 로그인해야만
+   버튼·탭·검수 화면이 열린다. */
 const ADMIN_PIN = "0000";
 function openAdmin() {
+  if (adminGated()) { toast(t("adNoAdmin")); return; }
+  ui.adEdit = null;
+  ui.adTab = "queue";
+  if (CLOUD.on) ui.adFbLoaded = false;
   renderAdminShell();
   el.adminSheet.classList.add("open");
   el.adminSheet.setAttribute("aria-hidden", "false");
@@ -4118,11 +4466,13 @@ function openAdmin() {
   el.adminInner.scrollTop = 0;
 }
 function closeAdmin() {
+  ui.adEdit = null;
   el.adminSheet.classList.remove("open");
   el.adminSheet.setAttribute("aria-hidden", "true");
   syncScrollLock();
 }
 function renderAdminShell() {
+  if (!el.adminInner) return;
   if (CLOUD.on) { renderAdminCloud(); return; }
   if (store.adminOk) renderAdmin();
   else renderAdminPin();
@@ -4147,6 +4497,8 @@ function renderAdminPin() {
     '</div>';
 }
 function adminTryPin() {
+  /* 배포 모드에서는 PIN 자체를 쓰지 않는다 */
+  if (CLOUD.on) return;
   const inp = $("#adPin", el.adminInner);
   const v = inp ? String(inp.value || "").trim() : "";
   if (v === ADMIN_PIN) {
@@ -4159,30 +4511,288 @@ function adminTryPin() {
     if (inp && inp.focus) { inp.value = ""; inp.focus(); }
   }
 }
-function renderAdmin() {
+function adTabsHTML() {
+  const n = pendingCount();
+  const fb = (store.feedback || []).length;
+  const mk = (id, label) => '<button class="ad-tab' + (ui.adTab === id ? " on" : "") + '" type="button" role="tab" data-adtab="' + id +
+    '" aria-selected="' + (ui.adTab === id ? "true" : "false") + '">' + esc(label) + '</button>';
+  return '<div class="ad-tabs" role="tablist">' +
+    mk("queue", t("adTabQueue").replace("{n}", String(n))) +
+    mk("dex", t("adTabDex")) +
+    mk("fb", ui.adFbLoaded ? t("adTabFb").replace("{n}", String(fb)) : t("adTabFb").replace("{n}", "").trim()) +
+  '</div>';
+}
+function adQueueHTML() {
   const list = store.pending;
-  const head = adminHead(t("adListSub").replace("{n}", String(list.length)));
-  let body = '<div class="rp-body">';
-  if (!list.length) {
-    body += '<div class="ad-empty">' + EMPTY + '<p>' + esc(t("adEmpty")) + '</p></div>';
-  } else {
-    body += list.slice().sort((a, b) => b.at - a.at).map(r => {
-      const fm = r.formats.map(f => f === "cup" ? t("fmtCup") : t("fmtBag")).join(" · ");
-      return '<div class="ad-card" data-rcard="' + esc(r.id) + '">' +
-        '<div class="ad-card-top"><span class="ad-name">' + esc(r.name) + '</span>' +
-          '<span class="ad-brand">' + esc(r.brand) + '</span></div>' +
-        '<div class="ad-meta">' + esc(fm) + '<i>·</i>' + esc(t(CAT[r.cat] || "catSoup")) +
-          (r.releasedAt ? '<i>·</i>' + esc(t("releasedOn").replace("{d}", fmtReleased(r.releasedAt))) : '') + '</div>' +
-        (r.desc ? '<p class="ad-desc">' + esc(r.desc) + '</p>' : '') +
-        (r.posterUrl ? '<div class="ad-img"><img src="' + esc(r.posterUrl) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.style.display=\'none\'"></div>' : '') +
-        '<div class="ad-btns">' +
-          '<button class="btn btn-light" type="button" data-approve="' + esc(r.id) + '">' + esc(t("adApprove")) + '</button>' +
-          '<button class="btn btn-ghost" type="button" data-reject="' + esc(r.id) + '">' + esc(t("adReject")) + '</button>' +
-        '</div></div>';
-    }).join("");
+  if (!list.length) return '<div class="ad-empty">' + EMPTY + '<p>' + esc(t("adEmpty")) + '</p></div>';
+  return list.slice().sort((a, b) => b.at - a.at).map(r => {
+    const fm = r.formats.map(f => f === "cup" ? t("fmtCup") : t("fmtBag")).join(" · ");
+    const photo = r.photoData || (/^https?:\/\//i.test(r.posterUrl) ? r.posterUrl : "");
+    return '<div class="ad-card" data-rcard="' + esc(r.id) + '">' +
+      '<div class="ad-card-top"><span class="ad-name">' + esc(r.name) + '</span>' +
+        (r.brand ? '<span class="ad-brand">' + esc(r.brand) + '</span>' : '') + '</div>' +
+      '<div class="ad-meta">' + esc(fm) + '<i>·</i>' + esc(t(CAT[r.cat] || "catSoup")) +
+        (r.releasedAt ? '<i>·</i>' + esc(t("releasedOn").replace("{d}", fmtReleased(r.releasedAt))) : '') + '</div>' +
+      (r.memo && r.memo !== r.name ? '<p class="ad-memo">“' + esc(r.memo) + '”</p>' : '') +
+      (r.desc && r.desc !== r.memo ? '<p class="ad-desc">' + esc(r.desc) + '</p>' : '') +
+      (photo ? '<div class="ad-img"><img src="' + esc(photo) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.style.display=\'none\'"></div>' : '') +
+      '<div class="ad-btns">' +
+        '<button class="btn btn-light" type="button" data-adedit="' + esc(r.id) + '">' + esc(t("adEdit")) + '</button>' +
+        '<button class="btn btn-ghost" type="button" data-approve="' + esc(r.id) + '">' + esc(t("adApproveNow")) + '</button>' +
+        '<button class="btn btn-ghost" type="button" data-reject="' + esc(r.id) + '">' + esc(t("adReject")) + '</button>' +
+      '</div></div>';
+  }).join("");
+}
+function adDexListHTML() {
+  const q = ui.adSearch.trim().toLowerCase();
+  let list = RAMEN.slice();
+  if (q) {
+    list = list.filter(it => {
+      const hay = [it.name.ko, it.name.en, it.brand.ko, it.brand.en, it.name[store.lang] || "", it.brand[store.lang] || ""]
+        .join(" ").toLowerCase();
+      return hay.indexOf(q) >= 0;
+    });
   }
-  body += '<p class="rp-foot">' + esc(t("adFoot")) + '</p></div>';
-  el.adminInner.innerHTML = head + body;
+  list = list.slice(0, 200);
+  if (!list.length) return '<p class="ad-desc">' + esc(t("adDexEmpty")) + '</p>';
+  return list.map(it => '<button class="ad-item" type="button" data-aditem="' + esc(it.id) + '">' +
+    '<span class="ad-item-poster' + (it.posterUrl ? " has" : "") + '">' +
+      (it.posterUrl ? '<img src="' + esc(it.posterUrl) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'">' : '') +
+    '</span>' +
+    '<span class="ad-item-txt"><b>' + esc(nm(it.name)) + '</b>' +
+      '<i>' + esc(it.brand.ko || "—") + ' · ' + esc(t(CAT[it.cat] || "catSoup")) + '</i></span>' +
+    '<span class="ad-item-go' + (it.posterUrl ? "" : " warn") + '">' + esc(it.posterUrl ? t("adEdit") : t("adNoPoster")) + '</span>' +
+  '</button>').join("");
+}
+function adDexHTML() {
+  return '<label class="rp-field"><span class="rp-lab">' + esc(t("adDexSearch")) + '</span>' +
+    '<input class="rp-in" id="adSearch" type="search" autocomplete="off" placeholder="' + esc(t("adDexSearch")) + '" value="' + esc(ui.adSearch) + '"></label>' +
+    '<div class="ad-list" id="adDexList">' + adDexListHTML() + '</div>';
+}
+function adFbHTML() {
+  if (CLOUD.on && ui.adFbErr) return '<p class="rp-hint">' + esc(t("adFbFail")) + '</p>';
+  if (CLOUD.on && !ui.adFbLoaded) return '<p class="rp-hint">' + esc(t("adFbLoad")) + '</p>';
+  const list = store.feedback || [];
+  if (!list.length) return '<div class="ad-empty">' + EMPTY + '<p>' + esc(t("adFbEmpty")) + '</p></div>';
+  return list.map(f => '<div class="ad-fb">' +
+    '<div class="ad-fb-top"><b>' + esc(f.name || t("adFbAnon")) + '</b>' +
+      (f.contact && f.contact !== f.name ? '<span class="ad-brand">' + esc(f.contact) + '</span>' : '') +
+      (f.at ? '<i>' + esc(String(new Date(f.at).toISOString()).slice(0, 10)) + '</i>' : '') + '</div>' +
+    '<p class="ad-fb-body">' + esc(f.body) + '</p></div>').join("");
+}
+let adFbBusy = false;
+function ensureFeedback() {
+  if (!CLOUD.on) { ui.adFbLoaded = true; ui.adFbErr = false; return; }
+  if (adFbBusy) return;
+  adFbBusy = true;
+  loadFeedbackCloud().then(() => { adFbBusy = false; }, () => { adFbBusy = false; });
+}
+function renderAdmin() {
+  if (!el.adminInner) return;
+  if (adminGated()) { el.adminInner.innerHTML = adminHead(t("adTitle")) + '<div class="rp-body"><p class="rp-hint">' + esc(t("adNoAdmin")) + '</p></div>'; return; }
+  if (ui.adEdit) { el.adminInner.innerHTML = adminEditorHTML(); return; }
+  const sub = ui.adTab === "dex" ? t("adEditorItemSub")
+    : ui.adTab === "fb" ? t("adFbSub")
+    : t("adListSub").replace("{n}", String(pendingCount()));
+  el.adminInner.innerHTML = adminHead(sub) +
+    '<div class="rp-body ad-body">' +
+      adTabsHTML() +
+      (ui.adTab === "dex" ? adDexHTML() : ui.adTab === "fb" ? adFbHTML() : adQueueHTML()) +
+      (ui.adTab === "fb" ? '' : '<p class="rp-foot">' + esc(t("adFoot")) + '</p>') +
+    '</div>';
+  if (ui.adTab === "fb" && !ui.adFbLoaded && CLOUD.on) ensureFeedback();
+}
+function adminEditorSource() {
+  const ed = ui.adEdit;
+  if (!ed) return null;
+  if (ed.kind === "item") {
+    const it = find(ed.id);
+    return it ? {kind: "item", item: it} : null;
+  }
+  const rep = store.pending.filter(r => r.id === ed.id)[0];
+  return rep ? {kind: "pending", rep: rep} : null;
+}
+function adPosterInner(url) {
+  if (!url) return '<span class="ad-poster-ph">' + esc(t("adNoPoster")) + '</span>';
+  return '<img src="' + esc(url) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.innerHTML=\'<span class=&quot;ad-poster-ph&quot;>' + esc(t("adNoPoster")) + '</span>\'">';
+}
+function repPhotoHTML(rep) {
+  const photo = rep.photoData || (/^https?:\/\//i.test(rep.posterUrl) ? rep.posterUrl : "");
+  return '<div class="ad-rep">' +
+    '<span class="rp-lab">' + esc(t("adRepPhoto")) + '</span>' +
+    (photo
+      ? '<div class="ad-rep-photo"><img src="' + esc(photo) + '" alt="" loading="lazy" referrerpolicy="no-referrer"></div>' +
+        '<button class="btn btn-ghost" type="button" data-aduseposter>' + esc(t("adUsePhoto")) + '</button>'
+      : '<p class="rp-hint">' + esc(t("adNoRepPhoto")) + '</p>') +
+    (rep.memo ? '<p class="ad-memo">“' + esc(rep.memo) + '”</p>' : '') +
+  '</div>';
+}
+function adAxRow(ax, v) {
+  const n = Math.max(0, Math.min(5, Number(v) || 0));
+  return '<div class="ad-ax"><span class="ad-ax-n">' + esc(axName(ax)) + '</span>' +
+    '<input class="ad-range" type="range" min="0" max="5" step="1" id="adAx-' + ax.k + '" data-adax="' + ax.k + '" value="' + n + '">' +
+    '<b id="adAxv-' + ax.k + '">' + n + '</b></div>';
+}
+function adFieldVal(sel, dflt) {
+  const n = $(sel, el.adminInner);
+  if (!n) return dflt === undefined ? "" : String(dflt);
+  const v = (n.value === undefined || n.value === null || n.value === "") ? (n.getAttribute("value") || "") : n.value;
+  return String(v);
+}
+function adminEditorHTML() {
+  const src = adminEditorSource();
+  if (!src) {
+    ui.adEdit = null;
+    return adminHead(t("adTitle")) + '<div class="rp-body"><p class="rp-hint">' + esc(t("adNoEdit")) + '</p></div>';
+  }
+  const it = src.kind === "item" ? src.item : null;
+  const rep = src.kind === "pending" ? src.rep : null;
+  const cat = it ? it.cat : rep.cat;
+  const nameKo = it ? it.name.ko : rep.name;
+  const nameEn = it ? (it.name.en === it.name.ko ? "" : it.name.en) : "";
+  const brandKo = it ? it.brand.ko : rep.brand;
+  const brandEn = it ? (it.brand.en === it.brand.ko ? "" : it.brand.en) : "";
+  const descKo = it ? it.desc.ko : rep.desc;
+  const descEn = it ? (it.desc.en === it.desc.ko ? "" : it.desc.en) : "";
+  const taste = it ? it.taste : (DEFAULT_TASTE[cat] || DEFAULT_TASTE.soup);
+  const rawPoster = it ? it.posterUrl : (ui.adPhoto || rep.photoData || rep.posterUrl || "");
+  const poster = ui.adPhoto || rawPoster;
+  const pUrl = /^data:/i.test(String(poster)) ? "" : poster;
+  const price = (it && it.price) ? it.price : {};
+  const released = (it ? it.releasedAt : rep.releasedAt) || "";
+  return adminHead(t(it ? "adEditorItemTitle" : "adEditorTitle")) +
+    '<div class="rp-body ad-ed">' +
+      '<button class="ad-back" type="button" data-adback>' + esc(t("adBack")) + '</button>' +
+      (rep ? repPhotoHTML(rep) : '') +
+      '<p class="rp-hint">' + esc(t(it ? "adEditorItemSub" : "adEditorSub")) + '</p>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adNameKo")) + '</span>' +
+        '<input class="rp-in" id="adNameKo" maxlength="24" autocomplete="off" value="' + esc(nameKo) + '"></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adNameEn")) + '</span>' +
+        '<input class="rp-in" id="adNameEn" maxlength="60" autocomplete="off" value="' + esc(nameEn) + '"></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adBrandKo")) + '</span>' +
+        '<input class="rp-in" id="adBrandKo" maxlength="12" autocomplete="off" value="' + esc(brandKo) + '"></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adBrandEn")) + '</span>' +
+        '<input class="rp-in" id="adBrandEn" maxlength="30" autocomplete="off" value="' + esc(brandEn) + '"></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("rpForms")) + '</span>' +
+        '<span class="rp-chips">' +
+          '<button class="chip' + (ui.adFmt.bag ? " on" : "") + '" type="button" data-adfmt="bag" aria-pressed="' + (!!ui.adFmt.bag) + '">' + esc(t("fmtBag")) + '</button>' +
+          '<button class="chip' + (ui.adFmt.cup ? " on" : "") + '" type="button" data-adfmt="cup" aria-pressed="' + (!!ui.adFmt.cup) + '">' + esc(t("fmtCup")) + '</button>' +
+        '</span></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adCatLbl")) + '</span>' +
+        '<select class="rp-in rp-sel" id="adCat">' + catOptionsHTML(cat) + '</select></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adDateLbl")) + '<i class="rp-opt">' + esc(t("rpOpt")) + '</i></span>' +
+        '<input class="rp-in" id="adDate" type="date" min="1963-09-01" max="' + todayISO() + '" value="' + esc(released) + '"></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adDescKo")) + '</span>' +
+        '<input class="rp-in" id="adDescKo" maxlength="200" autocomplete="off" value="' + esc(descKo) + '"></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adDescEn")) + '</span>' +
+        '<input class="rp-in" id="adDescEn" maxlength="200" autocomplete="off" value="' + esc(descEn) + '"></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adPosterLbl")) + '</span>' +
+        '<div class="ad-poster" id="adPosterBox">' + adPosterInner(poster) + '</div>' +
+        '<span class="rp-chips ad-poster-btns">' +
+          '<button class="btn btn-ghost" type="button" data-adposter>' + esc(t("adPosterFile")) + '</button>' +
+        '</span></div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adPosterUrlLbl")) + '</span>' +
+        '<input class="rp-in" id="adPosterUrl" inputmode="url" autocomplete="off" spellcheck="false" placeholder="' + esc(t("adPosterUrlPh")) + '" value="' + esc(pUrl) + '"></div>' +
+      '<div class="ad-prices">' +
+        '<div class="rp-field"><span class="rp-lab">' + esc(t("adPriceBag")) + '</span>' +
+          '<input class="rp-in" id="adPriceBag" type="number" min="0" max="20000" step="10" inputmode="numeric" placeholder="' + esc(t("adPricePh")) + '" value="' + esc(price.bag || "") + '"></div>' +
+        '<div class="rp-field"><span class="rp-lab">' + esc(t("adPriceCup")) + '</span>' +
+          '<input class="rp-in" id="adPriceCup" type="number" min="0" max="20000" step="10" inputmode="numeric" placeholder="' + esc(t("adPricePh")) + '" value="' + esc(price.cup || "") + '"></div>' +
+      '</div>' +
+      '<div class="rp-field"><span class="rp-lab">' + esc(t("adTasteLbl")) + '</span>' +
+        AXES.map(ax => adAxRow(ax, taste[ax.k])).join("") + '</div>' +
+      '<button class="submit" type="button" id="' + (it ? "adSave" : "adApprove") + '">' +
+        esc(t(it ? "adSaveItem" : "adSaveApprove")) + '</button>' +
+      '<button class="btn btn-ghost ad-cancel" type="button" data-adback>' + esc(t("adCancel")) + '</button>' +
+      '<input type="file" id="adPhotoFile" accept="image/*" hidden>' +
+    '</div>';
+}
+function openAdminEditor(kind, id) {
+  if (adminGated()) { toast(t("adNoAdmin")); return; }
+  if (kind === "item") {
+    const it = find(id);
+    if (!it) return;
+    ui.adFmt = {bag: it.formats.indexOf("bag") >= 0, cup: it.formats.indexOf("cup") >= 0};
+    ui.adPhoto = /^data:image\//i.test(it.posterUrl || "") ? it.posterUrl : "";
+  } else {
+    const rep = store.pending.filter(r => r.id === id)[0];
+    if (!rep) return;
+    ui.adFmt = {bag: rep.formats.indexOf("bag") >= 0, cup: rep.formats.indexOf("cup") >= 0};
+    ui.adPhoto = "";
+  }
+  ui.adEdit = {kind: kind, id: id};
+  renderAdmin();
+  if (el.adminInner) el.adminInner.scrollTop = 0;
+}
+function collectAdminPatch() {
+  const src = adminEditorSource();
+  const it = src && src.kind === "item" ? src.item : null;
+  const rep = src && src.kind === "pending" ? src.rep : null;
+  const taste = {};
+  AXES.forEach(ax => {
+    const raw = Number(adFieldVal("#adAx-" + ax.k, "3"));
+    taste[ax.k] = Math.max(0, Math.min(5, Math.round(isFinite(raw) ? raw : 3)));
+  });
+  const fmts = ["bag", "cup"].filter(f => ui.adFmt[f]);
+  const price = {};
+  const pb = Math.round(Number(adFieldVal("#adPriceBag", "0")));
+  const pc = Math.round(Number(adFieldVal("#adPriceCup", "0")));
+  if (isFinite(pb) && pb > 0) price.bag = Math.min(20000, pb);
+  if (isFinite(pc) && pc > 0) price.cup = Math.min(20000, pc);
+  const fallback = it ? it.posterUrl : (rep ? (rep.photoData || rep.posterUrl || "") : "");
+  const poster = ui.adPhoto || adFieldVal("#adPosterUrl", "").trim() || fallback || "";
+  return {
+    name_ko: adFieldVal("#adNameKo", "").trim().slice(0, 24),
+    name_en: adFieldVal("#adNameEn", "").trim().slice(0, 60),
+    brand_ko: adFieldVal("#adBrandKo", "").trim().slice(0, 12),
+    brand_en: adFieldVal("#adBrandEn", "").trim().slice(0, 30),
+    cat: adFieldVal("#adCat", "soup"),
+    formats: fmts.length ? fmts : ["bag"],
+    released_at: adFieldVal("#adDate", "").trim().slice(0, 10),
+    desc_ko: adFieldVal("#adDescKo", "").trim().slice(0, 200),
+    desc_en: adFieldVal("#adDescEn", "").trim().slice(0, 200),
+    poster_url: poster,
+    price: price,
+    taste: taste
+  };
+}
+function adminSaveApprove() {
+  if (adminGated()) { toast(t("adNoAdmin")); return; }
+  const src = adminEditorSource();
+  if (!src || src.kind !== "pending") return;
+  const patch = collectAdminPatch();
+  if (!patch.name_ko) { toast(t("adNeedName")); return; }
+  approveReport(src.rep.id, patch);
+}
+function adminSaveItem() {
+  if (adminGated()) { toast(t("adNoAdmin")); return; }
+  const src = adminEditorSource();
+  if (!src || src.kind !== "item") return;
+  const patch = collectAdminPatch();
+  if (!patch.name_ko) { toast(t("adNeedName")); return; }
+  saveItemEdit(src.item.id, patch);
+}
+function saveItemEdit(id, patch) {
+  const it = find(id);
+  if (!it) return;
+  if (cloudLive()) {
+    cloudSaveItem(id, patch).then(ok => {
+      if (!ok) return;
+      ui.adEdit = null;
+      ui.adTab = "dex";
+      renderAdmin();
+      toast(t("adSavedItem").replace("{name}", nm(it.name)));
+    });
+    return;
+  }
+  applyItemPatch(it, patch);
+  store.itemEdits[id] = patch;
+  save();
+  ui.adEdit = null;
+  ui.adTab = "dex";
+  refreshAfterApproval();
+  renderAdmin();
+  toast(t("adSavedItem").replace("{name}", nm(it.name)));
 }
 function refreshAfterApproval() {
   if (!ui.heroId) pickHero();
@@ -4194,33 +4804,100 @@ function refreshAfterApproval() {
   renderOlympics();
   if (el.t5Picker && !el.t5Picker.hidden) renderTop5Picker();
   renderAdminBadge();
-  if (el.adminSheet.classList.contains("open")) renderAdmin();
+  if (el.adminSheet && el.adminSheet.classList.contains("open")) renderAdmin();
 }
-function approveReport(id) {
-  if (cloudLive()) { cloudApprove(id); return; }
+function approveReport(id, patch) {
+  if (adminGated()) { toast(t("adNoAdmin")); return; }
+  if (cloudLive()) { cloudApprove(id, patch); return; }
   const i = store.pending.findIndex(r => r.id === id);
   if (i < 0) return;
   const r = store.pending[i];
   if (find(r.id)) { store.pending.splice(i, 1); save(); renderAdminBadge(); renderAdmin(); return; }
-  const item = reportToItem(r);
+  const item = reportToItem(r, patch);
   RAMEN.push(item);
+  if (patch) store.itemEdits[r.id] = patch;
   store.approved.push(r);
   store.pending.splice(i, 1);
+  ui.adEdit = null;
+  ui.adTab = "queue";
   save();
   refreshAfterApproval();
-  toast(t("adApproved").replace("{name}", r.name).replace("{n}", String(RAMEN.length)));
+  renderAdmin();
+  toast(t("adApproved").replace("{name}", (patch && patch.name_ko) ? patch.name_ko : r.name).replace("{n}", String(RAMEN.length)));
 }
 function rejectReport(id) {
+  if (adminGated()) { toast(t("adNoAdmin")); return; }
   if (cloudLive()) { cloudReject(id); return; }
   const i = store.pending.findIndex(r => r.id === id);
   if (i < 0) return;
   const r = store.pending[i];
   store.rejected.push({id: r.id, name: r.name, at: Date.now()});
   store.pending.splice(i, 1);
+  ui.adEdit = null;
   save();
   renderAdminBadge();
   renderAdmin();
   toast(t("adRejected").replace("{name}", r.name));
+}
+
+/* ---------- 개발자에게 한마디 ---------- */
+function openFb() {
+  ui.fbSent = false;
+  renderFb();
+  el.fbSheet.classList.add("open");
+  el.fbSheet.setAttribute("aria-hidden", "false");
+  syncScrollLock();
+  el.fbInner.scrollTop = 0;
+  const n = $("#fbBody", el.fbInner);
+  if (n && n.focus) n.focus({preventScroll: true});
+}
+function closeFb() {
+  if (!el.fbSheet) return;
+  el.fbSheet.classList.remove("open");
+  el.fbSheet.setAttribute("aria-hidden", "true");
+  syncScrollLock();
+}
+function renderFb() {
+  if (!el.fbInner) return;
+  const head = '<div class="rp-head">' +
+    '<button class="d-close" type="button" data-fbclose aria-label="' + esc(t("close")) + '">' + XICON + '</button>' +
+    '<h2 id="fbTitle">' + esc(t("fbTitle")) + '</h2>' +
+    '<p>' + esc(t("fbSub")) + '</p>' +
+  '</div>';
+  if (ui.fbSent) {
+    el.fbInner.innerHTML = head +
+      '<div class="rp-body"><div class="fb-done">' + EMPTY + '<p>' + esc(t("fbDone")) + '</p></div>' +
+      '<button class="submit" type="button" data-fbclose>' + esc(t("close")) + '</button>' +
+      '<p class="rp-foot">' + esc(t("fbFoot")) + '</p></div>';
+    return;
+  }
+  el.fbInner.innerHTML = head +
+    '<div class="rp-body">' +
+      rpField(t("fbContact"), t("rpOpt"), '<input class="rp-in" id="fbContact" maxlength="80" autocomplete="off" placeholder="' + esc(t("fbContactPh")) + '">') +
+      '<label class="rp-field"><span class="rp-lab">' + esc(t("fbBody")) + '</span>' +
+        '<textarea class="rp-in rp-area" id="fbBody" rows="3" maxlength="1000" placeholder="' + esc(t("fbBodyPh")) + '"></textarea></label>' +
+      '<button class="submit" type="button" id="fbSubmit">' + esc(t("fbSubmit")) + '</button>' +
+      '<p class="rp-foot">' + esc(t("fbFoot")) + '</p>' +
+    '</div>';
+}
+function submitFeedback() {
+  const bodyEl = $("#fbBody", el.fbInner);
+  const contactEl = $("#fbContact", el.fbInner);
+  const body = String(bodyEl ? bodyEl.value : "").trim().slice(0, 1000);
+  const contact = String(contactEl ? contactEl.value : "").trim().slice(0, 80);
+  if (!body) { toast(t("fbNeed")); return; }
+  const rec = {id: "f" + Date.now().toString(36), name: contact, contact: contact, body: body, at: Date.now()};
+  if (cloudLive()) {
+    cloudSubmitFeedback(rec).then(ok => {
+      if (!ok) return;
+      ui.fbSent = true;
+      renderFb();
+    });
+    return;
+  }
+  addLocalFeedback(rec);
+  ui.fbSent = true;
+  renderFb();
 }
 
 /* ---------- render: static chrome ---------- */
@@ -4259,6 +4936,7 @@ function cache() {
   el.sheet = $("#sheet"); el.sheetInner = $("#sheetInner"); el.toast = $("#toast");
   el.reportSheet = $("#reportSheet"); el.reportInner = $("#reportInner");
   el.adminSheet = $("#adminSheet"); el.adminInner = $("#adminInner");
+  el.fbSheet = $("#fbSheet"); el.fbInner = $("#fbInner"); el.fbOpen = $("#fbOpen");
   el.addReport = $("#addReport"); el.addReportTxt = $("#addReportTxt");
   el.openAdmin = $("#openAdmin"); el.adminTxt = $("#adminTxt"); el.adminBadge = $("#adminBadge");
   el.langWrap = $("#langWrap"); el.langCur = $("#langCur"); el.langMenu = $("#langMenu");
@@ -4331,6 +5009,8 @@ function renderChrome() {
   el.steps.innerHTML = ["step1", "step2", "step3"].map((k, i) =>
     '<li class="' + (i === 0 ? "on" : "") + '"><span class="n">' + (i + 1) + '</span><span>' + t(k) + '</span></li>'
   ).join("");
+  if (el.fbOpen) el.fbOpen.textContent = t("fbOpen");
+  if (el.fbSheet && el.fbSheet.classList.contains("open")) renderFb();
   $$(".lang-btn").forEach(b => {
     b.classList.toggle("on", b.dataset.lang === store.lang);
     b.setAttribute("aria-pressed", b.dataset.lang === store.lang ? "true" : "false");
@@ -5516,6 +6196,7 @@ function wire() {
 
     if (e.target.closest("#addReport")) { openReport(); return; }
     if (e.target.closest("#openAdmin")) { openAdmin(); return; }
+    if (e.target.closest("#fbOpen")) { openFb(); return; }
     const rfmt = e.target.closest("[data-rfmt]");
     if (rfmt) {
       const f = rfmt.dataset.rfmt;
@@ -5524,6 +6205,13 @@ function wire() {
       rfmt.setAttribute("aria-pressed", String(!!ui.rfmt[f]));
       return;
     }
+    if (e.target.closest("[data-rmore]")) { toggleReportMore(); return; }
+    if (e.target.closest("[data-rphoto]")) {
+      const f = $("#rpPhotoFile", el.reportInner);
+      if (f && f.click) f.click();
+      return;
+    }
+    if (e.target.closest("[data-rphotodel]")) { ui.rphoto = ""; paintReportPhoto(); return; }
   });
 
   el.q.addEventListener("input", () => {
@@ -5573,10 +6261,65 @@ function wire() {
     if (e.target.closest("[data-rclose]")) { closeReport(); return; }
     if (e.target.closest("#rpSubmit")) { submitReport(); return; }
   });
+  el.reportSheet.addEventListener("change", e => {
+    if (!e.target || e.target.id !== "rpPhotoFile") return;
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    readPhoto(file, data => {
+      if (!data) { toast(t("rpPhotoFail")); return; }
+      ui.rphoto = data;
+      paintReportPhoto();
+    });
+  });
+  el.fbSheet.addEventListener("click", e => {
+    if (e.target === el.fbSheet) { closeFb(); return; }
+    if (e.target.closest("[data-fbclose]")) { closeFb(); return; }
+    if (e.target.closest("#fbSubmit")) { submitFeedback(); return; }
+  });
   el.adminSheet.addEventListener("click", e => {
     if (e.target === el.adminSheet) { closeAdmin(); return; }
     if (e.target.closest("[data-aclose]")) { closeAdmin(); return; }
     if (e.target.closest("#adPinGo")) { adminTryPin(); return; }
+    const adTab = e.target.closest("[data-adtab]");
+    if (adTab) {
+      ui.adTab = adTab.dataset.adtab;
+      ui.adEdit = null;
+      if (ui.adTab === "fb") ensureFeedback();
+      renderAdmin();
+      if (el.adminInner) el.adminInner.scrollTop = 0;
+      return;
+    }
+    const adEdit = e.target.closest("[data-adedit]");
+    if (adEdit) { openAdminEditor("pending", adEdit.dataset.adedit); return; }
+    const adItem = e.target.closest("[data-aditem]");
+    if (adItem) { openAdminEditor("item", adItem.dataset.aditem); return; }
+    if (e.target.closest("[data-adback]")) { ui.adEdit = null; renderAdmin(); return; }
+    if (e.target.closest("#adApprove")) { adminSaveApprove(); return; }
+    if (e.target.closest("#adSave")) { adminSaveItem(); return; }
+    const adFmt = e.target.closest("[data-adfmt]");
+    if (adFmt) {
+      const k = adFmt.dataset.adfmt;
+      ui.adFmt[k] = !ui.adFmt[k];
+      adFmt.classList.toggle("on", !!ui.adFmt[k]);
+      adFmt.setAttribute("aria-pressed", String(!!ui.adFmt[k]));
+      return;
+    }
+    if (e.target.closest("[data-adposter]")) {
+      const f = $("#adPhotoFile", el.adminInner);
+      if (f && f.click) f.click();
+      return;
+    }
+    if (e.target.closest("[data-aduseposter]")) {
+      const src = adminEditorSource();
+      const rep = src && src.kind === "pending" ? src.rep : null;
+      const photo = rep ? (rep.photoData || (/^https?:\/\//i.test(rep.posterUrl) ? rep.posterUrl : "")) : "";
+      if (photo) {
+        ui.adPhoto = photo;
+        const box = $("#adPosterBox", el.adminInner);
+        if (box) box.innerHTML = adPosterInner(photo);
+      }
+      return;
+    }
     const ap = e.target.closest("[data-approve]");
     if (ap) { approveReport(ap.dataset.approve); return; }
     const rj = e.target.closest("[data-reject]");
@@ -5587,6 +6330,30 @@ function wire() {
       store.adminSkip = !!e.target.checked;
       save();
       if (store.adminSkip) { store.adminOk = true; renderAdmin(); }
+      return;
+    }
+    if (e.target && e.target.id === "adPhotoFile") {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      readPhoto(file, data => {
+        if (!data) { toast(t("rpPhotoFail")); return; }
+        ui.adPhoto = data;
+        const box = $("#adPosterBox", el.adminInner);
+        if (box) box.innerHTML = adPosterInner(data);
+      });
+    }
+  });
+  el.adminInner.addEventListener("input", e => {
+    if (e.target && e.target.id === "adSearch") {
+      ui.adSearch = String(e.target.value || "");
+      const list = $("#adDexList", el.adminInner);
+      if (list) list.innerHTML = adDexListHTML();
+      return;
+    }
+    const ax = e.target && e.target.dataset ? e.target.dataset.adax : "";
+    if (ax) {
+      const lb = $("#adAxv-" + ax, el.adminInner);
+      if (lb) lb.textContent = String(e.target.value);
     }
   });
   el.adminInner.addEventListener("keydown", e => {
@@ -5613,6 +6380,7 @@ function wire() {
     if (e.key === "Escape" && el.t5Picker && !el.t5Picker.hidden) closeTop5Picker();
     if (e.key === "Escape" && el.reportSheet && el.reportSheet.classList.contains("open")) closeReport();
     if (e.key === "Escape" && el.adminSheet && el.adminSheet.classList.contains("open")) closeAdmin();
+    if (e.key === "Escape" && el.fbSheet && el.fbSheet.classList.contains("open")) closeFb();
     if ((e.key === "Enter" || e.key === " ") && e.target && e.target.closest) {
       const card = e.target.closest("[data-open]");
       if (card && card.dataset && card.dataset.open && !e.target.closest("[data-t5toggle]")) {
@@ -5626,6 +6394,11 @@ function wire() {
 function boot() {
   cache();
   loadStore();
+  /* 관리자가 고쳐 둔 라면 정보를 다시 입힌다 */
+  Object.keys(store.itemEdits || {}).forEach(id => {
+    const it = find(id);
+    if (it) applyItemPatch(it, store.itemEdits[id]);
+  });
   /* 접속 언어: ?lang=xx > 기기에 저장한 언어 > 브라우저 언어 */
   const qLang = langFromQuery();
   if (qLang) store.lang = qLang;

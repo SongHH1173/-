@@ -8,7 +8,7 @@
   python3 tests/browser_test.py
 결과 PNG는 기본으로 <workspace>/browser/ 에 저장한다.
 """
-import http.server, json, os, re, socket, socketserver, sys, threading, time, functools
+import http.server, json, os, re, socket, socketserver, struct, sys, threading, time, functools, zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.dirname(HERE)
@@ -40,6 +40,25 @@ NEW_ITEM_IDS = ["shin-geonmyeon", "shin-geonmyeon-cup", "soon-veggie", "baehongd
                 "volcano-kkokko", "mishi-eolkeun-cup", "mishi-dambak-cup", "mishi-ojingeo-cup"]
 
 from playwright.sync_api import sync_playwright
+
+
+def make_test_png(path, w=96, h=72):
+    """사진 제보 업로드용 작은 PNG를 만든다 (canvas 리사이즈 경로를 실제로 태운다)."""
+    rows = b""
+    for y in range(h):
+        rows += b"\x00" + bytes([(x * 3 + y * 2) % 256 for x in range(w) for _ in range(3)])
+    def chunk(tag, data):
+        return (struct.pack(">I", len(data)) + tag + data +
+                struct.pack(">I", zlib.crc32(tag + data) & 0xffffffff))
+    ihdr = struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0)
+    png = (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", ihdr) +
+           chunk(b"IDAT", zlib.compress(rows, 9)) + chunk(b"IEND", b""))
+    with open(path, "wb") as f:
+        f.write(png)
+    return path
+
+
+TEST_PNG = make_test_png(os.path.join(SHOTS, "report-photo.png"))
 
 FAILS = []
 CHECKS = [0]
@@ -97,6 +116,8 @@ def run_local(browser, base):
     check("청원 7종", page.eval_on_selector_all("#petList .pet-card", "e => e.length") == 7)
     check("가격 행", page.eval_on_selector_all("#priceList .pr-row", "e => e.length") > 20)
     check("계정 버튼 = 로컬 모드", "로컬" in page.inner_text("#acctTxt"), page.inner_text("#acctTxt"))
+    check("로컬: 관리자 버튼 노출(PIN 체험)", page.is_visible("#openAdmin"))
+    check("개발자에게 한마디 버튼", page.is_visible("#fbOpen"), page.inner_text("#fbOpen"))
 
     # 신규 34종 포스터가 브라우저에서 실제로 로드되는지 (앱과 같은 referrerpolicy로)
     posters = {it["id"]: it["poster"] for it in new_items_from_app() if it["id"] in NEW_ITEM_IDS}
@@ -159,6 +180,52 @@ def run_local(browser, base):
     after = page.inner_text('.pet-card[data-pet="ibaeknyang"] .cnt')
     check("공감 수 +1", before != after, "%s -> %s" % (before, after))
     page.screenshot(path=os.path.join(SHOTS, "ramen-local-petition.png"))
+
+    # 간편 제보(한 줄) + 관리자 검수·편집 (로컬)
+    page.click('[data-tab="dex"]')
+    page.click("#addReport")
+    page.wait_for_selector("#reportSheet.open")
+    check("로컬: 상세 입력은 접혀 있음", not page.is_visible("#rpName"))
+    check("로컬: 사진 영역 표시", page.is_visible("#rpPhotoBox"))
+    page.fill("#rpMemo", "옛날에 먹던 라면 찾아주세요")
+    page.click("#rpSubmit")
+    page.wait_for_timeout(400)
+    data = json.loads(page.evaluate("localStorage.getItem('ramenDex:v3')"))
+    pend = data.get("pending") or []
+    check("로컬: 한 줄 제보 저장", len(pend) == 3 and pend[-1].get("memo") == "옛날에 먹던 라면 찾아주세요", pend[-1] if pend else None)
+    check("로컬: 대기 배지 3", page.inner_text("#adminBadge") == "3", page.inner_text("#adminBadge"))
+
+    page.click("#openAdmin")
+    page.wait_for_selector("#adPin")
+    page.fill("#adPin", "0000")
+    page.click("#adPinGo")
+    page.wait_for_selector("[data-adedit]")
+    check("로컬: 관리자 탭 3개", page.eval_on_selector_all("#adminInner [data-adtab]", "e => e.length") == 3)
+    page.screenshot(path=os.path.join(SHOTS, "ramen-local-admin-queue.png"))
+    page.click("[data-adedit]")
+    page.wait_for_selector("#adNameKo")
+    check("로컬: 제보 메모가 검수 화면에", "옛날에 먹던 라면" in page.inner_text("#adminInner"))
+    page.fill("#adNameKo", "로컬제보라면")
+    page.fill("#adBrandKo", "로컬식품")
+    page.fill("#adPosterUrl", "https://example.com/local-report.jpg")
+    page.fill("#adPriceBag", "1200")
+    page.eval_on_selector("#adAx-heat", "e => { e.value = '5'; }")
+    page.screenshot(path=os.path.join(SHOTS, "ramen-local-admin-editor.png"))
+    page.click("#adApprove")
+    page.wait_for_timeout(500)
+    data = json.loads(page.evaluate("localStorage.getItem('ramenDex:v3')"))
+    check("로컬: 승인 후 대기 2건", len(data.get("pending") or []) == 2, len(data.get("pending") or []))
+    check("로컬: 승인 항목 저장", len(data.get("approved") or []) == 1, data.get("approved"))
+    check("로컬: 관리자 수정값 저장", bool(data.get("itemEdits")), list((data.get("itemEdits") or {}).keys()))
+    check("로컬: 도감에 승인 라면", "로컬제보라면" in page.inner_html("#grid"))
+    check("로컬: 고친 포스터 반영", "example.com/local-report.jpg" in page.inner_html("#grid"))
+    page.click("[data-aclose]")
+
+    # 새로고침 뒤에도 관리자 수정분이 남는지
+    page.reload()
+    page.wait_for_selector("#grid [data-open]", timeout=15000)
+    check("로컬: 새로고침 후 승인 라면 유지", "로컬제보라면" in page.inner_html("#grid"))
+    check("로컬: 새로고침 후 포스터 유지", "example.com/local-report.jpg" in page.inner_html("#grid"))
 
     # 올림픽
     page.click('[data-tab="olympics"]')
@@ -310,6 +377,9 @@ def run_cloud(browser, base):
     page.wait_for_function("document.querySelector('#acctTxt') && document.querySelector('#acctTxt').textContent.indexOf('테스터') >= 0",
                            timeout=20000)
     check("로그인 상태 표시", "테스터" in page.inner_text("#acctTxt"), page.inner_text("#acctTxt"))
+    check("비관리자: 관리자 버튼 숨김", not page.is_visible("#openAdmin"), page.inner_html("#openAdmin")[:60])
+    check("비관리자: 관리자 배지 숨김", not page.is_visible("#adminBadge"))
+    check("일반 이용자: 제보 버튼은 보임", page.is_visible("#addReport"))
     n = page.eval_on_selector_all("#grid [data-open]", "els => els.length")
     check("서버 라면 목록(10종)으로 교체", n == 10, n)
     check("클라우드 문구(푸터)", "Supabase" in page.inner_text("#footNote"), page.inner_text("#footNote"))
@@ -374,38 +444,104 @@ def run_cloud(browser, base):
     check("추억 한마디 저장", len(memos) == 1 and memos[0]["body"] == "그 시절 그 맛", memos)
     page.screenshot(path=os.path.join(SHOTS, "ramen-cloud-petition.png"))
 
-    # 제보
+    # 개발자에게 한마디 (일반 이용자)
+    page.click("#fbOpen")
+    page.wait_for_selector("#fbSheet.open")
+    page.fill("#fbContact", "tester@example.com")
+    page.fill("#fbBody", "컵라면만 모아 보는 필터가 있으면 좋겠어요")
+    page.click("#fbSubmit")
+    page.wait_for_timeout(700)
+    fbs = page.evaluate("window.__FAKE.db.app_feedback || []")
+    check("피드백이 DB에 저장", len(fbs) == 1 and "필터" in fbs[0]["body"], fbs)
+    check("피드백 감사 화면", "고마워" in page.inner_text("#fbInner"), page.inner_text("#fbInner")[:60])
+    page.screenshot(path=os.path.join(SHOTS, "ramen-cloud-feedback.png"))
+    page.click("#fbInner [data-fbclose]")
+    page.wait_for_timeout(200)
+
+    # 간편 제보 (사진 + 한 줄)
     page.click('[data-tab="dex"]')
     page.click("#addReport")
     page.wait_for_selector("#reportSheet.open")
-    page.fill("#rpName", "제보라면")
-    page.fill("#rpBrand", "제보식품")
-    page.fill("#rpDesc", "제보 테스트")
+    check("간편 제보: 상세 입력은 접혀 있음", not page.is_visible("#rpName"))
+    page.set_input_files("#rpPhotoFile", TEST_PNG)
+    page.wait_for_timeout(900)
+    check("간편 제보: 사진 미리보기", page.is_visible("#rpPhotoBox img"))
+    page.fill("#rpMemo", "편의점에서 본 신상 라면이에요")
     page.click("#rpSubmit")
-    page.wait_for_timeout(600)
+    page.wait_for_timeout(800)
     subs = page.evaluate("window.__FAKE.db.ramen_submissions")
     check("제보가 pending으로 저장", len(subs) == 1 and subs[0]["status"] == "pending", subs)
-    check("일반 계정은 검수 대기열 없음", page.evaluate("window.__FAKE.db.ramen_submissions.length") == 1
-          and "0" == page.inner_text("#adminBadge") if page.is_visible("#adminBadge") else True)
+    check("제보 사진이 리사이즈 dataURL로 저장", str(subs[0].get("photo_data", "")).startswith("data:image/jpeg"),
+          str(subs[0].get("photo_data", ""))[:40])
+    check("제보 메모 저장", subs[0].get("memo") == "편의점에서 본 신상 라면이에요", subs[0].get("memo"))
+    check("일반 계정은 검수 대기열 없음", not page.is_visible("#adminBadge") or page.inner_text("#adminBadge") == "")
 
-    # 관리자로 전환 → 승인
+    # 관리자로 전환 → 검토·수정 후 승인
     page.evaluate("window.__FAKE.setUser('admin')")
     page.wait_for_function("document.querySelector('#acctTxt').textContent.indexOf('관리자') >= 0", timeout=20000)
-    page.wait_for_timeout(500)
+    page.wait_for_function("!document.querySelector('#openAdmin').hidden", timeout=20000)
+    page.wait_for_timeout(600)
+    check("관리자: 관리자 버튼 보임", page.is_visible("#openAdmin"))
     page.click("#openAdmin")
-    page.wait_for_selector("[data-approve]", timeout=10000)
-    page.wait_for_timeout(450)
+    page.wait_for_selector('[data-adedit="sub1"]', timeout=10000)
+    page.wait_for_timeout(400)
     check("관리자 대기열 1건", page.eval_on_selector_all("#adminInner .ad-card", "e => e.length") == 1)
-    page.screenshot(path=os.path.join(SHOTS, "ramen-cloud-admin.png"))
-    page.click("[data-approve]")
-    page.wait_for_timeout(1200)
+    page.click('[data-adedit="sub1"]')
+    page.wait_for_selector("#adNameKo")
+    check("검수 화면에 제보 사진", page.is_visible("#adminInner .ad-rep-photo img"))
+    check("검수 화면에 제보 메모", "편의점에서 본 신상" in page.inner_text("#adminInner"))
+    page.screenshot(path=os.path.join(SHOTS, "ramen-cloud-admin-editor.png"))
+    page.fill("#adNameKo", "제보라면")
+    page.fill("#adNameEn", "Reported Ramyun")
+    page.fill("#adBrandKo", "제보식품")
+    page.fill("#adPriceBag", "1500")
+    page.fill("#adPriceCup", "1800")
+    page.fill("#adDescKo", "관리자가 정리한 설명")
+    page.eval_on_selector("#adAx-heat", "e => { e.value = '5'; }")
+    page.eval_on_selector("#adAx-arom", "e => { e.value = '1'; }")
+    page.click("#adApprove")
+    page.wait_for_timeout(1500)
     approved = page.evaluate("window.__FAKE.db.ramen_submissions[0].status")
     items = page.evaluate("window.__FAKE.db.ramen_items.length")
+    item = page.evaluate("window.__FAKE.db.ramen_items.filter(i => i.source === 'submission')[0] || null")
     check("승인 처리", approved == "approved", approved)
     check("도감에 승격", items == 11, items)
+    check("승인 시 고친 이름 반영", bool(item) and item["name_ko"] == "제보라면", item)
+    check("승인 시 영어 이름 반영", bool(item) and item["name_en"] == "Reported Ramyun", item)
+    check("승인 시 가격 반영", bool(item) and item["price"] == {"bag": 1500, "cup": 1800}, item["price"] if item else None)
+    check("승인 시 맛 지표 반영", bool(item) and item["taste"]["heat"] == 5 and item["taste"]["arom"] == 1,
+          item["taste"] if item else None)
+    check("제보 사진이 포스터로", bool(item) and str(item["poster_url"]).startswith("data:image/jpeg"),
+          str(item["poster_url"])[:40] if item else None)
+
+    # 이미 승인된 라면 편집 (포스터 추가)
+    page.click('[data-adtab="dex"]')
+    page.fill("#adSearch", "테스트라면B")
+    page.wait_for_timeout(300)
+    page.click('[data-aditem="b"]')
+    page.wait_for_selector("#adPosterUrl")
+    check("승인 항목 편집기에 포스터 없음 표시", "포스터 없음" in page.inner_text("#adPosterBox") or not page.is_visible("#adPosterBox img"))
+    page.fill("#adPosterUrl", "https://example.com/b-poster.jpg")
+    page.fill("#adNameKo", "테스트라면B 수정")
+    page.eval_on_selector("#adPriceBag", "e => { e.value = '1300'; }")
+    page.click("#adSave")
+    page.wait_for_timeout(1500)
+    it_b = page.evaluate("window.__FAKE.db.ramen_items.filter(i => i.id === 'b')[0]")
+    check("승인된 라면 포스터 교체", bool(it_b) and it_b["poster_url"] == "https://example.com/b-poster.jpg",
+          it_b.get("poster_url") if it_b else None)
+    check("승인된 라면 이름 수정", bool(it_b) and it_b["name_ko"] == "테스트라면B 수정", it_b)
+    check("승인된 라면 가격 수정", bool(it_b) and it_b["price"] == {"bag": 1300}, it_b["price"] if it_b else None)
+    page.screenshot(path=os.path.join(SHOTS, "ramen-cloud-admin-dex.png"))
+
+    # 관리자 피드백 탭
+    page.click('[data-adtab="fb"]')
+    page.wait_for_timeout(900)
+    check("관리자 피드백 탭에 내용", "필터" in page.inner_text("#adminInner"), page.inner_text("#adminInner")[:80])
+    check("관리자 피드백 탭에 작성자", "tester@example.com" in page.inner_text("#adminInner"))
+    page.screenshot(path=os.path.join(SHOTS, "ramen-cloud-admin-feedback.png"))
     page.click("[data-aclose]")
     page.click('[data-tab="dex"]')
-    page.wait_for_timeout(300)
+    page.wait_for_timeout(400)
     check("화면 도감 11종", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 11,
           page.eval_on_selector_all("#grid [data-open]", "els => els.length"))
     check("승인 라면 노출", "제보라면" in page.inner_html("#grid"))
@@ -436,6 +572,7 @@ def run_cloud(browser, base):
     page.wait_for_timeout(500)
     check("로그아웃 후 계정 표시", "로그인" in page.inner_text("#acctTxt"), page.inner_text("#acctTxt"))
     check("로그아웃 시 로컬 캐시 삭제", page.evaluate("localStorage.getItem('ramenDex:v3')") is None)
+    check("로그아웃 후 관리자 버튼 숨김", not page.is_visible("#openAdmin"))
     check("클라우드 콘솔 오류 없음", not errors, errors[:5])
     ctx.close()
 

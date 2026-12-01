@@ -256,7 +256,9 @@
   documentEl.dispatch = function (type, el) {
     var ev = { target: el, preventDefault: function () {}, stopPropagation: function () {}, key: "", type: type };
     var node = el;
-    while (node) {
+    /* documentEl(=html)까지 올라가면 멈춘다. 여기서 멈추지 않으면 document 리스너가
+       두 번 불려 토글 버튼이 제자리로 돌아간다. */
+    while (node && node !== documentEl) {
       var hs = node.handlers && node.handlers[type];
       if (hs) hs.slice().forEach(function (f) { f(ev); });
       node = node.parentNode;
@@ -269,7 +271,7 @@
       key: key, type: "keydown", matches: function (s) { return matches(el, s); }
     };
     var node = el;
-    while (node) {
+    while (node && node !== documentEl) {
       var hs = node.handlers && node.handlers.keydown;
       if (hs) hs.slice().forEach(function (f) { f(ev); });
       node = node.parentNode;
@@ -279,10 +281,10 @@
   documentEl.handlers = docHandlers;
 
   // 실제 index.html 구조에서 시트 내부는 시트의 자식이다 (이벤트 버블링 경로)
-  [["sheetInner", "sheet"], ["reportInner", "reportSheet"], ["adminInner", "adminSheet"], ["authInner", "authSheet"]].forEach(function (pair) {
+  [["sheetInner", "sheet"], ["reportInner", "reportSheet"], ["adminInner", "adminSheet"], ["authInner", "authSheet"], ["fbInner", "fbSheet"]].forEach(function (pair) {
     if (BY_ID[pair[0]] && BY_ID[pair[1]]) BY_ID[pair[0]].parentNode = BY_ID[pair[1]];
   });
-  ["sheet", "reportSheet", "adminSheet", "authSheet", "toast", "app"].forEach(function (id) {
+  ["sheet", "reportSheet", "adminSheet", "authSheet", "fbSheet", "toast", "app"].forEach(function (id) {
     if (BY_ID[id]) BY_ID[id].parentNode = documentEl.body;
   });
   documentEl.body.parentNode = documentEl;
