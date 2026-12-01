@@ -692,8 +692,11 @@ svg{display:block}
 .rrp svg{width:13px;height:13px;flex:0 0 13px;color:var(--muted2);margin-top:1px}
 .rrp p{font-size:9.5px;line-height:1.55;color:var(--muted);font-weight:600}
 .offers{margin-top:9px;border-top:1px solid var(--line);padding-top:3px}
-.offer{display:flex;align-items:center;gap:7px;padding:7px 0}
+.offer{display:flex;align-items:center;gap:7px;padding:7px 4px;border-radius:8px;text-decoration:none;color:inherit;cursor:pointer;transition:background .15s}
+.offer:hover{background:var(--tint)}
 .offer+.offer{border-top:1px dashed var(--line)}
+.off-go{font-size:11px;font-weight:800;color:var(--muted2);margin-left:2px;flex:0 0 auto}
+.offer.first .off-go{color:var(--red)}
 .off-site{width:62px;flex:0 0 62px;font-size:11px;font-weight:800;color:var(--ink2);
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .off-pack{flex:1;min-width:0;font-size:9.5px;color:var(--muted);font-weight:600}

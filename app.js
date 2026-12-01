@@ -1904,10 +1904,10 @@ const PERIODS = [
   {id:"month", key:"rankMonth", w:1.5}
 ];
 const SITES = [
-  {ko:"쿠팡", en:"Coupang", f:0.82, pack:{bag:20, cup:16}},
-  {ko:"네이버쇼핑", en:"Naver", f:0.88, pack:{bag:5, cup:6}},
-  {ko:"G마켓", en:"Gmarket", f:0.90, pack:{bag:5, cup:4}},
-  {ko:"11번가", en:"11st", f:0.97, pack:{bag:1, cup:1}}
+  {ko:"쿠팡", en:"Coupang", f:0.82, pack:{bag:20, cup:16}, url: q => "https://www.coupang.com/np/search?q=" + encodeURIComponent(q)},
+  {ko:"네이버쇼핑", en:"Naver", f:0.88, pack:{bag:5, cup:6}, url: q => "https://search.shopping.naver.com/search/all?query=" + encodeURIComponent(q)},
+  {ko:"G마켓", en:"Gmarket", f:0.90, pack:{bag:5, cup:4}, url: q => "https://browse.gmarket.co.kr/search?keyword=" + encodeURIComponent(q)},
+  {ko:"11번가", en:"11st", f:0.97, pack:{bag:1, cup:1}, url: q => "https://search.11st.co.kr/Search.tmall?kwd=" + encodeURIComponent(q)}
 ];
 
 /* ---------- state ---------- */
@@ -2890,11 +2890,12 @@ function fmtPills(item, big) {
 function offersFor(item, fmt) {
   const base = item.price[fmt];
   if (!base) return [];
+  const q = item.name.ko + (fmt === "cup" ? " 컵라면" : "");
   const out = SITES.map(s => {
     const jitter = 0.96 + (hash32(item.id + fmt + s.ko) % 7) / 100;
     const unit = Math.max(200, Math.round(base * s.f * jitter / 10) * 10);
     const count = s.pack[fmt];
-    return {site: lang() ? s.en : s.ko, count: count, unit: unit, price: unit * count};
+    return {site: lang() ? s.en : s.ko, count: count, unit: unit, price: unit * count, url: s.url(q)};
   });
   out.sort((a, b) => a.unit - b.unit);
   return out;
@@ -4127,12 +4128,13 @@ function priceBlockHTML(item) {
     s += '<div class="offers"><div class="conv-k" style="padding:4px 0 5px">' +
       esc(t(f === "cup" ? "fmtCup" : "fmtBag")) + ' · ' + esc(perUnit(f)) + ' ' + esc(t("unitSort")) + '</div>';
     offs.forEach((o, idx) => {
-      s += '<div class="offer' + (idx === 0 ? " first" : "") + '">' +
+      s += '<a class="offer' + (idx === 0 ? " first" : "") + '" href="' + esc(o.url) + '" target="_blank" rel="noopener noreferrer">' +
         '<span class="off-site">' + esc(o.site) + '</span>' +
         '<span class="off-pack">' + esc(packLabel(o.count)) +
           (idx === 0 ? ' <span class="low-badge">' + esc(t("lowest")) + '</span>' : '') + '</span>' +
         '<span class="off-price"><b>' + money(o.unit) + '</b><span>' + esc(perUnit(f)) + ' · ' + money(o.price) + '</span></span>' +
-      '</div>';
+        '<span class="off-go" aria-hidden="true">↗</span>' +
+      '</a>';
     });
     s += '</div>';
   });
