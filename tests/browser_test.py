@@ -16,7 +16,7 @@ SHOTS = os.environ.get("RAMEN_SHOTS", os.path.join(os.path.dirname(WEB), "browse
 os.makedirs(SHOTS, exist_ok=True)
 
 
-# 이번 확장(90 → 124종)에서 새로 넣은 항목. 포스터가 실제로 로드되는지 검증한다.
+# 이번 확장(90 → 124 → 137종)에서 새로 넣은 항목. 포스터가 실제로 로드되는지 검증한다.
 def new_items_from_app():
     src = open(os.path.join(WEB, "app.js"), encoding="utf-8").read()
     out = []
@@ -37,7 +37,13 @@ NEW_ITEM_IDS = ["shin-geonmyeon", "shin-geonmyeon-cup", "soon-veggie", "baehongd
                 "buldak-yakisoba", "snackmyeon", "bodeul-cheese", "mayeol", "jjasullang",
                 "sunhuchu-sagol", "ari-bongole", "ari-truffle-bulgogi", "ari-gochujang-butter",
                 "ari-huchu-rabokki", "ari-gim-original", "ari-gim-spicy", "paldo-dosirak",
-                "volcano-kkokko", "mishi-eolkeun-cup", "mishi-dambak-cup", "mishi-ojingeo-cup"]
+                "volcano-kkokko", "mishi-eolkeun-cup", "mishi-dambak-cup", "mishi-ojingeo-cup",
+                # v12 (124 -> 137)
+                "ottogi-cupnoodle-spicy", "ottogi-cupnoodle-udon", "ottogi-cupnoodle-rose",
+                "nongshim-jjapagetti-beombeok", "nongshim-dongji-bibim", "nongshim-sacheon-jjapagetti",
+                "nongshim-uyuktang-big", "nongshim-saewootang-big", "nongshim-jjapagetti-big",
+                "ottogi-ramyeon-bokki", "ottogi-yeolgwang-rabokki", "paldo-marawang-bibim",
+                "paldo-kingttukkeong"]
 
 from playwright.sync_api import sync_playwright
 
@@ -109,10 +115,10 @@ def run_local(browser, base):
     page.add_init_script("window.RAMEN_TODAY = '2026-12-01';")  # 신제품 배지 검사 고정 날짜
     page.goto(base + "/index.html", wait_until="load")
     page.wait_for_selector("#grid [data-open]", timeout=15000)
-    check("124종 렌더", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 124,
+    check("137종 렌더", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 137,
           page.eval_on_selector_all("#grid [data-open]", "els => els.length"))
     check("hero 표시", len(page.inner_text("#heroName")) > 1, page.inner_text("#heroName"))
-    check("순위 행", page.eval_on_selector_all("#rankList .rank-row", "e => e.length") == 124)
+    check("순위 행", page.eval_on_selector_all("#rankList .rank-row", "e => e.length") == 137)
     check("청원 7종", page.eval_on_selector_all("#petList .pet-card", "e => e.length") == 7)
     check("가격 행", page.eval_on_selector_all("#priceList .pr-row", "e => e.length") > 20)
     check("계정 버튼 = 로컬 모드", "로컬" in page.inner_text("#acctTxt"), page.inner_text("#acctTxt"))
@@ -137,12 +143,35 @@ def run_local(browser, base):
         return out;
     }""", list(posters.values()))
     bad = [r for r in loaded if not r["ok"]]
-    check("신규 포스터 이미지 로드(34종)", len(bad) == 0, bad[:4])
+    check("신규 포스터 이미지 로드(%d종)" % len(NEW_ITEM_IDS), len(bad) == 0, bad[:4])
 
     # 출시 90일 이내 신제품 배지 (RAMEN_TODAY 고정)
     check("신제품 배지", page.eval_on_selector_all('#grid [data-open="neoguri-mayobokkeum"] .p-new',
                                                "e => e.length") == 1)
     page.screenshot(path=os.path.join(SHOTS, "ramen-local-dex.png"))
+
+    # v12: 오늘 뭐 먹지? 조건 뽑기 + 비슷한 라면
+    check("조건 뽑기 패널", page.is_visible("#picker") and "137" in page.inner_text("#picker .pk-pool"),
+          page.inner_text("#picker .pk-pool"))
+    page.click('[data-pk="fmt"][data-pkv="cup"]')
+    page.click('[data-pk="heat"][data-pkv="hot"]')
+    page.wait_for_timeout(120)
+    page.click("#pkRoll")
+    page.wait_for_timeout(120)
+    pk_txt = page.inner_text("#pkResult")
+    check("조건 뽑기 결과", page.eval_on_selector_all("#pkResult .pk-card", "e => e.length") == 1, pk_txt[:80])
+    pk_heat = re.search(r"맵기 (\d)/5", pk_txt)
+    check("뽑힌 라면은 매운맛 조건", bool(pk_heat) and int(pk_heat.group(1)) >= 4, pk_txt[:80])
+    page.click("#pkResult .pk-card")
+    page.wait_for_selector("#sheet.open")
+    check("비슷한 라면 3개", page.eval_on_selector_all("#sheetInner .sim", "e => e.length") == 3)
+    pk_title = page.inner_text("#dTitle")
+    page.click("#sheetInner .sim")
+    page.wait_for_timeout(160)
+    check("비슷한 라면으로 이동", page.inner_text("#dTitle") != pk_title, page.inner_text("#dTitle"))
+    page.click(".d-close")
+    page.click('[data-pk="fmt"][data-pkv="any"]')
+    page.click('[data-pk="heat"][data-pkv="any"]')
 
     # 리뷰 작성
     page.click('#grid [data-open="shin"]')
@@ -308,7 +337,7 @@ def run_local(browser, base):
     us_top = top3()
     check("미국 순위가 한국과 다름", kr_top != us_top, "%s / %s" % (kr_top, us_top))
     check("미국 1위 = 까르보불닭", "까르보불닭" in us_top[0], us_top)
-    check("한국 순위 배지 124개", page3.eval_on_selector_all("#rankList .ctry-badge", "e => e.length") == 124,
+    check("한국 순위 배지 137개", page3.eval_on_selector_all("#rankList .ctry-badge", "e => e.length") == 137,
           page3.eval_on_selector_all("#rankList .ctry-badge", "e => e.length"))
     check("국가 헤드라인 표시", page3.is_visible("#ctryHead") and "까르보불닭" in page3.inner_text("#ctryHead"),
           page3.inner_text("#ctryHead"))
