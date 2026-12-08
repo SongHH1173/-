@@ -11,7 +11,7 @@ ramen-web/
 ├─ vercel.json         정적 배포 + 보안 헤더 + SQL 경로 차단
 ├─ supabase/
 │  ├─ schema.sql       테이블·RLS·집계 뷰·관리자 RPC
-│  └─ seed.sql         기본 137종
+│  └─ seed.sql         기본 149종
 └─ tests/              검증 스크립트(배포에는 필요 없음, vercel.json이 /tests를 404로 막음)
 ```
 
@@ -26,7 +26,7 @@ python3 -m http.server 3000
 ```
 
 - config.js가 비어 있으면 **로컬 모드**: 리뷰·TOP5·청원·제보·올림픽 기록이 `localStorage`(`ramenDex:v3`)에만 저장됩니다.
-- 이 상태에서도 도감 137종, 8각 맛 비교, 순위, 최저가, 올림픽, 단종 청원, 제보/관리자 검수(PIN `0000`)가 v8과 똑같이 동작합니다.
+- 이 상태에서도 도감 149종, 8각 맛 비교, 순위, 최저가, 올림픽, 단종 청원, 제보/관리자 검수(PIN `0000`)가 v8과 똑같이 동작합니다.
 - 상단 계정 버튼은 "로컬 모드"로 표시되고, 누르면 설정 안내가 나옵니다.
 
 ---
@@ -42,7 +42,7 @@ python3 -m http.server 3000
 1. 좌측 **SQL Editor** → **New query**
 2. `supabase/schema.sql` 전체를 붙여넣고 **Run** (테이블 8개 + RLS + 집계 뷰 6개·국가별 3개 포함 + 함수 6개). v9·v10으로 이미 배포했다면 같은 파일을 다시 Run — `country` 열, 국가별 뷰, v11의 `ramen_submissions.memo`·`photo_data` 열과 `app_feedback` 테이블, `approve_submission(uuid, jsonb)`·`update_ramen_item` 함수만 추가되고 데이터는 그대로 남습니다.
    (v11에서 `approve_submission`이 인자를 하나 더 받도록 바뀌었기 때문에, 재실행하면 예전 1인자 함수는 지우고 새 함수로 교체합니다.)
-3. 이어서 `supabase/seed.sql` 전체를 붙여넣고 **Run** → 기본 137종
+3. 이어서 `supabase/seed.sql` 전체를 붙여넣고 **Run** → 기본 149종
 4. 확인:
 
 ```sql
@@ -165,7 +165,7 @@ vercel --prod     # production
 
 | 테이블 | 역할 | 쓰기 권한 |
 |---|---|---|
-| `ramen_items` | 기본 137종 + 승인된 제보 | 관리자 RPC(`approve_submission`, `update_ramen_item`)만 |
+| `ramen_items` | 기본 149종 + 승인된 제보 | 관리자 RPC(`approve_submission`, `update_ramen_item`)만 |
 | `ramen_reviews` | 이용자 리뷰(별점·맵기·한줄평·8각) | 본인 행만 |
 | `user_top5` | 이용자별 TOP5(순위·가중치 5·4·3·2·1) | 본인 행만 |
 | `ramen_submissions` | 제보 대기열 `pending/approved/rejected` (+ 한 줄 메모·첨부 사진) | INSERT는 누구나(pending), 승인·반려는 관리자 RPC |
@@ -213,4 +213,4 @@ vercel --prod     # production
 | 배포 사이트에서 관리자 버튼이 안 보임 | v11부터 정상입니다 — `admin_users`에 등록된 계정으로 로그인해야 보입니다 (PIN 0000은 로컬 모드 전용) |
 | 피드백 탭에 "불러오지 못했어요" | `schema.sql`을 다시 실행해 `app_feedback` 테이블·정책이 만들어졌는지 확인 |
 | 저장이 안 됨(토스트 "서버 저장 실패") | RLS 정책/로그인 상태, 브라우저 콘솔과 Supabase **Logs → API** |
-| 137종이 안 보임 | `seed.sql` 실행 여부 |
+| 149종이 안 보임 | `seed.sql` 실행 여부 |
