@@ -2135,7 +2135,7 @@ const RAMEN = [
     taste:{heat:3, salt:4, savor:3, nutty:3, sweet:4, body:3, noodle:2, arom:2},
     price:{bag:null, cup:1800},
     releasedAt:"2022-08",
-    desc:{ko:"떡볶이 양념에 크림과 치즈를 더한 비국물 컵누들. 토마토 대신 고추장을 쓴 한국식 로제 소스가 당면에 진하게 붙고, 소스까지 다 먹어도 165kcal다.",
+    desc:{ko:"떡볶이 양념에 크림과 치즈를 더한 비국물 컵누들. 토마토 대신 고추장을 쓴 한국식 로제 소스가 당면에 진하게 붙고, 소스까지 다 먹어도 165kcal이다.",
           en:"A sauced, no-broth Cup Noodle built on rose tteokbokki: gochujang-based Korean rosé sauce with cream and cheese, 165 kcal with the sauce."},
     points:{
       ko:["고추장+크림의 한국식 로제 소스", "물을 버리고 비벼 먹는 비국물형", "소스까지 다 먹어도 165kcal"],
@@ -2206,10 +2206,10 @@ const RAMEN = [
     taste:{heat:2, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:3},
     price:{bag:null, cup:1650},
     releasedAt:"1989-09",
-    desc:{ko:"1989년 큰사발면 2종과 함께 나온 소고기 국물 사발. 마늘·양파로 낸 얼큰한 우육탕에 큼직한 편육 건더기가 들어, 육개장 사발면 못지않게 시원한 국물이 강점이다.",
+    desc:{ko:"1989년 큰사발면 2종 가운데 하나로 나온 소고기 국물 사발. 마늘·양파로 낸 얼큰한 우육탕에 큼직한 편육 건더기가 들어, 육개장 사발면 못지않게 시원한 국물이 강점이다.",
           en:"One of the first two big bowls from 1989: a beef broth built on garlic and onion, with slab meat in the bowl and a clean, bracing finish."},
     points:{
-      ko:["마늘·양파로 낸 얼큰한 소고기 국물", "큼직한 편육 건더기가 씹힌다", "1989년부터 이어진 큰사발의 원형"],
+      ko:["마늘·양파로 낸 얼큰한 소고기 국물", "큼직한 편육 건더기가 씹힌다", "1989년 큰사발면 2종 가운데 하나"],
       en:["Beef broth sharpened with garlic and onion", "Big pieces of sliced beef to chew", "The original big bowl, sold since 1989"]},
     reviews:[
       {u:"숙취엔라면", s:5, sp:2, t:{ko:"국물이 시원해서 해장으로 육개장보다 이걸 찾아요.",en:"The broth is so clean I pick this over Yukgaejang for a hangover."}},
