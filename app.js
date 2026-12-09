@@ -2762,6 +2762,200 @@ const RAMEN = [
       {u:"신상헌터", s:4, sp:1, t:{ko:"간장 향이 진하고 참기름이 고소해요. 겨울에 먹기 좋은 비빔면이에요.",en:"Deep soy aroma and nutty sesame — a bibimmyeon for winter."}},
       {u:"면치기장인", s:4, sp:1, t:{ko:"건면이라 면발이 탄력 있어요. 뜨거울 때 비벼야 맛있어요.",en:"The air-dried noodle has real bounce; toss it while hot."}},
       {u:"자취요리사", s:3, sp:1, t:{ko:"맛은 깔끔한데 양념이 조금 더 있었으면 해요.",en:"Clean flavour, but I wanted a little more sauce."}}]
+  },
+  {
+    id:"nongshim-gumi", name:{ko:"구미라면축제면",en:"Gumi Ramyun Festival Myeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/nongshim-gumi.jpg",
+    posterFrom:"농심몰 제품컷", tone:"#5B2A86",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:3},
+    price:{bag:1144, cup:null},
+    releasedAt:"2026-11-06",
+    desc:{ko:"2026 구미라면축제를 위해 농심 구미공장이 20만 봉 한정으로 만든 축제 전용 라면. 밀가루를 전량 구미 지역 농가의 우리 밀로 채우고, 소고기장국맛 국물에 표고버섯·당근·청경채를 넣었다. 120g 500kcal·나트륨 1,790mg. 농심몰에서 5봉 5,720원(봉당 1,144원)에 팔았고 축제 현장에서는 5봉 5,000원이었다.",
+          en:"A festival-only ramyun that Nongshim's Gumi plant made in a limited run of 200,000 packs for the 2026 Gumi Ramyun Festival. All of the wheat flour comes from Gumi-area farms; the beef-and-soy broth carries shiitake, carrot and bok choy. 120 g, 500 kcal, 1,790 mg sodium. It sold at ₩5,720 for five packs on Nongshim Mall (₩1,144 each) and ₩5,000 on site."},
+    points:{
+      ko:["밀가루 전량 구미산 우리 밀", "소고기장국맛 국물에 표고·당근·청경채", "20만 봉 한정, 농심몰 5봉 5,720원"],
+      en:["Wheat flour entirely from Gumi", "Beef-soy broth with shiitake, carrot and bok choy", "A 200,000-pack limited run; ₩5,720 for five"]},
+    reviews:[
+      {u:"신상헌터", s:5, sp:2, t:{ko:"구미 축제에서 사 왔는데 국물이 신라면보다 부드럽고 표고 향이 확 올라와요.",en:"Brought it back from the Gumi festival — softer than Shin, with a clear shiitake note."}},
+      {u:"국물파", s:4, sp:2, t:{ko:"우리 밀이라 그런지 면이 담백해요. 고기 국물에 당근·청경채가 씹혀서 좋아요.",en:"The local wheat makes the noodle clean-tasting; carrot and bok choy give it something to chew."}},
+      {u:"면치기장인", s:4, sp:2, t:{ko:"한정판이라 아쉬워요. 정식으로 계속 나오면 좋겠어요.",en:"Shame it is limited — I wish they would keep it."}}]
+  },
+  {
+    id:"nongshim-samgyetang", name:{ko:"삼계탕라면",en:"Samgyetang Ramyun"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/nongshim-samgyetang.jpg",
+    posterFrom:"농심 제품컷(이데일리)", tone:"#E08A1E",
+    taste:{heat:1, salt:3, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:2},
+    price:{bag:null, cup:null},
+    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 출시 예정이고 가격은 아직 공개되지 않았다. 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어가고, 2027년부터 농심몰에서도 판매할 계획이다.",
+          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. Scheduled for 14 December 2026; the price has not been announced. It goes first into about 60 stores in tourist areas such as Myeongdong, Busan and Jeju, with Nongshim Mall to follow in 2027."},
+    points:{
+      ko:["닭 육수에 인삼 향을 더한 삼계탕 국물", "쌀을 넣어 쫄깃하게 만든 면발", "마늘·파·청경채 큼직한 건더기"],
+      en:["Chicken broth with ginseng aroma", "Rice added to the dough for a chewier noodle", "Big garlic, scallion and bok choy pieces"]},
+    reviews:[
+      {u:"보양식러버", s:5, sp:1, t:{ko:"일본에서 사발면으로 먹어보고 반했는데 봉지로 나온다니 기다렸어요.",en:"I fell for the cup version in Japan — I have been waiting for the bag."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"닭 육수라서 맵지 않고 부드러워요. 인삼 향은 은은한 정도예요.",en:"Chicken broth, so no heat and very soft; the ginseng is gentle."}},
+      {u:"면치기장인", s:4, sp:1, t:{ko:"쌀이 들어간 면이 일반 라면보다 부드러워요. 건더기가 크다고 해서 기대돼요.",en:"The rice noodle is softer than usual, and I am curious about the big toppings."}}]
+  },
+  {
+    id:"paldo-zero-bibim", name:{ko:"팔도비빔면 제로슈거",en:"Paldo Bibimmyeon Zero Sugar"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"images/paldo-zerobibim.jpg",
+    posterFrom:"팔도 공식 홈페이지", tone:"#1F8FC4",
+    taste:{heat:3, salt:3, savor:2, nutty:2, sweet:3, body:2, noodle:3, arom:4},
+    price:{bag:995, cup:null},
+    releasedAt:"2025-03-05",
+    desc:{ko:"팔도비빔면의 당류를 0g으로 뺀 버전. 설탕 대신 당알코올(에리스리톨)과 알룰로오스로 단맛을 냈고, 면 중량은 120g으로 오리지널(130g)보다 10g 가볍다. 120g 470kcal·나트륨 1,080mg·당류 0g. 2025년 3월 5일 출시, 이마트 4입 3,980원(봉당 995원).",
+          en:"Paldo Bibimmyeon with the sugars taken out. Sweetness comes from erythritol and allulose instead, and the pack is 120 g — 10 g lighter than the original 130 g. 120 g, 470 kcal, 1,080 mg sodium, 0 g sugars. Released 5 March 2025; ₩3,980 for four at Emart (₩995 each)."},
+    points:{
+      ko:["당류 0g, 알룰로오스·에리스리톨로 단맛", "오리지널보다 10g 가벼운 120g", "120g 470kcal·나트륨 1,080mg"],
+      en:["0 g sugars, sweetened with allulose and erythritol", "120 g — 10 g lighter than the original", "120 g, 470 kcal, 1,080 mg sodium"]},
+    reviews:[
+      {u:"다이어트중", s:4, sp:3, t:{ko:"당이 없는데도 새콤달콤한 맛은 살아 있어요. 면이 조금 가벼워요.",en:"No sugar but the sweet-sour hit is still there; the noodle is a bit lighter."}},
+      {u:"비빔면덕후", s:3, sp:3, t:{ko:"오리지널보다 단맛이 인공적인 느낌이에요. 나트륨은 비슷해요.",en:"The sweetness tastes more artificial than the original; sodium is about the same."}},
+      {u:"여름라면", s:4, sp:3, t:{ko:"설탕 빠진 맛이 어색하지 않아요. 4입 가격이면 자주 살 것 같아요.",en:"The missing sugar is not awkward at all — at that four-pack price I would buy it often."}}]
+  },
+  {
+    id:"paldo-volcano-carbonara", name:{ko:"볼케이노 까르보나라",en:"Volcano Carbonara"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"images/paldo-volcano.jpg",
+    posterFrom:"팔도 공식 홈페이지", tone:"#D9679B",
+    taste:{heat:4, salt:3, savor:4, nutty:3, sweet:3, body:5, noodle:4, arom:3},
+    price:{bag:1600, cup:null},
+    releasedAt:"2025-01-08",
+    desc:{ko:"2019년 국내에서 단종하고 수출용으로만 팔던 볼케이노에 크림소스를 더해 다시 국내에 낸 볶음면. 볶음양파·마늘로 감칠맛을 올리고 숯불그릴향과 간장치킨 풍미를 입혔다. 130g 530kcal·나트륨 1,330mg. 2025년 1월 8일 출시, 개당 1,600원.",
+          en:"Volcano, discontinued in Korea in 2019 and sold only for export, came back with a cream sauce. Grilled onion and garlic lift the savouriness, with a charcoal-grill and soy-chicken edge. 130 g, 530 kcal, 1,330 mg sodium. Released 8 January 2025 at ₩1,600 a pack."},
+    points:{
+      ko:["크림소스로 눌러 낸 매운맛", "볶음양파·마늘의 감칠맛과 숯불향", "130g 530kcal·나트륨 1,330mg"],
+      en:["Cream sauce under the heat", "Grilled onion and garlic with a charcoal edge", "130 g, 530 kcal, 1,330 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"까르보불닭보다 매운맛이 둥글고 크림이 진해요.",en:"The heat is rounder than Carbonara Buldak and the cream is thicker."}},
+      {u:"크림러버", s:5, sp:3, t:{ko:"볶음양파 향이 진해서 파스타 같아요. 소스 양이 넉넉해요.",en:"The grilled onion makes it taste like pasta, and there is plenty of sauce."}},
+      {u:"면치기장인", s:3, sp:4, t:{ko:"맛은 좋은데 기름이 좀 도는 편이에요.",en:"Good flavour, but it can feel a little oily."}}]
+  },
+  {
+    id:"paldo-jjajang-wang", name:{ko:"짜장 왕뚜껑",en:"Jjajang Wangttukkeong"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"jjajang", formats:["cup"],
+    posterUrl:"images/paldo-jjajang-wang.jpg",
+    posterFrom:"팔도 공식 홈페이지", tone:"#5A3A22",
+    taste:{heat:1, salt:4, savor:3, nutty:4, sweet:3, body:4, noodle:3, arom:2},
+    price:{bag:null, cup:1320},
+    desc:{ko:"왕뚜껑의 짜장 버전. 뚜껑에 덜어 먹는 넓은 용기 그대로 춘장 베이스 소스에 감자·양파 건더기를 넣었다. 105g 485kcal·나트륨 1,010mg으로, 같은 왕뚜껑 국물면(110g)보다 나트륨이 낮다. 온라인 단품 확인가 1,320원.",
+          en:"The jjajang version of Wangttukkeong, in the same wide lid-as-bowl cup. A chunjang-based sauce with potato and onion bits: 105 g, 485 kcal, 1,010 mg sodium — less sodium than the soup version (110 g). Around ₩1,320 for a single cup online."},
+    points:{
+      ko:["춘장 베이스에 감자·양파 건더기", "국물 왕뚜껑보다 낮은 나트륨(1,010mg)", "105g 485kcal"],
+      en:["Chunjang sauce with potato and onion", "Lower sodium than the soup version (1,010 mg)", "105 g, 485 kcal"]},
+    reviews:[
+      {u:"짜장성애자", s:4, sp:1, t:{ko:"뚜껑에 덜어 먹으니 짜장이 골고루 비벼져요. 감자 건더기가 좋아요.",en:"The lid-as-bowl makes it easy to mix evenly; the potato bits are a plus."}},
+      {u:"컵라면러", s:3, sp:1, t:{ko:"짜장치고는 짭짤한 편이에요. 물 조절이 중요해요.",en:"On the salty side for jjajang — watch the water."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"계란 노른자 올리면 훨씬 부드러워져요.",en:"An egg yolk on top makes it much softer."}}]
+  },
+  {
+    id:"paldo-jjamppong-wang", name:{ko:"짬뽕 왕뚜껑",en:"Jjamppong Wangttukkeong"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/paldo-jjamppong-wang.jpg",
+    posterFrom:"팔도 공식 홈페이지", tone:"#8E1B12",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{bag:null, cup:1280},
+    desc:{ko:"왕뚜껑의 짬뽕 버전. 화끈한 불맛을 낸 짬뽕 국물에 해물 건더기를 넣었고, 넓은 용기와 뚜껑에 덜어 먹는 구조는 그대로다. 110g 495kcal·나트륨 1,770mg. 롯데마트·컬리 단품 1,280원.",
+          en:"The jjamppong version of Wangttukkeong: a chili-forward, fire-kissed seafood broth with dried seafood bits, in the same wide lid-as-bowl cup. 110 g, 495 kcal, 1,770 mg sodium. ₩1,280 a cup at Lotte Mart and Kurly."},
+    points:{
+      ko:["화끈한 불맛 짬뽕 국물", "뚜껑에 덜어 먹는 넓은 용기", "110g 495kcal·나트륨 1,770mg"],
+      en:["Fire-kissed jjamppong broth", "The wide lid-as-bowl cup", "110 g, 495 kcal, 1,770 mg sodium"]},
+    reviews:[
+      {u:"해물러버", s:4, sp:3, t:{ko:"국물이 얼큰하고 해물 맛이 진해요. 왕뚜껑이라 양도 많아요.",en:"The broth is hot and deeply seafood; the big cup makes it filling."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"맵기는 중간이에요. 불맛은 생각보다 은은해요.",en:"Medium heat; the fire note is subtler than I expected."}},
+      {u:"컵라면러", s:4, sp:3, t:{ko:"1,280원이면 가성비 좋아요. 면이 넓어서 국물이 잘 붙어요.",en:"Good value at ₩1,280; the wide noodle holds the broth well."}}]
+  },
+  {
+    id:"paldo-daewang", name:{ko:"대왕뚜껑",en:"Daewang Ttukkeong"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/paldo-daewang.jpg",
+    posterFrom:"팔도 공식 홈페이지", tone:"#C81E1E",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:null, cup:11980},
+    desc:{ko:"왕뚜껑을 4인분으로 키운 캠핑용 대용량 용기면. 냄비 없이 용기째 끓여 먹고, 볶음김치가 들어 있다. 488g 1,935kcal·나트륨 8,370mg. 정가 11,980원으로 1인분이 약 3,000원이지만 마트 할인가로 더 싸게 팔린다.",
+          en:"Wangttukkeong scaled up to four servings for camping. You boil it in its own container, no pot needed, and it comes with stir-fried kimchi. 488 g, 1,935 kcal, 8,370 mg sodium. List price ₩11,980 — about ₩3,000 a serving — though it sells cheaper on supermarket discounts."},
+    points:{
+      ko:["4인분 488g 대용량", "냄비 없이 용기째 끓이는 캠핑용", "볶음김치가 들어 있다"],
+      en:["Four servings, 488 g", "Boil it in the container — no pot", "Stir-fried kimchi included"]},
+    reviews:[
+      {u:"캠핑요리사", s:5, sp:2, t:{ko:"캠핑에서 4명이 먹기 딱 좋아요. 용기째 끓이니 설거지가 없어요.",en:"Perfect for four at a campsite — no pot means no washing up."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"맛은 왕뚜껑 그대로인데 정가가 세요. 할인할 때 사세요.",en:"Tastes exactly like Wangttukkeong, but the list price is steep — buy it on sale."}},
+      {u:"국물파", s:4, sp:2, t:{ko:"볶음김치가 국물에 풀리면 맛이 확 좋아져요.",en:"Once the stir-fried kimchi melts in, the broth lifts."}}]
+  },
+  {
+    id:"ottogi-wow-gogi", name:{ko:"WOW 고기열라면",en:"WOW Gogi Yeol Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/ottogi-wow-gogi.jpg",
+    posterFrom:"오뚜기 제품컷(이마트 에브리데이)", tone:"#D9271F",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{bag:null, cup:1900},
+    releasedAt:"2025-06-17",
+    desc:{ko:"오뚜기의 새 컵면 브랜드 WOW의 첫 제품. 열라면에 소고기큐브·계란스크램블·청양고추를 넣어 건더기를 키우고 매운맛을 한 단계 올렸다. 80g 355kcal·나트륨 1,600mg. 2025년 6월 17일 출시, 편의점 1,900원.",
+          en:"The first cup from Ottogi's WOW line: Yeol Ramyun with beef cubes, scrambled egg and cheongyang chili, more topping and more heat. 80 g, 355 kcal, 1,600 mg sodium. Released 17 June 2025 at ₩1,900 in convenience stores."},
+    points:{
+      ko:["소고기큐브·계란스크램블·청양고추 건더기", "열라면보다 한 단계 매운맛", "80g 355kcal·나트륨 1,600mg"],
+      en:["Beef cubes, scrambled egg and cheongyang chili", "A notch hotter than Yeol Ramyun", "80 g, 355 kcal, 1,600 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"열라면보다 확실히 맵고 건더기가 많아요. 국물은 깔끔해요.",en:"Definitely hotter than Yeol Ramyun with far more topping; the broth stays clean."}},
+      {u:"컵라면러", s:3, sp:4, t:{ko:"소컵인데 1,900원이라 자주 사기는 어려워요.",en:"It is a small cup at ₩1,900, so it is not an everyday buy."}},
+      {u:"자취요리사", s:4, sp:4, t:{ko:"계란스크램블이 진짜 들어 있어요. 밥 말아 먹기 좋아요.",en:"The scrambled egg is really there — great with rice."}}]
+  },
+  {
+    id:"cj-ssamjang", name:{ko:"텐트 밖은 유럽 쌈장라면",en:"Tent Outside Europe Ssamjang Ramyun"}, brand:{ko:"CJ ENM",en:"CJ ENM"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/cj-ssamjang.jpg",
+    posterFrom:"CJ ENM 제품컷(이마트 에브리데이)", tone:"#B84A24",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:3, body:4, noodle:3, arom:2},
+    price:{bag:1120, cup:null},
+    releasedAt:"2024-11-15",
+    desc:{ko:"예능 '텐트 밖은 유럽'에서 화제가 된 쌈장라면을 이마트가 CJ ENM과 함께 단독 상품으로 낸 것. CJ제일제당 찍장으로 만든 액상스프에 고기와 쌈장을 함께 볶은 듯한 진한 맛을 냈다. 135g, 4입 4,480원(봉당 1,120원). 이마트 오프라인 단독 판매.",
+          en:"The ssamjang ramyun that went viral on the show 'Tent Outside Europe', made into an Emart exclusive with CJ ENM. A liquid sauce built on CJ CheilJedang's ssamjang paste gives it the depth of meat fried with bean paste. 135 g; ₩4,480 for four packs (₩1,120 each), sold only in Emart stores."},
+    points:{
+      ko:["찍장 액상스프의 진한 쌈장 맛", "고기와 쌈장을 볶은 듯한 국물", "이마트 단독 4입 4,480원"],
+      en:["A deep ssamjang flavour from the liquid sauce", "Tastes of meat fried with bean paste", "Emart exclusive; ₩4,480 for four"]},
+    reviews:[
+      {u:"캠핑요리사", s:4, sp:1, t:{ko:"쌈장 향이 진해서 캠핑에서 먹으면 딱이에요. 국물이 밍밍하지 않아요.",en:"The bean-paste aroma is made for camping, and the broth is not thin."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"처음엔 낯선데 자꾸 먹게 돼요. 밥 말아 먹으면 좋아요.",en:"Strange at first, then you keep going back; good over rice."}},
+      {u:"자취요리사", s:3, sp:1, t:{ko:"이마트에만 있어서 사기 불편해요.",en:"Being Emart-only makes it a hassle to buy."}}]
+  },
+  {
+    id:"gs25-omori-kimchizz", name:{ko:"오모리김치즈볶음면",en:"Omori Kimchi Cheese Bokkeum Myeon"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/gs25-omori.jpg",
+    posterFrom:"GS리테일 보도자료 제품컷", tone:"#3B3B3B",
+    taste:{heat:4, salt:4, savor:3, nutty:3, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:null, cup:1950},
+    releasedAt:"2025-06-27",
+    desc:{ko:"GS25 PB 라면 오모리 시리즈의 여덟 번째 스핀오프이자 첫 볶음면. 오모리김치찌개라면에 치즈분말을 더하고 매운맛을 올려 국물 없이 비벼 먹는다. 김치스프에는 오모리 묵은지가 들어간다. 145g 515kcal·나트륨 1,330mg. 2025년 6월 27일 출시, 1,950원.",
+          en:"The eighth Omori spin-off and the first stir-fried one: Omori kimchi stew ramyun with a cheese powder and more heat, mixed without broth. The kimchi sauce carries Omori's aged kimchi. 145 g, 515 kcal, 1,330 mg sodium. Released 27 June 2025 at ₩1,950."},
+    points:{
+      ko:["오모리 시리즈 첫 볶음면", "치즈분말 + 묵은지 김치스프", "145g 515kcal·나트륨 1,330mg"],
+      en:["The first stir-fried Omori", "Cheese powder plus aged-kimchi sauce", "145 g, 515 kcal, 1,330 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"생각보다 매워요. 치즈가 매운맛을 잡아 주는 맛이에요.",en:"Hotter than expected — the cheese reins the heat in."}},
+      {u:"편의점러", s:4, sp:4, t:{ko:"김치가 진짜 씹혀요. 볶음면이라 국물 없이 먹기 좋아요.",en:"Real bits of kimchi to chew; a good no-broth bowl."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"1,950원이라 자주는 못 사요. 1+1 할 때 사 모으세요.",en:"₩1,950 is not an everyday price — stock up on the 1+1."}}]
+  },
+  {
+    id:"paldo-yangban-miyeok", name:{ko:"팔도&양반 미역국라면",en:"Paldo & Yangban Miyeokguk Ramyun"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/paldo-yangban-miyeok.jpg",
+    posterFrom:"롯데마트몰 제품컷", tone:"#7A8A4A",
+    taste:{heat:1, salt:3, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:2},
+    price:{bag:1120, cup:null},
+    releasedAt:"2024-11-14",
+    desc:{ko:"팔도와 동원 '양반'이 손잡고 롯데마트·롯데슈퍼에서 단독 판매하는 미역국 라면. 국산 건미역 8.2%에 백합과 홍합을 더해 시원한 조개 미역국 국물을 냈고, 홍합볼 후레이크가 들어 있다. 110g 450kcal·나트륨 1,780mg, 4입 4,480원(봉당 1,120원).",
+          en:"A miyeokguk ramyun from Paldo and Dongwon's Yangban, sold only at Lotte Mart and Lotte Super. Korean dried seaweed (8.2%) with clam and mussel gives a clean shellfish-seaweed broth, plus mussel-ball flakes. 110 g, 450 kcal, 1,780 mg sodium; ₩4,480 for four packs (₩1,120 each)."},
+    points:{
+      ko:["국산 건미역 8.2%와 백합·홍합", "홍합볼 후레이크가 씹힌다", "롯데마트·롯데슈퍼 단독"],
+      en:["8.2% Korean dried seaweed with clam and mussel", "Mussel-ball flakes to chew", "Lotte Mart and Lotte Super only"]},
+    reviews:[
+      {u:"해장러", s:5, sp:1, t:{ko:"국물이 진짜 미역국이에요. 매운맛이 없어서 아침에 먹기 좋아요.",en:"The broth really is miyeokguk — no heat, so it works for breakfast."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"홍합볼이 씹히는 게 재미있어요. 밥 말아 먹으면 든든해요.",en:"The mussel balls are fun to chew; filling with rice."}},
+      {u:"아이엄마", s:4, sp:1, t:{ko:"아이가 잘 먹어요. 다만 나트륨은 높은 편이라 국물은 조금만.",en:"My kid finishes it, though sodium is high so we leave some broth."}}]
   }
 
 ];
@@ -2884,6 +3078,7 @@ const S = {
   eatBtnOn:["먹어봄","Tried"],
   collectLine:["{done}/{total}종 먹어봄 · {pct}%","{done}/{total} tried · {pct}%"],
   brandLbl:["제조사","Brand"],
+  fmtLbl:["형태","Format"],
   eatSaved:["도감에 기록했어요","Saved to your dex"],
   eatRemoved:["기록에서 뺐어요","Removed from your dex"],
   catSoup:["국물","Soup"],
@@ -3461,7 +3656,7 @@ const store = {lang:"ko", country:"KR", countryPicked:false, reviews:{}, top5:[]
   /* v11: 관리자가 고친 라면 정보(item id -> patch), 개발자에게 온 한마디 */
   itemEdits:{}, feedback:[]};
 const ui = {
-  q:"", filter:"all", brand:"all", sort:"default", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
+  q:"", filter:"all", brand:"all", fmt:"all", sort:"default", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
   priceFmt:"bag", t5q:"", langOpen:false,
   petMemo:null, petDraft:"",
   compareId:"", form:{stars:0, spice:1, taste:null, base:null, touched:false},
@@ -5673,6 +5868,7 @@ function cache() {
   el.q = $("#q"); el.qClear = $("#qClear");
   el.metaLeft = $("#metaLeft"); el.metaRight = $("#metaRight");
   el.brandChips = $("#brandChips"); el.brandLbl = $("#brandLbl"); el.collect = $("#collect");
+  el.fmtChips = $("#fmtChips"); el.fmtLbl = $("#fmtLbl");
   el.sortSel = $("#sortSel"); el.sortLbl = $("#sortLbl");
   el.heroName = $("#heroName"); el.heroLine = $("#heroLine");
   el.heroMeta = $("#heroMeta"); el.heroArt = $("#heroArt");
@@ -5817,6 +6013,24 @@ function renderChips() {
     (ui.filter === f.id) + '">' + esc(t(f.key)) + (f.hot ? '<span class="hot">↑</span>' : '') + (f.eaten ? '<span class="ck" aria-hidden="true">✓</span>' : '') + (f.fav ? '<span class="ck fav-ck" aria-hidden="true">♥</span>' : '') + '</button>'
   ).join("");
   renderBrandChips();
+  renderFmtChips();
+}
+/* v15: 봉지·컵 빠른 필터. 제조사 칩과 같은 줄 모양을 쓰고,
+   칩 이름 옆에 그 형태의 도감 수를 붙여 지금 몇 종인지 바로 보이게 한다. */
+function fmtCount(f) {
+  return RAMEN.filter(r => r.formats.indexOf(f) >= 0).length;
+}
+function renderFmtChips() {
+  if (!el.fmtChips) return;
+  const items = [{id:"all", key:"all", n:RAMEN.length}, {id:"bag", key:"fmtBag", n:fmtCount("bag")},
+                 {id:"cup", key:"fmtCup", n:fmtCount("cup")}];
+  el.fmtChips.innerHTML = items.map(f => {
+    const on = ui.fmt === f.id;
+    return '<button class="chip brand-chip' + (on ? " on" : "") + '" type="button" data-dexfmt="' + f.id +
+      '" aria-pressed="' + on + '">' + esc(t(f.key)) + '<span class="chip-n">' + f.n + '</span></button>';
+  }).join("");
+  if (el.fmtLbl) el.fmtLbl.textContent = t("fmtLbl");
+  if (el.fmtChips.setAttribute) el.fmtChips.setAttribute("aria-label", t("fmtLbl"));
 }
 function renderBrandChips() {
   if (!el.brandChips) return;
@@ -6063,7 +6277,8 @@ function sortList(list) {
 }
 function visibleList() {
   const q = ui.q.trim().toLowerCase();
-  let list = RAMEN.filter(r => matches(r, ui.filter) && (ui.brand === "all" || r.brand.ko === ui.brand));
+  let list = RAMEN.filter(r => matches(r, ui.filter) && (ui.brand === "all" || r.brand.ko === ui.brand)
+    && (ui.fmt === "all" || r.formats.indexOf(ui.fmt) >= 0));
   if (q) {
     list = list.filter(r => {
       const hay = [r.name.ko, r.name.en, r.name[store.lang] || "", r.brand.ko, r.brand.en, r.brand[store.lang] || "",
@@ -7119,6 +7334,14 @@ function wire() {
     if (brandBtn) {
       ui.brand = brandBtn.dataset.brand;
       renderBrandChips();
+      renderList();
+      return;
+    }
+
+    const fmtChip = e.target.closest("[data-dexfmt]");
+    if (fmtChip) {
+      ui.fmt = fmtChip.dataset.dexfmt;
+      renderFmtChips();
       renderList();
       return;
     }

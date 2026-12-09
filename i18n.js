@@ -35,6 +35,7 @@ window.RAMEN_I18N = {
     eatBtnOn:   {zh:"已吃过", ja:"食べた", th:"เคยกิน", vi:"Đã ăn", es:"Probado"},
     collectLine:{zh:"已吃过 {done}/{total} 种 · {pct}%", ja:"{done}/{total}種 食べた · {pct}%", th:"เคยกิน {done}/{total} · {pct}%", vi:"Đã ăn {done}/{total} · {pct}%", es:"{done}/{total} probados · {pct}%"},
     brandLbl:   {zh:"品牌", ja:"メーカー", th:"แบรนด์", vi:"Hãng", es:"Marca"},
+    fmtLbl:     {zh:"包装", ja:"形状", th:"รูปแบบ", vi:"Dạng", es:"Formato"},
     eatSaved:   {zh:"已记录到图鉴", ja:"図鑑に記録しました", th:"บันทึกในสารานุกรมแล้ว", vi:"Đã lưu vào sổ tay", es:"Guardado en tu guía"},
     eatRemoved: {zh:"已从记录中移除", ja:"記録から外しました", th:"นำออกจากบันทึกแล้ว", vi:"Đã xóa khỏi sổ tay", es:"Quitado de tu guía"},
     catSoup:    {zh:"汤面", ja:"スープ", th:"น้ำซุป", vi:"Mì nước", es:"Sopa"},
@@ -515,7 +516,18 @@ window.RAMEN_I18N = {
     "myeolchi-kalguksu":{zh:"鳀鱼刀削面", ja:"煮干しカルグクス", th:"คัลกุกซูปลาเส้น", vi:"Kalguksu cá cơm", es:"Kalguksu de anchoa"},
     "eolkeun-jang-kalguksu":{zh:"香辣大酱刀削面", ja:"辛口ジャンカルグクス", th:"คัลกุกซูจังเผ็ด", vi:"Jang kalguksu cay", es:"Jang kalguksu picante"},
     "wow-saewoo-jjamppong":{zh:"WOW 虾仁炒码面", ja:"WOW エビチャンポン", th:"WOW กุ้งจัมปง", vi:"WOW Jjamppong tôm", es:"WOW Jjamppong de camarón"},
-    "harim-ganjang-bibim":{zh:"Harim 酱油拌面", ja:"ハリム しょうゆビビン麺", th:"ฮาริม บิบิมมยอนซีอิ๊ว", vi:"Harim Bibimmyeon xì dầu", es:"Harim Bibimmyeon de soja"}
+    "harim-ganjang-bibim":{zh:"Harim 酱油拌面", ja:"ハリム しょうゆビビン麺", th:"ฮาริม บิบิมมยอนซีอิ๊ว", vi:"Harim Bibimmyeon xì dầu", es:"Harim Bibimmyeon de soja"},
+    "nongshim-gumi":{zh:"龟尾拉面庆典面", ja:"亀尾ラーメン祭り麺", th:"กูมีราเมนเทศกาล", vi:"Mì lễ hội Gumi", es:"Fideos del festival de Gumi"},
+    "nongshim-samgyetang":{zh:"参鸡汤拉面", ja:"サムゲタンラーメン", th:"ราเมนซัมเกทัง", vi:"Mì Samgyetang", es:"Ramen samgyetang"},
+    "paldo-zero-bibim":{zh:"八道拌面 零糖", ja:"パルドビビン麺 ゼロシュガー", th:"พัลโดบิบิมมยอน ซีโรชูการ์", vi:"Bibimmyeon Paldo không đường", es:"Bibimmyeon Paldo sin azúcar"},
+    "paldo-volcano-carbonara":{zh:"火山培根奶油炒面", ja:"ボルケーノカルボナーラ", th:"บอลเคโนคาร์โบนารา", vi:"Volcano Carbonara", es:"Volcano Carbonara"},
+    "paldo-jjajang-wang":{zh:"炸酱王盖", ja:"チャジャンワントゥッコン", th:"จาจังวันทึกคอง", vi:"Wangttukkeong jjajang", es:"Wangttukkeong jjajang"},
+    "paldo-jjamppong-wang":{zh:"炒码王盖", ja:"チャンポンワントゥッコン", th:"จัมปงวันทึกคอง", vi:"Wangttukkeong jjamppong", es:"Wangttukkeong jjamppong"},
+    "paldo-daewang":{zh:"大王盖", ja:"デワントゥッコン", th:"เทวันทึกคอง", vi:"Daewang Ttukkeong", es:"Daewang Ttukkeong"},
+    "ottogi-wow-gogi":{zh:"WOW 烤肉热拉面", ja:"WOW 肉ヨルラーメン", th:"WOW โกกิยอลราเมน", vi:"WOW Gogi Yeol Ramyun", es:"WOW Gogi Yeol Ramyun"},
+    "cj-ssamjang":{zh:"包饭酱拉面", ja:"サムジャンラーメン", th:"ราเมนซัมจัง", vi:"Mì ssamjang", es:"Ramen ssamjang"},
+    "gs25-omori-kimchizz":{zh:"奥魔力泡菜芝士炒面", ja:"オモリ キムチーズ炒め麺", th:"โอโมริกิมจิชีสบกกึมมยอน", vi:"Omori kimchi cheese bokkeum", es:"Omori kimchi cheese"},
+    "paldo-yangban-miyeok":{zh:"八道&两班海带汤拉面", ja:"パルド&両班 わかめスープラーメン", th:"พัลโด&ยังบันราเมนซุปสาหร่าย", vi:"Mì canh rong biển Paldo & Yangban", es:"Ramen de sopa de algas Paldo & Yangban"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -523,6 +535,8 @@ window.RAMEN_I18N = {
     "삼양":   {zh:"三养", ja:"三養", th:"ซัมยาง", vi:"Samyang", es:"Samyang"},
     "팔도":   {zh:"八道", ja:"パルド", th:"พัลโด", vi:"Paldo", es:"Paldo"},
     "풀무원": {zh:"圃美多", ja:"プルムウォン", th:"พุลมูวอน", vi:"Pulmuone", es:"Pulmuone"},
-    "하림":   {zh:"Harim", ja:"ハリム", th:"ฮาริม", vi:"Harim", es:"Harim"}
+    "하림":   {zh:"Harim", ja:"ハリム", th:"ฮาริม", vi:"Harim", es:"Harim"},
+    "CJ ENM": {zh:"CJ ENM", ja:"CJ ENM", th:"CJ ENM", vi:"CJ ENM", es:"CJ ENM"},
+    "GS25":   {zh:"GS25", ja:"GS25", th:"GS25", vi:"GS25", es:"GS25"}
   }
 };

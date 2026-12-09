@@ -1094,6 +1094,8 @@ svg{display:block}
 .brand-chip{font-size:11px;padding:6px 11px;color:var(--muted)}
 .brand-chip.on{color:#fff}
 .chip .ck{margin-left:4px;font-weight:900;font-size:10px}
+.chip .chip-n{margin-left:4px;font-size:9.5px;font-weight:800;opacity:.6;letter-spacing:0}
+.brand-chip.on .chip-n{opacity:.85}
 .collect{margin:8px 18px 0}
 .c-fav{font-size:9.5px;font-weight:900;color:#C43A45;background:#FDEDEF;border:1px solid #F4CDD1;border-radius:999px;padding:1.5px 6px;white-space:nowrap}
 .sortrow{display:flex;align-items:center;justify-content:flex-end;gap:7px;margin:8px 18px 0}
