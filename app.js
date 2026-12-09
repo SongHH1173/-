@@ -3202,6 +3202,8 @@ Object.assign(S, {
 /* ---------- v14 찜 · 정렬 문구 ---------- */
 Object.assign(S, {
   fFav:["찜한 것만","Favorites only"],
+  priceUnknown:["미공개","TBA"],
+  priceUnknownNote:["공식 판매가가 아직 공개되지 않아 가격 비교를 잠시 쉽니다.","No official price has been published yet, so price comparison is skipped."],
   favBtn:["찜","Save"],
   favBtnOn:["찜함","Saved"],
   favSaved:["찜한 라면에 담았어요","Added to favorites"],
@@ -6635,12 +6637,13 @@ function clearOlyHistory() {
 
 /* ---------- render: detail sheet ---------- */
 function priceBlockHTML(item) {
+  const anyPrice = item.formats.some(f => !!item.price[f]);
   const fmtVals = item.formats.map(f => '<span class="cv">' + esc(t(f === "cup" ? "fmtCup" : "fmtBag")) +
-    ' <b>' + money(item.price[f]) + '</b></span>').join("");
+    ' <b>' + (item.price[f] ? money(item.price[f]) : esc(t("priceUnknown"))) + '</b></span>').join("");
   let s = '<div class="price-card">';
   s += '<div class="conv"><div><div class="conv-k">' + esc(t("priceConv")) + '</div>' +
     '<div class="conv-fmt">' + fmtVals + '</div></div></div>';
-  s += '<div class="rrp">' + INFO + '<p>' + esc(t("rrpNote")) + '</p></div>';
+  s += '<div class="rrp">' + INFO + '<p>' + esc(t(anyPrice ? "rrpNote" : "priceUnknownNote")) + '</p></div>';
   item.formats.forEach(f => {
     const offs = offersFor(item, f);
     if (!offs.length) return;

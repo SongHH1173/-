@@ -418,6 +418,8 @@ window.RAMEN_I18N = {
     simTitle:   {zh:"如果你喜欢这款", ja:"これが好きなら", th:"ถ้าชอบอันนี้", vi:"Nếu bạn thích món này", es:"Si te gusta este"},
     simSub:     {zh:"口味指标接近的其他拉面。", ja:"味の指標が近い別のラーメンです。", th:"ราเมนอื่นที่คะแนนรสใกล้กัน", vi:"Loại khác có chỉ số vị gần giống.", es:"Otros con perfil de sabor parecido."},
     fFav:       {zh:"只看收藏", ja:"お気に入りだけ", th:"เฉพาะที่ถูกใจ", vi:"Chỉ mục yêu thích", es:"Solo favoritos"},
+    priceUnknown:{zh:"未公开", ja:"未公開", th:"ยังไม่เปิดเผย", vi:"Chưa công bố", es:"Sin publicar"},
+    priceUnknownNote:{zh:"官方售价尚未公布，暂时跳过价格比较。", ja:"公式の販売価格がまだ公開されていないため、価格比較はお休みです。", th:"ยังไม่เปิดเผยราคาขายอย่างเป็นทางการ จึงข้ามการเทียบราคา", vi:"Chưa có giá bán chính thức nên tạm bỏ qua so sánh giá.", es:"Aún no hay precio oficial, así que se omite la comparación."},
     favBtn:     {zh:"收藏", ja:"お気に入り", th:"ถูกใจ", vi:"Yêu thích", es:"Favorito"},
     favBtnOn:   {zh:"已收藏", ja:"お気に入り済み", th:"ถูกใจแล้ว", vi:"Đã yêu thích", es:"En favoritos"},
     favSaved:   {zh:"已加入收藏", ja:"お気に入りに追加しました", th:"เพิ่มในรายการถูกใจแล้ว", vi:"Đã thêm vào yêu thích", es:"Añadido a favoritos"},

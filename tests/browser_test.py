@@ -159,6 +159,11 @@ def run_local(browser, base):
                                                "e => e.length") == 1)
     check("신제품 배지 v14 (하림 간장비빔면)", page.eval_on_selector_all('#grid [data-open="harim-ganjang-bibim"] .p-new',
                                                           "e => e.length") == 1)
+    page.click('#grid [data-open="harim-ganjang-bibim"]')
+    page.wait_for_selector("#sheet.open")
+    price_txt = page.inner_text("#priceWrap")
+    check("가격 미공개 표시", "미공개" in price_txt and "0원" not in price_txt, price_txt[:80])
+    page.click(".d-close")
     page.screenshot(path=os.path.join(SHOTS, "ramen-local-dex.png"))
 
     # v13: 제조사 필터 + 먹어본 라면 기록
