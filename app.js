@@ -2537,7 +2537,233 @@ const RAMEN = [
       {u:"국물파", s:5, sp:1, t:{ko:"국물이 진하고 고소해요. 소금은 직접 맞춰야 해요.",en:"Rich and nutty; you salt it yourself."}},
       {u:"숙취엔라면", s:4, sp:1, t:{ko:"해장으로 좋아요. 파 넣으면 진짜 곰탕 같아요.",en:"Good hangover food; scallion makes it taste like real gomtang."}},
       {u:"맵찔이", s:3, sp:1, t:{ko:"순한데 좀 밍밍해요. 후추를 뿌리면 좋아요.",en:"Mild but a bit flat; pepper helps."}}]
+  },
+  {
+    id:"jin-slight", name:{ko:"진라면 약간매운맛",en:"Jin Ramyun Slightly Spicy"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20260526/1781062125302S4k4g.vbk6w2q6c50j.jpg",
+    posterFrom:"오뚜기몰", tone:"#6E4B9E",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:2, body:3, noodle:3, arom:2},
+    price:{bag:790, cup:1380},
+    releasedAt:"2025-09-01",
+    desc:{ko:"진라면 순한맛의 사골 국물과 매운맛의 칼칼함을 반씩 섞은 중간 맛. 후추 향을 덜어내 매운맛이 자극적이지 않고, 120g 510kcal·나트륨 1,760mg이다. 2025년 5월 한정판으로 나왔다가 그해 9월 정식이 됐고, 2026년 6월 용기면과 컵면이 붙었다.",
+          en:"The middle ground between Jin Ramyun Mild's beef-bone broth and Spicy's chili kick. Pepper aroma is dialled back so the heat stays gentle; 120 g, 510 kcal, 1,760 mg sodium. A May 2025 limited release that went regular that September, with cup and big-cup versions added in June 2026."},
+    points:{
+      ko:["순한맛 사골 국물에 매운맛의 칼칼함을 더한 균형","후추 향을 덜어 매운맛이 자극적이지 않다","120g 510kcal·나트륨 1,760mg, 2026년 용기·컵면 추가"],
+      en:["Beef-bone broth balanced with the spicy version's chili edge","Less pepper aroma, so the heat stays gentle","120 g, 510 kcal, 1,760 mg sodium; cup versions added in 2026"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:2, t:{ko:"진매가 세다고 느껴질 때 딱 중간이에요. 국물은 순한맛 쪽이에요.",en:"Exactly the middle when regular Jin feels too hot; the broth leans mild."}},
+      {u:"자취요리사", s:5, sp:2, t:{ko:"후추 향이 없어서 계란 풀어도 국물이 깔끔해요.",en:"No pepper aroma, so the broth stays clean even with egg."}},
+      {u:"맵찔이", s:4, sp:3, t:{ko:"매운 거 못 먹는데 이건 끝까지 먹을 수 있어요.",en:"I cannot do spice, but I can finish this one."}}]
+  },
+  {
+    id:"noodlefit-yuk", name:{ko:"누들핏 육개장사발면맛",en:"Noodle Fit Yukgaejang Sabal"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202609/f3c2fe6262455fba559b6b958b970daf.jpg",
+    posterFrom:"농심몰", tone:"#1F5FA8",
+    taste:{heat:2, salt:4, savor:3, nutty:1, sweet:1, body:2, noodle:2, arom:2},
+    price:{bag:null, cup:1650},
+    desc:{ko:"건면으로 만든 저칼로리 누들핏 라인의 육개장사발면맛. 35.5g에 125kcal로, 육개장 특유의 얼큰한 소고기 국물과 파·고기 건더기는 그대로 살렸다. 끓는 물만 부으면 되는 컵라면이다.",
+          en:"The yukgaejang-sabal flavour of Nongshim's air-dried, low-calorie Noodle Fit line: 35.5 g and 125 kcal, keeping the spicy beef broth and scallion bits. Just add hot water."},
+    points:{
+      ko:["35.5g·125kcal 소용량","육개장 특유의 얼큰한 소고기 국물","가는 건면이라 금방 불지만 국물은 진하다"],
+      en:["A 35.5 g, 125 kcal small cup","The spicy beef broth of yukgaejang","Thin air-dried noodles soften fast, but the broth stays rich"]},
+    reviews:[
+      {u:"다이어트중", s:5, sp:2, t:{ko:"125kcal인데 국물이 진해서 밤에 먹어도 죄책감이 덜해요.",en:"Only 125 kcal but the broth is rich — easier to justify at night."}},
+      {u:"숙취엔라면", s:4, sp:2, t:{ko:"해장으로 가볍게 먹기 좋아요. 면이 적어서 아쉽긴 해요.",en:"A light hangover bowl; I just wish there were more noodles."}},
+      {u:"컵라면러", s:3, sp:2, t:{ko:"맛은 육개장인데 양이 진짜 적어요. 간식용이에요.",en:"Tastes like yukgaejang, but the portion is a snack."}}]
+  },
+  {
+    id:"noodlefit-kimchi", name:{ko:"누들핏 김치사발면맛",en:"Noodle Fit Kimchi Sabal"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202609/4def09b8effec75e63953114e6f92d68.jpg",
+    posterFrom:"농심몰", tone:"#C62B33",
+    taste:{heat:3, salt:4, savor:3, nutty:1, sweet:2, body:2, noodle:2, arom:3},
+    price:{bag:null, cup:1650},
+    desc:{ko:"누들핏 라인의 김치사발면맛. 37.5g에 130kcal로 김치의 새콤하고 얼큰한 맛을 살렸고, 가는 건면이라 조리 시간이 짧다. 국물까지 마시는 컵라면을 가볍게 즐기려는 쪽에 맞춘 구성이다.",
+          en:"The kimchi-sabal flavour of the Noodle Fit line: 37.5 g and 130 kcal, with kimchi's sour heat and thin air-dried noodles that cook fast. Built for a lighter cup you still drink to the bottom."},
+    points:{
+      ko:["37.5g·130kcal 소용량","김치의 새콤함과 얼큰함을 살린 국물","가는 건면이라 3분이면 충분하다"],
+      en:["A 37.5 g, 130 kcal small cup","Sour and spicy kimchi broth","Thin air-dried noodles are done in about three minutes"]},
+    reviews:[
+      {u:"다이어트중", s:4, sp:3, t:{ko:"김치찌개 국물 같은 맛이에요. 양은 진짜 적어요.",en:"Tastes like kimchi-jjigae broth. The portion is tiny."}},
+      {u:"컵라면러", s:5, sp:3, t:{ko:"밤에 가볍게 먹기 딱이에요. 국물이 생각보다 진해요.",en:"Perfect for a light late-night bowl; richer than expected."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"김치 향은 좋은데 면이 너무 금방 불어요.",en:"Good kimchi aroma, but the noodles go soft very fast."}}]
+  },
+  {
+    id:"noodlefit-udon", name:{ko:"누들핏 튀김우동맛",en:"Noodle Fit Tempura Udon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202609/a88a8af4afe0b744f24bb411628ebbcf.jpg",
+    posterFrom:"농심몰", tone:"#8A6A2F",
+    taste:{heat:1, salt:3, savor:3, nutty:1, sweet:2, body:2, noodle:2, arom:2},
+    price:{bag:null, cup:1650},
+    desc:{ko:"누들핏 라인의 튀김우동맛. 35.5g에 130kcal로 다시마·가쓰오부시의 맑은 우동 국물과 튀김 건더기를 담았다. 매운맛이 거의 없어 아이부터 매운 것을 못 먹는 어른까지 먹기 좋다.",
+          en:"The tempura-udon flavour of Noodle Fit: 35.5 g and 130 kcal, with a clear kelp and bonito broth plus tempura bits. Practically no heat, so it suits children and anyone avoiding spice."},
+    points:{
+      ko:["35.5g·130kcal 소용량","다시마·가쓰오부시의 맑은 우동 국물","매운맛이 거의 없어 부담이 적다"],
+      en:["A 35.5 g, 130 kcal small cup","Clear kelp and bonito udon broth","Almost no heat"]},
+    reviews:[
+      {u:"맵찔이", s:5, sp:1, t:{ko:"거의 안 매워서 좋아요. 우동 국물이 진짜 우동 같아요.",en:"Hardly spicy, and the broth really tastes like udon."}},
+      {u:"야식탐험가", s:4, sp:1, t:{ko:"튀김 건더기가 생각보다 쫀득해요. 양은 적어요.",en:"The tempura bits are chewier than expected. Small portion."}},
+      {u:"컵라면러", s:3, sp:1, t:{ko:"맛은 좋은데 130kcal라 그런지 확실히 가벼워요.",en:"Good flavour, but at 130 kcal it feels light."}}]
+  },
+  {
+    id:"nongshim-big-bowl", name:{ko:"농심라면 큰사발면",en:"Nongshim Ramyun Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202510/63c14aab19c8b65a9fc1eb31d4f0fea2.jpg",
+    posterFrom:"농심몰", tone:"#B7331F",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:3},
+    price:{bag:null, cup:1760},
+    releasedAt:"2025-10-27",
+    desc:{ko:"1975년 '형님 먼저, 아우 먼저' 광고로 유명했던 농심라면을 창립 60주년에 되살린 봉지면을, 2025년 10월 27일 큰사발면으로 낸 제품. 국산 소고기와 쌀로 낸 깊고 얼큰한 국물에 95g 430kcal, 전자레인지 조리도 된다.",
+          en:"The 1975 Nongshim Ramyun — famous for its 'older brother first' ad — was revived for the company's 60th anniversary, then turned into this big bowl on 27 October 2025. Deep, spicy broth built on Korean beef and rice; 95 g, 430 kcal, microwave-friendly."},
+    points:{
+      ko:["국산 소고기와 쌀로 낸 깊고 얼큰한 국물","95g 430kcal, 전자레인지 조리 가능","1975년 농심라면 패키지 일러스트를 재해석"],
+      en:["Deep, spicy broth from Korean beef and rice","95 g, 430 kcal, microwave-friendly","A rework of the 1975 Nongshim Ramyun package art"]},
+    reviews:[
+      {u:"국물파", s:5, sp:2, t:{ko:"봉지 농심라면 국물이 그대로예요. 진하고 깔끔해요.",en:"The bag version's broth, intact — deep and clean."}},
+      {u:"추억의맛", s:4, sp:2, t:{ko:"옛날 농심라면 생각나네요. 면이 쫄깃해요.",en:"Takes me back; the noodles are nicely chewy."}},
+      {u:"컵라면러", s:4, sp:2, t:{ko:"전자레인지로 끓이면 확실히 낫습니다.",en:"Microwaving it really does make a difference."}}]
+  },
+  {
+    id:"yukgaejang-big", name:{ko:"육개장 큰사발",en:"Yukgaejang Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202407/6e74e56826c728d046c12dd3f90cfeb4.jpg",
+    posterFrom:"농심몰", tone:"#1B3E8F",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:2, arom:3},
+    price:{bag:null, cup:1650},
+    desc:{ko:"1982년 사발면의 원조로 꼽히는 육개장 사발면의 큰 컵 버전. 110g으로 늘린 양에 소고기·고사리·파 건더기를 넣었고, 얇은 면발과 얼큰한 국물은 그대로다.",
+          en:"The big-cup version of Yukgaejang Sabal, the 1982 cup that started the sabal line. It scales up to 110 g with beef, fernbrake and scallion bits, keeping the thin noodles and spicy broth."},
+    points:{
+      ko:["110g으로 늘어난 든든한 양","소고기·고사리·파 건더기","1982년 사발면 원조의 얇은 면과 얼큰한 국물"],
+      en:["A filling 110 g portion","Beef, fernbrake and scallion bits","The original sabal's thin noodle and spicy broth"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:3, t:{ko:"큰사발이라 국물까지 든든해요. 해장 끝.",en:"Big enough to finish the broth — hangover solved."}},
+      {u:"컵라면러", s:4, sp:3, t:{ko:"사발면보다 면이 많아서 좋아요. 맛은 같아요.",en:"More noodles than the small sabal, same taste."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"매운맛은 약한 편이에요. 국물은 진해요.",en:"Heat is on the mild side; the broth is rich."}}]
+  },
+  {
+    id:"myeolchi-kalguksu-cup", name:{ko:"멸치칼국수사발",en:"Myeolchi Kalguksu Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202407/6e14e671d1bb35267afd43ecba6b0ca9.jpg",
+    posterFrom:"농심몰", tone:"#C9D43A",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:3, noodle:3, arom:2},
+    price:{bag:null, cup:1870},
+    desc:{ko:"멸치칼국수의 사발면 버전. 75g으로 줄인 양에 국산 멸치와 다시마로 낸 맑은 국물, 납작한 칼국수면을 그대로 담았다. 매운맛 없이 담백하게 먹는 컵라면이다.",
+          en:"The cup version of Myeolchi Kalguksu: a smaller 75 g portion with the same clear anchovy-and-kelp broth and flat kalguksu noodles. A clean, no-heat cup."},
+    points:{
+      ko:["75g 소용량 사발면","국산 멸치·다시마의 맑은 국물","납작한 칼국수면, 매운맛 없음"],
+      en:["A 75 g cup portion","Clear broth from Korean anchovy and kelp","Flat kalguksu noodles, no heat"]},
+    reviews:[
+      {u:"국물파", s:5, sp:1, t:{ko:"봉지 멸치칼국수 국물이 그대로예요. 양이 적어서 아쉬워요.",en:"The bag version's broth, intact — I just want more of it."}},
+      {u:"컵라면러", s:4, sp:1, t:{ko:"출출할 때 딱이에요. 면이 부드러워요.",en:"Just right for a small hunger; the noodles are soft."}},
+      {u:"아이엄마", s:4, sp:1, t:{ko:"아이가 잘 먹어요. 매운맛이 없어서 좋아요.",en:"My kid finishes it; no heat is a plus."}}]
+  },
+  {
+    id:"neoguri-soon", name:{ko:"순한 너구리",en:"Neoguri Mild"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202407/c69e03285adb39c076e95af2e964bf54.jpg",
+    posterFrom:"농심몰", tone:"#E0A21A",
+    taste:{heat:1, salt:3, savor:3, nutty:2, sweet:2, body:3, noodle:5, arom:1},
+    price:{bag:1150, cup:null},
+    desc:{ko:"너구리의 매운맛을 덜어낸 순한 버전. 해물 국물과 굵고 넓적한 면은 그대로 두고 고추의 자극만 줄여, 매운맛을 못 먹는 사람도 같은 식감을 즐길 수 있다.",
+          en:"Neoguri with the chili pulled back. The seafood broth and thick, wide noodle stay; only the bite goes, so anyone avoiding spice gets the same texture."},
+    points:{
+      ko:["고추 자극을 덜어낸 순한 해물 국물","굵고 넓적한 면의 씹는 맛은 그대로","매운맛을 못 먹는 사람도 같은 그릇을 쓸 수 있다"],
+      en:["A mild seafood broth with the chili toned down","The same thick, wide, chewy noodle","One pot works for people who avoid spice"]},
+    reviews:[
+      {u:"아이엄마", s:5, sp:1, t:{ko:"아이가 너구리 면을 좋아하는데 매운맛은 못 먹어서 이걸 샀어요.",en:"My kid loves the noodle but not the heat, so this is perfect."}},
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"속이 편해요. 국물은 살짝 밍밍하지만 면이 좋아요.",en:"Easy on the stomach; the broth is a little thin, but the noodle wins."}},
+      {u:"맵찔이", s:5, sp:1, t:{ko:"드디어 너구리를 편하게 먹어요.",en:"Finally I can eat Neoguri without bracing."}}]
+  },
+  {
+    id:"neoguri-angry", name:{ko:"앵그리 너구리",en:"Angry Neoguri"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202607/6d9316a503476c37e971a23cebe48963.jpg",
+    posterFrom:"농심몰", tone:"#2A2A2A",
+    taste:{heat:5, salt:4, savor:4, nutty:2, sweet:3, body:4, noodle:5, arom:4},
+    price:{bag:1300, cup:null},
+    desc:{ko:"포장에 '3배 더 매운맛'을 내건 너구리. 121g으로 오리지널보다 조금 늘었고, 굵은 면과 해물 국물 위에 청양고추 계열의 매운맛을 얹었다. 매운맛 표시가 포장 전면에 크게 들어가 있다.",
+          en:"Neoguri with 'three times the heat' on the pack. At 121 g it is slightly bigger than the original, layering cheongyang-style chili over the thick noodle and seafood broth."},
+    points:{
+      ko:["포장에 적힌 '3배 더 매운맛'","청양고추 계열의 앞서는 매운맛","121g, 굵은 면과 해물 국물은 그대로"],
+      en:["'Three times hotter' on the package","Cheongyang-style chili up front","121 g, with the thick noodle and seafood broth intact"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"너구리가 이렇게 매울 수 있다는 게 신기해요. 국물은 진해요.",en:"Wild that Neoguri can be this hot; the broth stays rich."}},
+      {u:"숙취엔라면", s:4, sp:5, t:{ko:"아침에 먹으면 확 깨요. 국물은 다 못 마셨어요.",en:"Wakes you right up; I could not finish the broth."}},
+      {u:"해물러버", s:3, sp:4, t:{ko:"매운맛이 해물 맛을 좀 덮어요. 면은 좋아요.",en:"The heat covers the seafood a bit; the noodle is great."}}]
+  },
+  {
+    id:"myeolchi-kalguksu", name:{ko:"멸치칼국수",en:"Myeolchi Kalguksu"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202407/43ca7196e499b3d4df9f870b488ad7f9.jpg",
+    posterFrom:"농심몰", tone:"#7A9A2E",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:3, noodle:3, arom:2},
+    price:{bag:1000, cup:null},
+    desc:{ko:"국산 멸치와 다시마로 낸 맑은 칼국수 국물에 납작한 칼국수면을 넣은 봉지라면. 98g 335kcal·나트륨 1,790mg으로, 매운맛 없이 국물과 면의 담백함으로 가는 쪽이다.",
+          en:"A bag ramyun of flat kalguksu noodles in a clear broth built on Korean anchovy and kelp. 98 g, 335 kcal, 1,790 mg sodium — no heat, all clean broth and noodle."},
+    points:{
+      ko:["국산 멸치·다시마의 맑은 국물","납작한 칼국수면의 부드러운 식감","98g 335kcal·나트륨 1,790mg, 매운맛 없음"],
+      en:["Clear broth from Korean anchovy and kelp","Soft, flat kalguksu noodles","98 g, 335 kcal, 1,790 mg sodium; no heat"]},
+    reviews:[
+      {u:"국물파", s:5, sp:1, t:{ko:"멸치 국물이 진짜 국숫집 국물 같아요. 김치만 있으면 완벽.",en:"The anchovy broth tastes like a noodle shop. Kimchi and it is perfect."}},
+      {u:"아이엄마", s:5, sp:1, t:{ko:"아이가 매운 걸 못 먹어서 자주 먹여요. 면이 부드러워요.",en:"My kid cannot do spice, so we eat this often; the noodles are soft."}},
+      {u:"면치기장인", s:3, sp:1, t:{ko:"맛은 좋은데 면이 금방 불어서 빨리 먹어야 해요.",en:"Good flavour, but the noodles soften fast — eat quickly."}}]
+  },
+  {
+    id:"eolkeun-jang-kalguksu", name:{ko:"얼큰 장칼국수",en:"Spicy Jang Kalguksu"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"https://nongshimmall.com/web/product/big/202610/447b1e677249b67637f6ca2c0623f88d.jpg",
+    posterFrom:"농심몰", tone:"#A83A22",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{bag:1530, cup:null},
+    desc:{ko:"된장 베이스의 장칼국수에 고추를 더해 얼큰하게 만든 봉지라면. 103g 365kcal·나트륨 1,610mg으로, 구수한 장 맛과 칼칼한 국물이 함께 온다. 납작한 면에 국물이 잘 붙는다.",
+          en:"A doenjang-based jang kalguksu made spicy with chili. 103 g, 365 kcal, 1,610 mg sodium: savoury fermented-bean depth and a chili edge together, with flat noodles that hold the broth."},
+    points:{
+      ko:["된장 베이스에 고추를 더한 얼큰한 국물","구수함과 칼칼함이 같이 온다","103g 365kcal·나트륨 1,610mg"],
+      en:["Doenjang base with added chili","Savoury depth and a chili edge together","103 g, 365 kcal, 1,610 mg sodium"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"장 맛이 진하고 매운맛이 뒤에 와요. 국물이 끝까지 따뜻해요.",en:"Deep bean-paste flavour with heat behind it; the broth stays warm to the end."}},
+      {u:"숙취엔라면", s:4, sp:3, t:{ko:"해장으로 좋아요. 면이 납작해서 국물을 잘 머금어요.",en:"Good hangover bowl; the flat noodles soak up the broth."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"파 넣고 끓이면 진짜 장칼국수 같아요.",en:"Add scallion and it tastes like real jang kalguksu."}}]
+  },
+  {
+    id:"wow-saewoo-jjamppong", name:{ko:"WOW 새우진짬뽕",en:"WOW Shrimp Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"https://cdn.otokimall.com/data/product/detail/20250609/1754631411635bcyZQ.t4kmzg0tts8k.jpg",
+    posterFrom:"오뚜기몰", tone:"#D24A2A",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{bag:null, cup:1900},
+    releasedAt:"2025-06-17",
+    desc:{ko:"오뚜기의 WOW 컵면 라인에서 진짬뽕에 통새우·게맛살·건양배추를 넣은 제품. 80g 360kcal·나트륨 1,600mg으로, 새우 분말까지 더해 해물 맛을 진하게 냈다. 2025년 6월 17일 출시, 편의점 기준 1,900원.",
+          en:"Ottogi's WOW cup line puts whole shrimp, crab stick and dried cabbage into Jin Jjamppong. 80 g, 360 kcal, 1,600 mg sodium, with shrimp powder deepening the seafood flavour. Released 17 June 2025 at ₩1,900."},
+    points:{
+      ko:["통새우·게맛살·건양배추 건더기","새우 분말로 진하게 낸 해물 국물","80g 360kcal·나트륨 1,600mg, 1,900원"],
+      en:["Whole shrimp, crab stick and dried cabbage","Seafood broth deepened with shrimp powder","80 g, 360 kcal, 1,600 mg sodium, ₩1,900"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:3, t:{ko:"건더기가 진짜 많아요. 새우가 통으로 들어 있어요.",en:"Really generous toppings — a whole shrimp in there."}},
+      {u:"컵라면러", s:4, sp:3, t:{ko:"가격은 좀 있지만 건더기 값은 해요.",en:"It costs more, but the toppings earn it."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"맵기는 중간이에요. 국물이 해물 맛으로 진해요.",en:"Medium heat; the broth is deep with seafood."}}]
+  },
+  {
+    id:"harim-ganjang-bibim", name:{ko:"하림 간장비빔면",en:"Harim Ganjang Bibimmyeon"}, brand:{ko:"하림",en:"Harim"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"images/harim-ganjang-bibim.jpg",
+    posterFrom:"하림 보도자료 제품컷", tone:"#7A2B20",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:2, body:3, noodle:4, arom:1},
+    price:{bag:null, cup:null},
+    releasedAt:"2026-12-08",
+    desc:{ko:"고추장 대신 특제 간장에 양파·마늘·참기름을 더한 따뜻한 비빔면. 닭 육수로 반죽한 건면을 삶아 찬물에 헹구지 않고 물만 버린 뒤 소스를 비벼 먹는다. 139g 530kcal·나트륨 1,280mg, 2026년 12월 8일 출시.",
+          en:"A warm bibimmyeon built on a soy-sauce base with onion, garlic and sesame oil instead of gochujang. The chicken-broth air-dried noodles are boiled, drained (no cold rinse) and tossed warm. 139 g, 530 kcal, 1,280 mg sodium; released 8 December 2026."},
+    points:{
+      ko:["찬물에 헹구지 않고 따뜻하게 비비는 조리","닭 육수로 반죽한 건면","139g 530kcal·나트륨 1,280mg"],
+      en:["Tossed warm — no cold-water rinse","Air-dried noodles kneaded with chicken broth","139 g, 530 kcal, 1,280 mg sodium"]},
+    reviews:[
+      {u:"신상헌터", s:4, sp:1, t:{ko:"간장 향이 진하고 참기름이 고소해요. 겨울에 먹기 좋은 비빔면이에요.",en:"Deep soy aroma and nutty sesame — a bibimmyeon for winter."}},
+      {u:"면치기장인", s:4, sp:1, t:{ko:"건면이라 면발이 탄력 있어요. 뜨거울 때 비벼야 맛있어요.",en:"The air-dried noodle has real bounce; toss it while hot."}},
+      {u:"자취요리사", s:3, sp:1, t:{ko:"맛은 깔끔한데 양념이 조금 더 있었으면 해요.",en:"Clean flavour, but I wanted a little more sauce."}}]
   }
+
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -2973,6 +3199,21 @@ Object.assign(S, {
     "Prices are prototype samples; links open overseas store searches. Real prices and shipping differ."]
 });
 
+/* ---------- v14 찜 · 정렬 문구 ---------- */
+Object.assign(S, {
+  fFav:["찜한 것만","Favorites only"],
+  favBtn:["찜","Save"],
+  favBtnOn:["찜함","Saved"],
+  favSaved:["찜한 라면에 담았어요","Added to favorites"],
+  favRemoved:["찜에서 뺐어요","Removed from favorites"],
+  favLine:["찜 {n}종","{n} saved"],
+  sortLbl:["정렬","Sort"],
+  sortDefault:["기본순","Default"],
+  sortPrice:["가격 낮은 순","Lowest price"],
+  sortRating:["평점 높은 순","Top rated"],
+  sortHeat:["맵기 순","Spiciest"]
+});
+
 /* ---------- v11 간편 제보 · 관리자 편집 · 개발자 피드백 문구 ---------- */
 Object.assign(S, {
   rpSub:["사진 한 장이나 한 줄이면 충분해요. 자세한 내용은 아는 만큼만 밑에서 채워 주세요.",
@@ -3062,6 +3303,7 @@ const CAT = {soup:"catSoup", stir:"catStir", mix:"catMix", jjajang:"catJjajang"}
 const FILTERS = [
   {id:"all", key:"all"},
   {id:"eaten", key:"eatenOnly", eaten:true},
+  {id:"fav", key:"fFav", fav:true},
   {id:"new", key:"fNew"},
   {id:"soup", key:"fSoup"},
   {id:"stir", key:"fStir"},
@@ -3081,6 +3323,26 @@ const EAT = (() => {
 function saveEat() { try { localStorage.setItem(EAT_KEY, JSON.stringify(EAT)); } catch (e) {} }
 const isEaten = id => !!EAT[id];
 const eatenCount = () => RAMEN.filter(r => !!EAT[r.id]).length;
+/* ---------- 찜 (v14) ----------
+   리뷰·TOP5·먹어봄과 별개로 '나중에 사 볼' 라면만 모은다.
+   마찬가지로 기기 저장 전용 키를 따로 둔다. */
+const FAV_KEY = "ramenDex:fav:v1";
+const FAV = (() => {
+  try {
+    const o = JSON.parse(localStorage.getItem(FAV_KEY) || "{}");
+    return (o && typeof o === "object" && !Array.isArray(o)) ? o : {};
+  } catch (e) { return {}; }
+})();
+function saveFav() { try { localStorage.setItem(FAV_KEY, JSON.stringify(FAV)); } catch (e) {} }
+const isFav = id => !!FAV[id];
+const favCount = () => RAMEN.filter(r => !!FAV[r.id]).length;
+/* 도감 정렬 (v14) */
+const SORTS = [
+  {id:"default", key:"sortDefault"},
+  {id:"price", key:"sortPrice"},
+  {id:"rating", key:"sortRating"},
+  {id:"heat", key:"sortHeat"}
+];
 /* 제조사 칩은 도감에 많이 담긴 순서로 */
 const BRANDS = (() => {
   const out = [];
@@ -3197,7 +3459,7 @@ const store = {lang:"ko", country:"KR", countryPicked:false, reviews:{}, top5:[]
   /* v11: 관리자가 고친 라면 정보(item id -> patch), 개발자에게 온 한마디 */
   itemEdits:{}, feedback:[]};
 const ui = {
-  q:"", filter:"all", brand:"all", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
+  q:"", filter:"all", brand:"all", sort:"default", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
   priceFmt:"bag", t5q:"", langOpen:false,
   petMemo:null, petDraft:"",
   compareId:"", form:{stars:0, spice:1, taste:null, base:null, touched:false},
@@ -4272,6 +4534,7 @@ function tasteDiffers(a, b) {
 /* ---------- icons & illustration ---------- */
 const FLAME = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.1c0 0-6.7 6.7-6.7 12a6.7 6.7 0 0 0 13.4 0C18.7 8.8 12 2.1 12 2.1Zm0 7c0 0-2.9 3.1-2.9 5.4a2.9 2.9 0 0 0 5.8 0c0-2.3-2.9-5.4-2.9-5.4Z"/></svg>';
 const XICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const HEART = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.4 4.7 13a4.8 4.8 0 0 1 0-6.8 4.8 4.8 0 0 1 6.8 0l.5.5.5-.5a4.8 4.8 0 0 1 6.8 0 4.8 4.8 0 0 1 0 6.8L12 20.4Z"/></svg>';
 const GLOBE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 2.6 15 0 18-2.6-3-2.6-15.5 0-18Z"/></svg>';
 const INFO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>';
 const CHEV = '<svg class="chev" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
@@ -5408,6 +5671,7 @@ function cache() {
   el.q = $("#q"); el.qClear = $("#qClear");
   el.metaLeft = $("#metaLeft"); el.metaRight = $("#metaRight");
   el.brandChips = $("#brandChips"); el.brandLbl = $("#brandLbl"); el.collect = $("#collect");
+  el.sortSel = $("#sortSel"); el.sortLbl = $("#sortLbl");
   el.heroName = $("#heroName"); el.heroLine = $("#heroLine");
   el.heroMeta = $("#heroMeta"); el.heroArt = $("#heroArt");
   el.heroKicker = $("#heroKicker"); el.heroView = $("#heroView"); el.heroShuffle = $("#heroShuffle");
@@ -5520,6 +5784,7 @@ function renderChrome() {
   });
   renderLangUI();
   renderSegs();
+  renderSort();
   renderAdminBadge();
   if (el.reportSheet && el.reportSheet.classList.contains("open")) renderReport();
   if (el.adminSheet && el.adminSheet.classList.contains("open")) renderAdminShell();
@@ -5547,7 +5812,7 @@ function renderSegs() {
 function renderChips() {
   el.chips.innerHTML = FILTERS.map(f =>
     '<button class="chip' + (ui.filter === f.id ? " on" : "") + '" type="button" data-filter="' + f.id + '" aria-pressed="' +
-    (ui.filter === f.id) + '">' + esc(t(f.key)) + (f.hot ? '<span class="hot">↑</span>' : '') + (f.eaten ? '<span class="ck" aria-hidden="true">✓</span>' : '') + '</button>'
+    (ui.filter === f.id) + '">' + esc(t(f.key)) + (f.hot ? '<span class="hot">↑</span>' : '') + (f.eaten ? '<span class="ck" aria-hidden="true">✓</span>' : '') + (f.fav ? '<span class="ck fav-ck" aria-hidden="true">♥</span>' : '') + '</button>'
   ).join("");
   renderBrandChips();
 }
@@ -5563,12 +5828,21 @@ function renderBrandChips() {
   if (el.brandLbl) el.brandLbl.textContent = t("brandLbl");
   if (el.brandChips.setAttribute) el.brandChips.setAttribute("aria-label", t("brandLbl"));
 }
+function renderSort() {
+  if (!el.sortSel) return;
+  el.sortSel.innerHTML = SORTS.map(s =>
+    '<option value="' + s.id + '"' + (ui.sort === s.id ? " selected" : "") + '>' + esc(t(s.key)) + '</option>'
+  ).join("");
+  if (el.sortLbl) el.sortLbl.textContent = t("sortLbl");
+  el.sortSel.setAttribute("aria-label", t("sortLbl"));
+}
 function renderCollect() {
   if (!el.collect) return;
-  const total = RAMEN.length, done = eatenCount();
+  const total = RAMEN.length, done = eatenCount(), saved = favCount();
   const pct = total ? Math.round(done / total * 100) : 0;
   el.collect.innerHTML = '<div class="c-line"><span class="c-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
-    '<span class="c-txt">' + esc(t("collectLine").replace("{done}", done).replace("{total}", total).replace("{pct}", pct)) + '</span></div>';
+    '<span class="c-txt">' + esc(t("collectLine").replace("{done}", done).replace("{total}", total).replace("{pct}", pct)) + '</span>' +
+    (saved ? '<span class="c-fav" aria-live="polite">' + esc(t("favLine").replace("{n}", saved)) + '</span>' : '') + '</div>';
 }
 function renderRankChips() {
   if (!el.rankChips) return;
@@ -5764,7 +6038,26 @@ function matches(item, f) {
   if (f === "stir") return item.cat === "stir" || item.cat === "mix";
   if (f === "jjajang") return item.cat === "jjajang";
   if (f === "eaten") return isEaten(item.id);
+  if (f === "fav") return isFav(item.id);
   return true;
+}
+function sortList(list) {
+  if (ui.sort === "price") {
+    return list.slice().sort((a, b) => {
+      const pa = cheapest(a), pb = cheapest(b);
+      if (!pa && !pb) return 0;
+      if (!pa) return 1;
+      if (!pb) return -1;
+      return (pa.unit - pb.unit) || (avgOf(b) - avgOf(a));
+    });
+  }
+  if (ui.sort === "rating") {
+    return list.slice().sort((a, b) => (avgOf(b) - avgOf(a)) || (b.taste.heat - a.taste.heat));
+  }
+  if (ui.sort === "heat") {
+    return list.slice().sort((a, b) => (b.taste.heat - a.taste.heat) || (avgOf(b) - avgOf(a)));
+  }
+  return list;
 }
 function visibleList() {
   const q = ui.q.trim().toLowerCase();
@@ -5779,6 +6072,8 @@ function visibleList() {
   }
   if (ui.filter === "hot") {
     list = list.slice().sort((a, b) => (b.taste.heat - a.taste.heat) || (avgOf(b) - avgOf(a)));
+  } else {
+    list = sortList(list);
   }
   return list;
 }
@@ -5789,8 +6084,10 @@ function renderList() {
   } else {
     el.grid.innerHTML = list.map((item, i) => {
       const rs = allReviews(item), mine = mineOf(item.id).length, best = cheapest(item), r5 = top5Rank(item.id);
-      return '<div class="card' + (isEaten(item.id) ? " eaten" : "") + '" role="button" tabindex="0" data-open="' + item.id + '" style="animation-delay:' + (i * 16) + 'ms">' +
+      return '<div class="card' + (isEaten(item.id) ? " eaten" : "") + (isFav(item.id) ? " fav" : "") + '" role="button" tabindex="0" data-open="' + item.id + '" style="animation-delay:' + (i * 16) + 'ms">' +
         '<span class="card-art">' + posterHTML(item, {cls:"card-poster"}) +
+          '<button class="card-fav' + (isFav(item.id) ? " on" : "") + '" type="button" data-fav="' + item.id + '" aria-pressed="' +
+            (isFav(item.id) ? "true" : "false") + '" aria-label="' + esc(t(isFav(item.id) ? "favBtnOn" : "favBtn")) + '">' + HEART + '</button>' +
           '<button class="card-t5' + (r5 ? " on" : "") + '" type="button" data-t5toggle="' + item.id + '" aria-pressed="' +
             (r5 ? "true" : "false") + '" aria-label="' + esc(t(r5 ? "t5SheetAt" : "t5SheetAdd").replace("{n}", r5)) + '">' +
             (r5 ? r5 : "★") + '</button>' +
@@ -6438,7 +6735,7 @@ function renderSheet(keepDraft) {
           '<span class="tag tag-brand">' + esc(nm(item.brand)) + '</span>' +
           '<span class="tag tag-cat">' + esc(t(CAT[item.cat])) + '</span>' +
         '</div>' +
-        '<div class="d-t5">' + t5SheetBtn(item) + eatSheetBtn(item) + '</div>' +
+        '<div class="d-t5">' + t5SheetBtn(item) + eatSheetBtn(item) + favSheetBtn(item) + '</div>' +
         '<div class="d-rate">' + starRow(avg) + '<span class="num">' + fm(avg) + '</span>' +
           '<span style="color:#D5D8DE">·</span><span>' + rs.length + t("reviewUnit") + '</span></div>' +
       '</div>' +
@@ -6493,6 +6790,20 @@ function toggleEat(id) {
   renderList();
   if (openId === id) renderSheet(true);
   toast(t(EAT[id] ? "eatSaved" : "eatRemoved"));
+}
+function favSheetBtn(item) {
+  const on = isFav(item.id);
+  return '<button class="fav-sheetbtn' + (on ? " on" : "") + '" type="button" data-fav="' + item.id +
+    '" aria-pressed="' + (on ? "true" : "false") + '">' + HEART + esc(t(on ? "favBtnOn" : "favBtn")) + '</button>';
+}
+function toggleFav(id) {
+  if (!find(id)) return;
+  if (FAV[id]) delete FAV[id];
+  else FAV[id] = 1;
+  saveFav();
+  renderList();
+  if (openId === id) renderSheet(true);
+  toast(t(FAV[id] ? "favSaved" : "favRemoved"));
 }
 function paintForm() {
   $$("[data-star]", el.sheetInner).forEach(b => { b.classList.toggle("on", Number(b.dataset.star) <= ui.form.stars); });
@@ -6794,6 +7105,8 @@ function wire() {
     const chip = e.target.closest("[data-filter]");
     if (chip) {
       ui.filter = chip.dataset.filter;
+      /* 맵기 순 칩은 자체적으로 정렬하므로 정렬 선택은 기본으로 돌린다 */
+      if (ui.filter === "hot" && ui.sort !== "default") { ui.sort = "default"; renderSort(); }
       renderChips();
       renderList();
       return;
@@ -6809,6 +7122,9 @@ function wire() {
 
     const eatBtn = e.target.closest("[data-eat]");
     if (eatBtn) { toggleEat(eatBtn.dataset.eat); return; }
+
+    const favBtn = e.target.closest("[data-fav]");
+    if (favBtn) { toggleFav(favBtn.dataset.fav); return; }
 
     const t5t = e.target.closest("[data-t5toggle]");
     if (t5t) { toggleTop5(t5t.dataset.t5toggle); return; }
@@ -6894,6 +7210,13 @@ function wire() {
   el.q.addEventListener("input", () => {
     ui.q = el.q.value;
     el.qClear.hidden = !el.q.value;
+    renderList();
+  });
+
+  if (el.sortSel) el.sortSel.addEventListener("change", () => {
+    ui.sort = SORTS.some(s => s.id === el.sortSel.value) ? el.sortSel.value : "default";
+    /* 정렬을 직접 고르면 맵기 순 필터는 풀어, 화면의 정렬 라벨과 실제 순서를 맞춘다 */
+    if (ui.sort !== "default" && ui.filter === "hot") { ui.filter = "all"; renderChips(); }
     renderList();
   });
 
@@ -7060,7 +7383,7 @@ function wire() {
     if (e.key === "Escape" && el.fbSheet && el.fbSheet.classList.contains("open")) closeFb();
     if ((e.key === "Enter" || e.key === " ") && e.target && e.target.closest) {
       const card = e.target.closest("[data-open]");
-      if (card && card.dataset && card.dataset.open && !e.target.closest("[data-t5toggle]")) {
+      if (card && card.dataset && card.dataset.open && !e.target.closest("[data-t5toggle]") && !e.target.closest("[data-fav]")) {
         e.preventDefault(); openDetail(card.dataset.open);
       }
       const pkOpen = e.target.closest("[data-pkopen]");

@@ -407,6 +407,12 @@ svg{display:block}
 .t5-chip i{font-style:normal;color:var(--gold2);font-weight:900}
 .t5-flag{display:inline-flex;align-items:center;gap:2px;font-size:8.5px;font-weight:900;color:#8A5A17;
   background:#FCF2DC;border:1px solid #F1DFB8;border-radius:5px;padding:1px 4px}
+.card-fav{position:absolute;top:3px;right:3px;z-index:6;width:21px;height:21px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.9);background:rgba(255,255,255,.96);color:#8F959F;
+  display:grid;place-items:center;cursor:pointer;padding:0;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.card-fav svg{width:11px;height:11px}
+.card-fav.on{background:#FFF0F1;color:#D9414C;border-color:#F6C9CD}
+.card-fav:active{transform:scale(.9)}
 .card-t5{position:absolute;right:3px;bottom:3px;z-index:5;width:25px;height:25px;border-radius:50%;
   border:1px solid rgba(255,255,255,.85);background:rgba(255,255,255,.94);color:#B9BDC4;
   font-size:11.5px;font-weight:900;line-height:1;display:grid;place-items:center;cursor:pointer;padding:0;
@@ -1089,6 +1095,11 @@ svg{display:block}
 .brand-chip.on{color:#fff}
 .chip .ck{margin-left:4px;font-weight:900;font-size:10px}
 .collect{margin:8px 18px 0}
+.c-fav{font-size:9.5px;font-weight:900;color:#C43A45;background:#FDEDEF;border:1px solid #F4CDD1;border-radius:999px;padding:1.5px 6px;white-space:nowrap}
+.sortrow{display:flex;align-items:center;justify-content:flex-end;gap:7px;margin:8px 18px 0}
+.sortrow-lbl{font-size:10.5px;font-weight:800;color:var(--muted2);letter-spacing:.1px}
+.sortsel{appearance:none;-webkit-appearance:none;border:1px solid var(--line2);border-radius:999px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E") no-repeat right 9px center;background-size:9px;padding:5px 24px 5px 10px;font:inherit;font-size:10.5px;font-weight:800;color:var(--ink2);cursor:pointer}
+.sortsel:focus-visible{outline:2px solid #3B6FD4;outline-offset:2px}
 .collect .c-line{display:flex;align-items:center;gap:8px}
 .c-bar{position:relative;flex:1 1 auto;height:5px;border-radius:999px;background:#EDEAE3;overflow:hidden}
 .c-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#E0492D,#F2A33C);transition:width .35s ease}
@@ -1101,3 +1112,11 @@ svg{display:block}
 .eat-sheetbtn.on{background:#FFF3E4;border-color:#F3D3AE;color:#B4561B}
 .eat-sheetbtn.on .ck{color:#E08A1E}
 .eat-sheetbtn:active{transform:scale(.97)}
+.fav-sheetbtn{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line2);background:#fff;
+  border-radius:999px;padding:6px 11px;font-size:11px;font-weight:800;color:var(--ink2);cursor:pointer}
+.fav-sheetbtn svg{width:11px;height:11px;color:#C3C7CE}
+.fav-sheetbtn.on{background:#FFF0F1;border-color:#F4CDD1;color:#C43A45}
+.fav-sheetbtn.on svg{color:#D9414C}
+.fav-sheetbtn:active{transform:scale(.97)}
+.fav-ck{color:#D9414C}
+.chip.on .fav-ck{color:#FFD1D3}
