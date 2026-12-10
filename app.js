@@ -7460,6 +7460,7 @@ function setLang(l) {
   renderChips();
   renderHero();
   renderList();
+  renderRecent();
   renderRank();
   renderPetition();
   renderPrice();
