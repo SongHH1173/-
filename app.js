@@ -2096,8 +2096,8 @@ const RAMEN = [
   {
     id:"ottogi-cupnoodle-spicy", name:{ko:"컵누들 매콤한맛",en:"Cup Noodle Spicy"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
-    posterUrl:"https://www.otoki.com/images/prd/brand05/cup_noodle1.png",
-    posterFrom:"오뚜기 공식 홈페이지", posterFit:"contain", tone:"#F0C22E",
+    posterUrl:"images/cupnoodle-spicy.jpg",
+    posterFrom:"오뚜기 판매처 제품컷", posterFit:"contain", tone:"#F0C22E",
     taste:{heat:3, salt:4, savor:3, nutty:1, sweet:1, body:2, noodle:2, arom:3},
     price:{bag:null, cup:1400},
     desc:{ko:"밀가루 대신 감자·녹두 당면을 쓴 120kcal 국물 컵라면. 2004년에 나온 국내 첫 당면 용기면으로, 매콤한 스프에 당면이 탱글하게 풀린다.",
@@ -2113,8 +2113,8 @@ const RAMEN = [
   {
     id:"ottogi-cupnoodle-udon", name:{ko:"컵누들 우동맛",en:"Cup Noodle Udon"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
-    posterUrl:"https://www.otoki.com/images/prd/brand05/cup_noodle9.png",
-    posterFrom:"오뚜기 공식 홈페이지", posterFit:"contain", tone:"#E9B93B",
+    posterUrl:"images/cupnoodle-udon.jpg",
+    posterFrom:"오뚜기 판매처 제품컷", posterFit:"contain", tone:"#E9B93B",
     taste:{heat:1, salt:3, savor:3, nutty:2, sweet:1, body:2, noodle:2, arom:2},
     price:{bag:null, cup:1500},
     desc:{ko:"컵누들 라인에서 가장 담백한 우동맛. 가쓰오부시 향이 도는 맑은 국물에 당면이 들어가, 매운 라면 사이에서 쉬어 가는 한 컵이다.",
@@ -2130,8 +2130,8 @@ const RAMEN = [
   {
     id:"ottogi-cupnoodle-rose", name:{ko:"컵누들 로제맛",en:"Cup Noodle Rosé"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"mix", formats:["cup"],
-    posterUrl:"https://www.otoki.com/images/prd/brand05/cup_noodle6.png",
-    posterFrom:"오뚜기 공식 홈페이지", posterFit:"contain", tone:"#E2705D",
+    posterUrl:"images/cupnoodle-rose.jpg",
+    posterFrom:"오뚜기 판매처 제품컷", posterFit:"contain", tone:"#E2705D",
     taste:{heat:3, salt:4, savor:3, nutty:3, sweet:4, body:3, noodle:2, arom:2},
     price:{bag:null, cup:1800},
     releasedAt:"2022-08",
@@ -2451,8 +2451,8 @@ const RAMEN = [
   {
     id:"wang-rabokki", name:{ko:"왕뚜껑 국물라볶이",en:"Wangttukkeong Rabokki"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"stir", formats:["cup"],
-    posterUrl:"https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809695257919.jpg",
-    posterFrom:"CU 편의점", posterFit:"contain", tone:"#F2A81D",
+    posterUrl:"images/wang-rabokki.jpg",
+    posterFrom:"이마트 판매처 제품컷", posterFit:"contain", tone:"#F2A81D",
     taste:{heat:3, salt:4, savor:3, nutty:2, sweet:4, body:3, noodle:3, arom:3},
     price:{bag:null, cup:2000},
     releasedAt:"2026-02-25",
@@ -2982,10 +2982,10 @@ const RAMEN = [
     posterUrl:"images/segyeong-beef.jpg",
     posterFrom:"세븐일레븐 보도자료 제품컷", posterFit:"contain", tone:"#6B4A32",
     taste:{heat:3, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:3900},
     releasedAt:"2026-12-16",
-    desc:{ko:"놀면 시리즈 2탄으로 2026년 12월 16일 출시하는 소고기 육개장 칼면. 큼직한 소고기와 숙주·대파를 넣은 특대 동결건조 블록에 두툼하고 쫄깃한 칼국수 면을 썼고, 표고버섯·양배추·대파·청경채 등 채소 건더기를 일반 라면의 두 배로 넣었다. 성시경이 원재료 배합과 10여 차례 블라인드 테스트에 참여했다. 가격은 출시 시점까지 공개되지 않았다.",
-          en:"The second Nolmyeon, out on 16 December 2026: a beef yukgaejang with kalguksu noodles. An extra-large freeze-dried block of beef, bean sprouts and scallion comes with thick, chewy knife-cut noodles and twice the usual vegetable garnish (shiitake, cabbage, scallion, bok choy). Sung Si-kyung took part in the ingredient blend and about ten blind tastings. The price had not been announced."},
+    desc:{ko:"놀면 시리즈 2탄으로 2026년 12월 16일 출시하는 소고기 육개장 칼면. 큼직한 소고기와 숙주·대파를 넣은 특대 동결건조 블록에 두툼하고 쫄깃한 칼국수 면을 썼고, 표고버섯·양배추·대파·청경채 등 채소 건더기를 일반 라면의 두 배로 넣었다. 성시경이 원재료 배합과 10여 차례 블라인드 테스트에 참여했다. 가격은 3,900원이다.",
+          en:"The second Nolmyeon, out on 16 December 2026: a beef yukgaejang with kalguksu noodles. An extra-large freeze-dried block of beef, bean sprouts and scallion comes with thick, chewy knife-cut noodles and twice the usual vegetable garnish (shiitake, cabbage, scallion, bok choy). Sung Si-kyung took part in the ingredient blend and about ten blind tastings. It sells for ₩3,900."},
     points:{
       ko:["특대 동결건조 블록의 소고기·숙주·대파","두툼한 칼국수 면","채소 건더기 일반 라면의 2배"],
       en:["Extra-large block of beef, sprouts and scallion","Thick kalguksu-style noodles","Twice the usual vegetable garnish"]},
@@ -3155,6 +3155,201 @@ const RAMEN = [
       {u:"김치덕후", s:5, sp:3, t:{ko:"묵은지 맛이 진짜 나요. 편의점 라면 중에 제일 자주 사요.",en:"Real aged-kimchi depth — my most-bought convenience cup."}},
       {u:"해장러", s:4, sp:3, t:{ko:"짭짤하고 얼큰해요. 국물은 남기는 게 좋아요.",en:"Salty and hot; better to leave some broth."}},
       {u:"국물파", s:4, sp:3, t:{ko:"마늘 향이 강해서 호불호가 갈릴 수 있어요. 저는 좋아요.",en:"The garlic is strong — divisive, but I love it."}}]
+  },
+  {
+    id:"nongshim-bokkeum-neoguri", name:{ko:"볶음너구리",en:"Bokkeum Neoguri (Stir-fried)"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"images/bokkeum-neoguri.jpg",
+    posterFrom:"농심몰 제품컷", posterFit:"contain", tone:"#C0242B",
+    taste:{heat:3, salt:4, savor:4, nutty:3, sweet:3, body:4, noodle:5, arom:3},
+    price:{bag:1325, cup:null},
+    releasedAt:"2026-10-27",
+    desc:{ko:"2017년 나왔다가 2024년 단종된 볶음너구리가 2026년 10월 27일 한정 수량으로 돌아왔다. 너구리 특유의 굵고 쫄깃한 면에 홍합·오징어 해물 풍미와 매콤한 볶음 소스를 더했고, 재출시판은 해물 풍미와 매운맛을 더 강하게 다듬었다. 물 600ml에 면과 후레이크를 5분 끓인 뒤 물을 5큰술만 남기고 스프와 조미유를 넣어 30초 볶는다. 130g 580kcal·나트륨 1,360mg, 4입 5,300원(봉당 1,325원). 150만 봉이 한 달 만에 소진될 것으로 예상되자 농심이 2027년부터 연중 판매로 전환했다.",
+          en:"Bokkeum Neoguri, launched in 2017 and discontinued in 2024, came back on 27 October 2026 in a limited run. Neoguri's thick, chewy noodle gets a clam-and-squid seafood savour and a spicy stir-fry sauce, both pushed harder in this re-release. Boil the noodle and flakes in 600 ml of water for five minutes, leave about five spoons of water, then stir in the sauce and seasoned oil for 30 seconds. 130 g, 580 kcal, 1,360 mg sodium; ₩5,300 for four (₩1,325 each). Nongshim made it a year-round product from 2027 after the 1.5 million packs sold out fast."},
+    points:{
+      ko:["2017년 출시·2024년 단종 뒤 한정 재출시","홍합·오징어 해물 풍미와 매콤한 볶음 소스","130g 580kcal·나트륨 1,360mg"],
+      en:["Back after a 2017 launch and 2024 discontinuation","Clam and squid savour with a spicy stir-fry sauce","130 g, 580 kcal, 1,360 mg sodium"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:3, t:{ko:"너구리 면발에 해물 향이 진해요. 국물 없이 볶아 먹으니 더 진합니다.",en:"The Neoguri noodle carries real seafood aroma — richer without the broth."}},
+      {u:"면치기장인", s:4, sp:3, t:{ko:"물 5큰술만 남기는 게 핵심이에요. 4입 5,300원이면 자주 사게 돼요.",en:"Leaving five spoons of water is the trick; ₩5,300 for four is an easy repeat buy."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"칼칼한 정도는 중간이에요. 불닭보다 훨씬 순합니다.",en:"Medium heat — far gentler than Buldak."}}]
+  },
+  {
+    id:"nongshim-mayo-neoguri", name:{ko:"매콤마요 볶음너구리 큰사발면",en:"Spicy Mayo Bokkeum Neoguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/mayo-neoguri.jpg",
+    posterFrom:"세븐일레븐 제품컷", posterFit:"contain", tone:"#E86A9A",
+    taste:{heat:3, salt:4, savor:4, nutty:4, sweet:3, body:4, noodle:5, arom:3},
+    price:{bag:null, cup:1900},
+    releasedAt:"2026-11-25",
+    desc:{ko:"볶음너구리 브랜드의 첫 신제품으로 2026년 11월 25일 나온 큰사발면. 훈연한 할라피뇨인 치폴레의 매운맛에 마요네즈의 고소함을 더했고, 너구리 캐릭터 모양 어묵과 오징어·홍합 해물 베이스, 미역이 들어간다. 물을 따로 버리지 않고 전자레인지로 조리해 소스가 자작하게 남는 방식이다. 106g 445kcal·나트륨 1,140mg, 편의점 1,900원(12월 한 달 2+1 행사로 개당 1,267원).",
+          en:"The first new product under the Bokkeum Neoguri name, out on 25 November 2026 as a big bowl. Smoked jalapeño chipotle heat meets the savouriness of mayonnaise, with a Neoguri-shaped fishcake, a squid-and-clam seafood base and seaweed. Cook it in the microwave without draining so a little sauce stays behind. 106 g, 445 kcal, 1,140 mg sodium; ₩1,900 at convenience stores (₩1,267 each in the December 2+1 deal)."},
+    points:{
+      ko:["치폴레 매운맛 + 마요네즈 고소함","너구리 캐릭터 모양 어묵","106g 445kcal·나트륨 1,140mg"],
+      en:["Chipotle heat with mayonnaise richness","A Neoguri-shaped fishcake","106 g, 445 kcal, 1,140 mg sodium"]},
+    reviews:[
+      {u:"마요덕후", s:5, sp:3, t:{ko:"마요가 진짜 들어 있어서 부드러워요. 매운맛은 은근히 올라옵니다.",en:"Real mayo makes it creamy, and the heat builds quietly."}},
+      {u:"편의점러", s:4, sp:3, t:{ko:"전자레인지로 돌리면 소스가 자작하게 남아 좋아요. 2+1이라 자주 사요.",en:"Microwaving leaves just enough sauce; the 2+1 makes it a habit."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"치폴레 향이 호불호 갈릴 수 있어요. 저는 마요가 조금 과했어요.",en:"The chipotle is divisive, and the mayo was a little much for me."}}]
+  },
+  {
+    id:"paldo-bibim-blue", name:{ko:"팔도비빔면 더블루",en:"Paldo Bibimmyeon The Blue"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"images/bibim-blue.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#1D4E9E",
+    taste:{heat:3, salt:3, savor:3, nutty:2, sweet:4, body:3, noodle:4, arom:3},
+    price:{bag:1360, cup:null},
+    releasedAt:"2026-03-06",
+    desc:{ko:"팔도비빔면이 2026년 3월 내놓은 신제품. 오리지널보다 두꺼운 중면을 써 씹는 맛을 살렸고, 태양초 순창고추장에 8가지 과채 원물을 배합한 액상스프에 꽈리고추로 깔끔한 매운맛을 더했다. 쪽파·마늘·김 토핑이 별첨돼 향과 고소함을 채운다. 135g 535kcal·나트륨 1,340mg, 4입 5,440원(봉당 1,360원).",
+          en:"Paldo Bibimmyeon's March 2026 release. A medium-thick noodle replaces the original thin one for more chew, and the liquid sauce blends sun-dried Sunchang gochujang with eight fruits and vegetables, with a clean kick from green chili. Scallion, garlic and seaweed toppings come separately. 135 g, 535 kcal, 1,340 mg sodium; ₩5,440 for four (₩1,360 each)."},
+    points:{
+      ko:["오리지널보다 두꺼운 중면","순창고추장 + 8가지 과채 원물","쪽파·마늘·김 토핑 별첨"],
+      en:["Medium-thick noodle instead of the thin original","Sunchang gochujang with eight fruits and vegetables","Scallion, garlic and seaweed toppings on the side"]},
+    reviews:[
+      {u:"비빔면덕후", s:5, sp:3, t:{ko:"면이 두꺼워서 씹는 맛이 확실해요. 토핑까지 넣으면 향이 좋아요.",en:"The thicker noodle really chews, and the toppings lift the aroma."}},
+      {u:"여름라면", s:4, sp:3, t:{ko:"꽈리고추 매운맛이 깔끔해요. 오리지널보다 덜 달아요.",en:"Green-chili heat is clean, and it is less sweet than the original."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"맛은 좋은데 4입 5,440원은 오리지널보다 비싸요.",en:"Tasty, but ₩5,440 for four costs more than the original."}}]
+  },
+  {
+    id:"harim-yuni-jajang", name:{ko:"더미식 유니자장면",en:"The Misik Yuni Jajangmyeon"}, brand:{ko:"하림",en:"Harim"},
+    cat:"jjajang", formats:["bag"],
+    posterUrl:"images/yuni-jajang.jpg",
+    posterFrom:"이마트 판매처 제품컷", posterFit:"contain", tone:"#7A2B20",
+    taste:{heat:1, salt:4, savor:5, nutty:4, sweet:4, body:5, noodle:4, arom:2},
+    price:{bag:3990, cup:null},
+    releasedAt:"2022-04-22",
+    desc:{ko:"하림의 프리미엄 브랜드 더미식이 장인라면에 이어 2022년 4월 내놓은 2인용 자장면. 검정 춘장이 아닌 황갈색 전통춘장만 직화로 볶아 깊은 풍미를 냈고, 굴소스·치킨스톡·돈골육수로 감칠맛을 더했다. 국내산 돼지고기·양파·감자를 곱게 갈아 넣은 유니소스가 60.5%(돼지고기 12%·볶음춘장 6%) 들어가고, 닭육수와 야채육수로 반죽한 중화풍 튀김면을 쓴다. 297g 735kcal·나트륨 1,630mg, 2입 7,980원(1봉 3,990원).",
+          en:"The two-serving jajangmyeon Harim's premium The Misik brand launched in April 2022 after its artisan ramyun. Only yellow-brown traditional chunjang is roasted over fire — no black bean paste — with oyster sauce, chicken stock and pork-bone broth for depth. A 'yuni' sauce of finely ground Korean pork, onion and potato makes up 60.5% (pork 12%, roasted chunjang 6%), and the fried Chinese-style noodle is kneaded with chicken and vegetable stock. 297 g, 735 kcal, 1,630 mg sodium; ₩7,980 for two (₩3,990 each)."},
+    points:{
+      ko:["황갈색 전통춘장만 직화로 볶은 소스","유니소스 60.5%(돼지고기 12%)","닭육수·야채육수 반죽 요자이멘, 297g 735kcal"],
+      en:["Only traditional yellow chunjang, roasted over fire","60.5% yuni sauce, 12% Korean pork","Noodle kneaded with chicken and vegetable stock; 297 g, 735 kcal"]},
+    reviews:[
+      {u:"짜장성애자", s:5, sp:1, t:{ko:"춘장을 직화로 볶아서 향이 다릅니다. 고기가 진짜 씹혀요.",en:"Roasting the chunjang changes the aroma completely, and you can chew the pork."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"2인분 7,980원이라 비싸지만 맛은 값어치 해요. 소스 데워서 비비면 더 좋아요.",en:"₩7,980 for two is steep, but it delivers; warm the sauce before tossing."}},
+      {u:"면치기장인", s:4, sp:1, t:{ko:"면이 꼬불하고 쫄깃해요. 다만 라면이라기보다 즉석 자장면에 가까워요.",en:"Springy, curly noodle — closer to an instant jajangmyeon than a ramyun."}}]
+  },
+  {
+    id:"ottogi-mayo-jjajang", name:{ko:"콕콕콕 마요짜장볶이",en:"Kokkokkok Mayo Jjajang Bokki"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"jjajang", formats:["cup"],
+    posterUrl:"images/kokkokkok-mayo-jjajang.jpg",
+    posterFrom:"오뚜기몰 제품컷", posterFit:"contain", tone:"#6B4A2A",
+    taste:{heat:1, salt:4, savor:4, nutty:5, sweet:4, body:4, noodle:3, arom:2},
+    price:{bag:null, cup:1600},
+    releasedAt:"2022-03",
+    desc:{ko:"진한 짜장에 고소한 마요네즈를 더한 콕콕콕 볶음면. 2004년부터 이어진 콕콕콕 라인에 2022년 3월 합류했고, 폴리스티렌 용기를 전자레인지 조리가 되는 용기로 바꾼 리뉴얼판이다. 물을 버리고 소스를 비벼 먹는 비국물형. 130g 600kcal·나트륨 930mg, 오뚜기몰 1,580원·편의점 1,700원.",
+          en:"Ottogi's Kokkokkok stir-fried cup with rich jajang plus savoury mayonnaise. It joined the Kokkokkok line in March 2022, part of a renewal that swapped polystyrene for a microwave-safe cup. Drain the water, then toss with the sauce. 130 g, 600 kcal, 930 mg sodium; ₩1,580 on Ottogi Mall, ₩1,700 in convenience stores."},
+    points:{
+      ko:["진한 짜장 + 고소한 마요네즈","전자레인지 조리가 되는 용기","130g 600kcal·나트륨 930mg"],
+      en:["Rich jajang with savoury mayonnaise","Microwave-safe cup","130 g, 600 kcal, 930 mg sodium"]},
+    reviews:[
+      {u:"짜장덕후", s:5, sp:1, t:{ko:"마요가 짜장의 짠맛을 잡아 줘요. 고소해서 끝까지 안 물려요.",en:"Mayo reins in the saltiness — savoury to the last bite."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"전자레인지로 돌리면 3분이면 끝나요. 130g이라 양도 괜찮아요.",en:"Three minutes in the microwave; 130 g is a fair portion."}},
+      {u:"매운맛연구소", s:3, sp:1, t:{ko:"매운맛은 없어요. 짜장 좋아하면 무난합니다.",en:"No heat at all — fine if you like jajang."}}]
+  },
+  {
+    id:"ottogi-cheese-bokki", name:{ko:"콕콕콕 치즈볶이",en:"Kokkokkok Cheese Bokki"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/kokkokkok-cheese.jpg",
+    posterFrom:"오뚜기몰 제품컷", posterFit:"contain", tone:"#E0A21A",
+    taste:{heat:1, salt:4, savor:4, nutty:4, sweet:3, body:4, noodle:3, arom:1},
+    price:{bag:null, cup:1800},
+    desc:{ko:"체다치즈 풍미를 앞세운 콕콕콕 볶음면. 스프류 중 치즈가 8.8% 들어가고 매운맛은 거의 없다. 물 460ml에 4분 끓여 물을 버린 뒤 비비거나, 물 230ml로 복작복작 전자레인지 조리한다. 95g 420kcal·나트륨 1,180mg, 오뚜기몰 1,780원·편의점 2,200원.",
+          en:"The Kokkokkok stir-fry cup built on cheddar. Cheese makes up 8.8% of the sauce powder and there is essentially no heat. Boil in 460 ml for four minutes and drain before tossing, or use 230 ml and finish it in the microwave. 95 g, 420 kcal, 1,180 mg sodium; ₩1,780 on Ottogi Mall, around ₩2,200 in convenience stores."},
+    points:{
+      ko:["스프류 중 치즈 8.8%","매운맛 없이 고소함만","95g 420kcal·나트륨 1,180mg"],
+      en:["Cheese at 8.8% of the sauce powder","No heat, all savoury","95 g, 420 kcal, 1,180 mg sodium"]},
+    reviews:[
+      {u:"치즈러버", s:5, sp:1, t:{ko:"치즈 맛이 진짜 진해요. 아이도 잘 먹어요.",en:"Seriously cheesy — my kid finishes it too."}},
+      {u:"컵라면러", s:4, sp:1, t:{ko:"95g이라 가볍고, 420kcal라 야식으로 부담이 덜해요.",en:"Light at 95 g and 420 kcal, easy for a late snack."}},
+      {u:"매운맛연구소", s:3, sp:1, t:{ko:"치즈만 나서 조금 단조로워요. 후추를 뿌리면 좋아요.",en:"Cheese and nothing else — a little one-note; pepper helps."}}]
+  },
+  {
+    id:"ottogi-jjajang-cheese", name:{ko:"콕콕콕 짜장치즈볶이",en:"Kokkokkok Jjajang Cheese Bokki"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"jjajang", formats:["cup"],
+    posterUrl:"images/kokkokkok-jjajang-cheese.jpg",
+    posterFrom:"오뚜기몰 제품컷", posterFit:"contain", tone:"#8C5A2B",
+    taste:{heat:1, salt:4, savor:4, nutty:5, sweet:4, body:4, noodle:3, arom:2},
+    price:{bag:null, cup:2000},
+    releasedAt:"2026-04",
+    desc:{ko:"짜장볶이와 치즈볶이를 한 컵에 섞은 2026년 4월 신제품. 짜장분말 3%·치즈분말 2%가 각각 들어가 진한 짜장 뒤에 고소한 치즈가 따라온다. 물 230ml를 붓고 700W 기준 4분 30초 전자레인지 조리한 뒤 두 분말을 비비거나, 물 460ml에 4분 끓여 물을 3큰술 남기고 비벼 먹는다. 100g 460kcal·나트륨 950mg, 오뚜기몰 1,980원·편의점 2,000원.",
+          en:"An April 2026 addition that mixes the jajang and cheese Kokkokkok cups in one. Jajang powder (3%) and cheese powder (2%) layer savoury cheese behind a deep black-bean base. Add 230 ml of water and microwave for 4 min 30 s at 700 W, then stir in both powders — or boil in 460 ml for four minutes, keep three spoons of water and toss. 100 g, 460 kcal, 950 mg sodium; ₩1,980 on Ottogi Mall, ₩2,000 in convenience stores."},
+    points:{
+      ko:["짜장분말 3% + 치즈분말 2%","복작복작 전자레인지 조리","100g 460kcal·나트륨 950mg"],
+      en:["3% jajang powder plus 2% cheese powder","Microwave 'bokjak' cooking","100 g, 460 kcal, 950 mg sodium"]},
+    reviews:[
+      {u:"짜장치즈러버", s:5, sp:1, t:{ko:"짜장 맛 뒤에 치즈가 따라와요. 둘 다 좋아하면 딱이에요.",en:"Cheese follows the jajang — perfect if you like both."}},
+      {u:"신상헌터", s:4, sp:1, t:{ko:"2026년 신제품이라 궁금했는데, 두 맛이 잘 섞였어요.",en:"A 2026 release I was curious about; the two flavours blend well."}},
+      {u:"면치기장인", s:3, sp:1, t:{ko:"짜장도 치즈도 조금씩만 느껴져서 아쉬워요.",en:"Both jajang and cheese feel a bit muted."}}]
+  },
+  {
+    id:"ottogi-spaghetti-cup", name:{ko:"콕콕콕 스파게티",en:"Kokkokkok Spaghetti"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/kokkokkok-spaghetti.jpg",
+    posterFrom:"오뚜기몰 제품컷", posterFit:"contain", tone:"#D8392B",
+    taste:{heat:1, salt:3, savor:3, nutty:3, sweet:5, body:2, noodle:2, arom:2},
+    price:{bag:null, cup:1800},
+    releasedAt:"2009-11",
+    desc:{ko:"새콤달콤한 토마토 케첩 소스에 고소한 치즈가루를 더한 콕콕콕 스파게티 컵. 얇은 면이 소스를 금세 머금고 매운맛이 없어 아이부터 어른까지 부담 없이 먹는다. 물 180ml로 복작복작 전자레인지 조리(1000W 3분 30초)하거나 끓는 물에 4분 삶아 물을 버리고 비빈다. 120g 485kcal·나트륨 780mg, 오뚜기몰 1,780원.",
+          en:"The Kokkokkok spaghetti cup: sweet-sour tomato ketchup sauce with a finish of cheese powder. The thin noodle drinks up the sauce and there is no heat at all. Cook with 180 ml of water in the microwave (3 min 30 s at 1000 W) or boil for four minutes, drain and toss. 120 g, 485 kcal, 780 mg sodium; ₩1,780 on Ottogi Mall."},
+    points:{
+      ko:["새콤달콤 토마토 케첩 소스","고소한 치즈가루 마무리","120g 485kcal·나트륨 780mg"],
+      en:["Sweet-sour tomato ketchup sauce","Finished with cheese powder","120 g, 485 kcal, 780 mg sodium"]},
+    reviews:[
+      {u:"스파게티덕후", s:5, sp:1, t:{ko:"케첩 맛이 진해서 좋아요. 485kcal라 양도 괜찮아요.",en:"Proper ketchup flavour, and 485 kcal is a decent portion."}},
+      {u:"아이엄마", s:5, sp:1, t:{ko:"맵지 않아서 아이가 좋아해요. 전자레인지로 3분 30초면 끝.",en:"No heat, so my kid loves it — 3 min 30 s in the microwave."}},
+      {u:"매운맛연구소", s:3, sp:1, t:{ko:"단맛이 강해서 호불호가 갈릴 수 있어요.",en:"Quite sweet — it will divide people."}}]
+  },
+  {
+    id:"paldo-kimchi-wangttukkeong", name:{ko:"김치 왕뚜껑",en:"Kimchi Wangttukkeong"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/kimchi-wangttukkeong.jpg",
+    posterFrom:"팔도 제품컷", posterFit:"contain", tone:"#E03A1E",
+    taste:{heat:3, salt:5, savor:3, nutty:3, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:null, cup:1280},
+    desc:{ko:"왕뚜껑의 김치 국물 버전. 건조김치가 스프의 11.3%(배추 국산) 들어가고, 돈골농축분말·고추장양념분말·분말된장이 국물을 받친다. 끓는 물 3분이면 완성되고, 110g 495kcal. 마트 1,280원.",
+          en:"The kimchi-broth version of Wangttukkeong. Dried kimchi makes up 11.3% of the sauce powder (Korean cabbage), backed by pork-bone concentrate, gochujang seasoning and doenjang powder. Three minutes with boiling water; 110 g, 495 kcal, ₩1,280 at supermarkets."},
+    points:{
+      ko:["건조김치가 스프의 11.3%","돈골·고추장·된장 베이스","110g 495kcal, 마트 1,280원"],
+      en:["Dried kimchi at 11.3% of the powder","Pork-bone, gochujang and doenjang base","110 g, 495 kcal, ₩1,280"]},
+    reviews:[
+      {u:"김치덕후", s:5, sp:3, t:{ko:"김치 국물이 진짜 김치찌개 같아요. 짭짤해서 밥 말기 좋아요.",en:"Tastes like real kimchi stew — salty enough for rice."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"왕뚜껑 넓은 용기라 건더기 넣기 좋아요. 1,280원이면 가성비예요.",en:"The wide cup takes extra toppings, and ₩1,280 is good value."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"맵기는 중간, 나트륨은 꽤 높아요. 국물은 남기세요.",en:"Medium heat but high sodium — leave some broth."}}]
+  },
+  {
+    id:"nongshim-neoguri-big", name:{ko:"너구리 큰사발면",en:"Neoguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/neoguri-big.jpg",
+    posterFrom:"농심몰 제품컷", posterFit:"contain", tone:"#B0121E",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:5, arom:3},
+    price:{bag:null, cup:1600},
+    desc:{ko:"너구리를 큰사발에 담은 국물 컵라면. 우동처럼 굵고 넓적한 면에 다시마·미역이 들어간 시원한 해물 국물, 어묵 건더기가 넉넉하다. 111g 515kcal, 마트 1,600원·농심몰 1,870원.",
+          en:"Neoguri in a big bowl. The thick, wide udon-like noodle comes with a clean seafood broth of kelp and seaweed, and plenty of fishcake. 111 g, 515 kcal; ₩1,600 at supermarkets, ₩1,870 on Nongshim Mall."},
+    points:{
+      ko:["우동처럼 굵고 넓적한 면","다시마·미역의 시원한 해물 국물","111g 515kcal, 마트 1,600원"],
+      en:["Thick, wide udon-style noodle","Clean seafood broth with kelp and seaweed","111 g, 515 kcal, ₩1,600"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:2, t:{ko:"면이 굵어서 씹는 맛이 좋아요. 국물도 시원해요.",en:"The thick noodle chews well and the broth stays clean."}},
+      {u:"면치기장인", s:5, sp:2, t:{ko:"큰사발이라 양이 넉넉해요. 어묵 건더기도 많이 들어 있어요.",en:"A big bowl keeps you full, and there is plenty of fishcake."}},
+      {u:"해장러", s:4, sp:2, t:{ko:"해장으로 좋아요. 다만 나트륨이 높으니 국물은 조금 남기세요.",en:"Good for a hangover, though the sodium is high — leave some broth."}}]
+  },
+  {
+    id:"harim-daepa-yukgaejang", name:{ko:"하림 대파육개장면",en:"Harim Daepa Yukgaejang Noodle"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/harim-daepa.jpg",
+    posterFrom:"제품 실물 사진(라면 평론가 리뷰)", posterFit:"contain", tone:"#3B5A2B",
+    taste:{heat:3, salt:5, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:null, cup:1800},
+    releasedAt:"2025-11",
+    desc:{ko:"2025년 11월 이마트24 단독으로 나온 하림 육개장 사발면. 진한 양지 육수에 국내산 동결건조 대파 블럭(4.4%)을 넣어 파 향을 살렸고, 청양고추분말로 시원 칼칼한 맛을 냈다. 물 400ml를 붓고 전자레인지 1000W 2분(700W 2분 30초) 조리한다. 112g 495kcal·나트륨 1,870mg, 1,800원.",
+          en:"A Harim yukgaejang bowl sold only at Emart24 from November 2025. A deep beef-brisket broth gets Korean freeze-dried scallion blocks (4.4%) for aroma, with Cheongyang chili powder for a clean, sharp heat. Add 400 ml of water and microwave for two minutes at 1000 W (2 min 30 s at 700 W). 112 g, 495 kcal, 1,870 mg sodium; ₩1,800."},
+    points:{
+      ko:["국내산 대파 블럭 4.4%","양지 육수 + 청양고추의 칼칼함","112g 495kcal·나트륨 1,870mg"],
+      en:["4.4% Korean scallion blocks","Beef-brisket broth with Cheongyang chili","112 g, 495 kcal, 1,870 mg sodium"]},
+    reviews:[
+      {u:"대파러버", s:5, sp:3, t:{ko:"대파 향이 진짜 진해요. 전자레인지로 돌려서 면이 쫄깃해요.",en:"The scallion aroma is real, and the microwave keeps the noodle chewy."}},
+      {u:"해장러", s:4, sp:3, t:{ko:"육개장 국물이 구수하고 칼칼해요. 나트륨은 높으니 주의하세요.",en:"Savoury and sharp yukgaejang broth — watch the sodium."}},
+      {u:"편의점러", s:3, sp:3, t:{ko:"무난한 육개장 맛이에요. 이마트24에서만 팔아서 아쉬워요.",en:"A solid yukgaejang; shame it is Emart24 only."}}]
   }
 ];
 /* =========================================================
@@ -3255,6 +3450,7 @@ const S = {
   pkMid:["보통","Medium"],
   pkHot:["매운 맛","Hot"],
   pkUnseen:["아직 평가 안 한 것만","Only ones I haven't rated"],
+  pkRecent:["최근 본 라면 빼고","Hide ones I viewed recently"],
   pkRoll:["한 봉지 뽑기","Draw one"],
   pkAgain:["다시 뽑기","Draw again"],
   pkPool:["조건에 맞는 {n}종","{n} match your filters"],
@@ -3889,7 +4085,7 @@ const ui = {
   adTab:"queue", adEdit:null, adSearch:"", adFmt:{bag:true, cup:false}, adPhoto:"",
   adFbLoaded:false, adFbErr:false, fbSent:false,
   /* v12 조건 뽑기: 형태·종류·맵기·미평가만 */
-  pk:{fmt:"any", cat:"any", heat:"any", unseen:false, id:null}
+  pk:{fmt:"any", cat:"any", heat:"any", unseen:false, recent:false, id:null}
 };
 let openId = null, lastFocus = null, uid = 0, toastTimer = null, shuffling = false, firstList = true;
 
@@ -6384,6 +6580,7 @@ function pickerPool() {
     if (p.heat === "mid" && r.taste.heat !== 3) return false;
     if (p.heat === "hot" && r.taste.heat < 4) return false;
     if (p.unseen && (mineOf(r.id).length > 0 || top5Rank(r.id))) return false;
+    if (p.recent && RECENT.indexOf(r.id) >= 0) return false;
     return true;
   });
 }
@@ -6425,6 +6622,8 @@ function renderPicker() {
     '<div class="pk-foot">' +
       '<button class="pk-toggle' + (ui.pk.unseen ? " on" : "") + '" type="button" data-pktoggle="unseen" aria-pressed="' + (!!ui.pk.unseen) + '">' +
         '<span class="box" aria-hidden="true">' + (ui.pk.unseen ? "✓" : "") + '</span>' + esc(t("pkUnseen")) + '</button>' +
+      '<button class="pk-toggle' + (ui.pk.recent ? " on" : "") + '" type="button" data-pktoggle="recent" aria-pressed="' + (!!ui.pk.recent) + '">' +
+        '<span class="box" aria-hidden="true">' + (ui.pk.recent ? "✓" : "") + '</span>' + esc(t("pkRecent")) + '</button>' +
       '<button class="btn btn-light pk-roll" type="button" id="pkRoll">' + esc(t(picked && pool.length ? "pkAgain" : "pkRoll")) + '</button>' +
     '</div>' +
     (pool.length ? '<p class="pk-pool">' + esc(t("pkPool").replace("{n}", pool.length)) + '</p>' : '') +
@@ -6439,14 +6638,14 @@ function rollPicker() {
   renderPicker();
 }
 function setPk(key, val) {
-  if (key === "unseen") {
-    ui.pk.unseen = !ui.pk.unseen;
+  if (key === "unseen" || key === "recent") {
+    ui.pk[key] = !ui.pk[key];
   } else {
     ui.pk[key] = val;
-    if (ui.pk.id) {
-      const it = find(ui.pk.id);
-      if (!it || pickerPool().every(r => r.id !== it.id)) ui.pk.id = null;
-    }
+  }
+  if (ui.pk.id) {
+    const it = find(ui.pk.id);
+    if (!it || pickerPool().every(r => r.id !== it.id)) ui.pk.id = null;
   }
   renderPicker();
 }

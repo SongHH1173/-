@@ -434,6 +434,7 @@ window.RAMEN_I18N = {
     sortPrice:  {zh:"价格从低到高", ja:"安い順", th:"ราคาต่ำสุด", vi:"Giá thấp nhất", es:"Precio: menor"},
     sortRating: {zh:"评分从高到低", ja:"評価の高い順", th:"คะแนนสูงสุด", vi:"Điểm cao nhất", es:"Mejor valorados"},
     sortHeat:   {zh:"辣度从高到低", ja:"辛い順", th:"เผ็ดที่สุด", vi:"Cay nhất", es:"Más picante"},
+    pkRecent:   {zh:"排除最近看过的", ja:"最近見たものを除く", th:"ไม่เอาตัวที่ดูล่าสุด", vi:"Bỏ loại vừa xem", es:"Ocultar los vistos hace poco"},
     // __MORE_UI__
   },
     names: {
@@ -541,7 +542,18 @@ window.RAMEN_I18N = {
     "baek-ramyeon":{zh:"白拉面", ja:"ペク・ラーメン", th:"แพ็ก ราเมน", vi:"Baek Ramyeon", es:"Baek Ramyeon"},
     "baek-gogijjamppong":{zh:"白种元的肉海鲜面", ja:"ペク・ジョンウォンのコギチャンポン", th:"โคกีจัมปงของแพ็กจองวอน", vi:"Gogi jjamppong của Baek Jong-won", es:"Gogi jjamppong de Baek Jong-won"},
     "paldo-winter-bibim":{zh:"八道拌面冬季版", ja:"パルドビビン麺 ウィンターエディション", th:"พัลโดบิบิมมยอน ฉบับฤดูหนาว", vi:"Paldo bibimmyeon bản mùa đông", es:"Paldo bibimmyeon edición invierno"},
-    "gs25-omori-kimchi":{zh:"奥魔力泡菜汤拉面", ja:"オモリ キムチチゲラーメン", th:"โอโมริ ราเมนกิมจิจีแก", vi:"Omori mì canh kimchi", es:"Omori ramen de kimchi jjigae"}
+    "gs25-omori-kimchi":{zh:"奥魔力泡菜汤拉面", ja:"オモリ キムチチゲラーメン", th:"โอโมริ ราเมนกิมจิจีแก", vi:"Omori mì canh kimchi", es:"Omori ramen de kimchi jjigae"},
+    "nongshim-bokkeum-neoguri":{zh:"炒浣熊面", ja:"ポックムノグリ", th:"บกกึมนอกรี", vi:"Bokkeum Neoguri", es:"Bokkeum Neoguri"},
+    "nongshim-mayo-neoguri":{zh:"香辣蛋黄酱炒浣熊面 大碗", ja:"ピリ辛マヨ ポックムノグリ ビッグカップ", th:"บกกึมนอกรี มายองเนส เผ็ด ถ้วยใหญ่", vi:"Bokkeum Neoguri sốt mayo cay", es:"Bokkeum Neoguri mayonesa picante"},
+    "paldo-bibim-blue":{zh:"八道拌面 The Blue", ja:"パルドビビン麺 ザ・ブルー", th:"พัลโดบิบิมมยอน เดอะบลู", vi:"Paldo Bibimmyeon The Blue", es:"Paldo Bibimmyeon The Blue"},
+    "harim-yuni-jajang":{zh:"The美食 肉泥炸酱面", ja:"ザ・ミシク ユニジャジャン麺", th:"เดอะมิชิก ยูนีจาจังมยอน", vi:"The Misik Yuni Jajangmyeon", es:"The Misik Yuni Jajangmyeon"},
+    "ottogi-mayo-jjajang":{zh:"Kokkokkok 蛋黄酱炸酱炒面", ja:"コッコッコッ マヨジャジャン炒め", th:"คกคกคก มายองเนสจาจังผัด", vi:"Kokkokkok jjajang xào mayo", es:"Kokkokkok jjajang salteado con mayo"},
+    "ottogi-cheese-bokki":{zh:"Kokkokkok 芝士炒面", ja:"コッコッコッ チーズ炒め", th:"คกคกคก ชีสผัด", vi:"Kokkokkok mì xào phô mai", es:"Kokkokkok fideos salteados con queso"},
+    "ottogi-jjajang-cheese":{zh:"Kokkokkok 炸酱芝士炒面", ja:"コッコッコッ ジャジャンチーズ炒め", th:"คกคกคก จาจังชีสผัด", vi:"Kokkokkok jjajang phô mai", es:"Kokkokkok jjajang con queso"},
+    "ottogi-spaghetti-cup":{zh:"Kokkokkok 意面", ja:"コッコッコッ スパゲッティ", th:"คกคกคก สปาเกตตี", vi:"Kokkokkok Spaghetti", es:"Kokkokkok Spaghetti"},
+    "paldo-kimchi-wangttukkeong":{zh:"泡菜王大盖", ja:"キムチワントゥッコン", th:"กิมจิวันทึกคอง", vi:"Wangttukkeong kimchi", es:"Wangttukkeong kimchi"},
+    "nongshim-neoguri-big":{zh:"浣熊面 大碗", ja:"ノグリ ビッグカップ", th:"นอกรี ถ้วยใหญ่", vi:"Neoguri tô lớn", es:"Neoguri tazón grande"},
+    "harim-daepa-yukgaejang":{zh:"大葱牛肉汤面", ja:"大根ネギユッケジャン麺", th:"ราเมนยุกแคจังต้นหอมใหญ่", vi:"Mì yukgaejang hành lá Harim", es:"Fideos yukgaejang con cebolleta"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
