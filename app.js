@@ -298,11 +298,11 @@ const RAMEN = [
   {
     id:"suttae", name:{ko:"수타면",en:"Suttaemyeon"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["bag"],
-    posterUrl:null,
-    posterFrom:null, tone:"#A34A1C",
+    posterUrl:"images/samyang-suttae.jpg",
+    posterFrom:"삼양식품 제품컷", posterFit:"contain", tone:"#2A2A2A",
     taste:{heat:2, salt:4, savor:3, nutty:2, sweet:1, body:3, noodle:4, arom:2},
-    price:{bag:900, cup:null},
-    desc:{ko:"면발이 도톰하고 굵어 씹는 재미가 살아 있는 봉지라면. 국물은 자극 없이 담백해서 매운 라면 사이에서 쉬어 가는 한 그릇이 된다.",
+    price:{bag:1500, cup:null},
+    desc:{ko:"120g 495kcal·나트륨 1,730mg. 면발이 도톰하고 굵어 씹는 재미가 살아 있는 봉지라면. 국물은 자극 없이 담백해서 매운 라면 사이에서 쉬어 가는 한 그릇이 된다.",
           en:"A bag ramyun with a thick, chewy noodle. The broth is mild and clean — the bowl you rest on between spicy ones."},
     points:{
       ko:["도톰한 면발의 씹는 맛","후추 향이 은은한 담백한 국물","컵보다 봉지로 즐기는 쪽"],
@@ -966,8 +966,8 @@ const RAMEN = [
   {
     id:"haemul-jjamppong", name:{ko:"해물짬뽕",en:"Haemul Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["bag"],
-    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1681091701592yyMDZ.qe6krosga0kj.jpg",
-    posterFrom:"오뚜기몰", tone:"#B3502E",
+    posterUrl:"images/ottogi-haemul-jjamppong.jpg",
+    posterFrom:"오뚜기몰 제품컷", posterFit:"contain", tone:"#B3502E",
     taste:{heat:3, salt:4, savor:4, nutty:1, sweet:1, body:3, noodle:3, arom:4},
     price:{bag:1200},
     desc:{ko:"오뚜기의 기본 해물 짬뽕 라면. 마늘·생강 향이 앞에 서고 해물은 분말 쪽이라 국물이 가볍게 떨어진다.",
@@ -1712,8 +1712,8 @@ const RAMEN = [
     id:"shin-tomyum", name:{ko:"신라면 똠얌",en:"Shin Ramyun Tom Yum"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
     releasedAt:"2024-07",
-    posterUrl:"https://nongshimusa.com/html5/imgs/products/imgs/shin_tomyum_bag.jpg",
-    posterFrom:"농심 USA", tone:"#C0453A",
+    posterUrl:"images/nongshim-shin-tomyum.jpg",
+    posterFrom:"농심 USA 제품컷", posterFit:"contain", tone:"#C0453A",
     taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:4, noodle:3, arom:5},
     price:{cup:2300},
     desc:{ko:"태국 똠얌꿍의 향을 신라면에 얹은 수출 라인. 레몬그라스·카피르라임·고추의 향이 앞에 서고 신라면의 쇠고기 국물이 뒤를 받친다. 태국·동남아와 미국에서 큰사발로 판매된다.",
@@ -2957,7 +2957,205 @@ const RAMEN = [
       {u:"국물파", s:4, sp:1, t:{ko:"홍합볼이 씹히는 게 재미있어요. 밥 말아 먹으면 든든해요.",en:"The mussel balls are fun to chew; filling with rice."}},
       {u:"아이엄마", s:4, sp:1, t:{ko:"아이가 잘 먹어요. 다만 나트륨은 높은 편이라 국물은 조금만.",en:"My kid finishes it, though sodium is high so we leave some broth."}}]
   }
-
+,
+  {
+    id:"segyeong-clam", name:{ko:"시경pick 놀면리얼바지락짬뽕라면",en:"Sigyeong Pick Real Clam Jjamppong"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/segyeong-clam.jpg",
+    posterFrom:"세븐일레븐 보도자료 제품컷", posterFit:"contain", tone:"#C8352A",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:null, cup:3900},
+    releasedAt:"2026-11-19",
+    desc:{ko:"세븐일레븐이 가수 성시경과 함께 만든 프리미엄 해장라면 '놀면(세상에 없던 놀라운 라면)' 1탄. 껍질째 넣은 바지락 원물 19.6%와 바지락 육수분말 1.2%에 오징어·새우·홍고추·대파를 동결건조한 해물 블록, 목이버섯·양배추·청경채 후레이크를 더했다. 닭 육수로 반죽하고 전분을 일반 유탕면보다 5%포인트 높인 면은 국물이 걸쭉하게 배며, 152g 530kcal·3,900원. 세븐일레븐 단독 판매이고 출시 3주 만에 20만 개가 팔렸다.",
+          en:"The first of 7-Eleven's 'Nolmyeon' premium hangover line, made with singer Sung Si-kyung. Whole clams in the shell (19.6%) and clam broth powder (1.2%) sit alongside a freeze-dried seafood block of squid, shrimp, red chili and scallion, plus wood ear, cabbage and bok choy flakes. The noodle is kneaded with chicken broth and carries 5 percentage points more starch than a standard fried noodle, so the soup clings. 152 g, 530 kcal, ₩3,900; 7-Eleven only, 200,000 sold in three weeks."},
+    points:{
+      ko:["껍질째 넣은 바지락 원물 19.6%","닭 육수 반죽·전분 5%p 높인 걸쭉한 면","152g 530kcal, 세븐일레븐 단독 3,900원"],
+      en:["Whole clams in the shell at 19.6%","Chicken-broth dough with 5%p more starch","152 g, 530 kcal, ₩3,900 at 7-Eleven only"]},
+    reviews:[
+      {u:"해장러", s:5, sp:3, t:{ko:"바지락이 진짜로 씹혀요. 국물이 시원해서 해장에 딱이에요.",en:"You really chew clams; the clean broth is made for a hangover."}},
+      {u:"편의점러", s:4, sp:3, t:{ko:"3,900원이지만 값어치는 해요. 면이 불지 않고 국물이 걸쭉해요.",en:"₩3,900, but worth it — the noodle holds and the soup is thick."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"맛은 좋은데 컵라면으로는 부담되는 가격이에요.",en:"Good, but that is a lot for a cup."}}]
+  },
+  {
+    id:"segyeong-beef", name:{ko:"시경픽 놀면리얼소고기육개장칼면",en:"Sigyeong Pick Real Beef Yukgaejang Kalguksu"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/segyeong-beef.jpg",
+    posterFrom:"세븐일레븐 보도자료 제품컷", posterFit:"contain", tone:"#6B4A32",
+    taste:{heat:3, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:3},
+    price:{bag:null, cup:null},
+    releasedAt:"2026-12-16",
+    desc:{ko:"놀면 시리즈 2탄으로 2026년 12월 16일 출시하는 소고기 육개장 칼면. 큼직한 소고기와 숙주·대파를 넣은 특대 동결건조 블록에 두툼하고 쫄깃한 칼국수 면을 썼고, 표고버섯·양배추·대파·청경채 등 채소 건더기를 일반 라면의 두 배로 넣었다. 성시경이 원재료 배합과 10여 차례 블라인드 테스트에 참여했다. 가격은 출시 시점까지 공개되지 않았다.",
+          en:"The second Nolmyeon, out on 16 December 2026: a beef yukgaejang with kalguksu noodles. An extra-large freeze-dried block of beef, bean sprouts and scallion comes with thick, chewy knife-cut noodles and twice the usual vegetable garnish (shiitake, cabbage, scallion, bok choy). Sung Si-kyung took part in the ingredient blend and about ten blind tastings. The price had not been announced."},
+    points:{
+      ko:["특대 동결건조 블록의 소고기·숙주·대파","두툼한 칼국수 면","채소 건더기 일반 라면의 2배"],
+      en:["Extra-large block of beef, sprouts and scallion","Thick kalguksu-style noodles","Twice the usual vegetable garnish"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"육개장 국물이 진해요. 칼국수 면이라 씹는 맛도 좋아요.",en:"Deep yukgaejang broth, and the kalguksu noodle gives a real chew."}},
+      {u:"신상헌터", s:4, sp:3, t:{ko:"성시경 1탄이 좋아서 기다렸어요. 소고기가 큼직하게 들어 있어요.",en:"Loved the first one, so I waited for this — big pieces of beef."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"가격이 아직 안 나와서 별 반 개는 보류예요.",en:"Price is still unknown, so half a star on hold."}}]
+  },
+  {
+    id:"sevenselect-ibiga", name:{ko:"세븐셀렉트 이비가짬뽕라면",en:"7-Select Ibigan Jjamppong"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/sevenselect-ibiga.jpg",
+    posterFrom:"세븐일레븐 보도자료 제품컷", tone:"#B23A2A",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:null, cup:2100},
+    releasedAt:"2026-01-07",
+    desc:{ko:"숙면이던 세븐셀렉트 이비가짬뽕을 오뚜기와 손잡고 유탕면으로 다시 만든 리뉴얼판. 짬뽕 전문점 이비가짬뽕의 비법 소스에 굴 원물을 건조해 넣고 양배추·홍당근·목이버섯을 큼직하게 담았다. 전자레인지 조리가 되고 마지막에 유성스프를 더하면 철판 불맛이 살아난다. 기존 제품보다 가격을 약 40% 낮춘 2,100원(2026년 10월 매장가 2,300원). 출시 2주 만에 15만 개가 팔려 세븐일레븐 컵라면 매출 1위에 올랐다.",
+          en:"The soft-noodle 7-Select Ibigan jjamppong rebuilt with Ottogi as a fried noodle. Ibigan's signature sauce gets dried whole oysters, with big pieces of cabbage, carrot and wood ear. It works in a microwave, and an oil sachet added at the end brings the iron-plate char. Roughly 40% cheaper than the old version at ₩2,100 (₩2,300 in stores by October 2026); 150,000 sold in two weeks and the chain's best-selling cup."},
+    points:{
+      ko:["짬뽕 전문점 이비가짬뽕의 비법 소스","굴 원물을 건조해 넣은 국물","전자레인지 조리 + 유성스프 불맛"],
+      en:["The Ibigan restaurant's signature sauce","Dried whole oysters in the broth","Microwave-ready, with an oily sachet for wok char"]},
+    reviews:[
+      {u:"짬뽕러버", s:4, sp:3, t:{ko:"불맛이 진짜 나요. 2,100원에 이 정도면 훌륭해요.",en:"Real wok char, and at ₩2,100 that is excellent."}},
+      {u:"편의점러", s:4, sp:3, t:{ko:"면이 두꺼워서 국물이 잘 배요. 전자레인지로 돌리면 더 좋아요.",en:"Thick noodle soaks up the soup; even better from the microwave."}},
+      {u:"국물파", s:3, sp:3, t:{ko:"맛은 좋은데 짬뽕 특유의 해물 맛은 조금 약해요.",en:"Good, though the seafood punch is a little light."}}]
+  },
+  {
+    id:"seven-ulleung", name:{ko:"울릉도얼큰해장국라면",en:"Ulleungdo Spicy Hangover Soup Ramyun"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/seven-ulleung.jpg",
+    posterFrom:"세븐일레븐 보도자료 제품컷", posterFit:"contain", tone:"#2A4A6B",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:3},
+    price:{bag:null, cup:2200},
+    releasedAt:"2026-06-02",
+    desc:{ko:"세븐일레븐이 하림과 함께 울릉도 향토음식인 엉겅퀴 해장국을 컵라면으로 만든 제품. 울릉도산 섬엉겅퀴를 7% 넣은 분말스프에 청경채·대파 건더기를 더해 구수하고 시원한 국물을 냈고, 후첨스프를 따로 넣어 매운맛을 입맛대로 조절한다. 102g 445kcal·2,200원. 2026년 3월 세븐일레븐 상품전시회 신상품 시식평가에서 올해 출시 예정 라면 1위를 차지했다.",
+          en:"7-Eleven and Harim turned Ulleungdo's thistle hangover soup into a cup. A powder with 7% Ulleungdo sea thistle plus bok choy and scallion gives a savoury, clean broth, and a separate sachet lets you dial the heat. 102 g, 445 kcal, ₩2,200; it topped the chain's March 2026 tasting of upcoming noodles."},
+    points:{
+      ko:["울릉도산 섬엉겅퀴 7%","청경채·대파 건더기의 시원한 해장국 국물","후첨스프로 맵기 조절, 102g 445kcal"],
+      en:["7% Ulleungdo sea thistle","Clean hangover-soup broth with bok choy and scallion","Heat sachet on the side; 102 g, 445 kcal"]},
+    reviews:[
+      {u:"해장러", s:5, sp:3, t:{ko:"국물이 진짜 해장국이에요. 매운맛을 조절할 수 있어서 좋아요.",en:"Tastes like the real thing, and I can set the heat myself."}},
+      {u:"로코노미팬", s:4, sp:3, t:{ko:"울릉도 특산물이 이렇게 들어간 게 신기해요. 102g이라 양은 적어요.",en:"Fun to taste a local specialty, though 102 g is a small bowl."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"된장 같은 구수함이 있어요. 술 마신 다음 날 생각나는 맛.",en:"There is a doenjang-like depth — the morning-after bowl."}}]
+  },
+  {
+    id:"cu-cheatkey-cream", name:{ko:"CU 치트키 리얼 크림 불닭맛",en:"CU Cheat Key Real Cream Buldak"}, brand:{ko:"CU",en:"CU"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/cu-cheatkey-cream.jpg",
+    posterFrom:"CU 보도자료 제품컷", tone:"#E86A9A",
+    taste:{heat:3, salt:3, savor:3, nutty:4, sweet:4, body:4, noodle:3, arom:2},
+    price:{bag:null, cup:2200},
+    releasedAt:"2026-06-01",
+    desc:{ko:"CU가 내놓은 차별화 라면 브랜드 '치트키' 1호. 멸균우유 한 팩이 컵에 그대로 들어 있어, 우유를 다 붓고 물을 표시선까지 채운 뒤 전자레인지에 돌린 다음 액상소스와 후첨분말을 비벼 먹는다. 1급A 원유 100% 우유라 크림 맛이 앞서고 불닭의 매운맛은 은은하게 뒤따른다. 195g 505kcal·2,200원. 치트키 시리즈는 출시 3주 만에 20만 개가 팔렸다.",
+          en:"The launch product of CU's Cheat Key line, with a pack of sterilised milk sealed in the cup. Pour in the milk, top up to the line with water, microwave, then stir in the liquid sauce and finishing powder. The cream leads and the buldak heat trails behind. 195 g, 505 kcal, ₩2,200; the Cheat Key line sold 200,000 in three weeks."},
+    points:{
+      ko:["멸균우유 한 팩이 동봉된 컵라면","우유+물 넣고 전자레인지 조리","195g 505kcal, 크림이 앞서는 순한 불닭"],
+      en:["A whole milk pack inside the cup","Microwave with milk and water","195 g, 505 kcal — cream first, mild buldak after"]},
+    reviews:[
+      {u:"맵찔이", s:5, sp:3, t:{ko:"매운 걸 잘 못 먹는데 이건 끝까지 먹었어요. 우유 덕분에 부드러워요.",en:"I am bad with spice and finished it — the milk smooths everything."}},
+      {u:"크림덕후", s:5, sp:3, t:{ko:"크림이 진짜 진해요. 면이 꾸덕해지는 게 좋아요.",en:"Seriously creamy, and the noodles go thick and glossy."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"불닭 이름을 기대하면 순해요. 크림면으로 먹으면 좋아요.",en:"Mild for the name; judge it as a cream noodle."}}]
+  },
+  {
+    id:"cu-cheatkey-saewutang", name:{ko:"CU 치트키 진한 새우탕면",en:"CU Cheat Key Rich Shrimp Soup Noodle"}, brand:{ko:"CU",en:"CU"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/cu-cheatkey-saewutang.jpg",
+    posterFrom:"CU 보도자료 제품컷", posterFit:"contain", tone:"#E0A21A",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:2, body:4, noodle:2, arom:3},
+    price:{bag:null, cup:2100},
+    releasedAt:"2026-07-08",
+    desc:{ko:"치트키 2호. 국산 건새우와 다시마를 넉넉히 넣고 후첨 새우분말을 따로 동봉해 감칠맛을 끌어올린 국물 라면. 320ml 물을 부어 4분간 익히거나 전자레인지에 2분 30초 돌리면 되고, 마지막에 후첨분말을 넣어야 새우 향이 살아난다. 쌀가루를 넣은 면은 부드럽게 끊기는 편. 100g 435kcal·나트륨 1,610mg·2,100원.",
+          en:"Cheat Key number two: a soup noodle loaded with Korean dried shrimp and kelp, with a separate shrimp powder to finish. Add 320 ml of water and wait four minutes, or microwave for 2 min 30 s, then stir in the finishing powder for the shrimp aroma. Rice flour in the noodle makes it soft rather than springy. 100 g, 435 kcal, 1,610 mg sodium, ₩2,100."},
+    points:{
+      ko:["국산 건새우·다시마를 넉넉히","후첨 새우분말로 감칠맛 마무리","100g 435kcal·나트륨 1,610mg"],
+      en:["Plenty of Korean dried shrimp and kelp","Finishing shrimp powder","100 g, 435 kcal, 1,610 mg sodium"]},
+    reviews:[
+      {u:"해장러", s:5, sp:3, t:{ko:"새우 향이 진해서 놀랐어요. 국물이 시원해요.",en:"The shrimp aroma surprised me; the broth is clean."}},
+      {u:"면치기장인", s:3, sp:3, t:{ko:"국물은 좋은데 면이 너무 부드러워요.",en:"Great soup, but the noodle is too soft."}},
+      {u:"편의점러", s:4, sp:3, t:{ko:"전자레인지로 돌리면 더 진해요. 후첨분말 꼭 넣으세요.",en:"Microwaving makes it richer — do not skip the finishing powder."}}]
+  },
+  {
+    id:"emart24-im-e-saewoo", name:{ko:"아임e 진한 돈사골 새우라면",en:"I'm e Rich Pork Bone Shrimp Ramyun"}, brand:{ko:"이마트24",en:"Emart24"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/emart24-im-e-saewoo.jpg",
+    posterFrom:"이마트24 보도자료 제품컷", tone:"#4E6B4A",
+    taste:{heat:3, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:3, arom:3},
+    price:{bag:null, cup:2000},
+    releasedAt:"2023-09-25",
+    desc:{ko:"이마트24의 프리미엄 PB 컵라면. 된장과 진한 돈사골 육수를 베이스로 새우·홍합 등 해산물을 더했고, 돈사골 0.4%·새우 3.2%·된장 4.4%가 들어간다. 라면스프 3종에 30가지가 넘는 원물을 써서 국물이 묵직하고, 동결건조 새우·홍합볼·유부튀김·대파가 건더기로 들어간다. 105g 465kcal·나트륨 1,760mg·2,000원, 팔도 제조.",
+          en:"Emart24's premium private-label cup. Doenjang and a heavy pork-bone broth carry shrimp and mussel, with pork bone at 0.4%, shrimp 3.2% and doenjang 4.4%. More than 30 ingredients go into three soup sachets for a weighty broth, with freeze-dried shrimp, mussel balls, fried tofu and scallion as garnish. 105 g, 465 kcal, 1,760 mg sodium, ₩2,000, made by Paldo."},
+    points:{
+      ko:["된장+돈사골 베이스의 묵직한 국물","새우·홍합볼·유부튀김 건더기","스프 3종에 30가지 원물, 105g 465kcal"],
+      en:["Doenjang and pork-bone base with real weight","Shrimp, mussel balls and fried tofu","Three sachets, 30+ ingredients; 105 g, 465 kcal"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"국물이 진짜 라멘집 같아요. 된장 맛이 은은하게 받쳐 줘요.",en:"The broth is like a ramen shop, with doenjang underneath."}},
+      {u:"편의점러", s:4, sp:3, t:{ko:"2,000원이 아깝지 않아요. 새우가 씹혀요.",en:"Worth the ₩2,000; you can chew the shrimp."}},
+      {u:"해장러", s:4, sp:3, t:{ko:"짭짤해서 해장에 좋아요. 국물은 조금만 남기세요.",en:"Salty enough for a hangover; leave a little broth."}}]
+  },
+  {
+    id:"baek-ramyeon", name:{ko:"빽라면",en:"Baek Ramyun"}, brand:{ko:"더본코리아",en:"TheBorn Korea"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/baek-ramyeon.jpg",
+    posterFrom:"이마트 보도자료 제품컷", posterFit:"contain", tone:"#D8232A",
+    taste:{heat:3, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:995, cup:null},
+    releasedAt:"2023-01-12",
+    desc:{ko:"백종원 더본코리아 대표가 이마트와 1년 넘게 개발해 2023년 1월 내놓은 봉지라면. 소고기 베이스에 치킨스톡을 더한 특제 육수로 칼칼하고 진한 감칠맛을 냈고, 계란 후레이크를 듬뿍 넣어 매콤한 국물에 고소함을 더했다. 미역·대파 후레이크도 들어가며, 감자전분과 녹차풍미액을 넣은 면은 잘 불지 않는다. 115g 4입 3,980원(봉당 995원), 이마트 오프라인과 더본마켓 단독.",
+          en:"The bag noodle Baek Jong-won's TheBorn Korea spent over a year developing with Emart, launched January 2023. A beef base with chicken stock gives a sharp, deep savour; plenty of egg flakes soften the heat, with seaweed and scallion too. Potato starch and a green-tea flavouring in the noodle keep it from going soft. 115 g, ₩3,980 for four (₩995 each), Emart stores and TheBorn Market only."},
+    points:{
+      ko:["소고기+치킨스톡 특제 육수","계란 후레이크 듬뿍","115g 4입 3,980원, 이마트·더본마켓 단독"],
+      en:["Beef and chicken-stock blend","Generous egg flakes","115 g; ₩3,980 for four, Emart and TheBorn Market only"]},
+    reviews:[
+      {u:"추억의맛", s:4, sp:3, t:{ko:"계란 후레이크가 진짜 많아요. 국물이 칼칼하고 깔끔해요.",en:"Egg flakes everywhere, and the broth is sharp but clean."}},
+      {u:"면치기장인", s:4, sp:3, t:{ko:"면이 오래 끓여도 안 불어요. 4입 3,980원도 합리적이에요.",en:"The noodle survives a long boil, and the price is fair."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"신라면보다 맵다는 말만큼은 아니에요. 무난한 기본 라면.",en:"Not hotter than Shin, whatever they say — a solid everyday bowl."}}]
+  },
+  {
+    id:"baek-gogijjamppong", name:{ko:"백종원의 고기짬뽕",en:"Baek Jong-won's Gogi Jjamppong"}, brand:{ko:"더본코리아",en:"TheBorn Korea"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/baek-gogijjamppong.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain", tone:"#3B2B2B",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:4},
+    price:{bag:null, cup:1900},
+    releasedAt:"2023-01-11",
+    desc:{ko:"CU가 백종원 더본코리아와 1년을 개발해 2023년 1월 단독 출시한 컵라면. 사골추출물 8.8%를 베이스로 한 진한 육수에 중화풍 철판 향미유를 더해 불향을 냈고, 동결건조 소고기와 오징어 후레이크·양배추·대파를 넣었다. 감자전분을 더한 면은 꼬들꼬들하다. 105g 435kcal·나트륨 1,790mg·1,900원, 팔도 제조.",
+          en:"A CU exclusive from January 2023, developed over a year with Baek Jong-won's TheBorn Korea. A deep broth built on 8.8% beef-bone extract gets a wok-oil aroma for that Chinese-kitchen char, with freeze-dried beef, squid flakes, cabbage and scallion; potato starch keeps the noodle firm. 105 g, 435 kcal, 1,790 mg sodium, ₩1,900, made by Paldo."},
+    points:{
+      ko:["사골추출물 8.8% 베이스","철판 향미유의 중화풍 불향","105g 435kcal·나트륨 1,790mg"],
+      en:["8.8% beef-bone extract base","Wok-oil char the Chinese way","105 g, 435 kcal, 1,790 mg sodium"]},
+    reviews:[
+      {u:"짬뽕러버", s:5, sp:4, t:{ko:"불향이 컵라면에서 이렇게 날 줄 몰랐어요. 국물이 진해요.",en:"Did not expect wok char from a cup — the broth is deep."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"칼칼한 편이에요. 1,900원 값은 해요.",en:"Properly spicy, and worth ₩1,900."}},
+      {u:"해장러", s:4, sp:4, t:{ko:"국물이 짜서 밥 말아 먹기 좋아요.",en:"Salty broth that begs for rice."}}]
+  },
+  {
+    id:"paldo-winter-bibim", name:{ko:"팔도비빔면 윈터에디션",en:"Paldo Bibimmyeon Winter Edition"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"images/paldo-winter-bibim.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain", tone:"#2C3E8C",
+    taste:{heat:3, salt:3, savor:3, nutty:3, sweet:4, body:2, noodle:3, arom:2},
+    price:{bag:1344, cup:null},
+    releasedAt:"2026-11-19",
+    desc:{ko:"팔도비빔면의 여덟 번째 겨울 한정판. 2018년부터 해마다 별첨 구성을 바꿔 내놓는데, 2026년에는 계란탕 분말스프를 넣어 종이컵 한 컵의 따뜻한 물에 풀면 감칠맛 나는 계란탕이 된다. 눈꽃과 겨울 소품을 넣은 패키지. 300만 개 한정, 135g 540kcal·나트륨 1,720mg, 5입 6,720원(봉당 1,344원).",
+          en:"Paldo bibimmyeon's eighth winter edition, which changes its extra every year since 2018. This time a powdered egg-soup sachet dissolves in one paper cup of hot water for a warm, savoury soup alongside the cold noodles. Snowflake packaging, three million packs only. 135 g, 540 kcal, 1,720 mg sodium; ₩6,720 for five (₩1,344 each)."},
+    points:{
+      ko:["계란탕 분말스프 별첨","종이컵 한 컵 물이면 완성되는 계란탕","300만 개 한정, 135g 540kcal"],
+      en:["A powdered egg-soup sachet inside","One cup of hot water makes the soup","Three million packs; 135 g, 540 kcal"]},
+    reviews:[
+      {u:"비빔면덕후", s:5, sp:3, t:{ko:"겨울에 비빔면 먹을 이유를 만들어 줬어요. 계란탕이 의외로 진해요.",en:"A reason to eat bibimmyeon in winter; the egg soup is deeper than expected."}},
+      {u:"겨울라면", s:4, sp:3, t:{ko:"매콤한 면 먹다가 따뜻한 국물로 입 헹구는 맛이 좋아요.",en:"Nice to rinse the spicy noodles with something warm."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"한정판이라 비싼 편이에요. 그래도 한 번은 사게 돼요.",en:"Limited editions cost more, but you buy one anyway."}}]
+  },
+  {
+    id:"gs25-omori-kimchi", name:{ko:"오모리 김치찌개라면",en:"Omori Kimchi Jjigae Ramyun"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/gs25-omori-kimchi.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain", tone:"#C03A2B",
+    taste:{heat:3, salt:5, savor:3, nutty:4, sweet:2, body:4, noodle:2, arom:3},
+    price:{bag:null, cup:1850},
+    releasedAt:"2014-12-24",
+    desc:{ko:"GS25가 서울 송파의 40년 김치찌개 맛집 '오모리찌개'와 1년을 개발해 2014년 12월 내놓은 PB 컵라면. 숙성김치와 양념을 레토르트 포장한 묵은지 스프를 따로 넣어(김치스프 중 김치 77%, 오모리 묵은지 7%) 동결건조 김치로는 낼 수 없는 깊은 맛을 냈다. 마늘 향이 강하고 돈지를 써 국물이 걸쭉하며, 150g 490kcal·나트륨 1,870mg·1,850원. 오모리 시리즈 누적 판매 1억 개를 넘겼고 팔도가 생산한다.",
+          en:"The GS25 private-label cup developed over a year with Omori Jjigae, a 40-year kimchi-jjigae restaurant in Songpa, Seoul, and launched in December 2014. A retort-packed aged-kimchi sauce (77% kimchi in the sauce, 7% Omori's own aged kimchi) gives depth freeze-dried kimchi cannot. Strong garlic, pork fat for body. 150 g, 490 kcal, 1,870 mg sodium, ₩1,850; the Omori line has passed 100 million units, made by Paldo."},
+    points:{
+      ko:["레토르트 묵은지 스프(김치 77%)","마늘 향·돈지의 걸쭉한 국물","150g 490kcal, 2014년 출시 스테디셀러"],
+      en:["Retort aged-kimchi sauce, 77% kimchi","Garlicky, pork-fat body","150 g, 490 kcal, a steady seller since 2014"]},
+    reviews:[
+      {u:"김치덕후", s:5, sp:3, t:{ko:"묵은지 맛이 진짜 나요. 편의점 라면 중에 제일 자주 사요.",en:"Real aged-kimchi depth — my most-bought convenience cup."}},
+      {u:"해장러", s:4, sp:3, t:{ko:"짭짤하고 얼큰해요. 국물은 남기는 게 좋아요.",en:"Salty and hot; better to leave some broth."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"마늘 향이 강해서 호불호가 갈릴 수 있어요. 저는 좋아요.",en:"The garlic is strong — divisive, but I love it."}}]
+  }
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -3404,6 +3602,9 @@ Object.assign(S, {
   favSaved:["찜한 라면에 담았어요","Added to favorites"],
   favRemoved:["찜에서 뺐어요","Removed from favorites"],
   favLine:["찜 {n}종","{n} saved"],
+  recentTitle:["최근 본 라면","Recently viewed"],
+  recentClear:["기록 지우기","Clear history"],
+  recentCleared:["최근 본 기록을 지웠어요","Recently viewed cleared"],
   sortLbl:["정렬","Sort"],
   sortDefault:["기본순","Default"],
   sortPrice:["가격 낮은 순","Lowest price"],
@@ -3533,6 +3734,29 @@ const FAV = (() => {
 function saveFav() { try { localStorage.setItem(FAV_KEY, JSON.stringify(FAV)); } catch (e) {} }
 const isFav = id => !!FAV[id];
 const favCount = () => RAMEN.filter(r => !!FAV[r.id]).length;
+/* ---------- 최근 본 라면 (v16) ----------
+   상세 시트를 열었던 라면을 최대 8종 기억해 도감 위에 작은 포스터로 보여 준다.
+   다른 기록과 마찬가지로 기기 저장 전용 키를 따로 둔다. */
+const RECENT_KEY = "ramenDex:recent:v1";
+const RECENT_MAX = 8;
+let RECENT = (() => {
+  try {
+    const a = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]");
+    return Array.isArray(a) ? a.filter(x => typeof x === "string").slice(0, RECENT_MAX) : [];
+  } catch (e) { return []; }
+})();
+function saveRecent() { try { localStorage.setItem(RECENT_KEY, JSON.stringify(RECENT)); } catch (e) {} }
+function pushRecent(id) {
+  RECENT = [id].concat(RECENT.filter(x => x !== id)).slice(0, RECENT_MAX);
+  saveRecent();
+  renderRecent();
+}
+function clearRecent() {
+  RECENT = [];
+  saveRecent();
+  renderRecent();
+  toast(t("recentCleared"));
+}
 /* 도감 정렬 (v14) */
 const SORTS = [
   {id:"default", key:"sortDefault"},
@@ -4524,6 +4748,7 @@ function paintAll() {
   renderChips();
   renderHero();
   renderList();
+  renderRecent();
   renderRank();
   renderPrice();
   renderTop5();
@@ -5869,6 +6094,7 @@ function cache() {
   el.metaLeft = $("#metaLeft"); el.metaRight = $("#metaRight");
   el.brandChips = $("#brandChips"); el.brandLbl = $("#brandLbl"); el.collect = $("#collect");
   el.fmtChips = $("#fmtChips"); el.fmtLbl = $("#fmtLbl");
+  el.recent = $("#recent"); el.recentRow = $("#recentRow"); el.recentLbl = $("#recentLbl"); el.recentClear = $("#recentClear");
   el.sortSel = $("#sortSel"); el.sortLbl = $("#sortLbl");
   el.heroName = $("#heroName"); el.heroLine = $("#heroLine");
   el.heroMeta = $("#heroMeta"); el.heroArt = $("#heroArt");
@@ -6031,6 +6257,21 @@ function renderFmtChips() {
   }).join("");
   if (el.fmtLbl) el.fmtLbl.textContent = t("fmtLbl");
   if (el.fmtChips.setAttribute) el.fmtChips.setAttribute("aria-label", t("fmtLbl"));
+}
+/* v16: 최근 본 라면 줄 — 상세를 열었던 라면을 작은 포스터로 보여 준다. */
+function renderRecent() {
+  if (!el.recent) return;
+  const list = RECENT.map(find).filter(Boolean);
+  if (el.recentRow) {
+    el.recentRow.innerHTML = list.map(it =>
+      '<button class="recent-item" type="button" data-recent="' + esc(it.id) + '" aria-label="' + esc(nm(it.name)) + '">' +
+        posterHTML(it, {cls:"recent-poster", newTag:false}) +
+        '<span class="recent-name">' + esc(nm(it.name)) + '</span></button>'
+    ).join("");
+  }
+  if (el.recentLbl) el.recentLbl.textContent = t("recentTitle");
+  if (el.recentClear) el.recentClear.textContent = t("recentClear");
+  el.recent.hidden = !list.length;
 }
 function renderBrandChips() {
   if (!el.brandChips) return;
@@ -7059,6 +7300,7 @@ function openDetail(id) {
   const item = find(id);
   if (!item) return;
   openId = id;
+  pushRecent(id);
   lastFocus = document.activeElement;
   ui.compareId = "";
   ui.form = {stars:0, spice:item.taste.heat, taste:tasteCopy(item.taste), base:tasteCopy(item.taste), touched:false};
@@ -7345,6 +7587,10 @@ function wire() {
       renderList();
       return;
     }
+
+    const recentBtn = e.target.closest("[data-recent]");
+    if (recentBtn) { openDetail(recentBtn.dataset.recent); return; }
+    if (e.target.closest("#recentClear")) { clearRecent(); return; }
 
     const eatBtn = e.target.closest("[data-eat]");
     if (eatBtn) { toggleEat(eatBtn.dataset.eat); return; }

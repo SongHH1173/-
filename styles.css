@@ -1122,3 +1122,17 @@ svg{display:block}
 .fav-sheetbtn:active{transform:scale(.97)}
 .fav-ck{color:#D9414C}
 .chip.on .fav-ck{color:#FFD1D3}
+
+/* ---------- v16: 최근 본 라면 ---------- */
+.recent{margin:14px 16px 4px}
+.recent-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 7px}
+.recent-lbl{font-size:11.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink2)}
+.recent-clear{border:0;background:none;padding:0;font-size:11px;font-weight:700;color:var(--muted,#8A8F98);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.recent-row{display:flex;gap:8px;overflow-x:auto;padding:1px 1px 4px;scrollbar-width:none}
+.recent-row::-webkit-scrollbar{display:none}
+.recent-item{flex:0 0 74px;width:74px;border:0;background:none;padding:0;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:4px;font:inherit;color:inherit}
+.recent-poster{width:74px;border-radius:10px}
+.recent-poster .p-initial{font-size:9px;line-height:1.2;padding:0 6%}
+.recent-name{font-size:9.5px;line-height:1.25;font-weight:700;color:var(--ink2);letter-spacing:-.2px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.recent-item:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:11px}

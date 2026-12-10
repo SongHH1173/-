@@ -426,6 +426,9 @@ window.RAMEN_I18N = {
     favSaved:   {zh:"已加入收藏", ja:"お気に入りに追加しました", th:"เพิ่มในรายการถูกใจแล้ว", vi:"Đã thêm vào yêu thích", es:"Añadido a favoritos"},
     favRemoved: {zh:"已取消收藏", ja:"お気に入りから外しました", th:"นำออกจากรายการถูกใจแล้ว", vi:"Đã bỏ khỏi yêu thích", es:"Quitado de favoritos"},
     favLine:    {zh:"收藏 {n}", ja:"お気に入り {n}", th:"ถูกใจ {n}", vi:"Đã lưu {n}", es:"{n} guardados"},
+    recentTitle:{zh:"最近看过的拉面", ja:"最近見たラーメン", th:"ราเมนที่ดูล่าสุด", vi:"Vừa xem gần đây", es:"Vistos hace poco"},
+    recentClear:{zh:"清除记录", ja:"履歴を消す", th:"ล้างประวัติ", vi:"Xóa lịch sử", es:"Borrar historial"},
+    recentCleared:{zh:"已清除最近记录", ja:"最近見た履歴を消しました", th:"ล้างประวัติแล้ว", vi:"Đã xóa lịch sử", es:"Historial borrado"},
     sortLbl:    {zh:"排序", ja:"並び替え", th:"เรียงลำดับ", vi:"Sắp xếp", es:"Ordenar"},
     sortDefault:{zh:"默认", ja:"標準", th:"ค่าเริ่มต้น", vi:"Mặc định", es:"Predeterminado"},
     sortPrice:  {zh:"价格从低到高", ja:"安い順", th:"ราคาต่ำสุด", vi:"Giá thấp nhất", es:"Precio: menor"},
@@ -527,7 +530,18 @@ window.RAMEN_I18N = {
     "ottogi-wow-gogi":{zh:"WOW 烤肉热拉面", ja:"WOW 肉ヨルラーメン", th:"WOW โกกิยอลราเมน", vi:"WOW Gogi Yeol Ramyun", es:"WOW Gogi Yeol Ramyun"},
     "cj-ssamjang":{zh:"包饭酱拉面", ja:"サムジャンラーメン", th:"ราเมนซัมจัง", vi:"Mì ssamjang", es:"Ramen ssamjang"},
     "gs25-omori-kimchizz":{zh:"奥魔力泡菜芝士炒面", ja:"オモリ キムチーズ炒め麺", th:"โอโมริกิมจิชีสบกกึมมยอน", vi:"Omori kimchi cheese bokkeum", es:"Omori kimchi cheese"},
-    "paldo-yangban-miyeok":{zh:"八道&两班海带汤拉面", ja:"パルド&両班 わかめスープラーメン", th:"พัลโด&ยังบันราเมนซุปสาหร่าย", vi:"Mì canh rong biển Paldo & Yangban", es:"Ramen de sopa de algas Paldo & Yangban"}
+    "paldo-yangban-miyeok":{zh:"八道&两班海带汤拉面", ja:"パルド&両班 わかめスープラーメン", th:"พัลโด&ยังบันราเมนซุปสาหร่าย", vi:"Mì canh rong biển Paldo & Yangban", es:"Ramen de sopa de algas Paldo & Yangban"},
+    "segyeong-clam":{zh:"时京pick蛤蜊炒码面", ja:"シギョンpick あさりチャンポン", th:"ซีกยองพิก ราเมนจัมปงหอยลาย", vi:"Sigyeong Pick mì jjamppong nghêu", es:"Sigyeong Pick jjamppong de almejas"},
+    "segyeong-beef":{zh:"时京pick牛肉辣汤刀削面", ja:"シギョンpick 牛肉ユッケジャンカルグクス", th:"ซีกยองพิก คัลกุกซูยุกคาเจียงเนื้อ", vi:"Sigyeong Pick kalguksu thịt bò yukgaejang", es:"Sigyeong Pick kalguksu de res yukgaejang"},
+    "sevenselect-ibiga":{zh:"7-Select伊鼻家海鲜面", ja:"セブンセレクト イビガチャンポン", th:"เซเว่นซีเลกต์ อีบีกาจัมปง", vi:"7-Select Ibigan jjamppong", es:"7-Select jjamppong Ibigan"},
+    "seven-ulleung":{zh:"郁陵岛辣醒酒汤拉面", ja:"鬱陵島ピリ辛二日酔いスープラーメン", th:"ราเมนซุปแก้แฮงค์อุลลึงโด", vi:"Mì canh giải rượu Ulleungdo", es:"Ramen de sopa Ulleungdo"},
+    "cu-cheatkey-cream":{zh:"Cheat Key真实奶油火鸡味", ja:"チートキー リアルクリームブルダック味", th:"ชีตคีย์ รสครีม불닭", vi:"Cheat Key vị kem buldak", es:"Cheat Key sabor crema buldak"},
+    "cu-cheatkey-saewutang":{zh:"Cheat Key浓香虾汤面", ja:"チートキー 濃厚えびタン麺", th:"ชีตคีย์ ราเมนซุปกุ้งเข้มข้น", vi:"Cheat Key mì nước dùng tôm đậm", es:"Cheat Key sopa intensa de camarón"},
+    "emart24-im-e-saewoo":{zh:"I'm e浓香猪骨虾拉面", ja:"アイムe 濃厚豚骨えびラーメン", th:"ไอ๊ม์อี ราเมนกุ้งซุปกระดูกหมู", vi:"I'm e mì tôm nước dùng xương heo", es:"I'm e ramen de camarón y hueso de cerdo"},
+    "baek-ramyeon":{zh:"白拉面", ja:"ペク・ラーメン", th:"แพ็ก ราเมน", vi:"Baek Ramyeon", es:"Baek Ramyeon"},
+    "baek-gogijjamppong":{zh:"白种元的肉海鲜面", ja:"ペク・ジョンウォンのコギチャンポン", th:"โคกีจัมปงของแพ็กจองวอน", vi:"Gogi jjamppong của Baek Jong-won", es:"Gogi jjamppong de Baek Jong-won"},
+    "paldo-winter-bibim":{zh:"八道拌面冬季版", ja:"パルドビビン麺 ウィンターエディション", th:"พัลโดบิบิมมยอน ฉบับฤดูหนาว", vi:"Paldo bibimmyeon bản mùa đông", es:"Paldo bibimmyeon edición invierno"},
+    "gs25-omori-kimchi":{zh:"奥魔力泡菜汤拉面", ja:"オモリ キムチチゲラーメン", th:"โอโมริ ราเมนกิมจิจีแก", vi:"Omori mì canh kimchi", es:"Omori ramen de kimchi jjigae"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -537,6 +551,10 @@ window.RAMEN_I18N = {
     "풀무원": {zh:"圃美多", ja:"プルムウォン", th:"พุลมูวอน", vi:"Pulmuone", es:"Pulmuone"},
     "하림":   {zh:"Harim", ja:"ハリム", th:"ฮาริม", vi:"Harim", es:"Harim"},
     "CJ ENM": {zh:"CJ ENM", ja:"CJ ENM", th:"CJ ENM", vi:"CJ ENM", es:"CJ ENM"},
-    "GS25":   {zh:"GS25", ja:"GS25", th:"GS25", vi:"GS25", es:"GS25"}
+    "GS25":   {zh:"GS25", ja:"GS25", th:"GS25", vi:"GS25", es:"GS25"},
+    "세븐일레븐": {zh:"7-Eleven", ja:"セブン-イレブン", th:"เซเว่น-อีเลฟเว่น", vi:"7-Eleven", es:"7-Eleven"},
+    "CU": {zh:"CU", ja:"CU", th:"CU", vi:"CU", es:"CU"},
+    "이마트24": {zh:"易买得24", ja:"イーマート24", th:"อีมาร์ท24", vi:"Emart24", es:"Emart24"},
+    "더본코리아": {zh:"TheBorn Korea", ja:"ザ・ボンコリア", th:"เดอะบอนโคเรีย", vi:"TheBorn Korea", es:"TheBorn Korea"}
   }
 };
