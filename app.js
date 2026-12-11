@@ -3548,6 +3548,1604 @@ const RAMEN = [
       {u:"자취요리사", s:4, sp:2, t:{ko:"전자레인지로 3분이면 끝이라 편해요. 밥 말아도 맛있어요.",en:"Three microwave minutes and done — also good over rice."}},
       {u:"매운맛연구소", s:3, sp:2, t:{ko:"맵지는 않아요. 카레 좋아하면 무난합니다.",en:"Not spicy at all — solid if you like curry."}}
     ]
+  },
+  {
+    id:"shin-black-tofu-sabal", name:{ko:"신라면 블랙 사발 두부김치",en:"Shin Ramyun Black Tofu Kimchi Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#7A1220",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"신라면 블랙을 사발로 옮기고 건조두부·건조김치를 넣은 컵. 진한 사골 육수에 김치 산미가 얹혀 국물이 묵직하다. 94g 400kcal·나트륨 1,600mg.",
+          en:"The bowl version of Shin Black with dried tofu and kimchi: heavy bone broth with a kimchi tang. 94 g, 400 kcal, 1,600 mg sodium."},
+    points:{
+      ko:["건조두부와 건조김치가 들어간 사발","컵 하나로 바로 끓인다","94g 400kcal·나트륨 1,600mg"],
+      en:["Shin Black with dried tofu and kimchi","One cup, no pot needed","94 g, 400 kcal, 1,600 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:5, sp:4, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"야식탐험가", s:3, sp:4, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}}
+    ]
+  },
+  {
+    id:"shin-black-tofu-bag", name:{ko:"신라면 블랙 두부김치",en:"Shin Ramyun Black Tofu Kimchi"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#8E1A22",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"신라면 블랙 두부김치의 봉지 버전. 건조김치와 두부가 국물에 풀리면서 매운맛이 한 단계 부드러워진다. 127g 530kcal·나트륨 1,870mg.",
+          en:"The bag version of Shin Black Tofu Kimchi; dried kimchi and tofu soften the heat as they rehydrate. 127 g, 530 kcal, 1,870 mg sodium."},
+    points:{
+      ko:["두부김치를 봉지로 즐기는 블랙","봉지면이라 국물 양을 조절할 수 있다","127g 530kcal·나트륨 1,870mg"],
+      en:["Tofu-kimchi Shin Black in a bag","A bag noodle, so you control the broth","127 g, 530 kcal, 1,870 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:4, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"자취요리사", s:3, sp:4, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}}
+    ]
+  },
+  {
+    id:"shin-bokkeum", name:{ko:"신라면볶음면",en:"Shin Ramyun Stir-fried"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["bag"],
+    tone:"#B02030",
+    taste:{heat: 5, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"신라면을 물을 거의 남기지 않고 볶아 먹는 형태. 고추 매운맛과 마늘 향이 진하게 남고 면에 소스가 두껍게 붙는다. 131g 600kcal·나트륨 1,390mg.",
+          en:"Shin Ramyun cooked down until barely any liquid is left: chili and garlic stay sharp, sauce clings thick. 131 g, 600 kcal, 1,390 mg sodium."},
+    points:{
+      ko:["신라면 국물을 볶아내는 판","봉지면이라 국물 양을 조절할 수 있다","131g 600kcal·나트륨 1,390mg"],
+      en:["Shin Ramyun, stir-fried instead of souped","A bag noodle, so you control the broth","131 g, 600 kcal, 1,390 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:5, sp:5, t:{ko:"단맛 뒤에 매운맛이 오는 게 중독적이에요.",en:"Sweetness then heat — it is addictive."}},
+      {u:"신상헌터", s:4, sp:5, t:{ko:"매운맛이 강해서 우유를 같이 마셨어요.",en:"Hot enough that I needed milk."}},
+      {u:"해물러버", s:3, sp:5, t:{ko:"소스가 조금 짜서 다 넣지 않았어요.",en:"The sauce is a bit salty, so I used less."}}
+    ]
+  },
+  {
+    id:"shin-bokkeum-big", name:{ko:"신라면볶음면 큰사발",en:"Shin Ramyun Stir-fried Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    tone:"#A81C2A",
+    taste:{heat: 5, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"신라면볶음면을 103g 큰사발로. 물을 버리고 비비는 방식이라 국물 없이 매운맛과 감칠맛만 남는다. 103g 465kcal·나트륨 1,400mg.",
+          en:"Stir-fried Shin in a 103 g big bowl: drain and toss, leaving heat and savour without broth. 103 g, 465 kcal, 1,400 mg sodium."},
+    points:{
+      ko:["볶음 신라면을 큰사발에","큰컵이라 면과 건더기가 넉넉하다","103g 465kcal·나트륨 1,400mg"],
+      en:["Stir-fried Shin in a big bowl","A big cup with more noodle and topping","103 g, 465 kcal, 1,400 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:4, sp:5, t:{ko:"계란 노른자를 넣으면 훨씬 부드러워져요.",en:"An egg yolk makes it much creamier."}},
+      {u:"비빔면덕후", s:5, sp:5, t:{ko:"면이 쫄깃해서 볶아도 잘 안 끊어져요.",en:"Springy noodles hold up to the stir-fry."}},
+      {u:"아이엄마", s:5, sp:5, t:{ko:"소스가 진해서 면에 잘 붙어요.",en:"Thick sauce that clings to the noodles."}}
+    ]
+  },
+  {
+    id:"angry-jjapaguri", name:{ko:"앵그리 짜파구리",en:"Angry Jjapaguri"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"mix", formats:["bag"],
+    tone:"#3A1F16",
+    taste:{heat: 3, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"짜파게티와 너구리를 함께 끓여 먹는 짜파구리를 한 봉지로 만든 제품. 짜장의 단맛 위에 너구리의 해물 매운맛이 얹힌다. 134g 590kcal.",
+          en:"The jjapaguri mash-up in a single bag: jjajang sweetness under Neoguri seafood heat. 134 g, 590 kcal."},
+    points:{
+      ko:["짜파게티와 너구리를 한 봉지에","봉지면이라 국물 양을 조절할 수 있다","134g 590kcal"],
+      en:["Jjapagetti and Neoguri in one bag","A bag noodle, so you control the broth","134 g, 590 kcal"]},
+    reviews:[
+      {u:"위가약한사람", s:4, sp:3, t:{ko:"고추장을 조금 더 넣으면 딱 좋아요.",en:"A little more gochujang makes it right."}},
+      {u:"캠핑요리사", s:5, sp:3, t:{ko:"비비는 재미가 있어요. 소스 양 조절이 중요해요.",en:"Tossing it is half the fun; sauce amount matters."}},
+      {u:"파스타러", s:3, sp:3, t:{ko:"면이 불기 전에 빨리 비벼야 해요.",en:"Toss it fast before the noodle softens."}}
+    ]
+  },
+  {
+    id:"angry-jjapaguri-big", name:{ko:"앵그리 짜파구리 큰사발",en:"Angry Jjapaguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"mix", formats:["cup"],
+    tone:"#4A2A1C",
+    taste:{heat: 3, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"앵그리 짜파구리를 108g 큰사발로 담았다. 짜장 소스에 너구리 건더기가 섞여 씹는 맛이 살아 있다. 108g 500kcal·나트륨 1,230mg.",
+          en:"Angry Jjapaguri in a 108 g bowl: jjajang sauce with Neoguri toppings to chew. 108 g, 500 kcal, 1,230 mg sodium."},
+    points:{
+      ko:["짜파구리를 큰사발로 간편하게","큰컵이라 면과 건더기가 넉넉하다","108g 500kcal·나트륨 1,230mg"],
+      en:["Jjapaguri made easy in a big bowl","A big cup with more noodle and topping","108 g, 500 kcal, 1,230 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:3, sp:3, t:{ko:"면이 불기 전에 빨리 비벼야 해요.",en:"Toss it fast before the noodle softens."}},
+      {u:"면요리연구가", s:4, sp:3, t:{ko:"고추장을 조금 더 넣으면 딱 좋아요.",en:"A little more gochujang makes it right."}},
+      {u:"편의점단골", s:5, sp:3, t:{ko:"비비는 재미가 있어요. 소스 양 조절이 중요해요.",en:"Tossing it is half the fun; sauce amount matters."}}
+    ]
+  },
+  {
+    id:"ansung-cup", name:{ko:"안성탕면 컵",en:"Ansungtangmyun Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#C8401E",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:1200},
+    desc:{ko:"안성탕면 특유의 된장·쇠고기 국물을 66g 컵에 담았다. 봉지보다 국물이 가볍고 면이 가늘다. 66g 285kcal·나트륨 1,050mg, 편의점 기준 1,200원.",
+          en:"The doenjang-beef broth of Ansungtangmyun in a 66 g cup: lighter broth and a thinner noodle than the bag. 66 g, 285 kcal, 1,050 mg sodium."},
+    points:{
+      ko:["된장 베이스 안성탕면을 작은 컵에","컵 하나로 바로 끓인다","66g 285kcal·나트륨 1,050mg"],
+      en:["Ansungtangmyun in a small cup","One cup, no pot needed","66 g, 285 kcal, 1,050 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:3, sp:2, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"밤참러", s:4, sp:2, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}},
+      {u:"라면일기", s:5, sp:2, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}}
+    ]
+  },
+  {
+    id:"haemul-ansung", name:{ko:"해물안성탕면",en:"Haemul Ansungtangmyun"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#1E5C8A",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"안성탕면의 된장 국물에 오징어·새우·홍합 건더기를 더한 해물 버전. 된장의 구수함과 해물의 시원함이 같이 온다. 112g 485kcal·나트륨 1,790mg.",
+          en:"Ansungtangmyun with squid, shrimp and clam: doenjang depth plus a clean seafood finish. 112 g, 485 kcal, 1,790 mg sodium."},
+    points:{
+      ko:["안성탕면에 해물을 더한 판","봉지면이라 국물 양을 조절할 수 있다","112g 485kcal·나트륨 1,790mg"],
+      en:["Ansungtangmyun with seafood added","A bag noodle, so you control the broth","112 g, 485 kcal, 1,790 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:4, sp:2, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}},
+      {u:"주말요리사", s:4, sp:2, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}},
+      {u:"국물한모금", s:4, sp:2, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"ojingeo-cup", name:{ko:"오징어짬뽕 작은컵",en:"Ojingeo Jjamppong Small Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#B5431F",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"오징어짬뽕을 67g 작은 컵에 담았다. 불향과 해물 맛은 그대로지만 면과 건더기 양이 적어 가볍게 먹기 좋다. 67g 300kcal·나트륨 1,240mg.",
+          en:"Ojingeo Jjamppong in a 67 g cup: same wok aroma and seafood, smaller noodle and topping. 67 g, 300 kcal, 1,240 mg sodium."},
+    points:{
+      ko:["오징어짬뽕을 작은 컵으로","컵 하나로 바로 끓인다","67g 300kcal·나트륨 1,240mg"],
+      en:["Ojingeo Jjamppong in a small cup","One cup, no pot needed","67 g, 300 kcal, 1,240 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:4, sp:5, t:{ko:"매운맛이 은근히 올라와서 물을 옆에 두고 먹어요.",en:"The heat builds quietly; I keep water nearby."}},
+      {u:"야식탐험가", s:5, sp:4, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"국물파", s:3, sp:4, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}}
+    ]
+  },
+  {
+    id:"sacheon-baek-jjamppong", name:{ko:"사천백짬뽕",en:"Sacheon Baek Jjamppong"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#C9D3D8",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"사천 짬뽕에서 고추기름을 덜어낸 백짬뽕. 맑은 국물에 해물과 채소가 들어가 칼칼함보다 시원함이 앞선다. 94g 345kcal·나트륨 1,720mg.",
+          en:"Sacheon jjamppong without the chili oil: clear seafood broth where freshness leads over heat. 94 g, 345 kcal, 1,720 mg sodium."},
+    points:{
+      ko:["맑은 국물의 사천 짬뽕","봉지면이라 국물 양을 조절할 수 있다","94g 345kcal·나트륨 1,720mg"],
+      en:["A clear-broth Sacheon jjamppong","A bag noodle, so you control the broth","94 g, 345 kcal, 1,720 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"자취요리사", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"sacheon-baek-jjamppong-cup", name:{ko:"사천백짬뽕 사발",en:"Sacheon Baek Jjamppong Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#D7E0E4",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"사천백짬뽕을 75g 사발로 담았다. 맑은 해물 국물에 후추 향이 살짝 얹혀 담백하게 넘어간다. 75g 275kcal·나트륨 1,490mg.",
+          en:"Sacheon Baek Jjamppong in a 75 g bowl: clear seafood broth with a light pepper lift. 75 g, 275 kcal, 1,490 mg sodium."},
+    points:{
+      ko:["백짬뽕을 사발로","컵 하나로 바로 끓인다","75g 275kcal·나트륨 1,490mg"],
+      en:["Baek jjamppong in a bowl","One cup, no pot needed","75 g, 275 kcal, 1,490 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"신상헌터", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"해물러버", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}}
+    ]
+  },
+  {
+    id:"kimtongkkae", name:{ko:"라면왕 김통깨",en:"Ramyeon King Kim Tongkkae"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#C8B98A",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"통깨를 갈아 넣어 고소함을 앞세운 국물 라면. 쇠고기 베이스에 참깨 향이 얹혀 매운맛은 거의 없다. 100g 390kcal·나트륨 1,790mg.",
+          en:"Ground whole sesame leads this soup ramen: beef base, deep sesame aroma, almost no heat. 100 g, 390 kcal, 1,790 mg sodium."},
+    points:{
+      ko:["통깨를 갈아 넣은 고소한 국물","봉지면이라 국물 양을 조절할 수 있다","100g 390kcal·나트륨 1,790mg"],
+      en:["A nutty broth built on whole sesame","A bag noodle, so you control the broth","100 g, 390 kcal, 1,790 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:4, sp:2, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"비빔면덕후", s:4, sp:1, t:{ko:"맵지 않아서 아이도 같이 먹었어요.",en:"Not spicy, so my kid ate it too."}},
+      {u:"아이엄마", s:3, sp:2, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}}
+    ]
+  },
+  {
+    id:"mupama-big", name:{ko:"무파마 탕면 큰사발",en:"Mupama Tangmyeon Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#7A8F3C",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"무와 대파를 넣어 국물이 시원한 무파마탕면을 112g 큰사발로. 해장용으로 찾는 맑은 쇠고기 국물이 그대로다. 112g 485kcal·나트륨 1,650mg.",
+          en:"Mupama Tangmyeon with radish and scallion in a 112 g bowl: the clear beef broth people reach for after drinking. 112 g, 485 kcal, 1,650 mg sodium."},
+    points:{
+      ko:["무와 대파를 넣은 해장 국물","큰컵이라 면과 건더기가 넉넉하다","112g 485kcal·나트륨 1,650mg"],
+      en:["Radish and scallion for a hangover broth","A big cup with more noodle and topping","112 g, 485 kcal, 1,650 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"캠핑요리사", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"파스타러", s:3, sp:2, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}}
+    ]
+  },
+  {
+    id:"saewootang-cup", name:{ko:"새우탕 작은컵",en:"Saewootang Small Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#D8734A",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"새우탕 특유의 새우·마늘 국물을 67g 작은 컵에 담았다. 봉지보다 국물이 진하고 면이 부드럽다. 67g 290kcal·나트륨 1,210mg.",
+          en:"The shrimp-and-garlic broth of Saewootang in a 67 g cup: denser broth, softer noodle. 67 g, 290 kcal, 1,210 mg sodium."},
+    points:{
+      ko:["새우탕을 작은 컵에","컵 하나로 바로 끓인다","67g 290kcal·나트륨 1,210mg"],
+      en:["Saewootang in a small cup","One cup, no pot needed","67 g, 290 kcal, 1,210 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:4, sp:1, t:{ko:"맵지 않아서 아이도 같이 먹었어요.",en:"Not spicy, so my kid ate it too."}},
+      {u:"면요리연구가", s:3, sp:2, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}},
+      {u:"편의점단골", s:4, sp:2, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}}
+    ]
+  },
+  {
+    id:"sarigomtang-big", name:{ko:"사리곰탕 큰사발",en:"Sarigomtang Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#8A6B4A",
+    taste:{heat: 1, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"사골 곰탕 국물에 사리를 더한 큰사발. 국물은 뽀얗고 진하며 매운맛이 거의 없어 아이도 먹는다. 111g 490kcal·나트륨 1,590mg.",
+          en:"Milky beef-bone broth with an extra bundle of noodles; barely any heat, so kids eat it too. 111 g, 490 kcal, 1,590 mg sodium."},
+    points:{
+      ko:["사리까지 들어간 곰탕 큰사발","큰컵이라 면과 건더기가 넉넉하다","111g 490kcal·나트륨 1,590mg"],
+      en:["Beef-bone soup with extra noodle in a bowl","A big cup with more noodle and topping","111 g, 490 kcal, 1,590 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"밤참러", s:3, sp:1, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"라면일기", s:4, sp:1, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}}
+    ]
+  },
+  {
+    id:"sarigomtang-cup", name:{ko:"사리곰탕컵",en:"Sarigomtang Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#9A7B57",
+    taste:{heat: 1, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"사리곰탕을 61g 작은 컵에 담았다. 진한 사골 국물은 그대로고 면 양이 적어 간식으로 알맞다. 61g 275kcal·나트륨 1,050mg.",
+          en:"Sarigomtang in a 61 g cup: the same thick bone broth with a snack-sized noodle. 61 g, 275 kcal, 1,050 mg sodium."},
+    points:{
+      ko:["곰탕을 61g 작은 컵으로","컵 하나로 바로 끓인다","61g 275kcal·나트륨 1,050mg"],
+      en:["Beef-bone soup in a 61 g cup","One cup, no pot needed","61 g, 275 kcal, 1,050 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:3, sp:1, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}},
+      {u:"주말요리사", s:4, sp:1, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}},
+      {u:"국물한모금", s:4, sp:1, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}}
+    ]
+  },
+  {
+    id:"twigim-udon-cup", name:{ko:"튀김우동 컵",en:"Twigim Udon Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#C98A3C",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 3, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"튀김우동을 62g 작은 컵으로. 가쓰오 국물에 튀김고명이 들어가 짭짤하고 고소하다. 62g 315kcal·나트륨 1,200mg.",
+          en:"Twigim Udon in a 62 g cup: bonito broth with a crisp tempura flake, salty and savoury. 62 g, 315 kcal, 1,200 mg sodium."},
+    points:{
+      ko:["튀김고명이 들어간 우동 컵","컵 하나로 바로 끓인다","62g 315kcal·나트륨 1,200mg"],
+      en:["Udon cup with a tempura flake","One cup, no pot needed","62 g, 315 kcal, 1,200 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:3, sp:1, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"야식탐험가", s:4, sp:1, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}},
+      {u:"국물파", s:5, sp:1, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}}
+    ]
+  },
+  {
+    id:"gamja-big", name:{ko:"감자면 큰사발",en:"Gamjamyun Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#C9A227",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"감자전분을 넣어 면이 부드러운 감자면을 92g 큰사발로. 된장 베이스 국물에 감자 건더기가 씹힌다. 92g 405kcal·나트륨 1,450mg.",
+          en:"Gamjamyun, with potato starch for a softer noodle, in a 92 g bowl: doenjang broth with bits of potato. 92 g, 405 kcal, 1,450 mg sodium."},
+    points:{
+      ko:["감자전분 면을 큰사발로","컵 하나로 바로 끓인다","92g 405kcal·나트륨 1,450mg"],
+      en:["Potato-starch noodles in a big bowl","One cup, no pot needed","92 g, 405 kcal, 1,450 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:2, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}},
+      {u:"매운맛연구소", s:4, sp:2, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"kimchi-big", name:{ko:"김치 큰사발",en:"Kimchi Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#C0392B",
+    taste:{heat: 3, salt: 4, savor: 3, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 4},
+    price:{bag:null, cup:null},
+    desc:{ko:"김치사발면을 112g 큰사발로 키운 버전. 김치 산미와 고추 매운맛이 진하고 건더기가 넉넉하다. 112g 500kcal·나트륨 1,590mg.",
+          en:"The kimchi bowl grown to 112 g: stronger kimchi tang and chili heat, with more topping. 112 g, 500 kcal, 1,590 mg sodium."},
+    points:{
+      ko:["김치사발면을 큰사발로","큰컵이라 면과 건더기가 넉넉하다","112g 500kcal·나트륨 1,590mg"],
+      en:["Kimchi sabal in a big bowl","A big cup with more noodle and topping","112 g, 500 kcal, 1,590 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"신상헌터", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"해물러버", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"chal-bibim", name:{ko:"찰비빔면",en:"Chal Bibimmyeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"mix", formats:["bag"],
+    tone:"#D2452F",
+    taste:{heat: 2, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"찹쌀을 넣어 면을 찰지게 만든 비빔면. 새콤달콤한 양념에 고추장이 더해져 매운맛이 은근히 올라온다. 130g 560kcal·나트륨 1,190mg.",
+          en:"A bibimmyeon with glutinous rice for a stickier noodle; sweet-sour sauce with gochujang heat underneath. 130 g, 560 kcal, 1,190 mg sodium."},
+    points:{
+      ko:["찹쌀을 넣어 면이 찰진 비빔면","봉지면이라 국물 양을 조절할 수 있다","130g 560kcal·나트륨 1,190mg"],
+      en:["A bibimmyeon with glutinous rice in the noodle","A bag noodle, so you control the broth","130 g, 560 kcal, 1,190 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:3, sp:2, t:{ko:"면이 불기 전에 빨리 비벼야 해요.",en:"Toss it fast before the noodle softens."}},
+      {u:"비빔면덕후", s:4, sp:1, t:{ko:"매운맛은 생각보다 약해요.",en:"Less heat than I expected."}},
+      {u:"아이엄마", s:5, sp:2, t:{ko:"한 번 먹으면 다음 날 또 생각나요.",en:"I think about it again the next day."}}
+    ]
+  },
+  {
+    id:"shinbokgeti-big", name:{ko:"신볶게티 큰사발면",en:"Shin Bokgeti Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"mix", formats:["cup"],
+    tone:"#6B2A18",
+    taste:{heat: 3, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"신라면의 매운맛과 짜파게티의 짜장을 한 사발에 담았다. 짜장 단맛 뒤에 고추 매운맛이 따라온다. 107g 480kcal·나트륨 1,230mg.",
+          en:"Shin Ramyun heat and Jjapagetti black-bean sauce in one bowl: sweetness first, chili after. 107 g, 480 kcal, 1,230 mg sodium."},
+    points:{
+      ko:["신라면과 짜파게티의 합체를 사발로","큰컵이라 면과 건더기가 넉넉하다","107g 480kcal·나트륨 1,230mg"],
+      en:["Shin Ramyun meets Jjapagetti in a bowl","A big cup with more noodle and topping","107 g, 480 kcal, 1,230 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:3, sp:3, t:{ko:"면이 불기 전에 빨리 비벼야 해요.",en:"Toss it fast before the noodle softens."}},
+      {u:"캠핑요리사", s:4, sp:3, t:{ko:"고추장을 조금 더 넣으면 딱 좋아요.",en:"A little more gochujang makes it right."}},
+      {u:"파스타러", s:5, sp:3, t:{ko:"비비는 재미가 있어요. 소스 양 조절이 중요해요.",en:"Tossing it is half the fun; sauce amount matters."}}
+    ]
+  },
+  {
+    id:"pasta-bolognese", name:{ko:"파스타랑 볼로네제",en:"Pastarang Bolognese"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["bag"],
+    tone:"#9B3A2A",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"굵은 면을 볶아 토마토·고기 소스에 버무리는 파스타형 라면. 산미와 고기 감칠맛이 앞서고 매운맛은 없다. 180g 480kcal·나트륨 1,430mg.",
+          en:"Thick noodles stir-fried in tomato-and-meat sauce: acidity and meaty depth, no heat. 180 g, 480 kcal, 1,430 mg sodium."},
+    points:{
+      ko:["볶아 먹는 볼로네제 파스타 라면","봉지면이라 국물 양을 조절할 수 있다","180g 480kcal·나트륨 1,430mg"],
+      en:["A bolognese pasta you stir-fry","A bag noodle, so you control the broth","180 g, 480 kcal, 1,430 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:1, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
+      {u:"면요리연구가", s:4, sp:1, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}},
+      {u:"편의점단골", s:4, sp:1, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}}
+    ]
+  },
+  {
+    id:"pasta-mushroom", name:{ko:"파스타랑 버섯크림",en:"Pastarang Mushroom Cream"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["bag"],
+    tone:"#8A7A5C",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"버섯 향이 진한 크림 소스에 굵은 면을 버무린다. 크림의 부드러움과 버섯의 구수함이 중심이다. 179g 465kcal·나트륨 1,100mg.",
+          en:"Thick noodles in a deeply mushroomy cream sauce: soft cream with earthy mushroom at the centre. 179 g, 465 kcal, 1,100 mg sodium."},
+    points:{
+      ko:["버섯크림에 버무리는 파스타 라면","봉지면이라 국물 양을 조절할 수 있다","179g 465kcal·나트륨 1,100mg"],
+      en:["Pasta ramen tossed in mushroom cream","A bag noodle, so you control the broth","179 g, 465 kcal, 1,100 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:4, sp:1, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"밤참러", s:5, sp:1, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
+      {u:"라면일기", s:4, sp:1, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}}
+    ]
+  },
+  {
+    id:"pasta-aglio", name:{ko:"파스타랑 알리오올리오",en:"Pastarang Aglio Olio"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["bag"],
+    tone:"#B59A44",
+    taste:{heat: 2, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"마늘과 기름으로 볶아내는 알리오올리오형. 마늘 향과 고추의 알싸함이 살아 있고 국물은 없다. 128g 605kcal·나트륨 1,100mg.",
+          en:"A garlic-and-oil pasta ramen: garlic aroma with a chili prickle, and no broth at all. 128 g, 605 kcal, 1,100 mg sodium."},
+    points:{
+      ko:["마늘·기름으로 볶는 알리오올리오","봉지면이라 국물 양을 조절할 수 있다","128g 605kcal·나트륨 1,100mg"],
+      en:["A garlic-and-oil pasta ramen","A bag noodle, so you control the broth","128 g, 605 kcal, 1,100 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:4, sp:2, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}},
+      {u:"주말요리사", s:4, sp:2, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"국물한모금", s:5, sp:2, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}}
+    ]
+  },
+  {
+    id:"memil-soba", name:{ko:"시원한 메밀소바",en:"Cold Memil Soba"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"mix", formats:["bag"],
+    tone:"#7C8B5A",
+    taste:{heat: 1, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"메밀을 넣은 면을 찬물에 헹궈 간장 베이스 소스에 담그는 소바. 시원하고 짭짤하며 매운맛은 없다. 127g 380kcal·나트륨 1,500mg.",
+          en:"Buckwheat noodles rinsed cold and dipped in soy-based sauce: cool, salty, no heat. 127 g, 380 kcal, 1,500 mg sodium."},
+    points:{
+      ko:["찬물에 헹궈 먹는 메밀소바","봉지면이라 국물 양을 조절할 수 있다","127g 380kcal·나트륨 1,500mg"],
+      en:["Buckwheat soba rinsed cold","A bag noodle, so you control the broth","127 g, 380 kcal, 1,500 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:4, sp:1, t:{ko:"찬물에 헹구면 면이 더 쫄깃해져요.",en:"A cold rinse makes the noodle chewier."}},
+      {u:"야식탐험가", s:4, sp:1, t:{ko:"밥에 얹어 먹어도 맛있어요.",en:"Good over rice too."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"고추장을 조금 더 넣으면 딱 좋아요.",en:"A little more gochujang makes it right."}}
+    ]
+  },
+  {
+    id:"budae-bag", name:{ko:"보글보글 부대찌개면",en:"Budae Jjigae Ramyeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#B33A28",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"햄·소시지·김치를 넣은 부대찌개 국물을 라면으로 옮겼다. 얼큰하고 짭짤한 국물에 건더기가 많다. 127g 545kcal·나트륨 1,850mg.",
+          en:"Budae jjigae broth with ham, sausage and kimchi turned into ramen: spicy, salty, generously topped. 127 g, 545 kcal, 1,850 mg sodium."},
+    points:{
+      ko:["부대찌개를 라면으로 끓이는 판","봉지면이라 국물 양을 조절할 수 있다","127g 545kcal·나트륨 1,850mg"],
+      en:["Budae jjigae as a ramen","A bag noodle, so you control the broth","127 g, 545 kcal, 1,850 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"자취요리사", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"매운맛연구소", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}}
+    ]
+  },
+  {
+    id:"budae-big", name:{ko:"보글보글 부대찌개 큰사발",en:"Budae Jjigae Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#A83226",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"부대찌개면을 109g 큰사발로. 김치와 햄 건더기가 들어가 국물이 얼큰하고 진하다. 109g 480kcal·나트륨 1,690mg.",
+          en:"Budae Jjigae Ramyeon in a 109 g bowl: kimchi and ham in a hot, deep broth. 109 g, 480 kcal, 1,690 mg sodium."},
+    points:{
+      ko:["부대찌개를 큰사발로","큰컵이라 면과 건더기가 넉넉하다","109g 480kcal·나트륨 1,690mg"],
+      en:["Budae jjigae in a big bowl","A big cup with more noodle and topping","109 g, 480 kcal, 1,690 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"신상헌터", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"해물러버", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}}
+    ]
+  },
+  {
+    id:"yachae", name:{ko:"야채라면",en:"Yachae Ramyeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#5E8C3A",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 2, sweet: 1, body: 3, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"건조 채소를 넣어 국물이 맑고 담백한 라면. 기름기가 적고 매운맛이 거의 없어 부담 없이 먹는다. 100g 350kcal·나트륨 1,640mg.",
+          en:"Dried vegetables make this a clear, light ramen: low oil, almost no heat. 100 g, 350 kcal, 1,640 mg sodium."},
+    points:{
+      ko:["채소를 넣어 가볍게 끓이는 라면","봉지면이라 국물 양을 조절할 수 있다","100g 350kcal·나트륨 1,640mg"],
+      en:["A light ramen built on vegetables","A bag noodle, so you control the broth","100 g, 350 kcal, 1,640 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:4, sp:1, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}},
+      {u:"비빔면덕후", s:4, sp:1, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}},
+      {u:"아이엄마", s:4, sp:1, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"modum-haemul", name:{ko:"모듬 해물탕면",en:"Modum Haemultangmyeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#2B6E8A",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"오징어·새우·홍합 등 여러 해물을 모아 끓인 해물탕형 라면. 국물이 시원하고 얼큰하다. 125g 530kcal·나트륨 1,700mg.",
+          en:"A haemultang-style ramen with squid, shrimp and clam: clean broth with a spicy edge. 125 g, 530 kcal, 1,700 mg sodium."},
+    points:{
+      ko:["여러 해물을 모은 해물탕 국물","봉지면이라 국물 양을 조절할 수 있다","125g 530kcal·나트륨 1,700mg"],
+      en:["A seafood hot-pot broth with mixed catch","A bag noodle, so you control the broth","125 g, 530 kcal, 1,700 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"캠핑요리사", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"파스타러", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}}
+    ]
+  },
+  {
+    id:"teuk-yukgaejang-big", name:{ko:"특육개장 큰사발",en:"Teuk Yukgaejang Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#8C2A1E",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"육개장 큰사발에 고기와 채소를 더한 특육개장. 고추 매운맛과 국물의 진함이 한 단계 올라간다. 103g 460kcal·나트륨 1,570mg.",
+          en:"Yukgaejang with extra meat and vegetables: more chili heat and a deeper broth. 103 g, 460 kcal, 1,570 mg sodium."},
+    points:{
+      ko:["고기와 채소를 더 넣은 육개장","큰컵이라 면과 건더기가 넉넉하다","103g 460kcal·나트륨 1,570mg"],
+      en:["Yukgaejang with more meat and vegetables","A big cup with more noodle and topping","103 g, 460 kcal, 1,570 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:3, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"면요리연구가", s:4, sp:4, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"편의점단골", s:3, sp:4, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}}
+    ]
+  },
+  {
+    id:"hururuk-guksu", name:{ko:"후루룩 국수",en:"Hururuk Guksu"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#C9B27A",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 2, sweet: 1, body: 3, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"가는 면을 맑은 국물에 말아 먹는 국수형 라면. 짭짤한 간장 국물에 파와 김 고명이 어울린다. 92g 320kcal·나트륨 1,720mg.",
+          en:"Thin noodles in a clear soy broth, the instant take on janchi-guksu. 92 g, 320 kcal, 1,720 mg sodium."},
+    points:{
+      ko:["가볍게 후루룩 넘기는 잔치국수형","봉지면이라 국물 양을 조절할 수 있다","92g 320kcal·나트륨 1,720mg"],
+      en:["A light noodle soup you slurp down","A bag noodle, so you control the broth","92 g, 320 kcal, 1,720 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:5, sp:1, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"밤참러", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"라면일기", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}}
+    ]
+  },
+  {
+    id:"hururuk-kalguksu", name:{ko:"후루룩 칼국수",en:"Hururuk Kalguksu"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#D0B880",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 2, sweet: 1, body: 3, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"납작한 면을 맑은 국물에 끓이는 칼국수형. 국물이 담백하고 면이 부드러워 아이도 먹기 좋다. 97g 335kcal·나트륨 1,540mg.",
+          en:"Flat noodles in a clear broth: mild soup and a soft noodle that suits children. 97 g, 335 kcal, 1,540 mg sodium."},
+    points:{
+      ko:["납작한 면의 칼국수형 라면","봉지면이라 국물 양을 조절할 수 있다","97g 335kcal·나트륨 1,540mg"],
+      en:["Flat-noodle kalguksu, instant style","A bag noodle, so you control the broth","97 g, 335 kcal, 1,540 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:4, sp:1, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"주말요리사", s:4, sp:1, t:{ko:"맵지 않아서 아이도 같이 먹었어요.",en:"Not spicy, so my kid ate it too."}},
+      {u:"국물한모금", s:3, sp:1, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}}
+    ]
+  },
+  {
+    id:"hururuk-miyeok", name:{ko:"후루룩쌀국수 미역국",en:"Hururuk Rice Noodle Miyeokguk"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#4C6B3C",
+    taste:{heat: 1, salt: 3, savor: 3, nutty: 1, sweet: 1, body: 2, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"쌀국수 면을 미역국 국물에 끓인다. 미역 향과 참기름 향이 나고 면이 가벼워 아침에 먹기 좋다. 74g 265kcal·나트륨 1,300mg.",
+          en:"Rice noodles in seaweed soup: seaweed and sesame aroma, a light noodle for breakfast. 74 g, 265 kcal, 1,300 mg sodium."},
+    points:{
+      ko:["쌀국수로 끓이는 미역국","봉지면이라 국물 양을 조절할 수 있다","74g 265kcal·나트륨 1,300mg"],
+      en:["Seaweed soup made with rice noodles","A bag noodle, so you control the broth","74 g, 265 kcal, 1,300 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"야식탐험가", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"국물파", s:3, sp:1, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}}
+    ]
+  },
+  {
+    id:"hururuk-beef", name:{ko:"후루룩쌀국수 소고기장국",en:"Hururuk Rice Noodle Beef Soup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#6B4A32",
+    taste:{heat: 1, salt: 3, savor: 3, nutty: 1, sweet: 1, body: 2, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"간장 베이스 소고기장국에 쌀국수 면을 넣었다. 짭짤하고 구수한 국물에 면이 부드럽다. 73g 265kcal·나트륨 1,300mg.",
+          en:"Rice noodles in a soy-based beef soup: salty, savoury broth with a tender noodle. 73 g, 265 kcal, 1,300 mg sodium."},
+    points:{
+      ko:["소고기장국에 쌀국수를","봉지면이라 국물 양을 조절할 수 있다","73g 265kcal·나트륨 1,300mg"],
+      en:["Rice noodles in a beef soy soup","A bag noodle, so you control the broth","73 g, 265 kcal, 1,300 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:1, t:{ko:"맵지 않아서 아이도 같이 먹었어요.",en:"Not spicy, so my kid ate it too."}},
+      {u:"자취요리사", s:3, sp:1, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}},
+      {u:"매운맛연구소", s:4, sp:1, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}}
+    ]
+  },
+  {
+    id:"saengsaeng-udon-bowl", name:{ko:"생생우동 용기",en:"Saengsaeng Udon Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#3C7A9A",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 3, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"생면 우동을 용기에 담아 끓는 물만 부으면 되는 제품. 면이 굵고 쫄깃하며 가쓰오 국물이 진하다. 276g 420kcal·나트륨 1,760mg.",
+          en:"Fresh udon in a bowl: just add boiling water. Thick, chewy noodles in a deep bonito broth. 276 g, 420 kcal, 1,760 mg sodium."},
+    points:{
+      ko:["생면 우동을 용기에 담아","큰컵이라 면과 건더기가 넉넉하다","276g 420kcal·나트륨 1,760mg"],
+      en:["Fresh udon in a container","A big cup with more noodle and topping","276 g, 420 kcal, 1,760 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"신상헌터", s:3, sp:1, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"해물러버", s:4, sp:1, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}}
+    ]
+  },
+  {
+    id:"saeng-yakki-teriyaki", name:{ko:"생생야끼우동 데리야끼맛",en:"Saeng Yakki Udon Teriyaki"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    tone:"#7A4A2A",
+    taste:{heat: 1, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"생면 우동을 데리야끼 소스에 볶아 먹는다. 단짠 소스가 면에 코팅되고 채소가 들어간다. 251g 475kcal·나트륨 1,150mg.",
+          en:"Fresh udon stir-fried in teriyaki sauce: sweet-salty glaze coating the noodles, with vegetables. 251 g, 475 kcal, 1,150 mg sodium."},
+    points:{
+      ko:["데리야끼 소스에 볶는 우동","큰컵이라 면과 건더기가 넉넉하다","251g 475kcal·나트륨 1,150mg"],
+      en:["Udon tossed in teriyaki sauce","A big cup with more noodle and topping","251 g, 475 kcal, 1,150 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:4, sp:1, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}},
+      {u:"비빔면덕후", s:4, sp:1, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"아이엄마", s:5, sp:1, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}}
+    ]
+  },
+  {
+    id:"saeng-yakki-hot", name:{ko:"생생야끼우동 화끈한맛",en:"Saeng Yakki Udon Spicy"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    tone:"#B03A24",
+    taste:{heat: 4, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"생면 우동을 고추 양념에 볶는 화끈한맛. 굵은 면에 매운 소스가 붙어 씹을수록 매운맛이 올라온다. 251g 450kcal·나트륨 1,320mg.",
+          en:"Fresh udon in a chili-forward stir-fry: the heat builds as you chew the thick noodles. 251 g, 450 kcal, 1,320 mg sodium."},
+    points:{
+      ko:["고추를 더한 매운 야끼우동","큰컵이라 면과 건더기가 넉넉하다","251g 450kcal·나트륨 1,320mg"],
+      en:["Spicy yaki udon with extra chili","A big cup with more noodle and topping","251 g, 450 kcal, 1,320 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:3, sp:4, t:{ko:"소스가 조금 짜서 다 넣지 않았어요.",en:"The sauce is a bit salty, so I used less."}},
+      {u:"캠핑요리사", s:4, sp:4, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"파스타러", s:5, sp:4, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}}
+    ]
+  },
+  {
+    id:"jjapagetti-black-sabal", name:{ko:"짜파게티 더블랙 사발",en:"Jjapagetti The Black Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["cup"],
+    tone:"#221A14",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"짜파게티 더블랙을 90g 사발로. 춘장을 진하게 넣어 봉지보다 짜장 맛이 묵직하고 면이 굵다. 90g 365kcal.",
+          en:"Jjapagetti The Black in a 90 g bowl: heavier chunjang and a thicker noodle than the bag. 90 g, 365 kcal."},
+    points:{
+      ko:["더블랙 짜장을 사발로","컵 하나로 바로 끓인다","90g 365kcal"],
+      en:["Double-black jjajang in a bowl","One cup, no pot needed","90 g, 365 kcal"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:1, t:{ko:"춘장 향이 진하고 달큰해요.",en:"Deep chunjang aroma, sweet and savoury."}},
+      {u:"면요리연구가", s:4, sp:1, t:{ko:"파와 계란을 곁들이면 훨씬 좋아요.",en:"Scallion and egg make it much better."}},
+      {u:"편의점단골", s:5, sp:1, t:{ko:"밥에 얹어 먹으면 두 그릇이에요.",en:"Over rice it becomes two bowls."}}
+    ]
+  },
+  {
+    id:"sacheon-jjapagetti-big", name:{ko:"사천짜파게티 큰사발",en:"Sacheon Jjapagetti Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["cup"],
+    tone:"#7A2A1C",
+    taste:{heat: 2, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"사천짜파게티를 115g 큰사발로. 짜장의 단맛에 사천 고추의 알싸함이 더해져 뒤끝이 칼칼하다. 115g 535kcal·나트륨 1,010mg.",
+          en:"Sacheon Jjapagetti in a 115 g bowl: jjajang sweetness with a Sichuan pepperish finish. 115 g, 535 kcal, 1,010 mg sodium."},
+    points:{
+      ko:["매콤한 사천짜장을 사발로","큰컵이라 면과 건더기가 넉넉하다","115g 535kcal·나트륨 1,010mg"],
+      en:["Spicy Sacheon jjajang in a bowl","A big cup with more noodle and topping","115 g, 535 kcal, 1,010 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:3, sp:2, t:{ko:"면이 굵어서 호불호가 갈릴 수 있어요.",en:"The thick noodle will divide people."}},
+      {u:"밤참러", s:5, sp:2, t:{ko:"물 조절만 잘하면 진짜 짜장 같아요.",en:"Nail the water and it tastes like real jjajang."}},
+      {u:"라면일기", s:3, sp:2, t:{ko:"소스가 조금 달아서 물을 조금 덜 넣었어요.",en:"A bit sweet, so I used less water."}}
+    ]
+  },
+  {
+    id:"jjawang-big", name:{ko:"짜왕 큰사발",en:"Jjawang Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["cup"],
+    tone:"#2A1C14",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"짜왕을 105g 큰사발로 담았다. 진한 춘장 소스와 굵은 면은 그대로고, 나트륨은 990mg으로 짜장 중 낮은 편이다. 105g 490kcal·나트륨 990mg.",
+          en:"Jjawang in a 105 g bowl: the same deep chunjang and thick noodle, with sodium at 990 mg, low for jjajang. 105 g, 490 kcal, 990 mg sodium."},
+    points:{
+      ko:["짜왕을 큰사발로","큰컵이라 면과 건더기가 넉넉하다","105g 490kcal·나트륨 990mg"],
+      en:["Jjawang in a big bowl","A big cup with more noodle and topping","105 g, 490 kcal, 990 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:4, sp:1, t:{ko:"파와 계란을 곁들이면 훨씬 좋아요.",en:"Scallion and egg make it much better."}},
+      {u:"주말요리사", s:5, sp:1, t:{ko:"밥에 얹어 먹으면 두 그릇이에요.",en:"Over rice it becomes two bowls."}},
+      {u:"국물한모금", s:5, sp:1, t:{ko:"한 끼로 충분히 든든해요.",en:"Properly filling for a meal."}}
+    ]
+  },
+  {
+    id:"jjawang-geonmyeon", name:{ko:"짜왕 건면",en:"Jjawang Geonmyeon"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"jjajang", formats:["bag"],
+    tone:"#3A2A1E",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"짜왕을 건면으로 만든 버전. 기름에 튀기지 않아 면이 담백하고 짜장 맛이 더 또렷하게 들린다. 119g 480kcal·나트륨 1,160mg.",
+          en:"Jjawang with air-dried noodles instead of fried: a cleaner noodle that lets the jjajang read clearer. 119 g, 480 kcal, 1,160 mg sodium."},
+    points:{
+      ko:["짜왕을 기름에 안 튀긴 건면으로","봉지면이라 국물 양을 조절할 수 있다","119g 480kcal·나트륨 1,160mg"],
+      en:["Jjawang with air-dried, not fried, noodles","A bag noodle, so you control the broth","119 g, 480 kcal, 1,160 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:5, sp:1, t:{ko:"물 조절만 잘하면 진짜 짜장 같아요.",en:"Nail the water and it tastes like real jjajang."}},
+      {u:"야식탐험가", s:3, sp:1, t:{ko:"소스가 조금 달아서 물을 조금 덜 넣었어요.",en:"A bit sweet, so I used less water."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"감자와 양파 건더기가 씹혀서 좋아요.",en:"Potato and onion give it something to chew."}}
+    ]
+  },
+  {
+    id:"neoguri-cup", name:{ko:"너구리 컵",en:"Neoguri Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    tone:"#B02A1E",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"너구리를 62g 작은 컵에 담았다. 다시마·미역 국물은 그대로지만 면이 가늘어 봉지와 식감이 다르다. 62g 280kcal·나트륨 940mg.",
+          en:"Neoguri in a 62 g cup: the same kelp and seaweed broth, with a thinner noodle than the bag. 62 g, 280 kcal, 940 mg sodium."},
+    points:{
+      ko:["너구리를 작은 컵에","컵 하나로 바로 끓인다","62g 280kcal·나트륨 940mg"],
+      en:["Neoguri in a small cup","One cup, no pot needed","62 g, 280 kcal, 940 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:2, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"맵지 않아서 아이도 같이 먹었어요.",en:"Not spicy, so my kid ate it too."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}}
+    ]
+  },
+  {
+    id:"neoguri-eolkeun", name:{ko:"얼큰한 너구리",en:"Eolkeun Neoguri"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#A81F16",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"너구리의 해물 국물에 고추를 더해 얼큰하게 만든 버전. 굵은 면과 다시마 건더기는 그대로다. 120g 490kcal·나트륨 1,760mg.",
+          en:"Neoguri with extra chili: the same thick noodle and kelp, in a hotter seafood broth. 120 g, 490 kcal, 1,760 mg sodium."},
+    points:{
+      ko:["너구리 국물을 더 얼큰하게","봉지면이라 국물 양을 조절할 수 있다","120g 490kcal·나트륨 1,760mg"],
+      en:["Neoguri with a hotter broth","A bag noodle, so you control the broth","120 g, 490 kcal, 1,760 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}},
+      {u:"신상헌터", s:4, sp:3, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"해물러버", s:4, sp:4, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}}
+    ]
+  },
+  {
+    id:"bokkeum-neoguri-big", name:{ko:"볶음너구리 큰사발",en:"Bokkeum Neoguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    tone:"#8C2A18",
+    taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"너구리 특유의 해물 맛을 국물 없이 볶아낸 큰사발. 굵은 면에 매콤한 소스가 붙는다. 110g 515kcal·나트륨 1,090mg.",
+          en:"Neoguri seafood flavour stir-fried without broth: thick noodles in a spicy sauce. 110 g, 515 kcal, 1,090 mg sodium."},
+    points:{
+      ko:["너구리를 볶아 먹는 큰사발","큰컵이라 면과 건더기가 넉넉하다","110g 515kcal·나트륨 1,090mg"],
+      en:["Neoguri stir-fried in a big bowl","A big cup with more noodle and topping","110 g, 515 kcal, 1,090 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:4, sp:3, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"비빔면덕후", s:5, sp:3, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
+      {u:"아이엄마", s:4, sp:3, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}}
+    ]
+  },
+  {
+    id:"jin-mild-bigcup", name:{ko:"진라면 순한맛 큰컵",en:"Jin Ramyun Mild Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#1E3F7C",
+    taste:{heat: 1, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"진라면 순한맛을 110g 큰컵에 담았다. 맵기를 거의 지운 고소한 국물과 부드러운 면이 그대로다. 110g 495kcal·나트륨 1,550mg.",
+          en:"Mild Jin Ramyun in a 110 g cup: the nutty, nearly heat-free broth and soft noodle unchanged. 110 g, 495 kcal, 1,550 mg sodium."},
+    points:{
+      ko:["진라면 순한맛을 110g 큰컵으로","큰컵이라 면과 건더기가 넉넉하다","110g 495kcal·나트륨 1,550mg"],
+      en:["Mild Jin Ramyun in a 110 g big cup","A big cup with more noodle and topping","110 g, 495 kcal, 1,550 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"캠핑요리사", s:3, sp:1, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"파스타러", s:4, sp:1, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}}
+    ]
+  },
+  {
+    id:"jin-spicy-smallcup", name:{ko:"진라면 매운맛 소컵",en:"Jin Ramyun Spicy Small Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#D8431C",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"진라면 매운맛을 65g 소컵에 담았다. 100g당 나트륨이 봉지보다 높아 국물 간이 더 진하게 느껴진다. 65g 280kcal·나트륨 1,140mg.",
+          en:"Spicy Jin Ramyun in a 65 g cup: sodium per 100 g runs higher than the bag, so the broth tastes saltier. 65 g, 280 kcal, 1,140 mg sodium."},
+    points:{
+      ko:["진라면 매운맛을 65g 소컵으로","컵 하나로 바로 끓인다","65g 280kcal·나트륨 1,140mg"],
+      en:["Spicy Jin Ramyun in a 65 g cup","One cup, no pot needed","65 g, 280 kcal, 1,140 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"면요리연구가", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"편의점단골", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"jinjjamppong-bigcup", name:{ko:"진짬뽕 큰컵",en:"Jin Jjamppong Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#B5341F",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"진짬뽕을 115g 큰컵에 담았다. 불향과 해물 맛이 진한 국물에 면과 건더기가 넉넉하다. 115g 475kcal.",
+          en:"Jin Jjamppong in a 115 g cup: wok aroma and seafood in a deep broth, with generous noodle and topping. 115 g, 475 kcal."},
+    points:{
+      ko:["진짬뽕을 115g 큰컵으로","큰컵이라 면과 건더기가 넉넉하다","115g 475kcal"],
+      en:["Jin Jjamppong in a 115 g big cup","A big cup with more noodle and topping","115 g, 475 kcal"]},
+    reviews:[
+      {u:"혼밥러", s:4, sp:4, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}},
+      {u:"밤참러", s:4, sp:5, t:{ko:"매운맛이 은근히 올라와서 물을 옆에 두고 먹어요.",en:"The heat builds quietly; I keep water nearby."}},
+      {u:"라면일기", s:5, sp:4, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}}
+    ]
+  },
+  {
+    id:"jinbibim-cup", name:{ko:"진비빔면 용기",en:"Jin Bibimmyeon Bowl"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"mix", formats:["cup"],
+    tone:"#C0392B",
+    taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"진라면의 매운맛을 비빔면으로 만든 용기 제품. 청양고추 향이 살아 있고 새콤달콤한 양념이 진하다. 132g 540kcal·나트륨 1,370mg.",
+          en:"The spicy Jin Ramyun turned into a bibimmyeon: cheongyang chili aroma over a sweet-sour sauce. 132 g, 540 kcal, 1,370 mg sodium."},
+    points:{
+      ko:["진라면 매운맛을 비빔면으로","큰컵이라 면과 건더기가 넉넉하다","132g 540kcal·나트륨 1,370mg"],
+      en:["Spicy Jin Ramyun as a bibimmyeon","A big cup with more noodle and topping","132 g, 540 kcal, 1,370 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:3, sp:3, t:{ko:"면이 불기 전에 빨리 비벼야 해요.",en:"Toss it fast before the noodle softens."}},
+      {u:"주말요리사", s:4, sp:3, t:{ko:"고추장을 조금 더 넣으면 딱 좋아요.",en:"A little more gochujang makes it right."}},
+      {u:"국물한모금", s:5, sp:3, t:{ko:"비비는 재미가 있어요. 소스 양 조절이 중요해요.",en:"Tossing it is half the fun; sauce amount matters."}}
+    ]
+  },
+  {
+    id:"chamkkae-smallcup", name:{ko:"참깨라면 소컵",en:"Chamkkae Ramyun Small Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#B08A3C",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"참깨라면을 65g 소컵에 담았다. 참깨와 계란 건더기가 들어간 고소한 국물은 그대로다. 65g 285kcal·나트륨 1,310mg.",
+          en:"Chamkkae Ramyun in a 65 g cup: the same nutty broth with sesame and egg flakes. 65 g, 285 kcal, 1,310 mg sodium."},
+    points:{
+      ko:["참깨라면을 65g 소컵으로","컵 하나로 바로 끓인다","65g 285kcal·나트륨 1,310mg"],
+      en:["Chamkkae Ramyun in a 65 g cup","One cup, no pot needed","65 g, 285 kcal, 1,310 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:4, sp:2, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}},
+      {u:"야식탐험가", s:5, sp:2, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"국물파", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}}
+    ]
+  },
+  {
+    id:"yeol-smallcup", name:{ko:"열라면 소컵",en:"Yeol Ramyun Small Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#C80F19",
+    taste:{heat: 5, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"열라면을 62g 소컵에 담았다. 강한 고추 매운맛은 그대로고 나트륨은 1,450mg으로 높은 편이다. 62g 260kcal·나트륨 1,450mg.",
+          en:"Yeol Ramyun in a 62 g cup: the hard chili heat is intact, with sodium at 1,450 mg. 62 g, 260 kcal, 1,450 mg sodium."},
+    points:{
+      ko:["열라면을 62g 소컵으로","컵 하나로 바로 끓인다","62g 260kcal·나트륨 1,450mg"],
+      en:["Yeol Ramyun in a 62 g cup","One cup, no pot needed","62 g, 260 kcal, 1,450 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:5, sp:4, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"자취요리사", s:4, sp:5, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"매운맛연구소", s:3, sp:5, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}}
+    ]
+  },
+  {
+    id:"miyeokguk-cup", name:{ko:"쇠고기미역국라면 소컵",en:"Beef Miyeokguk Ramyun Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#3C5A3A",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 2, sweet: 1, body: 3, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"쇠고기미역국라면을 60g 소컵으로. 미역과 참기름 향이 나는 맑은 국물에 면이 가늘다. 60g 235kcal·나트륨 1,030mg.",
+          en:"Beef seaweed-soup ramyun in a 60 g cup: clear broth with seaweed and sesame, thin noodles. 60 g, 235 kcal, 1,030 mg sodium."},
+    points:{
+      ko:["미역국을 라면으로, 작은 컵","컵 하나로 바로 끓인다","60g 235kcal·나트륨 1,030mg"],
+      en:["Seaweed soup as ramen, in a small cup","One cup, no pot needed","60 g, 235 kcal, 1,030 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:5, sp:1, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"신상헌터", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"해물러버", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}}
+    ]
+  },
+  {
+    id:"cream-jjamppong-cup", name:{ko:"크림진짬뽕 용기",en:"Cream Jin Jjamppong Bowl"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#D08060",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"진짬뽕의 해물·불향 국물에 크림을 더했다. 매운맛이 부드러워지고 국물이 걸쭉해진다. 105g 460kcal·나트륨 970mg.",
+          en:"Jin Jjamppong with cream added: the seafood and wok notes soften, and the broth turns thick. 105 g, 460 kcal, 970 mg sodium."},
+    points:{
+      ko:["진짬뽕에 크림을 더한 용기","큰컵이라 면과 건더기가 넉넉하다","105g 460kcal·나트륨 970mg"],
+      en:["Jin Jjamppong with cream, in a bowl","A big cup with more noodle and topping","105 g, 460 kcal, 970 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"비빔면덕후", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"아이엄마", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"cupnoodle-maratang", name:{ko:"컵누들 마라탕",en:"Cup Noodle Malatang"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#A02020",
+    taste:{heat: 4, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"당면을 쓴 저칼로리 컵누들에 마라 향을 얹었다. 44.7g 150kcal로 가볍고 얼얼한 향이 난다. 44.7g 150kcal·나트륨 900mg.",
+          en:"Low-calorie glass noodles with mala spice: 44.7 g and 150 kcal, light with a numbing aroma. 44.7 g, 150 kcal, 900 mg sodium."},
+    points:{
+      ko:["마라 향을 담은 저칼로리 당면 컵","컵 하나로 바로 끓인다","44.7g 150kcal·나트륨 900mg"],
+      en:["A low-calorie glass-noodle cup with mala","One cup, no pot needed","44.7 g, 150 kcal, 900 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:3, sp:4, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}},
+      {u:"캠핑요리사", s:4, sp:3, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"파스타러", s:4, sp:4, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}}
+    ]
+  },
+  {
+    id:"cupnoodle-pattai", name:{ko:"컵누들 팟타이 쌀국수",en:"Cup Noodle Pad Thai"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"stir", formats:["cup"],
+    tone:"#D88A2A",
+    taste:{heat: 2, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"쌀가루 87%의 쌀국수 면을 팟타이 소스에 비벼 먹는다. 새콤달콤한 소스에 땅콩 향이 더해진다. 50g 175kcal·나트륨 470mg.",
+          en:"Rice noodles (87% rice flour) tossed in pad thai sauce: sweet-sour with a peanut note. 50 g, 175 kcal, 470 mg sodium."},
+    points:{
+      ko:["쌀국수로 만든 팟타이","컵 하나로 바로 끓인다","50g 175kcal·나트륨 470mg"],
+      en:["Pad thai made with rice noodles","One cup, no pot needed","50 g, 175 kcal, 470 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:4, sp:2, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}},
+      {u:"면요리연구가", s:4, sp:2, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"편의점단골", s:5, sp:2, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}}
+    ]
+  },
+  {
+    id:"cupnoodle-janchi", name:{ko:"컵누들 잔치 쌀국수",en:"Cup Noodle Janchi Rice Noodle"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#C8B06A",
+    taste:{heat: 1, salt: 3, savor: 3, nutty: 1, sweet: 1, body: 2, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"잔치국수 스타일의 맑은 국물에 쌀국수 면을 넣었다. 34.2g 120kcal로 지방이 0g이다. 34.2g 120kcal·나트륨 710mg.",
+          en:"Rice noodles in a clear janchi-guksu broth: 34.2 g, 120 kcal and zero fat. 34.2 g, 120 kcal, 710 mg sodium."},
+    points:{
+      ko:["잔치국수 국물에 쌀국수","컵 하나로 바로 끓인다","34.2g 120kcal·나트륨 710mg"],
+      en:["Rice noodles in janchi-guksu broth","One cup, no pot needed","34.2 g, 120 kcal, 710 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"밤참러", s:3, sp:1, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"라면일기", s:4, sp:1, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}}
+    ]
+  },
+  {
+    id:"jjajang-bokki-cup", name:{ko:"콕콕콕 짜장볶이 큰컵",en:"Jjajang Bokki Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"jjajang", formats:["cup"],
+    tone:"#2A2018",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"짜장 소스를 물에 풀어 볶아 먹는 큰컵. 면이 굵고 소스가 진하며 나트륨은 870mg으로 낮은 편이다. 120g 535kcal·나트륨 870mg.",
+          en:"A big cup stir-fried with jjajang sauce: thick noodles, dense sauce, sodium low at 870 mg. 120 g, 535 kcal, 870 mg sodium."},
+    points:{
+      ko:["짜장 소스에 볶아 먹는 큰컵","큰컵이라 면과 건더기가 넉넉하다","120g 535kcal·나트륨 870mg"],
+      en:["A big cup you stir-fry with jjajang sauce","A big cup with more noodle and topping","120 g, 535 kcal, 870 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:4, sp:1, t:{ko:"매운맛이 거의 없어서 아이도 잘 먹어요.",en:"Almost no heat, so my kid eats it."}},
+      {u:"주말요리사", s:5, sp:1, t:{ko:"춘장 향이 진하고 달큰해요.",en:"Deep chunjang aroma, sweet and savoury."}},
+      {u:"국물한모금", s:4, sp:1, t:{ko:"파와 계란을 곁들이면 훨씬 좋아요.",en:"Scallion and egg make it much better."}}
+    ]
+  },
+  {
+    id:"mayeol-cup", name:{ko:"마열라면 용기",en:"Mayeol Ramyun Bowl"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#8C1A14",
+    taste:{heat: 5, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"열라면에 마늘을 더해 매운맛을 끌어올린 용기. 마늘 향이 진하고 국물이 얼큰하다. 105g 460kcal·나트륨 1,600mg.",
+          en:"Yeol Ramyun with garlic piled on: strong garlic aroma and a hot broth. 105 g, 460 kcal, 1,600 mg sodium."},
+    points:{
+      ko:["마늘과 열라면을 합친 매운맛","큰컵이라 면과 건더기가 넉넉하다","105g 460kcal·나트륨 1,600mg"],
+      en:["Garlic plus Yeol Ramyun heat","A big cup with more noodle and topping","105 g, 460 kcal, 1,600 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:4, sp:5, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}},
+      {u:"야식탐험가", s:4, sp:5, t:{ko:"매운맛이 은근히 올라와서 물을 옆에 두고 먹어요.",en:"The heat builds quietly; I keep water nearby."}},
+      {u:"국물파", s:5, sp:5, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}}
+    ]
+  },
+  {
+    id:"sunhuchu-spicy-cup", name:{ko:"순후추라면 매운맛 큰컵",en:"Sunhuchu Spicy Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#4A4A4A",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"순후추라면의 후추 향에 고추 매운맛을 더한 큰컵. 후추의 알싸함이 국물 전체에 깔린다. 105g 475kcal·나트륨 1,790mg.",
+          en:"Sunhuchu pepper aroma with added chili: the pepper prickle runs through the whole broth. 105 g, 475 kcal, 1,790 mg sodium."},
+    points:{
+      ko:["후추 향을 앞세운 매운 큰컵","큰컵이라 면과 건더기가 넉넉하다","105g 475kcal·나트륨 1,790mg"],
+      en:["A big cup led by black pepper","A big cup with more noodle and topping","105 g, 475 kcal, 1,790 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:4, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}},
+      {u:"자취요리사", s:5, sp:3, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"cupnoodle-jjimdak", name:{ko:"컵누들 매콤찜닭맛",en:"Cup Noodle Spicy Jjimdak"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"stir", formats:["cup"],
+    tone:"#B0642A",
+    taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"당면을 매콤찜닭 소스에 비벼 먹는 컵누들. 45.5g 150kcal에 나트륨 540mg으로 가볍다. 45.5g 150kcal·나트륨 540mg.",
+          en:"Glass noodles tossed in spicy jjimdak sauce: 45.5 g, 150 kcal, 540 mg sodium. 45.5 g, 150 kcal, 540 mg sodium."},
+    points:{
+      ko:["찜닭 양념에 비비는 저칼로리 당면","컵 하나로 바로 끓인다","45.5g 150kcal·나트륨 540mg"],
+      en:["Low-calorie glass noodles in jjimdak sauce","One cup, no pot needed","45.5 g, 150 kcal, 540 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"신상헌터", s:5, sp:3, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
+      {u:"해물러버", s:4, sp:3, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}}
+    ]
+  },
+  {
+    id:"jin-jjajang-bigcup", name:{ko:"진짜장 큰컵",en:"Jin Jjajang Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"jjajang", formats:["cup"],
+    tone:"#3A2418",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"진짜장을 115g 큰컵에 담았다. 달큰한 춘장 소스와 감자·양파 건더기가 넉넉하다. 115g 475kcal.",
+          en:"Jin Jjajang in a 115 g cup: sweet chunjang sauce with plenty of potato and onion. 115 g, 475 kcal."},
+    points:{
+      ko:["진짜장을 115g 큰컵으로","큰컵이라 면과 건더기가 넉넉하다","115g 475kcal"],
+      en:["Jin Jjajang in a 115 g big cup","A big cup with more noodle and topping","115 g, 475 kcal"]},
+    reviews:[
+      {u:"치즈한장", s:4, sp:1, t:{ko:"파와 계란을 곁들이면 훨씬 좋아요.",en:"Scallion and egg make it much better."}},
+      {u:"비빔면덕후", s:5, sp:1, t:{ko:"밥에 얹어 먹으면 두 그릇이에요.",en:"Over rice it becomes two bowls."}},
+      {u:"아이엄마", s:5, sp:1, t:{ko:"한 끼로 충분히 든든해요.",en:"Properly filling for a meal."}}
+    ]
+  },
+  {
+    id:"yubu-udon-cup", name:{ko:"유부우동 컵",en:"Yubu Udon Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#C9A03C",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 3, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"가쓰오 국물에 유부를 넣은 62g 우동 컵. 나트륨이 960mg으로 우동 컵 중 낮은 편이다. 62g 275kcal·나트륨 960mg.",
+          en:"A 62 g udon cup with fried tofu in bonito broth: sodium at 960 mg, low for an udon cup. 62 g, 275 kcal, 960 mg sodium."},
+    points:{
+      ko:["유부를 넣은 우동 컵","컵 하나로 바로 끓인다","62g 275kcal·나트륨 960mg"],
+      en:["Udon cup with fried tofu","One cup, no pot needed","62 g, 275 kcal, 960 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:5, sp:1, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"캠핑요리사", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"파스타러", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}}
+    ]
+  },
+  {
+    id:"buldak-smallcup", name:{ko:"불닭볶음면 소컵",en:"Buldak Bokkeum Myeon Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    tone:"#17181A",
+    taste:{heat: 5, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:1850},
+    desc:{ko:"불닭볶음면을 70g 소컵에 담았다. 단맛 뒤에 오는 강한 매운맛은 그대로고 나트륨은 630mg으로 낮다. 70g 280kcal·나트륨 630mg, 편의점 기준 1,850원.",
+          en:"Buldak in a 70 g cup: the same sweetness-then-heat, with sodium low at 630 mg. 70 g, 280 kcal, 630 mg sodium."},
+    points:{
+      ko:["불닭볶음면을 70g 소컵으로","컵 하나로 바로 끓인다","70g 280kcal·나트륨 630mg"],
+      en:["Buldak in a 70 g cup","One cup, no pot needed","70 g, 280 kcal, 630 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:4, sp:5, t:{ko:"치즈 한 장 올리면 매운맛이 확 줄어요.",en:"A slice of cheese cuts the heat fast."}},
+      {u:"면요리연구가", s:4, sp:5, t:{ko:"계란 노른자를 넣으면 훨씬 부드러워져요.",en:"An egg yolk makes it much creamier."}},
+      {u:"편의점단골", s:5, sp:5, t:{ko:"면이 쫄깃해서 볶아도 잘 안 끊어져요.",en:"Springy noodles hold up to the stir-fry."}}
+    ]
+  },
+  {
+    id:"carbonara-smallcup", name:{ko:"까르보불닭볶음면 소컵",en:"Carbonara Buldak Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    tone:"#C98080",
+    taste:{heat: 4, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"까르보불닭볶음면을 80g 소컵에 담았다. 크림 분말이 매운맛을 감싸 부드럽고 치즈 향이 진하다. 80g 355kcal·나트륨 910mg.",
+          en:"Carbonara Buldak in an 80 g cup: cream powder wraps the heat, with a strong cheese note. 80 g, 355 kcal, 910 mg sodium."},
+    points:{
+      ko:["까르보불닭을 80g 소컵으로","컵 하나로 바로 끓인다","80g 355kcal·나트륨 910mg"],
+      en:["Carbonara Buldak in an 80 g cup","One cup, no pot needed","80 g, 355 kcal, 910 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:5, sp:5, t:{ko:"단맛 뒤에 매운맛이 오는 게 중독적이에요.",en:"Sweetness then heat — it is addictive."}},
+      {u:"밤참러", s:4, sp:5, t:{ko:"매운맛이 강해서 우유를 같이 마셨어요.",en:"Hot enough that I needed milk."}},
+      {u:"라면일기", s:3, sp:4, t:{ko:"소스가 조금 짜서 다 넣지 않았어요.",en:"The sauce is a bit salty, so I used less."}}
+    ]
+  },
+  {
+    id:"rose-smallcup", name:{ko:"로제불닭볶음면 소컵",en:"Rose Buldak Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    tone:"#D0574F",
+    taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"로제불닭볶음면을 80g 소컵에 담았다. 토마토 산미와 크림이 매운맛을 둥글게 감싼다. 80g 355kcal·나트륨 910mg.",
+          en:"Rosé Buldak in an 80 g cup: tomato acidity and cream round off the heat. 80 g, 355 kcal, 910 mg sodium."},
+    points:{
+      ko:["로제불닭을 80g 소컵으로","컵 하나로 바로 끓인다","80g 355kcal·나트륨 910mg"],
+      en:["Rosé Buldak in an 80 g cup","One cup, no pot needed","80 g, 355 kcal, 910 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:5, sp:3, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
+      {u:"주말요리사", s:4, sp:3, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}},
+      {u:"국물한모금", s:4, sp:3, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}}
+    ]
+  },
+  {
+    id:"fourcheese-bigcup", name:{ko:"4가지치즈불닭볶음면 큰컵",en:"Quattro Cheese Buldak Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    tone:"#E0B84A",
+    taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"불닭에 모차렐라·체다 등 네 가지 치즈를 넣은 큰컵. 치즈가 매운맛을 잡아주고 고소함이 진하다. 110g 445kcal.",
+          en:"Buldak with mozzarella, cheddar and two more cheeses: the cheese tames the heat and adds depth. 110 g, 445 kcal."},
+    points:{
+      ko:["치즈를 네 가지 넣은 불닭 큰컵","큰컵이라 면과 건더기가 넉넉하다","110g 445kcal"],
+      en:["Buldak with four cheeses in a big cup","A big cup with more noodle and topping","110 g, 445 kcal"]},
+    reviews:[
+      {u:"면치기장인", s:4, sp:3, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"야식탐험가", s:5, sp:3, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}}
+    ]
+  },
+  {
+    id:"carbonara-bigcup", name:{ko:"까르보불닭볶음면 큰컵",en:"Carbonara Buldak Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    tone:"#C07575",
+    taste:{heat: 4, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"까르보불닭을 105g 큰컵에 담았다. 크림과 치즈의 진한 맛에 매운맛이 뒤따라 온다. 105g 470kcal.",
+          en:"Carbonara Buldak in a 105 g cup: rich cream and cheese, with the heat arriving after. 105 g, 470 kcal."},
+    points:{
+      ko:["까르보불닭을 105g 큰컵으로","큰컵이라 면과 건더기가 넉넉하다","105g 470kcal"],
+      en:["Carbonara Buldak in a 105 g big cup","A big cup with more noodle and topping","105 g, 470 kcal"]},
+    reviews:[
+      {u:"컵라면러", s:5, sp:4, t:{ko:"면이 쫄깃해서 볶아도 잘 안 끊어져요.",en:"Springy noodles hold up to the stir-fry."}},
+      {u:"자취요리사", s:5, sp:4, t:{ko:"소스가 진해서 면에 잘 붙어요.",en:"Thick sauce that clings to the noodles."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}}
+    ]
+  },
+  {
+    id:"samyang-hot-bigcup", name:{ko:"삼양라면 매운맛 큰컵",en:"Samyang Ramyun Hot Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"],
+    tone:"#D25E1C",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"삼양라면의 부대찌개 베이스에 고추를 더한 매운맛을 큰컵으로. 국물이 얼큰하고 나트륨은 1,810mg이다. 110g 480kcal·나트륨 1,810mg.",
+          en:"Samyang Ramyun with added chili in a 110 g cup: a hot budae-jjigae broth, sodium 1,810 mg. 110 g, 480 kcal, 1,810 mg sodium."},
+    points:{
+      ko:["삼양라면을 맵게, 110g 큰컵","큰컵이라 면과 건더기가 넉넉하다","110g 480kcal·나트륨 1,810mg"],
+      en:["Samyang Ramyun made hot, in a 110 g cup","A big cup with more noodle and topping","110 g, 480 kcal, 1,810 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}},
+      {u:"신상헌터", s:4, sp:5, t:{ko:"매운맛이 은근히 올라와서 물을 옆에 두고 먹어요.",en:"The heat builds quietly; I keep water nearby."}},
+      {u:"해물러버", s:5, sp:4, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}}
+    ]
+  },
+  {
+    id:"kan-jjamppong-bigcup", name:{ko:"큰컵 간짬뽕 엑스",en:"Kan Jjamppong X Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"],
+    tone:"#C0392B",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"간짬뽕 엑스를 115g 큰컵에 담았다. 액상 스프의 불향과 해물 맛이 진하고 면이 굵다. 115g 470kcal·나트륨 1,350mg.",
+          en:"Kan Jjamppong X in a 115 g cup: the liquid sauce brings wok aroma and seafood, with thick noodles. 115 g, 470 kcal, 1,350 mg sodium."},
+    points:{
+      ko:["간짬뽕을 115g 큰컵으로","큰컵이라 면과 건더기가 넉넉하다","115g 470kcal·나트륨 1,350mg"],
+      en:["Kan Jjamppong in a 115 g big cup","A big cup with more noodle and topping","115 g, 470 kcal, 1,350 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:4, sp:4, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}},
+      {u:"비빔면덕후", s:5, sp:3, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"아이엄마", s:4, sp:4, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"maptang-cup", name:{ko:"맵탱 컵 마늘조개라면",en:"Maeptang Cup Garlic Clam"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"],
+    tone:"#2A4A6A",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"맵탱 마늘조개라면을 65g 컵에 담았다. 마늘 향과 조개 국물이 어우러져 짭짤하고 얼큰하다. 65g 265kcal.",
+          en:"Maeptang garlic clam in a 65 g cup: garlic and clam broth, salty and warm. 65 g, 265 kcal."},
+    points:{
+      ko:["마늘조개맛을 65g 컵으로","컵 하나로 바로 끓인다","65g 265kcal"],
+      en:["Garlic clam in a 65 g cup","One cup, no pot needed","65 g, 265 kcal"]},
+    reviews:[
+      {u:"위가약한사람", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"캠핑요리사", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"파스타러", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}}
+    ]
+  },
+  {
+    id:"tanggle-garlic-shrimp", name:{ko:"탱글 갈릭쉬림프 파스타",en:"Tangle Garlic Shrimp Pasta"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    tone:"#C87A5A",
+    taste:{heat: 2, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"새우와 마늘 향을 앞세운 파스타형 라면. 면이 쫄깃하고 소스가 진하며 1인분 370kcal로 가볍다. 370kcal·나트륨 1,100mg.",
+          en:"A pasta-style ramen led by shrimp and garlic: springy noodles, thick sauce, 370 kcal a pack. 370 kcal, 1,100 mg sodium."},
+    points:{
+      ko:["새우와 마늘로 볶는 파스타형 라면","봉지면이라 국물 양을 조절할 수 있다","370kcal·나트륨 1,100mg"],
+      en:["A pasta-style ramen with shrimp and garlic","A bag noodle, so you control the broth","370 kcal, 1,100 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:2, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
+      {u:"면요리연구가", s:4, sp:2, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}},
+      {u:"편의점단골", s:4, sp:2, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}}
+    ]
+  },
+  {
+    id:"tanggle-bulgogi-alfredo", name:{ko:"탱글 불고기알프레도 파스타",en:"Tangle Bulgogi Alfredo Pasta"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    tone:"#D8B07A",
+    taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"불고기 양념에 크림 소스를 더한 파스타형 라면. 단짠한 불고기 맛에 크림이 부드럽게 얹힌다. 370kcal·나트륨 980mg.",
+          en:"A pasta-style ramen with bulgogi seasoning and cream: sweet-savoury beef with a soft cream finish. 370 kcal, 980 mg sodium."},
+    points:{
+      ko:["불고기와 크림을 합친 파스타형","봉지면이라 국물 양을 조절할 수 있다","370kcal·나트륨 980mg"],
+      en:["Bulgogi and cream in a pasta-style ramen","A bag noodle, so you control the broth","370 kcal, 980 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:4, sp:1, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
+      {u:"밤참러", s:5, sp:1, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
+      {u:"라면일기", s:4, sp:1, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}}
+    ]
+  },
+  {
+    id:"cutique-essential-jjajang", name:{ko:"쿠티크 에센셜 짜장",en:"Cutique Essential Jjajang"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"jjajang", formats:["bag"],
+    tone:"#3A2A1E",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"기름에 튀기지 않은 건면을 쓴 짜장 라면. 1인분 400kcal로 일반 짜장 라면보다 가볍고 면이 담백하다. 400kcal·나트륨 1,370mg.",
+          en:"A jjajang ramen on air-dried noodles: 400 kcal a pack, lighter than a standard jjajang. 400 kcal, 1,370 mg sodium."},
+    points:{
+      ko:["건면으로 만든 짜장 라면","봉지면이라 국물 양을 조절할 수 있다","400kcal·나트륨 1,370mg"],
+      en:["A jjajang ramen on air-dried noodles","A bag noodle, so you control the broth","400 kcal, 1,370 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:5, sp:1, t:{ko:"밥에 얹어 먹으면 두 그릇이에요.",en:"Over rice it becomes two bowls."}},
+      {u:"주말요리사", s:5, sp:1, t:{ko:"한 끼로 충분히 든든해요.",en:"Properly filling for a meal."}},
+      {u:"국물한모금", s:4, sp:1, t:{ko:"매운맛이 거의 없어서 아이도 잘 먹어요.",en:"Almost no heat, so my kid eats it."}}
+    ]
+  },
+  {
+    id:"samyang-beef", name:{ko:"삼양 쇠고기면",en:"Samyang Beef Ramyeon"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    tone:"#8C3A24",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"쇠고기 기름으로 면을 볶은 옛 스타일 라면. 쇠고기 국물이 구수하고 나트륨은 1,930mg으로 높다. 530kcal·나트륨 1,930mg.",
+          en:"Noodles fried in beef tallow, old style: a savoury beef broth with sodium at 1,930 mg. 530 kcal, 1,930 mg sodium."},
+    points:{
+      ko:["쇠고기 기름으로 볶은 고전 스타일","봉지면이라 국물 양을 조절할 수 있다","530kcal·나트륨 1,930mg"],
+      en:["A classic fried in beef tallow","A bag noodle, so you control the broth","530 kcal, 1,930 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"야식탐험가", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"국물파", s:3, sp:2, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}}
+    ]
+  },
+  {
+    id:"samyang-kimchi", name:{ko:"삼양 김치라면",en:"Samyang Kimchi Ramyeon"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    tone:"#B03A2A",
+    taste:{heat: 3, salt: 4, savor: 3, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 4},
+    price:{bag:null, cup:null},
+    desc:{ko:"김치 건더기를 넣은 삼양의 김치 라면. 김치 산미와 돼지고기 국물이 어우러지고 나트륨은 2,050mg이다. 510kcal·나트륨 2,050mg.",
+          en:"Samyang kimchi ramen with dried kimchi: kimchi tang with pork broth, sodium 2,050 mg. 510 kcal, 2,050 mg sodium."},
+    points:{
+      ko:["김치를 넣은 삼양 국물 라면","봉지면이라 국물 양을 조절할 수 있다","510kcal·나트륨 2,050mg"],
+      en:["Samyang soup ramen with kimchi","A bag noodle, so you control the broth","510 kcal, 2,050 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"자취요리사", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"매운맛연구소", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}}
+    ]
+  },
+  {
+    id:"samyang-doenjang", name:{ko:"삼양 된장라면",en:"Samyang Doenjang Ramyeon"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"],
+    tone:"#7A6A3A",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"된장을 풀어 국물을 낸 라면. 구수하고 짭짤하며 고추 매운맛이 은근히 따라온다. 495kcal·나트륨 1,710mg.",
+          en:"A ramen soured with doenjang: nutty and salty, with a mild chili follow. 495 kcal, 1,710 mg sodium."},
+    points:{
+      ko:["된장을 풀어 끓이는 구수한 라면","봉지면이라 국물 양을 조절할 수 있다","495kcal·나트륨 1,710mg"],
+      en:["A savoury ramen built on doenjang","A bag noodle, so you control the broth","495 kcal, 1,710 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"신상헌터", s:3, sp:2, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"해물러버", s:4, sp:2, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}}
+    ]
+  },
+  {
+    id:"gat-daepa-yukgaejang", name:{ko:"갓뚜껑 대파육개장",en:"Gatttukkeong Daepa Yukgaejang"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    tone:"#3C6B2A",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"대파를 큼직하게 넣은 육개장 컵. 고추 매운맛에 파의 단맛이 더해져 국물이 깔끔하게 넘어간다. 530kcal·나트륨 1,760mg.",
+          en:"A yukgaejang cup with big scallion pieces: chili heat with scallion sweetness for a cleaner finish. 530 kcal, 1,760 mg sodium."},
+    points:{
+      ko:["대파를 크게 넣은 육개장","컵 하나로 바로 끓인다","530kcal·나트륨 1,760mg"],
+      en:["Yukgaejang with big pieces of scallion","One cup, no pot needed","530 kcal, 1,760 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:4, sp:4, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}},
+      {u:"비빔면덕후", s:4, sp:4, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}},
+      {u:"아이엄마", s:5, sp:3, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}}
+    ]
+  },
+  {
+    id:"gat-kimchi-jjigae", name:{ko:"갓뚜껑 김치찌개",en:"Gatttukkeong Kimchi Jjigae"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    tone:"#B03A24",
+    taste:{heat: 3, salt: 4, savor: 3, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 4},
+    price:{bag:null, cup:null},
+    desc:{ko:"김치찌개 국물을 그대로 옮긴 컵라면. 김치 산미와 돼지고기 기름의 구수함이 진하다. 520kcal·나트륨 1,790mg.",
+          en:"Kimchi jjigae broth in a cup: kimchi tang with the savoury richness of pork fat. 520 kcal, 1,790 mg sodium."},
+    points:{
+      ko:["김치찌개를 컵라면으로","컵 하나로 바로 끓인다","520kcal·나트륨 1,790mg"],
+      en:["Kimchi jjigae as a cup ramen","One cup, no pot needed","520 kcal, 1,790 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"캠핑요리사", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"파스타러", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}}
+    ]
+  },
+  {
+    id:"bibim-jjolmyeon", name:{ko:"팔도 비빔쫄면",en:"Paldo Bibim Jjolmyeon"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag"],
+    tone:"#D2452F",
+    taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"쫄면 특유의 쫄깃한 면을 새콤달콤한 양념에 비빈다. 고추장이 들어가 매운맛이 은근히 올라온다. 505kcal·나트륨 1,290mg.",
+          en:"Chewy jjolmyeon in a sweet-sour sauce; gochujang gives it a slow-building heat. 505 kcal, 1,290 mg sodium."},
+    points:{
+      ko:["쫄면을 새콤달콤하게 비벼","봉지면이라 국물 양을 조절할 수 있다","505kcal·나트륨 1,290mg"],
+      en:["Jjolmyeon tossed sweet and sour","A bag noodle, so you control the broth","505 kcal, 1,290 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:3, sp:3, t:{ko:"면이 불기 전에 빨리 비벼야 해요.",en:"Toss it fast before the noodle softens."}},
+      {u:"면요리연구가", s:4, sp:3, t:{ko:"고추장을 조금 더 넣으면 딱 좋아요.",en:"A little more gochujang makes it right."}},
+      {u:"편의점단골", s:5, sp:3, t:{ko:"비비는 재미가 있어요. 소스 양 조절이 중요해요.",en:"Tossing it is half the fun; sauce amount matters."}}
+    ]
+  },
+  {
+    id:"teumsae-gogi-cup", name:{ko:"틈새라면 고기짬뽕 컵",en:"Teumsae Gogi Jjamppong Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    tone:"#B5431F",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"틈새라면 고기짬뽕을 컵에 담았다. 고기 건더기와 얼큰한 해물 국물이 들어가 매운맛이 강하다. 450kcal·나트륨 1,630mg.",
+          en:"Teumsae gogi jjamppong in a cup: meat flakes in a hot seafood broth with a strong chili bite. 450 kcal, 1,630 mg sodium."},
+    points:{
+      ko:["고기짬뽕을 컵으로","컵 하나로 바로 끓인다","450kcal·나트륨 1,630mg"],
+      en:["Gogi jjamppong in a cup","One cup, no pot needed","450 kcal, 1,630 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:4, sp:5, t:{ko:"매운맛이 은근히 올라와서 물을 옆에 두고 먹어요.",en:"The heat builds quietly; I keep water nearby."}},
+      {u:"밤참러", s:5, sp:4, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"라면일기", s:3, sp:4, t:{ko:"면이 조금 빨리 불어서 빨리 먹어야 해요.",en:"The noodle softens fast, so eat it quickly."}}
+    ]
+  },
+  {
+    id:"bibim-lemon", name:{ko:"팔도 비빔면 레몬",en:"Paldo Bibimmyeon Lemon"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag"],
+    tone:"#D8C83C",
+    taste:{heat: 2, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"팔도비빔면에 레몬의 산미를 더한 판. 새콤함이 강해지고 매운맛은 낮아져 여름에 잘 어울린다. 545kcal·나트륨 1,260mg.",
+          en:"Paldo Bibimmyeon with lemon: sharper acidity, lower heat, a summer bowl. 545 kcal, 1,260 mg sodium."},
+    points:{
+      ko:["레몬을 더한 비빔면","봉지면이라 국물 양을 조절할 수 있다","545kcal·나트륨 1,260mg"],
+      en:["Bibimmyeon with lemon added","A bag noodle, so you control the broth","545 kcal, 1,260 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:3, sp:2, t:{ko:"면이 불기 전에 빨리 비벼야 해요.",en:"Toss it fast before the noodle softens."}},
+      {u:"주말요리사", s:4, sp:1, t:{ko:"매운맛은 생각보다 약해요.",en:"Less heat than I expected."}},
+      {u:"국물한모금", s:5, sp:2, t:{ko:"한 번 먹으면 다음 날 또 생각나요.",en:"I think about it again the next day."}}
+    ]
+  },
+  {
+    id:"mini-gomtang-wang", name:{ko:"mini 곰탕 왕뚜껑",en:"Mini Gomtang Wangttukkeong"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    tone:"#8A6B4A",
+    taste:{heat: 1, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"곰탕 국물을 mini 왕뚜껑에 담았다. 뽀얗고 진한 국물에 매운맛이 거의 없어 부담 없이 먹는다. 370kcal·나트륨 1,030mg.",
+          en:"Gomtang broth in a mini bowl: milky and deep, with almost no heat. 370 kcal, 1,030 mg sodium."},
+    points:{
+      ko:["곰탕을 작은 왕뚜껑으로","컵 하나로 바로 끓인다","370kcal·나트륨 1,030mg"],
+      en:["Gomtang in a mini Wangttukkeong","One cup, no pot needed","370 kcal, 1,030 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:5, sp:1, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"야식탐험가", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}}
+    ]
+  },
+  {
+    id:"kalkal-chicken", name:{ko:"칼칼닭면",en:"Kalkal Chicken Noodle"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    tone:"#C86A2A",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"닭고기 육수에 고추를 더해 칼칼하게 끓이는 라면. 닭 국물의 구수함 뒤에 매운맛이 남는다. 505kcal·나트륨 1,590mg.",
+          en:"Chicken broth sharpened with chili: savoury chicken first, heat lingering after. 505 kcal, 1,590 mg sodium."},
+    points:{
+      ko:["닭 육수에 고추를 더한 칼칼한 면","봉지면이라 국물 양을 조절할 수 있다","505kcal·나트륨 1,590mg"],
+      en:["Chicken broth with chili for a sharp finish","A bag noodle, so you control the broth","505 kcal, 1,590 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:4, sp:4, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"자취요리사", s:3, sp:4, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}}
+    ]
+  },
+  {
+    id:"kkoncho-bibim", name:{ko:"꼬간초 비빔면",en:"Kkoncho Bibimmyeon"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag"],
+    tone:"#B03050",
+    taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"고추의 매운맛과 식초의 산미를 앞세운 비빔면. 새콤하고 칼칼해 입맛을 돋운다. 575kcal·나트륨 1,310mg.",
+          en:"A bibimmyeon built on chili and vinegar: sour and sharp, an appetite opener. 575 kcal, 1,310 mg sodium."},
+    points:{
+      ko:["고추와 식초를 앞세운 비빔면","봉지면이라 국물 양을 조절할 수 있다","575kcal·나트륨 1,310mg"],
+      en:["A bibimmyeon led by chili and vinegar","A bag noodle, so you control the broth","575 kcal, 1,310 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"고추장을 조금 더 넣으면 딱 좋아요.",en:"A little more gochujang makes it right."}},
+      {u:"신상헌터", s:5, sp:3, t:{ko:"비비는 재미가 있어요. 소스 양 조절이 중요해요.",en:"Tossing it is half the fun; sauce amount matters."}},
+      {u:"해물러버", s:3, sp:3, t:{ko:"면이 불기 전에 빨리 비벼야 해요.",en:"Toss it fast before the noodle softens."}}
+    ]
+  },
+  {
+    id:"kkodeul-kim-bibim", name:{ko:"꼬들김 비빔면",en:"Kkodeul Gim Bibimmyeon"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["bag"],
+    tone:"#2A3A2A",
+    taste:{heat: 2, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"김을 넣어 고소함을 더한 비빔면. 김 향과 참기름 향이 살아 있고 매운맛은 중간 정도다. 560kcal·나트륨 1,270mg.",
+          en:"Bibimmyeon with seaweed for nuttiness: seaweed and sesame aroma, medium heat. 560 kcal, 1,270 mg sodium."},
+    points:{
+      ko:["김을 넣어 고소한 비빔면","봉지면이라 국물 양을 조절할 수 있다","560kcal·나트륨 1,270mg"],
+      en:["A bibimmyeon made nutty with seaweed","A bag noodle, so you control the broth","560 kcal, 1,270 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:5, sp:2, t:{ko:"한 번 먹으면 다음 날 또 생각나요.",en:"I think about it again the next day."}},
+      {u:"비빔면덕후", s:4, sp:2, t:{ko:"양이 많아서 두 번에 나눠 먹었어요.",en:"So much that I split it into two sittings."}},
+      {u:"아이엄마", s:5, sp:2, t:{ko:"새콤달콤해서 여름에 생각나는 맛이에요.",en:"Sweet and sour — a taste I crave in summer."}}
+    ]
+  },
+  {
+    id:"teumsae-curry", name:{ko:"틈새라면 매운카레",en:"Teumsae Spicy Curry"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    tone:"#C8862A",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 3, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"카레 향이 진한 국물에 틈새라면 특유의 고추 매운맛을 더했다. 카레의 단맛 뒤에 매운맛이 따라온다. 595kcal·나트륨 1,190mg.",
+          en:"Deep curry aroma with Teumsae chili: curry sweetness first, heat after. 595 kcal, 1,190 mg sodium."},
+    points:{
+      ko:["카레에 틈새라면의 매운맛을","봉지면이라 국물 양을 조절할 수 있다","595kcal·나트륨 1,190mg"],
+      en:["Curry with Teumsae heat","A bag noodle, so you control the broth","595 kcal, 1,190 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:4, sp:3, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"캠핑요리사", s:4, sp:4, t:{ko:"파나 청양고추를 조금 더 넣으면 훨씬 좋아요.",en:"A little extra scallion or cheongyang chili lifts it."}},
+      {u:"파스타러", s:4, sp:5, t:{ko:"매운맛이 은근히 올라와서 물을 옆에 두고 먹어요.",en:"The heat builds quietly; I keep water nearby."}}
+    ]
+  },
+  {
+    id:"teumsae-jjajang", name:{ko:"틈새라면 매운짜장",en:"Teumsae Spicy Jjajang"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"jjajang", formats:["bag"],
+    tone:"#3A2A1E",
+    taste:{heat: 4, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"짜장 소스에 고추 매운맛을 더한 판. 춘장의 단맛과 고추의 칼칼함이 함께 온다. 595kcal·나트륨 1,180mg.",
+          en:"Jjajang sauce with chili: chunjang sweetness and a sharp chili edge together. 595 kcal, 1,180 mg sodium."},
+    points:{
+      ko:["짜장에 고추를 더한 매운 짜장","봉지면이라 국물 양을 조절할 수 있다","595kcal·나트륨 1,180mg"],
+      en:["Jjajang with chili added","A bag noodle, so you control the broth","595 kcal, 1,180 mg sodium"]},
+    reviews:[
+      {u:"숙취엔라면", s:5, sp:4, t:{ko:"밥에 얹어 먹으면 두 그릇이에요.",en:"Over rice it becomes two bowls."}},
+      {u:"면요리연구가", s:5, sp:4, t:{ko:"물 조절만 잘하면 진짜 짜장 같아요.",en:"Nail the water and it tastes like real jjajang."}},
+      {u:"편의점단골", s:4, sp:4, t:{ko:"파와 계란을 곁들이면 훨씬 좋아요.",en:"Scallion and egg make it much better."}}
+    ]
+  },
+  {
+    id:"ilpum-samseon-jjajang", name:{ko:"일품 삼선짜장",en:"Ilpum Samseon Jjajang"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"jjajang", formats:["bag"],
+    tone:"#4A2A18",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"오징어·새우 등 해물을 넣은 삼선 짜장. 짜장의 단맛에 해물 감칠맛이 더해지고 나트륨은 1,010mg이다. 500kcal·나트륨 1,010mg.",
+          en:"Jjajang with squid, shrimp and other seafood: sweet black-bean sauce with seafood depth, sodium 1,010 mg. 500 kcal, 1,010 mg sodium."},
+    points:{
+      ko:["해물을 넣은 삼선 짜장","봉지면이라 국물 양을 조절할 수 있다","500kcal·나트륨 1,010mg"],
+      en:["Samseon jjajang with seafood","A bag noodle, so you control the broth","500 kcal, 1,010 mg sodium"]},
+    reviews:[
+      {u:"혼밥러", s:4, sp:1, t:{ko:"나트륨이 낮은 편이라 부담이 덜해요.",en:"Sodium is on the low side, easier to justify."}},
+      {u:"밤참러", s:3, sp:1, t:{ko:"면이 굵어서 호불호가 갈릴 수 있어요.",en:"The thick noodle will divide people."}},
+      {u:"라면일기", s:5, sp:1, t:{ko:"물 조절만 잘하면 진짜 짜장 같아요.",en:"Nail the water and it tastes like real jjajang."}}
+    ]
+  },
+  {
+    id:"wangttukkeong-bag", name:{ko:"왕뚜껑 봉지",en:"Wangttukkeong Bag"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    tone:"#C0392B",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"왕뚜껑을 봉지로 만든 버전. 컵보다 면과 국물 양이 많고 해물·고기 건더기가 넉넉하다. 560kcal·나트륨 1,790mg.",
+          en:"Wangttukkeong in a bag: more noodle and broth than the cup, with plenty of seafood and meat flakes. 560 kcal, 1,790 mg sodium."},
+    points:{
+      ko:["왕뚜껑을 끓여 먹는 봉지로","봉지면이라 국물 양을 조절할 수 있다","560kcal·나트륨 1,790mg"],
+      en:["Wangttukkeong as a boiling bag","A bag noodle, so you control the broth","560 kcal, 1,790 mg sodium"]},
+    reviews:[
+      {u:"맵찜이", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"주말요리사", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"국물한모금", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}}
+    ]
+  },
+  {
+    id:"gs25-ghwahchun-jjajang", name:{ko:"GS25 공화춘 짜장",en:"GS25 Gonghwachun Jjajang"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"jjajang", formats:["cup"],
+    tone:"#2A1C14",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"공화춘 짜장을 컵라면으로. 195g 대용량에 춘장 소스가 진하고 불짜장 스프가 따로 들어간다. 195g 605kcal·나트륨 1,250mg.",
+          en:"Gonghwachun jjajang as a cup ramen: a 195 g portion, deep chunjang sauce and a separate spicy sauce. 195 g, 605 kcal, 1,250 mg sodium."},
+    points:{
+      ko:["중화요리집 짜장을 컵에","큰컵이라 면과 건더기가 넉넉하다","195g 605kcal·나트륨 1,250mg"],
+      en:["Restaurant-style jjajang in a cup","A big cup with more noodle and topping","195 g, 605 kcal, 1,250 mg sodium"]},
+    reviews:[
+      {u:"면치기장인", s:3, sp:1, t:{ko:"면이 굵어서 호불호가 갈릴 수 있어요.",en:"The thick noodle will divide people."}},
+      {u:"야식탐험가", s:5, sp:1, t:{ko:"물 조절만 잘하면 진짜 짜장 같아요.",en:"Nail the water and it tastes like real jjajang."}},
+      {u:"국물파", s:3, sp:1, t:{ko:"소스가 조금 달아서 물을 조금 덜 넣었어요.",en:"A bit sweet, so I used less water."}}
+    ]
+  },
+  {
+    id:"gs-ghwahchun-samseon-jjamppong", name:{ko:"공화춘 삼선짬뽕",en:"Gonghwachun Samseon Jjamppong"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"soup", formats:["bag"],
+    tone:"#B03A24",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"공화춘 삼선짬뽕 봉지. 오징어·새우 등 해물과 채소가 들어가 국물이 얼큰하고 진하다. 120g 490kcal·나트륨 1,770mg.",
+          en:"Gonghwachun samseon jjamppong in a bag: squid, shrimp and vegetables in a hot, deep broth. 120 g, 490 kcal, 1,770 mg sodium."},
+    points:{
+      ko:["해물을 넣은 삼선짬뽕 봉지","봉지면이라 국물 양을 조절할 수 있다","120g 490kcal·나트륨 1,770mg"],
+      en:["A bag jjamppong with mixed seafood","A bag noodle, so you control the broth","120 g, 490 kcal, 1,770 mg sodium"]},
+    reviews:[
+      {u:"컵라면러", s:5, sp:2, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
+      {u:"매운맛연구소", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}}
+    ]
+  },
+  {
+    id:"foody-red", name:{ko:"푸디버디 빨강라면",en:"Foody Buddy Red Ramyeon"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["bag"],
+    tone:"#C0392B",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"어린이용으로 나트륨을 1,080mg까지 낮춘 건면 라면. 닭고기 국물 베이스에 매운맛이 약하고 지방이 1.9g이다. 84g 280kcal·나트륨 1,080mg.",
+          en:"A kids air-dried ramen with sodium cut to 1,080 mg: chicken broth, mild heat, 1.9 g fat. 84 g, 280 kcal, 1,080 mg sodium."},
+    points:{
+      ko:["아이용으로 나트륨을 낮춘 라면","봉지면이라 국물 양을 조절할 수 있다","84g 280kcal·나트륨 1,080mg"],
+      en:["A kids ramen with reduced sodium","A bag noodle, so you control the broth","84 g, 280 kcal, 1,080 mg sodium"]},
+    reviews:[
+      {u:"가성비헌터", s:5, sp:2, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
+      {u:"신상헌터", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"해물러버", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}}
+    ]
+  },
+  {
+    id:"foody-black-jjajang-cup", name:{ko:"푸디버디 까망 짜장면 컵",en:"Foody Buddy Black Jjajang Cup"}, brand:{ko:"하림",en:"Harim"},
+    cat:"jjajang", formats:["cup"],
+    tone:"#221A14",
+    taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"어린이용 짜장면 컵. 91g 315kcal에 나트륨 960mg으로 낮고, 춘장 맛이 순하게 잡혀 있다. 91g 315kcal·나트륨 960mg.",
+          en:"A kids jjajang cup: 91 g, 315 kcal, sodium low at 960 mg, with a mild chunjang flavour. 91 g, 315 kcal, 960 mg sodium."},
+    points:{
+      ko:["아이용 짜장면 컵","컵 하나로 바로 끓인다","91g 315kcal·나트륨 960mg"],
+      en:["A kids jjajang cup","One cup, no pot needed","91 g, 315 kcal, 960 mg sodium"]},
+    reviews:[
+      {u:"치즈한장", s:5, sp:1, t:{ko:"밥에 얹어 먹으면 두 그릇이에요.",en:"Over rice it becomes two bowls."}},
+      {u:"비빔면덕후", s:5, sp:1, t:{ko:"한 끼로 충분히 든든해요.",en:"Properly filling for a meal."}},
+      {u:"아이엄마", s:4, sp:1, t:{ko:"매운맛이 거의 없어서 아이도 잘 먹어요.",en:"Almost no heat, so my kid eats it."}}
+    ]
+  },
+  {
+    id:"hururuk-chicken", name:{ko:"후루룩쌀국수 닭곰탕",en:"Hururuk Rice Noodle Chicken Gomtang"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    tone:"#8A7A4A",
+    taste:{heat: 1, salt: 3, savor: 3, nutty: 1, sweet: 1, body: 2, noodle: 3, arom: 2},
+    price:{bag:null, cup:null},
+    desc:{ko:"닭곰탕 국물에 쌀국수 면을 넣은 제품. 닭 육수의 구수함이 진하고 면이 가벼워 속이 편하다. 73g 255kcal·나트륨 1,310mg.",
+          en:"Rice noodles in chicken gomtang: deep chicken savour and a light noodle. 73 g, 255 kcal, 1,310 mg sodium."},
+    points:{
+      ko:["닭곰탕에 쌀국수를","봉지면이라 국물 양을 조절할 수 있다","73g 255kcal·나트륨 1,310mg"],
+      en:["Rice noodles in chicken gomtang","A bag noodle, so you control the broth","73 g, 255 kcal, 1,310 mg sodium"]},
+    reviews:[
+      {u:"위가약한사람", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
+      {u:"캠핑요리사", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
+      {u:"파스타러", s:3, sp:1, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}}
+    ]
+  },
+  {
+    id:"jinjjamppong-smallcup", name:{ko:"진짬뽕 컵",en:"Jin Jjamppong Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    tone:"#C0392B",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag:null, cup:null},
+    desc:{ko:"진짬뽕을 75g 컵에 담았다. 불향과 해물 맛이 살아 있지만 큰컵보다 면과 건더기가 적다. 75g 300kcal.",
+          en:"Jin Jjamppong in a 75 g cup: wok aroma and seafood, with less noodle and topping than the big cup 75 g, 300 kcal."},
+    points:{
+      ko:["진짬뽕을 75g 컵으로","컵 하나로 바로 끓인다","75g 300kcal"],
+      en:["Jin Jjamppong in a 75 g cup","One cup, no pot needed","75 g, 300 kcal"]},
+    reviews:[
+      {u:"숙취엔라면", s:3, sp:4, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
+      {u:"면요리연구가", s:4, sp:4, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}},
+      {u:"편의점단골", s:4, sp:4, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}}
+    ]
   }
 ];
 /* =========================================================
