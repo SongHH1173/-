@@ -73,6 +73,11 @@ window.RAMEN_I18N = {
     thanks:     {zh:"评价已提交！", ja:"評価を登録しました！", th:"ให้คะแนนแล้ว!", vi:"Đã gửi đánh giá!", es:"¡Tu nota está dentro!"},
     fmtBag:     {zh:"袋装", ja:"袋麺", th:"ซอง", vi:"Gói", es:"Bolsa"},
     fmtCup:     {zh:"杯面", ja:"カップ", th:"ถ้วย", vi:"Ly", es:"Vaso"},
+    sibTitle:   {zh:"其他规格", ja:"他のサイズ", th:"แบบอื่น", vi:"Loại khác", es:"Otros formatos"},
+    sibBigBowl: {zh:"大碗", ja:"ビッグカップ", th:"ถ้วยใหญ่", vi:"Tô lớn", es:"Vaso grande"},
+    sibSmallCup: {zh:"小杯", ja:"小カップ", th:"ถ้วยเล็ก", vi:"Cốc nhỏ", es:"Vaso pequeño"},
+    sibBigCup:  {zh:"大杯", ja:"大カップ", th:"ถ้วยโต", vi:"Cốc lớn", es:"Cup grande"},
+    sibBowl:    {zh:"碗装", ja:"どんぶり", th:"ชาม", vi:"Bát", es:"Tazón"},
     fmtBothNote:{zh:"袋装和杯装都有", ja:"袋麺とカップの両方あります", th:"มีทั้งแบบซองและถ้วย", vi:"Có cả gói và ly", es:"Viene en bolsa y vaso"},
     legendB:    {zh:"对比", ja:"比較", th:"เทียบ", vi:"So sánh", es:"Comparar"},
     compareLbl: {zh:"对比的拉面", ja:"比較するラーメン", th:"เทียบกับ", vi:"So với", es:"Comparar con"},
@@ -664,7 +669,15 @@ window.RAMEN_I18N = {
     "foody-red":{zh:"Foody Buddy 红拉面", ja:"フーディーバディ 赤ラーメン", th:"ฟู้ดดี้บัดดี้ รามยอนแดง", vi:"Foody Buddy mì đỏ", es:"Foody Buddy ramyeon rojo"},
     "foody-black-jjajang-cup":{zh:"Foody Buddy 黑炸酱面 杯装", ja:"フーディーバディ 黒ジャジャン麺 カップ", th:"ฟู้ดดี้บัดดี้ จาจังเมียน ถ้วย", vi:"Foody Buddy mì jjajang đen cốc", es:"Foody Buddy jjajang negro vaso"},
     "hururuk-chicken":{zh:"呼噜噜 米线 鸡汤", ja:"フルルク ライスヌードル 鶏コムタン", th:"ฮูรูรุก เส้นข้าว ไก่กมทัง", vi:"Hururuk bún canh gà", es:"Hururuk fideo de arroz caldo de pollo"},
-    "jinjjamppong-smallcup":{zh:"真炒码面 杯装", ja:"ジンチャンポン カップ", th:"จินจัมปง ถ้วย", vi:"Jin jjamppong cốc", es:"Jin jjamppong vaso"}
+    "jinjjamppong-smallcup":{zh:"真炒码面 杯装", ja:"ジンチャンポン カップ", th:"จินจัมปง ถ้วย", vi:"Jin jjamppong cốc", es:"Jin jjamppong vaso"},
+    "deep-carbone-jinjjamppong":{zh:"深卡邦尼 真炒码面", ja:"ディープカルボ ジンチャンポン", th:"ดีพคาร์โบน จินจัมปง", vi:"Jin jjamppong sốt carbonara", es:"Jin jjamppong carbonara"},
+    "jinmilmyeon":{zh:"真小麦冷面", ja:"ジンミルミョン", th:"จินมิลมยอน", vi:"Jin milmyeon", es:"Jin milmyeon"},
+    "harim-songtan":{zh:"松滩式 部队炸酱面", ja:"松炭式プデチャグルミョン", th:"บุดแดจาจึลมยอนซงทัน", vi:"Budae jjageulmyeon Songtan", es:"Budae jjageulmyeon Songtan"},
+    "saengsaeng-sintumba":{zh:"生生 辛图姆巴 炒年糕面", ja:"センセン辛トゥムバトッポギ麺", th:"แซงแซงชินทุมบาต๊อกบกกี", vi:"Mì tteokbokki Shin Toomba", es:"Fideo tteokbokki Shin Toomba"},
+    "tanggle-shrimp-bigcup":{zh:"弹力 蒜香虾 蛋白意面 大杯", ja:"タングル ガーリックシュリンプ ビッグカップ", th:"ทังเกิล กะเทียมกุ้ง ถ้วยใหญ่", vi:"Tanggle pasta tôm tỏi cốc lớn", es:"Tanggle pasta gambón ajo vaso grande"},
+    "shin-rose-big":{zh:"辛拉面 玫瑰 大碗", ja:"辛ラーメンロゼ ビッグカップ", th:"ชินรามยอนโรเซ ถ้วยใหญ่", vi:"Shin Ramyun Rosé tô lớn", es:"Shin Ramyun Rosé vaso grande"},
+    "baekje-kimchi-cup58":{zh:"百济 泡菜米线杯", ja:"百済 キムチライスヌードル カップ", th:"แบคเจ ก๋วยเตี๋ยวข้าวคิมจี ถ้วย", vi:"Baekje bún gạo kimchi cốc", es:"Baekje fideo de arroz kimchi vaso"},
+    "rose-bigcup":{zh:"玫瑰火鸡面 大杯", ja:"ロゼブルダック 大カップ", th:"โรเซบuldak ถ้วยใหญ่", vi:"Buldak Rosé cốc lớn", es:"Buldak Rosé vaso grande"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -678,6 +691,7 @@ window.RAMEN_I18N = {
     "세븐일레븐": {zh:"7-Eleven", ja:"セブン-イレブン", th:"เซเว่น-อีเลฟเว่น", vi:"7-Eleven", es:"7-Eleven"},
     "CU": {zh:"CU", ja:"CU", th:"CU", vi:"CU", es:"CU"},
     "이마트24": {zh:"易买得24", ja:"イーマート24", th:"อีมาร์ท24", vi:"Emart24", es:"Emart24"},
+    "백제":   {zh:"百济", ja:"百済", th:"แบคเจ", vi:"Baekje", es:"Baekje"},
     "더본코리아": {zh:"TheBorn Korea", ja:"ザ・ボンコリア", th:"เดอะบอนโคเรีย", vi:"TheBorn Korea", es:"TheBorn Korea"}
   }
 };

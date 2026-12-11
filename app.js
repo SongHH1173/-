@@ -821,8 +821,8 @@ const RAMEN = [
     id:"gambas", name:{ko:"감바스짜파게티",en:"Gambas Jjapagetti"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"jjajang", formats:["bag"],
     releasedAt:"2026-10-27",
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202610/725e1f3b85cd914983b605ba149d9796.jpg",
-    posterFrom:"농심몰", tone:"#6B4226",
+    posterUrl:"images/gambas-jjapagetti.jpg",
+    posterFrom:"농심몰", posterFit:"contain", tone:"#6B4226",
     taste:{heat:2, salt:4, savor:4, nutty:3, sweet:3, body:4, noodle:4, arom:3},
     price:{bag:1500},
     desc:{ko:"짜파게티에 감바스의 마늘·올리브유·새우를 얹은 2026년 신제품. 소비자 요리 대회 우승 레시피를 그대로 제품화했고, 튀김 마늘과 새우맛볼이 별첨으로 들어 있다.",
@@ -838,8 +838,8 @@ const RAMEN = [
     id:"haemul-eomuk", name:{ko:"신라면 해물&어묵",en:"Shin Ramyun Seafood & Fishcake"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
     releasedAt:"2026-11-30",
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202611/72295aa4dc5678737b5505e3537cb6bb.jpg",
-    posterFrom:"농심몰", tone:"#C0392B",
+    posterUrl:"images/haemul-eomuk.jpg",
+    posterFrom:"농심몰", posterFit:"contain", tone:"#C0392B",
     taste:{heat:4, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:3, arom:3},
     price:{bag:1500},
     desc:{ko:"신라면 40주년 한정판. 셰프 에드워드 리와 함께 만든 두 안 가운데 소비자 투표(약 6만명 중 55%)로 뽑힌 해물·어묵 조합으로, 11월 30일부터 2027년 1분기까지 판매된다.",
@@ -3552,9 +3552,10 @@ const RAMEN = [
   {
     id:"shin-black-tofu-sabal", name:{ko:"신라면 블랙 사발 두부김치",en:"Shin Ramyun Black Tofu Kimchi Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/shin-black-tofu-sabal.jpg", posterFrom:"메가마트", posterFit:"contain",
     tone:"#7A1220",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1480},
     desc:{ko:"신라면 블랙을 사발로 옮기고 건조두부·건조김치를 넣은 컵. 진한 사골 육수에 김치 산미가 얹혀 국물이 묵직하다. 94g 400kcal·나트륨 1,600mg.",
           en:"The bowl version of Shin Black with dried tofu and kimchi: heavy bone broth with a kimchi tang. 94 g, 400 kcal, 1,600 mg sodium."},
     points:{
@@ -3569,9 +3570,10 @@ const RAMEN = [
   {
     id:"shin-black-tofu-bag", name:{ko:"신라면 블랙 두부김치",en:"Shin Ramyun Black Tofu Kimchi"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/shin-black-tofu-bag.jpg", posterFrom:"메가마트", posterFit:"contain",
     tone:"#8E1A22",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:1540, cup:null},
     desc:{ko:"신라면 블랙 두부김치의 봉지 버전. 건조김치와 두부가 국물에 풀리면서 매운맛이 한 단계 부드러워진다. 127g 530kcal·나트륨 1,870mg.",
           en:"The bag version of Shin Black Tofu Kimchi; dried kimchi and tofu soften the heat as they rehydrate. 127 g, 530 kcal, 1,870 mg sodium."},
     points:{
@@ -3586,9 +3588,10 @@ const RAMEN = [
   {
     id:"shin-bokkeum", name:{ko:"신라면볶음면",en:"Shin Ramyun Stir-fried"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["bag"],
+    posterUrl:"images/shin-bokkeum.jpg", posterFrom:"롯데마트", posterFit:"contain",
     tone:"#B02030",
     taste:{heat: 5, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:1245, cup:null},
     desc:{ko:"신라면을 물을 거의 남기지 않고 볶아 먹는 형태. 고추 매운맛과 마늘 향이 진하게 남고 면에 소스가 두껍게 붙는다. 131g 600kcal·나트륨 1,390mg.",
           en:"Shin Ramyun cooked down until barely any liquid is left: chili and garlic stay sharp, sauce clings thick. 131 g, 600 kcal, 1,390 mg sodium."},
     points:{
@@ -3603,9 +3606,10 @@ const RAMEN = [
   {
     id:"shin-bokkeum-big", name:{ko:"신라면볶음면 큰사발",en:"Shin Ramyun Stir-fried Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/shin-bokkeum-big.jpg", posterFrom:"까까나라", posterFit:"contain",
     tone:"#A81C2A",
     taste:{heat: 5, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1600},
     desc:{ko:"신라면볶음면을 103g 큰사발로. 물을 버리고 비비는 방식이라 국물 없이 매운맛과 감칠맛만 남는다. 103g 465kcal·나트륨 1,400mg.",
           en:"Stir-fried Shin in a 103 g big bowl: drain and toss, leaving heat and savour without broth. 103 g, 465 kcal, 1,400 mg sodium."},
     points:{
@@ -3637,6 +3641,7 @@ const RAMEN = [
   {
     id:"angry-jjapaguri-big", name:{ko:"앵그리 짜파구리 큰사발",en:"Angry Jjapaguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"mix", formats:["cup"],
+    posterUrl:"images/angry-jjapaguri-big.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#4A2A1C",
     taste:{heat: 3, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -3654,6 +3659,7 @@ const RAMEN = [
   {
     id:"ansung-cup", name:{ko:"안성탕면 컵",en:"Ansungtangmyun Cup"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/ansung-cup.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#C8401E",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:1200},
@@ -3671,6 +3677,7 @@ const RAMEN = [
   {
     id:"haemul-ansung", name:{ko:"해물안성탕면",en:"Haemul Ansungtangmyun"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/haemul-ansung.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#1E5C8A",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -3688,6 +3695,7 @@ const RAMEN = [
   {
     id:"ojingeo-cup", name:{ko:"오징어짬뽕 작은컵",en:"Ojingeo Jjamppong Small Cup"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/ojingeo-cup.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#B5431F",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -3705,6 +3713,7 @@ const RAMEN = [
   {
     id:"sacheon-baek-jjamppong", name:{ko:"사천백짬뽕",en:"Sacheon Baek Jjamppong"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/sacheon-baek-jjamppong.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#C9D3D8",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -3722,6 +3731,7 @@ const RAMEN = [
   {
     id:"sacheon-baek-jjamppong-cup", name:{ko:"사천백짬뽕 사발",en:"Sacheon Baek Jjamppong Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/sacheon-baek-jjamppong-cup.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#D7E0E4",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -3739,6 +3749,7 @@ const RAMEN = [
   {
     id:"kimtongkkae", name:{ko:"라면왕 김통깨",en:"Ramyeon King Kim Tongkkae"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/kimtongkkae.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#C8B98A",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -3756,6 +3767,7 @@ const RAMEN = [
   {
     id:"mupama-big", name:{ko:"무파마 탕면 큰사발",en:"Mupama Tangmyeon Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/mupama-big.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#7A8F3C",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -3773,6 +3785,7 @@ const RAMEN = [
   {
     id:"saewootang-cup", name:{ko:"새우탕 작은컵",en:"Saewootang Small Cup"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/saewootang-cup.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#D8734A",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -3790,6 +3803,7 @@ const RAMEN = [
   {
     id:"sarigomtang-big", name:{ko:"사리곰탕 큰사발",en:"Sarigomtang Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/sarigomtang-big.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#8A6B4A",
     taste:{heat: 1, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -3807,6 +3821,7 @@ const RAMEN = [
   {
     id:"sarigomtang-cup", name:{ko:"사리곰탕컵",en:"Sarigomtang Cup"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/sarigomtang-cup.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#9A7B57",
     taste:{heat: 1, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -3824,6 +3839,7 @@ const RAMEN = [
   {
     id:"twigim-udon-cup", name:{ko:"튀김우동 컵",en:"Twigim Udon Cup"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/twigim-udon-cup.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#C98A3C",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 3, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -3858,6 +3874,7 @@ const RAMEN = [
   {
     id:"kimchi-big", name:{ko:"김치 큰사발",en:"Kimchi Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/kimchi-big.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#C0392B",
     taste:{heat: 3, salt: 4, savor: 3, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 4},
     price:{bag:null, cup:null},
@@ -3960,6 +3977,7 @@ const RAMEN = [
   {
     id:"memil-soba", name:{ko:"시원한 메밀소바",en:"Cold Memil Soba"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"mix", formats:["bag"],
+    posterUrl:"images/memil-soba.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#7C8B5A",
     taste:{heat: 1, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -3977,6 +3995,7 @@ const RAMEN = [
   {
     id:"budae-bag", name:{ko:"보글보글 부대찌개면",en:"Budae Jjigae Ramyeon"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/budae-bag.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#B33A28",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4113,6 +4132,7 @@ const RAMEN = [
   {
     id:"hururuk-beef", name:{ko:"후루룩쌀국수 소고기장국",en:"Hururuk Rice Noodle Beef Soup"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/hururuk-beef.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#6B4A32",
     taste:{heat: 1, salt: 3, savor: 3, nutty: 1, sweet: 1, body: 2, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4130,6 +4150,7 @@ const RAMEN = [
   {
     id:"saengsaeng-udon-bowl", name:{ko:"생생우동 용기",en:"Saengsaeng Udon Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/saengsaeng-udon-bowl.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#3C7A9A",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 3, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -4147,6 +4168,7 @@ const RAMEN = [
   {
     id:"saeng-yakki-teriyaki", name:{ko:"생생야끼우동 데리야끼맛",en:"Saeng Yakki Udon Teriyaki"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/saeng-yakki-teriyaki.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#7A4A2A",
     taste:{heat: 1, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
@@ -4164,6 +4186,7 @@ const RAMEN = [
   {
     id:"saeng-yakki-hot", name:{ko:"생생야끼우동 화끈한맛",en:"Saeng Yakki Udon Spicy"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/saeng-yakki-hot.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#B03A24",
     taste:{heat: 4, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
@@ -4181,6 +4204,7 @@ const RAMEN = [
   {
     id:"jjapagetti-black-sabal", name:{ko:"짜파게티 더블랙 사발",en:"Jjapagetti The Black Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"jjajang", formats:["cup"],
+    posterUrl:"images/jjapagetti-black-sabal.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#221A14",
     taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -4198,6 +4222,7 @@ const RAMEN = [
   {
     id:"sacheon-jjapagetti-big", name:{ko:"사천짜파게티 큰사발",en:"Sacheon Jjapagetti Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"jjajang", formats:["cup"],
+    posterUrl:"images/sacheon-jjapagetti-big.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#7A2A1C",
     taste:{heat: 2, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -4249,6 +4274,7 @@ const RAMEN = [
   {
     id:"neoguri-cup", name:{ko:"너구리 컵",en:"Neoguri Cup"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/neoguri-cup.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#B02A1E",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -4300,9 +4326,10 @@ const RAMEN = [
   {
     id:"jin-mild-bigcup", name:{ko:"진라면 순한맛 큰컵",en:"Jin Ramyun Mild Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/jin-mild-bigcup.jpg", posterFrom:"롯데마트", posterFit:"contain",
     tone:"#1E3F7C",
     taste:{heat: 1, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1300},
     desc:{ko:"진라면 순한맛을 110g 큰컵에 담았다. 맵기를 거의 지운 고소한 국물과 부드러운 면이 그대로다. 110g 495kcal·나트륨 1,550mg.",
           en:"Mild Jin Ramyun in a 110 g cup: the nutty, nearly heat-free broth and soft noodle unchanged. 110 g, 495 kcal, 1,550 mg sodium."},
     points:{
@@ -4334,9 +4361,10 @@ const RAMEN = [
   {
     id:"jinjjamppong-bigcup", name:{ko:"진짬뽕 큰컵",en:"Jin Jjamppong Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/jinjjamppong-bigcup.jpg", posterFrom:"롯데마트", posterFit:"contain",
     tone:"#B5341F",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1980},
     desc:{ko:"진짬뽕을 115g 큰컵에 담았다. 불향과 해물 맛이 진한 국물에 면과 건더기가 넉넉하다. 115g 475kcal.",
           en:"Jin Jjamppong in a 115 g cup: wok aroma and seafood in a deep broth, with generous noodle and topping. 115 g, 475 kcal."},
     points:{
@@ -4351,9 +4379,10 @@ const RAMEN = [
   {
     id:"jinbibim-cup", name:{ko:"진비빔면 용기",en:"Jin Bibimmyeon Bowl"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"mix", formats:["cup"],
+    posterUrl:"images/jinbibim-cup.jpg", posterFrom:"롯데마트", posterFit:"contain",
     tone:"#C0392B",
     taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1700},
     desc:{ko:"진라면의 매운맛을 비빔면으로 만든 용기 제품. 청양고추 향이 살아 있고 새콤달콤한 양념이 진하다. 132g 540kcal·나트륨 1,370mg.",
           en:"The spicy Jin Ramyun turned into a bibimmyeon: cheongyang chili aroma over a sweet-sour sauce. 132 g, 540 kcal, 1,370 mg sodium."},
     points:{
@@ -4436,9 +4465,10 @@ const RAMEN = [
   {
     id:"cupnoodle-maratang", name:{ko:"컵누들 마라탕",en:"Cup Noodle Malatang"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/cupnoodle-maratang.jpg", posterFrom:"롯데마트", posterFit:"contain",
     tone:"#A02020",
     taste:{heat: 4, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1660},
     desc:{ko:"당면을 쓴 저칼로리 컵누들에 마라 향을 얹었다. 44.7g 150kcal로 가볍고 얼얼한 향이 난다. 44.7g 150kcal·나트륨 900mg.",
           en:"Low-calorie glass noodles with mala spice: 44.7 g and 150 kcal, light with a numbing aroma. 44.7 g, 150 kcal, 900 mg sodium."},
     points:{
@@ -4453,9 +4483,10 @@ const RAMEN = [
   {
     id:"cupnoodle-pattai", name:{ko:"컵누들 팟타이 쌀국수",en:"Cup Noodle Pad Thai"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/cupnoodle-pattai.jpg", posterFrom:"오뚜기몰", posterFit:"contain",
     tone:"#D88A2A",
     taste:{heat: 2, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1580},
     desc:{ko:"쌀가루 87%의 쌀국수 면을 팟타이 소스에 비벼 먹는다. 새콤달콤한 소스에 땅콩 향이 더해진다. 50g 175kcal·나트륨 470mg.",
           en:"Rice noodles (87% rice flour) tossed in pad thai sauce: sweet-sour with a peanut note. 50 g, 175 kcal, 470 mg sodium."},
     points:{
@@ -4657,9 +4688,10 @@ const RAMEN = [
   {
     id:"carbonara-bigcup", name:{ko:"까르보불닭볶음면 큰컵",en:"Carbonara Buldak Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/carbonara-bigcup.jpg", posterFrom:"롯데마트", posterFit:"contain",
     tone:"#C07575",
     taste:{heat: 4, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1500},
     desc:{ko:"까르보불닭을 105g 큰컵에 담았다. 크림과 치즈의 진한 맛에 매운맛이 뒤따라 온다. 105g 470kcal.",
           en:"Carbonara Buldak in a 105 g cup: rich cream and cheese, with the heat arriving after. 105 g, 470 kcal."},
     points:{
@@ -4674,9 +4706,10 @@ const RAMEN = [
   {
     id:"samyang-hot-bigcup", name:{ko:"삼양라면 매운맛 큰컵",en:"Samyang Ramyun Hot Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/samyang-hot-bigcup.jpg", posterFrom:"컬리", posterFit:"contain",
     tone:"#D25E1C",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1200},
     desc:{ko:"삼양라면의 부대찌개 베이스에 고추를 더한 매운맛을 큰컵으로. 국물이 얼큰하고 나트륨은 1,810mg이다. 110g 480kcal·나트륨 1,810mg.",
           en:"Samyang Ramyun with added chili in a 110 g cup: a hot budae-jjigae broth, sodium 1,810 mg. 110 g, 480 kcal, 1,810 mg sodium."},
     points:{
@@ -5116,6 +5149,7 @@ const RAMEN = [
   {
     id:"hururuk-chicken", name:{ko:"후루룩쌀국수 닭곰탕",en:"Hururuk Rice Noodle Chicken Gomtang"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/hururuk-chicken.jpg", posterFrom:"농심몰", posterFit:"contain",
     tone:"#8A7A4A",
     taste:{heat: 1, salt: 3, savor: 3, nutty: 1, sweet: 1, body: 2, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -5146,6 +5180,120 @@ const RAMEN = [
       {u:"면요리연구가", s:4, sp:4, t:{ko:"가격 생각하면 자주 사게 되는 맛이에요.",en:"For the price, I keep coming back."}},
       {u:"편의점단골", s:4, sp:4, t:{ko:"면이 적당히 불어서 좋아요. 계란 하나 넣으면 더 좋아져요.",en:"The noodle softens just right; an egg makes it better."}}
     ]
+  },
+  {
+    id:"deep-carbone-jinjjamppong", name:{ko:"딥까르보 진짬뽕",en:"Deep Carbonara Jin Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/deep-carbone-jinjjamppong.jpg", posterFrom:"GS25", posterFit:"contain", tone:"#B23A48",
+    taste:{heat:3, salt:3, savor:5, nutty:3, sweet:3, body:5, noodle:3, arom:4},
+    price:{bag:null, cup:2000}, releasedAt:"2026-10-14",
+    desc:{ko:"진짬뽕의 불향에 치즈와 크림을 얹어 꾸덕하게 비벼 먹는 GS25 단독 컵. 전자레인지 2분 조리로만 완성한다. 110g 505kcal·나트륨 1,460mg.",
+          en:"Jin Jjamppong's wok fire with cheese and cream, stirred thick — a GS25 exclusive cup finished in the microwave. 110 g, 505 kcal, 1,460 mg sodium."},
+    points:{
+      ko:["진짬뽕 불향 위에 치즈·크림이 얹힌 꾸덕한 볶음형", "전자레인지 2분 뒤 유성스프까지 비벼야 완성", "110g 505kcal·나트륨 1,460mg"],
+      en:["Wok fire under a thick cheese-and-cream sauce", "Microwave two minutes, then stir in the final oil pack", "110 g, 505 kcal, 1,460 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:3, t:{ko:"진짬뽕 매운맛은 살아 있는데 크림이 확 감싸줘요.",en:"The jjamppong heat is there; the cream wraps it right up."}}, {u:"편의점단골", s:4, sp:3, t:{ko:"전자레인지 조리라 면이 쫄깃해요. 대신 집에서는 물 조절이 어려워요.",en:"Microwave cooking keeps the noodle springy; harder to nail at home without one."}}, {u:"파스타러", s:5, sp:3, t:{ko:"짜장이 아니라 짬뽕인데 파스타 같아요.",en:"It is jjamppong, not jjajang, but it eats like pasta."}}]
+  },
+  {
+    id:"jinmilmyeon", name:{ko:"진밀면",en:"Jin Milmyeon"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"images/jinmilmyeon.jpg", posterFrom:"롯데마트", posterFit:"contain", tone:"#1E5C8A",
+    taste:{heat:3, salt:3, savor:3, nutty:2, sweet:4, body:2, noodle:3, arom:3},
+    price:{bag:1325, cup:null}, releasedAt:"2026-04",
+    desc:{ko:"부산 밀면을 라면으로 옮긴 비빔면. 진라면 양념에 겨자·식초 산미를 얹어 차갑게 비벼 먹는다. 135g 565kcal·나트륨 1,400mg.",
+          en:"Busan milmyeon as a bibim noodle: Jin Ramyun seasoning with mustard and vinegar tang, tossed cold. 135 g, 565 kcal, 1,400 mg sodium."},
+    points:{
+      ko:["밀면처럼 차갑게 헹궈 비비는 비빔면", "겨자·식초 산미가 팔도비빔면보다 강하다", "135g 565kcal·나트륨 1,400mg"],
+      en:["Rinse cold like milmyeon, then toss", "Sharper mustard-and-vinegar tang than the classic", "135 g, 565 kcal, 1,400 mg sodium"]},
+    reviews:[
+      {u:"여름라면", s:5, sp:3, t:{ko:"겨자 향이 확 올라와서 진짜 밀면 같아요.",en:"The mustard hits and it really tastes like milmyeon."}}, {u:"비빔면덕후", s:4, sp:3, t:{ko:"면이 가는 대신 양념이 진해요. 계란 반숙이 잘 맞아요.",en:"Thin noodle but a strong sauce — a soft egg fits."}}, {u:"면요리연구가", s:4, sp:2, t:{ko:"산미가 강해서 호불호는 갈릴 것 같아요.",en:"The acidity will divide people."}}]
+  },
+  {
+    id:"harim-songtan", name:{ko:"하림 송탄식 부대짜글면",en:"Harim Songtan Budae Jjageulmyeon"}, brand:{ko:"하림",en:"Harim"},
+    cat:"jjajang", formats:["bag"],
+    posterUrl:"images/harim-songtan.jpg", posterFrom:"롯데마트", posterFit:"contain", tone:"#7A2B1F",
+    taste:{heat:3, salt:4, savor:4, nutty:3, sweet:3, body:4, noodle:4, arom:3},
+    price:{bag:1245, cup:null}, releasedAt:"2026-11",
+    desc:{ko:"부대찌개와 짜장을 한 봉지에 겹친 짜글면. 김치찌개맛 분말에 사골·베이컨 베이스가 들어가 국물이 걸쭉하고 매콤하다. 119g 515kcal.",
+          en:"Budae-jjigae meets jjajang in one bag: kimchi-stew powder over a bone-and-bacon base, thick and spicy. 119 g, 515 kcal."},
+    points:{
+      ko:["부대찌개 국물에 짜장을 푼 듯한 걸쭉한 소스", "김치찌개맛 분말·사골·베이컨 베이스", "롯데마트 단독, 119g 515kcal"],
+      en:["Thick sauce like jjajang stirred into budae-jjigae broth", "Kimchi-stew powder, bone broth and bacon base", "Lotte Mart exclusive; 119 g, 515 kcal"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"부대찌개 맛이 진해서 밥 말아 먹기 좋아요.",en:"Deep budae-jjigae flavour — good over rice."}}, {u:"짜장성애자", s:4, sp:3, t:{ko:"짜장이라기보다는 매콤한 부대찌개 볶음면에 가까워요.",en:"Closer to a spicy budae stir-fry than jjajang."}}, {u:"자취요리사", s:5, sp:3, t:{ko:"4입이라 자주 사게 됩니다. 치즈 올리면 더 좋아요.",en:"I keep buying the 4-pack; cheese on top makes it."}}]
+  },
+  {
+    id:"saengsaeng-sintumba", name:{ko:"생생신툼바떡볶이면",en:"Saengsaeng Shin Toomba Tteokbokki Noodle"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"images/saengsaeng-sintumba.jpg", posterFrom:"농심몰", posterFit:"contain", tone:"#C0392B",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:4, body:5, noodle:4, arom:3},
+    price:{bag:2530, cup:null}, releasedAt:"2026-09-21",
+    desc:{ko:"신라면 툼바에 떡볶이 소스를 더한 생면 타입. 쫄깃한 생면에 떡과 어묵이 들어가 매콤달콤하게 볶인다. 252g 560kcal·나트륨 1,650mg.",
+          en:"Shin Toomba with tteokbokki sauce on a fresh noodle: chewy noodles, rice cake and fish cake in a sweet-hot stir. 252 g, 560 kcal, 1,650 mg sodium."},
+    points:{
+      ko:["생면이라 삶아서 볶아야 하는 타입", "떡·어묵이 들어가 씹는 맛이 살아 있다", "252g 560kcal·나트륨 1,650mg"],
+      en:["A fresh noodle — boil, then stir-fry", "Rice cake and fish cake give it something to chew", "252 g, 560 kcal, 1,650 mg sodium"]},
+    reviews:[
+      {u:"야식탐험가", s:5, sp:4, t:{ko:"숟가락이 계속 가요. 떡이 진짜 떡볶이 같아요.",en:"I keep going back for more; the rice cake tastes like real tteokbokki."}}, {u:"매운맛연구소", s:4, sp:4, t:{ko:"매운맛이 은근히 올라와서 물을 옆에 두고 먹어요.",en:"The heat builds quietly; I keep water nearby."}}, {u:"자취요리사", s:4, sp:3, t:{ko:"조리법이 두 단계라 귀찮지만 그만한 맛은 있어요.",en:"Two-step cooking is a bother, but worth it."}}]
+  },
+  {
+    id:"tanggle-shrimp-bigcup", name:{ko:"탱글 갈릭쉬림프 프로틴파스타 큰컵",en:"Tanggle Garlic Shrimp Protein Pasta Big Bowl"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/tanggle-shrimp-bigcup.jpg", posterFrom:"삼양 탱글", posterFit:"contain", tone:"#7B4B8A",
+    taste:{heat:2, salt:3, savor:4, nutty:3, sweet:2, body:4, noodle:4, arom:3},
+    price:{bag:null, cup:2380}, releasedAt:"2026-05",
+    desc:{ko:"탱글 파스타를 큰컵으로 담은 프로틴 파스타. 새우·마늘 크림 소스에 단백질 18g, 건면이라 면이 부드럽다. 105g 380kcal·나트륨 1,250mg.",
+          en:"The Tanggle protein pasta in a big bowl: garlic-shrimp cream sauce, 18 g protein, air-dried noodle. 105 g, 380 kcal, 1,250 mg sodium."},
+    points:{
+      ko:["단백질 18g을 담은 컵 파스타", "새우·마늘 크림 소스에 은은한 매콤함", "105g 380kcal·나트륨 1,250mg"],
+      en:["A cup pasta with 18 g protein", "Garlic-shrimp cream with a mild kick", "105 g, 380 kcal, 1,250 mg sodium"]},
+    reviews:[
+      {u:"파스타러", s:5, sp:2, t:{ko:"컵라면인데 단백질 18g이면 운동 후에 딱이에요.",en:"18 g protein in a cup — right after a workout."}}, {u:"다이어트중", s:4, sp:2, t:{ko:"건면이라 부담이 덜하고 소스가 진해요.",en:"Air-dried noodle sits light; the sauce is rich."}}, {u:"면요리연구가", s:3, sp:2, t:{ko:"양이 적어서 한 끼로는 아쉬워요.",en:"Small portion — thin for a full meal."}}]
+  },
+  {
+    id:"shin-rose-big", name:{ko:"신라면 로제 큰사발면",en:"Shin Ramyun Rosé Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/shin-rose-big.jpg", posterFrom:"농심몰", posterFit:"contain", tone:"#C77B8E",
+    taste:{heat:3, salt:3, savor:4, nutty:2, sweet:3, body:4, noodle:3, arom:3},
+    price:{bag:null, cup:1540}, releasedAt:"2026-05",
+    desc:{ko:"신라면 로제를 큰사발로 담았다. 물을 버리고 비비는 방식이라 크림이 진하게 남고 매운맛은 봉지보다 부드럽다. 108g 490kcal·나트륨 1,220mg.",
+          en:"Shin Ramyun Rosé in a big bowl: drain and toss, so the cream stays thick and the heat lands softer than the bag. 108 g, 490 kcal, 1,220 mg sodium."},
+    points:{
+      ko:["물을 버리고 비비는 큰사발형", "크림이 진하게 남아 국물형보다 부드럽다", "108g 490kcal·나트륨 1,220mg"],
+      en:["Big bowl, drained and tossed", "Thicker cream, softer heat than the soup version", "108 g, 490 kcal, 1,220 mg sodium"]},
+    reviews:[
+      {u:"신상헌터", s:5, sp:3, t:{ko:"봉지보다 크림이 진해요. 한 끼로 딱 좋아요.",en:"Creamier than the bag — just right for a meal."}}, {u:"맵찔이", s:4, sp:3, t:{ko:"매운맛이 부드러워서 끝까지 먹을 수 있었어요.",en:"Soft enough heat that I finished it."}}, {u:"국물파", s:3, sp:3, t:{ko:"국물을 기대하면 안 됩니다. 비빔형이에요.",en:"Do not expect broth — it is a toss type."}}]
+  },
+  {
+    id:"rose-bigcup", name:{ko:"로제불닭볶음면 큰컵",en:"Rosé Buldak Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/rose-bigcup.jpg", posterFrom:"롯데마트", posterFit:"contain", tone:"#D0574F",
+    taste:{heat:3, salt:3, savor:4, nutty:2, sweet:3, body:5, noodle:4, arom:3},
+    price:{bag:null, cup:1550}, releasedAt:"2021-10",
+    desc:{ko:"로제불닭볶음면을 큰컵으로. 토마토 산미와 크림이 매운맛을 감싸 봉지보다 부드럽게 넘어간다. 105g 420kcal·나트륨 910mg.",
+          en:"Rosé Buldak in a big cup: tomato tang and cream wrap the heat, softer than the bag. 105 g, 420 kcal, 910 mg sodium."},
+    points:{
+      ko:["토마토 산미+크림으로 매운맛을 감싼 큰컵", "국물 없이 비벼 먹는 볶음형", "105g 420kcal·나트륨 910mg"],
+      en:["Tomato tang and cream soften the heat", "A toss type with no broth", "105 g, 420 kcal, 910 mg sodium"]},
+    reviews:[
+      {u:"맵찔이", s:5, sp:3, t:{ko:"불닭인데 끝까지 먹을 수 있었어요.",en:"It is Buldak, and I finished the whole cup."}}, {u:"편의점단골", s:4, sp:3, t:{ko:"큰컵이라 양은 넉넉한데 소스가 조금 남아요.",en:"Plenty of noodle; a little sauce left over."}}, {u:"파스타러", s:4, sp:3, t:{ko:"로제 파스타 먹는 기분이에요.",en:"Feels like eating rosé pasta."}}]
+  },
+  {
+    id:"baekje-kimchi-cup58", name:{ko:"백제 쌀국수 컵 김치맛",en:"Baekje Rice Noodle Cup Kimchi"}, brand:{ko:"백제",en:"Baekje"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/baekje-kimchi-cup58.jpg", posterFrom:"코스트코", posterFit:"contain", tone:"#D9482B",
+    taste:{heat:2, salt:4, savor:3, nutty:1, sweet:2, body:2, noodle:2, arom:3},
+    price:{bag:null, cup:null},
+    desc:{ko:"면에 쌀을 50% 넣은 건면 쌀국수 컵. 김치국물 분말과 건조김치 후레이크로 국물이 맑고 칼칼하다. 58g 215kcal·나트륨 1,270mg.",
+          en:"A dried rice-noodle cup with 50% rice flour: clear, lightly sour kimchi broth from kimchi-juice powder and dried kimchi flakes. 58 g, 215 kcal, 1,270 mg sodium."},
+    points:{
+      ko:["쌀 50% 건면이라 면이 부드럽고 가볍다","김치국물 분말 16.9%로 국물이 맑고 칼칼하다","58g 215kcal·나트륨 1,270mg"],
+      en:["Half rice flour — a soft, light noodle","Kimchi-juice powder at 16.9% keeps the broth clear and tangy","58 g, 215 kcal, 1,270 mg sodium"]},
+    reviews:[
+      {u:"해물러버", s:4, sp:2, t:{ko:"국물이 맑아서 숙취 아침에 부담이 없어요.",en:"Clean broth — easy the morning after."}},
+      {u:"다이어트중", s:5, sp:2, t:{ko:"215kcal이라 야식으로도 죄책감이 덜해요.",en:"215 kcal, so late-night guilt is smaller."}},
+      {u:"컵라면러", s:3, sp:2, t:{ko:"양이 적어서 한 끼로는 부족해요.",en:"Small portion — not enough for a meal."}}]
   }
 ];
 /* =========================================================
@@ -5306,6 +5454,11 @@ const S = {
   thanks:["평가를 등록했어요!","Your rating is in!"],
   fmtBag:["봉지","Bag"],
   fmtCup:["컵","Cup"],
+  sibTitle:["다른 형태 보기","Other forms"],
+  sibBigBowl:["큰사발","Big bowl"],
+  sibSmallCup:["소컵","Small cup"],
+  sibBigCup:["큰컵","Big cup"],
+  sibBowl:["사발","Bowl"],
   fmtBothNote:["봉지·컵 두 가지로 나와요","Comes as both bag and cup"],
   legendB:["비교","Compare"],
   compareLbl:["비교할 라면","Compare with"],
@@ -9220,6 +9373,46 @@ function formHTML(item) {
     '<p class="note">' + esc(t("note")) + '</p>' +
   '</div>';
 }
+/* =========================================================
+   같은 제품의 다른 형태(봉지·큰컵·소컵 등) 묶기
+   이름에서 형태 단어를 뺀 키로 묶어, 상세 시트에서 바로 이동할 수 있게 한다.
+   ========================================================= */
+const FMT_WORDS = ["큰사발면","큰사발","큰컵","소컵","작은컵","사발면","사발","컵","용기","봉지","멀티팩","대형컵"];
+function seriesKey(it) {
+  let s = String(it.name.ko || "").replace(/\([^)]*\)/g, " ").replace(/\[[^\]]*\]/g, " ");
+  FMT_WORDS.forEach(w => {
+    s = s.split(" ").filter(tok => tok !== w).join(" ");
+    if (s.endsWith(w) && s.length > w.length + 1) s = s.slice(0, -w.length);
+  });
+  return String(it.brand.ko || "") + "|" + s.replace(/\s+/g, "").toLowerCase();
+}
+const SERIES = (() => {
+  const m = {};
+  RAMEN.forEach(it => { const k = seriesKey(it); (m[k] = m[k] || []).push(it); });
+  return m;
+})();
+function siblingItems(item) {
+  const grp = SERIES[seriesKey(item)] || [];
+  return grp.filter(x => x.id !== item.id).slice(0, 4);
+}
+function formLabelKey(it) {
+  const s = it.name.ko || "";
+  if (/큰사발/.test(s)) return "sibBigBowl";
+  if (/소컵|작은컵/.test(s)) return "sibSmallCup";
+  if (/큰컵|대형컵/.test(s)) return "sibBigCup";
+  if (/사발/.test(s)) return "sibBowl";
+  if (/용기|컵/.test(s)) return "fmtCup";
+  if (/봉지/.test(s)) return "fmtBag";
+  return it.formats.indexOf("cup") >= 0 ? "fmtCup" : "fmtBag";
+}
+function sibHTML(item) {
+  const sibs = siblingItems(item);
+  if (!sibs.length) return "";
+  return '<div class="d-sib"><span class="d-sib-t">' + esc(t("sibTitle")) + '</span>' +
+    sibs.map(x => '<button class="sib-chip" type="button" data-sib="' + x.id + '">' +
+      '<span class="sib-f">' + esc(t(formLabelKey(x))) + '</span>' +
+      '<span class="sib-n">' + esc(nm(x.name)) + '</span></button>').join("") + '</div>';
+}
 function renderSheet(keepDraft) {
   const item = find(openId);
   if (!item) return;
@@ -9241,6 +9434,7 @@ function renderSheet(keepDraft) {
         (altName(item) ? '<p class="d-en">' + esc(altName(item)) + '</p>' : '') +
         '<div class="d-forms">' + fmtPills(item, true) + '</div>' +
         (both ? '<span class="d-forms-note">' + esc(t("fmtBothNote")) + '</span>' : '') +
+        sibHTML(item) +
         '<div class="d-badges">' +
           (isNewItem(item) ? '<span class="tag tag-new">' + esc(t("badgeNew")) + '</span>' : '') +
           (item.releasedAt ? '<span class="tag tag-date">' + esc(t("releasedOn").replace("{d}", fmtReleased(item.releasedAt))) + '</span>' : '') +
@@ -9647,6 +9841,8 @@ function wire() {
 
     const recentBtn = e.target.closest("[data-recent]");
     if (recentBtn) { openDetail(recentBtn.dataset.recent); return; }
+    const sibBtn = e.target.closest("[data-sib]");
+    if (sibBtn) { openDetail(sibBtn.dataset.sib); return; }
     if (e.target.closest("#recentClear")) { clearRecent(); return; }
 
     const eatBtn = e.target.closest("[data-eat]");
