@@ -4723,16 +4723,16 @@ const RAMEN = [
     ]
   },
   {
-    id:"tanggle-garlic-shrimp", name:{ko:"탱글 갈릭쉬림프 파스타",en:"Tangle Garlic Shrimp Pasta"}, brand:{ko:"삼양",en:"Samyang"},
+    id:"tanggle-garlic-shrimp", name:{ko:"탱글 갈릭쉬림프 프로틴 파스타",en:"Tangle Garlic Shrimp Protein Pasta"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["bag"],
     tone:"#C87A5A",
     taste:{heat: 2, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
-    desc:{ko:"새우와 마늘 향을 앞세운 파스타형 라면. 면이 쫄깃하고 소스가 진하며 1인분 370kcal로 가볍다. 370kcal·나트륨 1,100mg.",
-          en:"A pasta-style ramen led by shrimp and garlic: springy noodles, thick sauce, 370 kcal a pack. 370 kcal, 1,100 mg sodium."},
+    desc:{ko:"새우와 마늘 향을 앞세운 파스타형 라면. 면이 쫄깃하고 소스가 진하며 1인분 380kcal로 가볍다. 100g 380kcal·나트륨 1,250mg.",
+          en:"A pasta-style ramen led by shrimp and garlic: springy noodles and a thick sauce. 100 g, 380 kcal, 1,250 mg sodium."},
     points:{
-      ko:["새우와 마늘로 볶는 파스타형 라면","봉지면이라 국물 양을 조절할 수 있다","370kcal·나트륨 1,100mg"],
-      en:["A pasta-style ramen with shrimp and garlic","A bag noodle, so you control the broth","370 kcal, 1,100 mg sodium"]},
+      ko:["새우와 마늘로 볶는 파스타형 라면","봉지면이라 국물 양을 조절할 수 있다","100g 380kcal·나트륨 1,250mg"],
+      en:["A pasta-style ramen with shrimp and garlic","A bag noodle, so you control the broth","100 g, 380 kcal, 1,250 mg sodium"]},
     reviews:[
       {u:"숙취엔라면", s:5, sp:2, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
       {u:"면요리연구가", s:4, sp:2, t:{ko:"큰컵이라 한 끼로 충분했어요.",en:"The big cup was enough for a meal."}},
@@ -4740,16 +4740,16 @@ const RAMEN = [
     ]
   },
   {
-    id:"tanggle-bulgogi-alfredo", name:{ko:"탱글 불고기알프레도 파스타",en:"Tangle Bulgogi Alfredo Pasta"}, brand:{ko:"삼양",en:"Samyang"},
+    id:"tanggle-bulgogi-alfredo", name:{ko:"탱글 불고기알프레도 프로틴 파스타",en:"Tangle Bulgogi Alfredo Protein Pasta"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["bag"],
     tone:"#D8B07A",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
-    desc:{ko:"불고기 양념에 크림 소스를 더한 파스타형 라면. 단짠한 불고기 맛에 크림이 부드럽게 얹힌다. 370kcal·나트륨 980mg.",
-          en:"A pasta-style ramen with bulgogi seasoning and cream: sweet-savoury beef with a soft cream finish. 370 kcal, 980 mg sodium."},
+    desc:{ko:"불고기 양념에 크림 소스를 더한 파스타형 라면. 단짠한 불고기 맛에 크림이 부드럽게 얹힌다..",
+          en:"A pasta-style ramen with bulgogi seasoning and cream: sweet-savoury beef with a soft cream finish.."},
     points:{
-      ko:["불고기와 크림을 합친 파스타형","봉지면이라 국물 양을 조절할 수 있다","370kcal·나트륨 980mg"],
-      en:["Bulgogi and cream in a pasta-style ramen","A bag noodle, so you control the broth","370 kcal, 980 mg sodium"]},
+      ko:["불고기와 크림을 합친 파스타형","봉지면이라 국물 양을 조절할 수 있다",""],
+      en:["Bulgogi and cream in a pasta-style ramen","A bag noodle, so you control the broth",""]},
     reviews:[
       {u:"혼밥러", s:4, sp:1, t:{ko:"양이 적어서 간식으로 먹기 좋아요.",en:"Small enough for a snack."}},
       {u:"밤참러", s:5, sp:1, t:{ko:"물 버리는 선이 있어서 조리하기 편해요.",en:"The drain line makes it easy to cook."}},
@@ -4779,11 +4779,11 @@ const RAMEN = [
     tone:"#8C3A24",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
-    desc:{ko:"쇠고기 기름으로 면을 볶은 옛 스타일 라면. 쇠고기 국물이 구수하고 나트륨은 1,930mg으로 높다. 530kcal·나트륨 1,930mg.",
-          en:"Noodles fried in beef tallow, old style: a savoury beef broth with sodium at 1,930 mg. 530 kcal, 1,930 mg sodium."},
+    desc:{ko:"쇠고기 기름으로 면을 볶은 옛 스타일 라면. 쇠고기 국물이 구수하고 나트륨이 높은 편이다. 120g 490kcal·나트륨 1,750mg.",
+          en:"Noodles fried in beef tallow, old style: a savoury beef broth with sodium on the high side. 120 g, 490 kcal, 1,750 mg sodium."},
     points:{
-      ko:["쇠고기 기름으로 볶은 고전 스타일","봉지면이라 국물 양을 조절할 수 있다","530kcal·나트륨 1,930mg"],
-      en:["A classic fried in beef tallow","A bag noodle, so you control the broth","530 kcal, 1,930 mg sodium"]},
+      ko:["쇠고기 기름으로 볶은 고전 스타일","봉지면이라 국물 양을 조절할 수 있다","120g 490kcal·나트륨 1,750mg"],
+      en:["A classic fried in beef tallow","A bag noodle, so you control the broth","120 g, 490 kcal, 1,750 mg sodium"]},
     reviews:[
       {u:"면치기장인", s:5, sp:1, t:{ko:"숙취 있는 아침에 딱이에요. 속이 좀 편해져요.",en:"Just right the morning after; it settles the stomach."}},
       {u:"야식탐험가", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
@@ -4796,11 +4796,11 @@ const RAMEN = [
     tone:"#B03A2A",
     taste:{heat: 3, salt: 4, savor: 3, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 4},
     price:{bag:null, cup:null},
-    desc:{ko:"김치 건더기를 넣은 삼양의 김치 라면. 김치 산미와 돼지고기 국물이 어우러지고 나트륨은 2,050mg이다. 510kcal·나트륨 2,050mg.",
-          en:"Samyang kimchi ramen with dried kimchi: kimchi tang with pork broth, sodium 2,050 mg. 510 kcal, 2,050 mg sodium."},
+    desc:{ko:"김치 건더기를 넣은 삼양의 김치 라면. 김치 산미와 돼지고기 국물이 어우러진다. 120g 495kcal·나트륨 1,740mg.",
+          en:"Samyang kimchi ramen with dried kimchi: kimchi tang with pork broth. 120 g, 495 kcal, 1,740 mg sodium."},
     points:{
-      ko:["김치를 넣은 삼양 국물 라면","봉지면이라 국물 양을 조절할 수 있다","510kcal·나트륨 2,050mg"],
-      en:["Samyang soup ramen with kimchi","A bag noodle, so you control the broth","510 kcal, 2,050 mg sodium"]},
+      ko:["김치를 넣은 삼양 국물 라면","봉지면이라 국물 양을 조절할 수 있다","120g 495kcal·나트륨 1,740mg"],
+      en:["Samyang soup ramen with kimchi","A bag noodle, so you control the broth","120 g, 495 kcal, 1,740 mg sodium"]},
     reviews:[
       {u:"컵라면러", s:4, sp:3, t:{ko:"건더기가 생각보다 넉넉해서 좋았어요.",en:"More topping than I expected."}},
       {u:"자취요리사", s:5, sp:3, t:{ko:"국물이 진해서 마지막 한 숟가락까지 먹게 돼요.",en:"The broth is deep enough that I finish every spoonful."}},
@@ -4813,11 +4813,11 @@ const RAMEN = [
     tone:"#7A6A3A",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
-    desc:{ko:"된장을 풀어 국물을 낸 라면. 구수하고 짭짤하며 고추 매운맛이 은근히 따라온다. 495kcal·나트륨 1,710mg.",
-          en:"A ramen soured with doenjang: nutty and salty, with a mild chili follow. 495 kcal, 1,710 mg sodium."},
+    desc:{ko:"된장을 풀어 국물을 낸 라면. 구수하고 짭짤하며 고추 매운맛이 은근히 따라온다. 120g 495kcal·나트륨 1,710mg.",
+          en:"A ramen soured with doenjang: nutty and salty, with a mild chili follow. 120 g, 495 kcal, 1,710 mg sodium."},
     points:{
-      ko:["된장을 풀어 끓이는 구수한 라면","봉지면이라 국물 양을 조절할 수 있다","495kcal·나트륨 1,710mg"],
-      en:["A savoury ramen built on doenjang","A bag noodle, so you control the broth","495 kcal, 1,710 mg sodium"]},
+      ko:["된장을 풀어 끓이는 구수한 라면","봉지면이라 국물 양을 조절할 수 있다","120g 495kcal·나트륨 1,710mg"],
+      en:["A savoury ramen built on doenjang","A bag noodle, so you control the broth","120 g, 495 kcal, 1,710 mg sodium"]},
     reviews:[
       {u:"가성비헌터", s:4, sp:1, t:{ko:"나트륨이 높은 편이라 국물은 반만 먹습니다.",en:"Sodium runs high, so I drink only half the broth."}},
       {u:"신상헌터", s:3, sp:2, t:{ko:"한 끼로는 양이 살짝 아쉬워요. 밥을 조금 말았어요.",en:"A bit light for a meal; I added some rice."}},
