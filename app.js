@@ -3350,6 +3350,204 @@ const RAMEN = [
       {u:"대파러버", s:5, sp:3, t:{ko:"대파 향이 진짜 진해요. 전자레인지로 돌려서 면이 쫄깃해요.",en:"The scallion aroma is real, and the microwave keeps the noodle chewy."}},
       {u:"해장러", s:4, sp:3, t:{ko:"육개장 국물이 구수하고 칼칼해요. 나트륨은 높으니 주의하세요.",en:"Savoury and sharp yukgaejang broth — watch the sodium."}},
       {u:"편의점러", s:3, sp:3, t:{ko:"무난한 육개장 맛이에요. 이마트24에서만 팔아서 아쉬워요.",en:"A solid yukgaejang; shame it is Emart24 only."}}]
+  },
+  {
+    id:"nongshim-shin-bigbowl", name:{ko:"신라면 큰사발면",en:"Shin Ramyun Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/shin-bigbowl.jpg",
+    posterFrom:"마켓컬리 제품컷", posterFit:"contain", tone:"#C8102F",
+    taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag: null, cup: 1450},
+    desc:{ko:"신라면을 큰사발에 담은 국물 컵라면. 114g으로 봉지 신라면(120g)에 가까운 양이라, 끓는 물만 부으면 매운 쇠고기 국물과 숙주·표고 건더기를 그대로 즐길 수 있다. 114g 495kcal(포장 표시 500kcal)·나트륨 1,550mg, 마트 1,450원·컬리 1,330원.",
+          en:"Shin Ramyun in a big bowl. At 114 g it is close to a bag (120 g), so hot water alone gets you the spicy beef broth with bean sprouts and shiitake. 114 g, 495 kcal (500 kcal on the pack), 1,550 mg sodium; ₩1,450 at supermarkets, ₩1,330 on Kurly."},
+    points:{
+      ko:["봉지에 가까운 114g 큰사발","숙주·표고·고추 건더기","114g 495kcal·나트륨 1,550mg"],
+      en:["A 114 g bowl close to a full bag","Bean sprouts, shiitake and chili flakes","114 g, 495 kcal, 1,550 mg sodium"]},
+    reviews:[
+      {u:"국물파", s:5, sp:4, t:{ko:"큰사발이라 봉지 끓인 것처럼 국물이 넉넉해요. 숙주 건더기가 진짜 씹혀요.",en:"A big bowl gives you bag-level broth, and the sprouts actually chew."}},
+      {u:"야식탐험가", s:4, sp:4, t:{ko:"1,450원이면 큰컵 중에 무난해요. 계란 하나 넣으면 든든합니다.",en:"₩1,450 is fair for a big cup; add an egg and it is a meal."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"신라면 그 맛이에요. 나트륨은 높으니 국물은 조금 남기세요.",en:"Exactly Shin Ramyun; sodium is high, so leave some broth."}}
+    ]
+  },
+  {
+    id:"samyang-nagasaki-bigcup", name:{ko:"나가사끼짬뽕 큰컵",en:"Nagasaki Jjamppong Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/nagasaki-bigcup.jpg",
+    posterFrom:"마켓컬리 제품컷", posterFit:"contain", tone:"#E8C25A",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag: null, cup: 1350},
+    desc:{ko:"나가사끼짬뽕을 105g 큰컵으로. 해물과 청양고추로 낸 칼칼한 백짬뽕 국물에 가는 면이 어울린다. 105g 450kcal·나트륨 1,970mg, 컬리 1,350원·편의점 1,600원대.",
+          en:"Nagasaki Jjamppong in a 105 g big cup: a clean, sharply spicy white jjamppong broth of seafood and green chili with a thin noodle. 105 g, 450 kcal, 1,970 mg sodium; ₩1,350 on Kurly, around ₩1,600 in convenience stores."},
+    points:{
+      ko:["해물·청양고추의 칼칼한 백짬뽕","가는 면이 국물을 잘 머금는다","105g 450kcal·나트륨 1,970mg"],
+      en:["Clean white jjamppong with seafood and green chili","Thin noodle that carries the broth","105 g, 450 kcal, 1,970 mg sodium"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:3, t:{ko:"백짬뽕인데 해물 맛이 진해요. 청양고추 향이 칼칼하게 올라옵니다.",en:"A white jjamppong with real seafood depth and a green-chili lift."}},
+      {u:"해장러", s:4, sp:3, t:{ko:"기름지지 않아서 아침 해장으로 좋아요. 나트륨은 꽤 높아요.",en:"Not greasy — good morning-after food, though the sodium is high."}},
+      {u:"면치기장인", s:4, sp:3, t:{ko:"면이 가늘어서 금방 불어요. 3분 안에 드세요.",en:"The thin noodle softens fast — eat it within three minutes."}}
+    ]
+  },
+  {
+    id:"nongshim-matjjamppong", name:{ko:"맛짬뽕",en:"Mat Jjamppong"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/matjjamppong.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain", tone:"#B02020",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
+    price:{bag: 1245, cup: null},
+    desc:{ko:"농심의 봉지 짬뽕. 불향 나는 해물 국물에 오징어·홍합 건더기와 숙주가 들어가고, 매운맛은 중간 정도로 잡아 매일 먹기 좋다. 130g 575kcal·나트륨 1,780mg, 4입 4,980원(봉당 1,245원).",
+          en:"Nongshim's bag jjamppong: a wok-charred seafood broth with squid, clam and bean sprouts, heat kept medium for everyday eating. 130 g, 575 kcal, 1,780 mg sodium; ₩4,980 for four (₩1,245 each)."},
+    points:{
+      ko:["불향 나는 해물 국물","오징어·홍합·숙주 건더기","130g 575kcal·나트륨 1,780mg"],
+      en:["Wok-charred seafood broth","Squid, clam and bean sprouts","130 g, 575 kcal, 1,780 mg sodium"]},
+    reviews:[
+      {u:"짬뽕덕후", s:5, sp:3, t:{ko:"불향이 진해서 집에서 볶은 짬뽕 같아요. 4입이면 금방 없어져요.",en:"The wok aroma is real — tastes like home-fried jjamppong."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"숙주를 한 줌 더 넣으면 훨씬 좋아요. 국물이 넉넉합니다.",en:"Throw in extra bean sprouts; there is plenty of broth."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"맵기는 중간이에요. 진짬뽕보다 순하고 해물 맛이 앞서요.",en:"Medium heat, milder than Jin Jjamppong and more seafood-forward."}}
+    ]
+  },
+  {
+    id:"ottogi-jin-bigcup", name:{ko:"진라면 매운맛 큰컵",en:"Jin Ramyun Spicy Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/jin-bigcup.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain", tone:"#E23B1E",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 2, body: 3, noodle: 3, arom: 3},
+    price:{bag: null, cup: 1300},
+    desc:{ko:"진라면 매운맛을 110g 큰컵으로. 고춧가루 매운맛과 감칠맛의 균형은 그대로고, 큰컵이라 면과 건더기가 넉넉하다. 110g 501kcal·나트륨 1,491mg, 편의점·마트 1,300원.",
+          en:"Jin Ramyun Spicy in a 110 g big cup: the same balance of chili heat and savoury broth, with more noodle and topping. 110 g, 501 kcal, 1,491 mg sodium; ₩1,300 at convenience stores and supermarkets."},
+    points:{
+      ko:["고춧가루 매운맛 + 감칠맛","110g 큰컵, 건더기 넉넉","110g 501kcal·나트륨 1,491mg"],
+      en:["Chili heat with savoury depth","A 110 g big cup with more topping","110 g, 501 kcal, 1,491 mg sodium"]},
+    reviews:[
+      {u:"진라면덕후", s:5, sp:3, t:{ko:"봉지 진라면이랑 거의 같은 맛이에요. 큰컵이라 양이 좋아요.",en:"Practically the bag flavour, with a proper big-cup portion."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"1,300원이면 가성비 좋아요. 김치만 있으면 완성.",en:"₩1,300 is good value; a side of kimchi and it is done."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"국물이 깔끔하게 매워요. 다만 나트륨은 조금 높아요.",en:"Clean, spicy broth — sodium is on the high side."}}
+    ]
+  },
+  {
+    id:"samyang-buldak-bigcup", name:{ko:"불닭볶음면 큰컵",en:"Buldak Bokkeum Myeon Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/buldak-bigcup.jpg",
+    posterFrom:"마켓컬리 제품컷", posterFit:"contain", tone:"#17181A",
+    taste:{heat: 5, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
+    price:{bag: null, cup: 1400},
+    desc:{ko:"불닭볶음면을 105g 큰컵으로. 물을 버리고 소스를 비벼 먹는 방식은 같고, 닭갈비 양념의 단맛 뒤에 강한 매운맛이 온다. 105g 420kcal·나트륨 910mg, 편의점 1,400원.",
+          en:"Buldak Bokkeum Myeon in a 105 g big cup. Drain, then stir in the sauce: dak-galbi sweetness first, then the hard chili punch. 105 g, 420 kcal, 910 mg sodium; ₩1,400 in convenience stores."},
+    points:{
+      ko:["큰컵 105g, 면이 넉넉","단맛 뒤 강한 매운맛","105g 420kcal·나트륨 910mg"],
+      en:["A 105 g big cup with more noodle","Sweetness first, hard heat after","105 g, 420 kcal, 910 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"불닭 그대로예요. 큰컵이라 매운맛이 더 오래갑니다.",en:"Exactly Buldak, and the big cup keeps the burn going longer."}},
+      {u:"치즈한장", s:4, sp:5, t:{ko:"치즈 올려 먹으면 딱 좋아요. 1,400원이면 자주 사요.",en:"Cheese on top makes it; ₩1,400 makes it a habit."}},
+      {u:"컵라면러", s:4, sp:5, t:{ko:"물 버리는 선이 있어서 편해요. 면이 봉지보다 조금 얇아요.",en:"The drain line helps; the noodle is a little thinner than the bag."}}
+    ]
+  },
+  {
+    id:"paldo-bibim-cup", name:{ko:"팔도비빔면 큰컵",en:"Paldo Bibimmyeon Big Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["cup"],
+    posterUrl:"images/paldo-bibim-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#1E63B0",
+    taste:{heat: 2, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
+    price:{bag: null, cup: 1400},
+    desc:{ko:"팔도비빔면을 115g 큰컵으로 담아 뜨겁게 먹는 비빔면. 끓는 물에 3분 불린 뒤 물을 버리고 새콤달콤한 액상스프를 비비면, 찬물에 헹구지 않아도 된다. 115g 465kcal·나트륨 1,190mg, 편의점·마트 1,400원.",
+          en:"Paldo Bibimmyeon in a 115 g big cup, eaten warm: steep for three minutes, drain, then toss with the sweet-sour liquid sauce — no cold rinse needed. 115 g, 465 kcal, 1,190 mg sodium; ₩1,400 at convenience stores and supermarkets."},
+    points:{
+      ko:["찬물에 헹구지 않는 뜨거운 비빔면","새콤달콤한 액상스프","115g 465kcal·나트륨 1,190mg"],
+      en:["A warm bibimmyeon with no cold rinse","Sweet-sour liquid sauce","115 g, 465 kcal, 1,190 mg sodium"]},
+    reviews:[
+      {u:"비빔면덕후", s:5, sp:2, t:{ko:"겨울에도 비빔면을 먹을 수 있어요. 뜨겁게 비비니 향이 더 좋아요.",en:"Bibimmyeon in winter — tossing it warm lifts the aroma."}},
+      {u:"컵라면러", s:4, sp:2, t:{ko:"3분이면 끝나서 편해요. 봉지보다 면이 조금 부드러워요.",en:"Three minutes and done; the noodle is softer than the bag."}},
+      {u:"가성비헌터", s:4, sp:2, t:{ko:"1,400원이면 큰컵 치고 괜찮아요. 1+1 할 때 쟁여두세요.",en:"₩1,400 is fair for a big cup — stock up on 1+1."}}
+    ]
+  },
+  {
+    id:"ottogi-odongtong-bigbowl", name:{ko:"오동통면 얼큰한맛 큰사발",en:"Odongtong Spicy Big Bowl"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/odongtong-bigbowl.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain", tone:"#8B3A1E",
+    taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 1, body: 4, noodle: 4, arom: 3},
+    price:{bag: null, cup: 1700},
+    desc:{ko:"오동통면을 큰사발로. 후추 향이 도는 얼큰한 국물에 굵은 면과 김치·다시마 건더기가 들어간다. 100g 415kcal·나트륨 1,550mg, 메가마트 1,980원·온라인 최저 1,260원.",
+          en:"Odongtong in a big bowl: a peppery, spicy broth with thick noodles, kimchi and kelp. 100 g, 415 kcal, 1,550 mg sodium; ₩1,980 at Megamart, from ₩1,260 online."},
+    points:{
+      ko:["후추 향이 도는 얼큰한 국물","굵은 면 + 김치·다시마","100g 415kcal·나트륨 1,550mg"],
+      en:["Peppery, spicy broth","Thick noodle with kimchi and kelp","100 g, 415 kcal, 1,550 mg sodium"]},
+    reviews:[
+      {u:"후추러버", s:5, sp:2, t:{ko:"후추 향이 진해서 좋아요. 국물이 생각보다 깔끔해요.",en:"Proper black-pepper aroma, and the broth is cleaner than expected."}},
+      {u:"해장러", s:4, sp:2, t:{ko:"얼큰해서 해장에 좋아요. 면이 굵어서 씹는 맛이 있어요.",en:"Spicy enough for a hangover, with a thick, chewy noodle."}},
+      {u:"컵라면러", s:3, sp:2, t:{ko:"1,980원은 조금 비싸요. 온라인 가격이면 무난합니다.",en:"₩1,980 is steep; at the online price it is fine."}}
+    ]
+  },
+  {
+    id:"ottogi-yukgaejang-bigcup", name:{ko:"육개장 큰컵",en:"Ottogi Yukgaejang Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/yukgaejang-bigcup.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain", tone:"#C42B1C",
+    taste:{heat: 3, salt: 5, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 4},
+    price:{bag: null, cup: 1080},
+    desc:{ko:"오뚜기 육개장을 104g 큰컵으로. 진한 양지 육수에 대파·고사리 건더기를 넣어 얼큰하게 끓여 낸 맛이고, 기존 컵보다 20% 늘린 구성이다. 104g 485kcal·나트륨 1,650mg, 오뚜기몰 1,080원·마트 1,100원.",
+          en:"Ottogi Yukgaejang in a 104 g big cup: a deep beef-brisket broth with scallion and fernbrake, 20% bigger than the standard cup. 104 g, 485 kcal, 1,650 mg sodium; ₩1,080 on Ottogi Mall, ₩1,100 at supermarkets."},
+    points:{
+      ko:["양지 육수 + 대파·고사리","기존 컵보다 20% 늘린 104g","104g 485kcal·나트륨 1,650mg"],
+      en:["Beef-brisket broth with scallion and fernbrake","104 g, 20% bigger than the standard cup","104 g, 485 kcal, 1,650 mg sodium"]},
+    reviews:[
+      {u:"해장러", s:5, sp:3, t:{ko:"육개장 국물이 진해요. 대파 건더기가 많이 들어 있어 좋아요.",en:"Deep yukgaejang broth with plenty of scallion."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"밥 말아 먹기 좋아요. 1,080원이면 가성비 좋습니다.",en:"Great over rice, and ₩1,080 is good value."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"맵기는 중간이에요. 나트륨이 높으니 국물은 남기세요.",en:"Medium heat; the sodium is high, so leave some broth."}}
+    ]
+  },
+  {
+    id:"nongshim-ojingeo-bigbowl", name:{ko:"오징어짬뽕 큰사발면",en:"Ojingeo Jjamppong Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/ojingeo-bigbowl.jpg",
+    posterFrom:"농심몰 제품컷", posterFit:"contain", tone:"#D8451E",
+    taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 4},
+    price:{bag: null, cup: 1600},
+    desc:{ko:"오징어짬뽕을 115g 큰사발로. 오징어 건더기와 불향 나는 짬뽕 국물, 중간 정도의 매운맛은 그대로다. 115g 515kcal·나트륨 1,780mg, 마트 1,600원·농심몰 1,870원.",
+          en:"Ojingeo Jjamppong in a 115 g big bowl: squid pieces, a wok-charred jjamppong broth and medium heat, unchanged. 115 g, 515 kcal, 1,780 mg sodium; ₩1,600 at supermarkets, ₩1,870 on Nongshim Mall."},
+    points:{
+      ko:["오징어 건더기 + 불향 국물","115g 큰사발","115g 515kcal·나트륨 1,780mg"],
+      en:["Squid pieces and a wok-charred broth","A 115 g big bowl","115 g, 515 kcal, 1,780 mg sodium"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:3, t:{ko:"오징어 건더기가 진짜 들어 있어요. 큰사발이라 국물이 넉넉해요.",en:"Real squid pieces, and a big bowl means plenty of broth."}},
+      {u:"짬뽕덕후", s:4, sp:3, t:{ko:"불향이 좋아요. 면이 조금 불어서 빨리 드세요.",en:"Love the wok char; the noodle softens, so eat it soon."}},
+      {u:"해장러", s:4, sp:3, t:{ko:"얼큰한 짬뽕 국물이 해장에 좋아요. 나트륨은 높아요.",en:"A spicy jjamppong broth that fixes a hangover — high sodium."}}
+    ]
+  },
+  {
+    id:"paldo-kimchi-dosirak", name:{ko:"팔도 김치도시락",en:"Paldo Kimchi Dosirac"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/kimchi-dosirac.jpg",
+    posterFrom:"이마트 에브리데이 제품컷", posterFit:"contain", tone:"#2E7D32",
+    taste:{heat: 3, salt: 5, savor: 3, nutty: 2, sweet: 1, body: 3, noodle: 2, arom: 4},
+    price:{bag: null, cup: 1180},
+    desc:{ko:"팔도 도시락의 김치 버전. 사각 용기에 김치 국물과 건더기를 넣어 얼큰하고 짭짤하게 끓여 낸 86g 컵라면이다. 86g 385kcal·나트륨 1,530mg, 이마트 1,180원.",
+          en:"The kimchi version of Paldo Dosirac: a square cup of spicy, salty kimchi broth in an 86 g small format. 86 g, 385 kcal, 1,530 mg sodium; ₩1,180 at Emart."},
+    points:{
+      ko:["김치 국물 + 김치 건더기","작은 사각 86g, 가볍게 한 끼","86g 385kcal·나트륨 1,530mg"],
+      en:["Kimchi broth with real kimchi bits","An 86 g square cup for a light bite","86 g, 385 kcal, 1,530 mg sodium"]},
+    reviews:[
+      {u:"김치덕후", s:5, sp:3, t:{ko:"김치찌개 국물 같은 맛이에요. 86g이라 부담 없어요.",en:"Tastes like kimchi stew broth, and 86 g is an easy portion."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"1,100원대면 가성비 좋아요. 밥 반 공기 넣으면 딱.",en:"Around ₩1,100 is good value; half a bowl of rice finishes it."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"칼칼한 정도는 중간이에요. 짠맛이 강해서 물을 조금 덜 넣으세요.",en:"Medium heat, but salty — use a little less water."}}
+    ]
+  },
+  {
+    id:"ottogi-curry-cup", name:{ko:"오뚜기 카레면 용기",en:"Ottogi Curry Noodle Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/curry-cup.jpg",
+    posterFrom:"오뚜기몰 제품컷", posterFit:"contain", tone:"#C58B2A",
+    taste:{heat: 2, salt: 3, savor: 4, nutty: 3, sweet: 3, body: 4, noodle: 3, arom: 4},
+    price:{bag: null, cup: 1580},
+    desc:{ko:"오뚜기 카레면을 110g 용기로. 카레 향이 진한 걸쭉한 국물에 감자·당근 건더기가 들어가고, 전자레인지 3분 복작복작 조리도 된다. 110g 450kcal·나트륨 1,480mg, 온라인 1,580원·오뚜기몰 2,180원.",
+          en:"Ottogi Curry Ramyun in a 110 g cup: a thick, deeply curried broth with potato and carrot, also cookable 'bokjak-bokjak' in the microwave for three minutes. 110 g, 450 kcal, 1,480 mg sodium; from ₩1,580 online, ₩2,180 on Ottogi Mall."},
+    points:{
+      ko:["진한 카레 향 + 감자·당근","전자레인지 3분 조리 가능","110g 450kcal·나트륨 1,480mg"],
+      en:["Deep curry aroma with potato and carrot","Microwaveable in three minutes","110 g, 450 kcal, 1,480 mg sodium"]},
+    reviews:[
+      {u:"카레러버", s:5, sp:2, t:{ko:"카레 향이 진짜 진해요. 감자가 씹혀서 좋아요.",en:"Seriously deep curry aroma, with real potato to chew."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"전자레인지로 3분이면 끝이라 편해요. 밥 말아도 맛있어요.",en:"Three microwave minutes and done — also good over rice."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"맵지는 않아요. 카레 좋아하면 무난합니다.",en:"Not spicy at all — solid if you like curry."}}
+    ]
   }
 ];
 /* =========================================================
@@ -3432,6 +3630,12 @@ const S = {
   tabTop5:["내 TOP5","TOP 5"],
   tabPrice:["가격","Price"],
   searchPh:["라면 이름, 제조사로 검색","Search by name or brand"],
+  histTitle:["최근 검색어","Recent searches"],
+  histClear:["전체 삭제","Clear all"],
+  histDel:["검색어 삭제","Remove search"],
+  cookCupSoup:["컵 · 뜨거운 물 3~5분","Cup · hot water 3–5 min"],
+  cookCupDry:["컵 · 물 버리고 비비기","Cup · drain & mix"],
+  cookCupMicro:["컵 · 전자레인지 3분","Cup · microwave 3 min"],
   clear:["지우기","Clear"],
   kicker:["오늘의 도전","TODAY'S PICK"],
   hook:["늘 먹던 라면 말고 이거 어때요?","Tired of the usual? Try this one."],
@@ -3952,6 +4156,57 @@ function clearRecent() {
   saveRecent();
   renderRecent();
   toast(t("recentCleared"));
+}
+/* ---------- v18: 최근 검색어 (최대 5개, 기기 저장) ---------- */
+const HIST_KEY = "ramenDex:searchhist:v1";
+const HIST_MAX = 5;
+let HIST = (() => {
+  try {
+    const a = JSON.parse(localStorage.getItem(HIST_KEY) || "[]");
+    return Array.isArray(a) ? a.filter(x => typeof x === "string" && x.trim()).slice(0, HIST_MAX) : [];
+  } catch (e) { return []; }
+})();
+function saveHist() { try { localStorage.setItem(HIST_KEY, JSON.stringify(HIST)); } catch (e) {} }
+function addHist(term) {
+  const q = String(term || "").trim().replace(/\s+/g, " ");
+  if (q.length < 2) return;
+  /* 더 길게 이어 친 검색어가 있으면 짧은 중간 입력은 지운다 */
+  const next = [q].concat(HIST.filter(x => x !== q && q.indexOf(x) !== 0)).slice(0, HIST_MAX);
+  if (next.length === HIST.length && next.every((x, i) => x === HIST[i])) return;
+  HIST = next;
+  saveHist();
+  renderSearchHist();
+}
+function removeHist(term) {
+  HIST = HIST.filter(x => x !== term);
+  saveHist();
+  renderSearchHist();
+}
+function clearHist() {
+  if (!HIST.length) return;
+  HIST = [];
+  saveHist();
+  renderSearchHist();
+}
+function renderSearchHist() {
+  if (!el.hist) return;
+  if (el.histLbl) el.histLbl.textContent = t("histTitle");
+  if (el.histClear) el.histClear.textContent = t("histClear");
+  if (el.histRow) {
+    el.histRow.innerHTML = HIST.map(q =>
+      '<span class="hist-chip"><button class="hist-term" type="button" data-hist="' + esc(q) + '">' + esc(q) + '</button>' +
+      '<button class="hist-x" type="button" data-histdel="' + esc(q) + '" aria-label="' + esc(t("histDel")) + '">✕</button></span>'
+    ).join("");
+  }
+  el.hist.hidden = !HIST.length;
+}
+/* 상세 시트 조리 팁 배지 (컵라면) */
+const COOK_MICRO = ["ottogi-curry-cup"];
+function cookTipHTML(item) {
+  if (!item || item.formats.indexOf("cup") < 0) return "";
+  const dry = item.cat === "stir" || item.cat === "mix" || item.cat === "jjajang";
+  const key = COOK_MICRO.indexOf(item.id) >= 0 ? "cookCupMicro" : (dry ? "cookCupDry" : "cookCupSoup");
+  return '<span class="tag tag-cook">' + esc(t(key)) + '</span>';
 }
 /* 도감 정렬 (v14) */
 const SORTS = [
@@ -6287,6 +6542,8 @@ function cache() {
   el.appTitle = $("#app-title"); el.appTag = $("#appTag");
   el.tabs = $("#tabs"); el.chips = $("#chips"); el.grid = $("#grid");
   el.q = $("#q"); el.qClear = $("#qClear");
+  el.hist = $("#searchHist"); el.histRow = $("#searchHistRow");
+  el.histLbl = $("#searchHistLbl"); el.histClear = $("#searchHistClear");
   el.metaLeft = $("#metaLeft"); el.metaRight = $("#metaRight");
   el.brandChips = $("#brandChips"); el.brandLbl = $("#brandLbl"); el.collect = $("#collect");
   el.fmtChips = $("#fmtChips"); el.fmtLbl = $("#fmtLbl");
@@ -7390,6 +7647,7 @@ function renderSheet(keepDraft) {
           (isNewItem(item) ? '<span class="tag tag-new">' + esc(t("badgeNew")) + '</span>' : '') +
           (item.releasedAt ? '<span class="tag tag-date">' + esc(t("releasedOn").replace("{d}", fmtReleased(item.releasedAt))) + '</span>' : '') +
           (item.user ? '<span class="tag tag-user">' + esc(t("userTag")) + '</span>' : '') +
+          cookTipHTML(item) +
           '<span class="tag tag-brand">' + esc(nm(item.brand)) + '</span>' +
           '<span class="tag tag-cat">' + esc(t(CAT[item.cat])) + '</span>' +
         '</div>' +
@@ -7660,6 +7918,7 @@ function setLang(l) {
   renderHero();
   renderList();
   renderRecent();
+  renderSearchHist();
   renderRank();
   renderPetition();
   renderPrice();
@@ -7858,6 +8117,18 @@ function wire() {
     if (e.target.closest("#heroView")) { if (ui.heroId) openDetail(ui.heroId); return; }
     if (e.target.closest("#heroShuffle")) { shuffleHero(); return; }
     if (e.target.closest("#qClear")) { el.q.value = ""; ui.q = ""; el.qClear.hidden = true; renderList(); el.q.focus(); return; }
+    if (e.target.closest("#searchHistClear")) { clearHist(); return; }
+    const hdel = e.target.closest("[data-histdel]");
+    if (hdel) { removeHist(hdel.dataset.histdel); return; }
+    const hterm = e.target.closest("[data-hist]");
+    if (hterm) {
+      const q = hterm.dataset.hist;
+      el.q.value = q; ui.q = q; el.qClear.hidden = false;
+      renderList();
+      addHist(q);
+      el.q.focus();
+      return;
+    }
 
     if (e.target.closest("#addReport")) { openReport(); return; }
     if (e.target.closest("#openAdmin")) { openAdmin(); return; }
@@ -7879,10 +8150,21 @@ function wire() {
     if (e.target.closest("[data-rphotodel]")) { ui.rphoto = ""; paintReportPhoto(); return; }
   });
 
+  let histTimer = null;
   el.q.addEventListener("input", () => {
     ui.q = el.q.value;
     el.qClear.hidden = !el.q.value;
     renderList();
+    if (histTimer) clearTimeout(histTimer);
+    const v = el.q.value;
+    /* 손을 잠깐 멈추면 그때 친 검색어를 최근 검색어로 남긴다 */
+    histTimer = setTimeout(() => { addHist(v); }, 1000);
+  });
+  el.q.addEventListener("keydown", e => {
+    if (e.key === "Enter") {
+      if (histTimer) clearTimeout(histTimer);
+      addHist(el.q.value);
+    }
   });
 
   if (el.sortSel) el.sortSel.addEventListener("change", () => {
@@ -8096,6 +8378,8 @@ function boot() {
   renderHero();
   renderPicker();
   renderList();
+  renderRecent();
+  renderSearchHist();
   renderRank();
   renderPrice();
   renderTop5();
