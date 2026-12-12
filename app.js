@@ -5308,7 +5308,7 @@ const RAMEN = [
       {u:"해물러버", s:4, sp:2, t:{ko:"국물이 맑아서 숙취 아침에 부담이 없어요.",en:"Clean broth — easy the morning after."}},
       {u:"다이어트중", s:5, sp:2, t:{ko:"215kcal이라 야식으로도 죄책감이 덜해요.",en:"215 kcal, so late-night guilt is smaller."}},
       {u:"컵라면러", s:3, sp:2, t:{ko:"양이 적어서 한 끼로는 부족해요.",en:"Small portion — not enough for a meal."}}]
-  }
+  },
   {
     id:"samyang-1963-pagaejang", name:{ko:"삼양1963 큰컵 우지파개장",en:"Samyang 1963 Wooji Pagaejang Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["cup"],
