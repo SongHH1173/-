@@ -1215,3 +1215,4 @@ svg{display:block}
 .cmp-brand{display:block;font-size:10px;color:#8A9099;text-align:center;font-weight:700}
 .cmp-na{color:#B4BAC2;font-size:11px}
 .cmp-table .heats{display:inline-flex;vertical-align:-1px}
+.cmp-table td svg{width:11px;height:13px;vertical-align:-2px}
