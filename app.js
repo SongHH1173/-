@@ -4257,6 +4257,8 @@ const RAMEN = [
   {
     id:"jjawang-geonmyeon", name:{ko:"짜왕 건면",en:"Jjawang Geonmyeon"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"jjajang", formats:["bag"],
+    posterUrl:"images/jjawang-geonmyeon.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#3A2A1E",
     taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -4401,6 +4403,8 @@ const RAMEN = [
   {
     id:"chamkkae-smallcup", name:{ko:"참깨라면 소컵",en:"Chamkkae Ramyun Small Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/chamkkae-smallcup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#B08A3C",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4437,6 +4441,8 @@ const RAMEN = [
   {
     id:"miyeokguk-cup", name:{ko:"쇠고기미역국라면 소컵",en:"Beef Miyeokguk Ramyun Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/miyeokguk-cup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#3C5A3A",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 2, sweet: 1, body: 3, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4454,6 +4460,8 @@ const RAMEN = [
   {
     id:"cream-jjamppong-cup", name:{ko:"크림진짬뽕 용기",en:"Cream Jin Jjamppong Bowl"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/cream-jjamppong-cup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#D08060",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -4507,6 +4515,8 @@ const RAMEN = [
   {
     id:"cupnoodle-janchi", name:{ko:"컵누들 잔치 쌀국수",en:"Cup Noodle Janchi Rice Noodle"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/cupnoodle-janchi.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#C8B06A",
     taste:{heat: 1, salt: 3, savor: 3, nutty: 1, sweet: 1, body: 2, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4524,6 +4534,8 @@ const RAMEN = [
   {
     id:"jjajang-bokki-cup", name:{ko:"콕콕콕 짜장볶이 큰컵",en:"Jjajang Bokki Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"jjajang", formats:["cup"],
+    posterUrl:"images/jjajang-bokki-cup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#2A2018",
     taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -4541,6 +4553,8 @@ const RAMEN = [
   {
     id:"mayeol-cup", name:{ko:"마열라면 용기",en:"Mayeol Ramyun Bowl"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/mayeol-cup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#8C1A14",
     taste:{heat: 5, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4611,6 +4625,8 @@ const RAMEN = [
   {
     id:"yubu-udon-cup", name:{ko:"유부우동 컵",en:"Yubu Udon Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/yubu-udon-cup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#C9A03C",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 3, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -4628,6 +4644,8 @@ const RAMEN = [
   {
     id:"buldak-smallcup", name:{ko:"불닭볶음면 소컵",en:"Buldak Bokkeum Myeon Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/buldak-smallcup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#17181A",
     taste:{heat: 5, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
     price:{bag:null, cup:1850},
@@ -4645,6 +4663,8 @@ const RAMEN = [
   {
     id:"carbonara-smallcup", name:{ko:"까르보불닭볶음면 소컵",en:"Carbonara Buldak Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/carbonara-smallcup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#C98080",
     taste:{heat: 4, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
@@ -4751,6 +4771,8 @@ const RAMEN = [
   {
     id:"maptang-cup", name:{ko:"맵탱 컵 마늘조개라면",en:"Maeptang Cup Garlic Clam"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/maptang-cup.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#2A4A6A",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -4768,6 +4790,8 @@ const RAMEN = [
   {
     id:"tanggle-garlic-shrimp", name:{ko:"탱글 갈릭쉬림프 프로틴 파스타",en:"Tangle Garlic Shrimp Protein Pasta"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["bag"],
+    posterUrl:"images/tanggle-garlic-shrimp.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#C87A5A",
     taste:{heat: 2, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
@@ -4819,6 +4843,8 @@ const RAMEN = [
   {
     id:"samyang-beef", name:{ko:"삼양 쇠고기면",en:"Samyang Beef Ramyeon"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/samyang-beef.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#8C3A24",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -5059,6 +5085,8 @@ const RAMEN = [
   {
     id:"ilpum-samseon-jjajang", name:{ko:"일품 삼선짜장",en:"Ilpum Samseon Jjajang"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"jjajang", formats:["bag"],
+    posterUrl:"images/ilpum-samseon-jjajang.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#4A2A18",
     taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -5076,6 +5104,8 @@ const RAMEN = [
   {
     id:"wangttukkeong-bag", name:{ko:"왕뚜껑 봉지",en:"Wangttukkeong Bag"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/wangttukkeong-bag.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#C0392B",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -5093,6 +5123,8 @@ const RAMEN = [
   {
     id:"gs25-ghwahchun-jjajang", name:{ko:"GS25 공화춘 짜장",en:"GS25 Gonghwachun Jjajang"}, brand:{ko:"GS25",en:"GS25"},
     cat:"jjajang", formats:["cup"],
+    posterUrl:"images/gs25-ghwahchun-jjajang.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#2A1C14",
     taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -5127,6 +5159,8 @@ const RAMEN = [
   {
     id:"foody-red", name:{ko:"푸디버디 빨강라면",en:"Foody Buddy Red Ramyeon"}, brand:{ko:"하림",en:"Harim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/foody-red.jpg",
+    posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#C0392B",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -5435,6 +5469,150 @@ const RAMEN = [
       {u:"관광굿즈", s:4, sp:1, t:{ko:"포장이 예뻐서 선물용으로 좋아요. 맛도 무난해요.",en:"The pack is gift-worthy and the taste is safe."}},
       {u:"가성비헌터", s:3, sp:1, t:{ko:"개당 1,363원은 조금 비싸요. 굿즈값이 붙은 것 같아요.",en:"₩1,363 a pack is pricey — you are paying for the souvenir."}}]
   },
+  {
+    id:"pulmuone-jeongmyeon", name:{ko:"자연은 맛있다 정면",en:"Pulmuone Nature Is Tasty Jeongmyeon"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/pulmuone-jeongmyeon.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain", tone:"#2E7D46",
+    taste:{heat:1, salt:4, savor:5, nutty:3, sweet:2, body:4, noodle:4, arom:3},
+    price:{bag:995, cup:null},
+    releasedAt:"2020-09",
+    desc:{ko:"튀기지 않은 건면에 12가지 채소를 로스팅해 우린 100% 식물성 탕면. 102.8g 385kcal·나트륨 1,660mg. 4입 3,980원(개당 995원)에 판다.",
+          en:"A non-fried noodle in a fully plant-based broth: twelve roasted vegetables, no meat stock. 102.8 g, 385 kcal, 1,660 mg sodium; sold in four-packs at ₩3,980 (₩995 each)."},
+    points:{
+      ko:["100% 식물성 원료로 낸 진한 채소 국물","튀기지 않은 건면이라 국물이 맑다","고기 육수 없이도 감칠맛이 남는 몇 안 되는 라면"],
+      en:["A deep vegetable broth built only from plants","Non-fried noodle keeps the broth clear","One of few meat-free ramyun that still tastes full"]},
+    reviews:[
+      {u:"국물파", s:5, sp:2, t:{ko:"고기 없이 이 정도 국물이면 놀랍습니다.",en:"This much broth without meat is surprising."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"건면이라 부담 없고 채소 향이 진해요.",en:"Non-fried and light, with a strong vegetable aroma."}},
+      {u:"매운맛연구소", s:3, sp:1, t:{ko:"맵기는 거의 없어요. 술 다음 날 먹기 좋습니다.",en:"Basically no heat — good the morning after."}}]
+  },
+  {
+    id:"pulmuone-baekmyeon", name:{ko:"자연은 맛있다 백면",en:"Pulmuone Nature Is Tasty Baekmyeon"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/pulmuone-baekmyeon.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain", tone:"#E8E3D6",
+    taste:{heat:1, salt:4, savor:5, nutty:2, sweet:2, body:3, noodle:4, arom:2},
+    price:{bag:995, cup:null},
+    releasedAt:"2020-09",
+    desc:{ko:"백합·바지락·새우를 로스팅해 낸 하얀 조개곰탕면. 101.5g 375kcal·나트륨 1,640mg. 4입 3,980원(개당 995원).",
+          en:"A white clam-and-bone broth ramyun: roasted clam, shijimi and shrimp with a sagol base. 101.5 g, 375 kcal, 1,640 mg sodium; four-pack ₩3,980."},
+    points:{
+      ko:["조개와 사골을 함께 우린 하얀 국물","비린 맛 없이 시원한 해물 감칠맛","건면이라 국물이 뿌옇지 않다"],
+      en:["White broth of clam and beef bone","Clean seafood savouriness without fishiness","Non-fried noodle keeps it from turning cloudy"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:2, t:{ko:"조개 국물이 진짜 조개 맛이에요.",en:"The broth actually tastes of clam."}},
+      {u:"위가약한사람", s:4, sp:1, t:{ko:"하얀 국물이라 속이 편해요.",en:"White broth sits easy on my stomach."}},
+      {u:"면치기장인", s:4, sp:1, t:{ko:"건면인데도 면발이 잘 불지 않아요.",en:"Even as a dry noodle it does not go soft."}}]
+  },
+  {
+    id:"paldofood-ari-ganjang-butter", name:{ko:"아리 모던누들 간장버터",en:"Ari Modern Noodle Soy Butter"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"images/paldofood-ari-ganjang-butter.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#D9B676",
+    taste:{heat:1, salt:4, savor:5, nutty:4, sweet:3, body:4, noodle:4, arom:3},
+    price:{bag:null, cup:null},
+    releasedAt:"2025-04",
+    desc:{ko:"간장과 버터, 구운 마늘을 섞은 담백 고소한 볶음면. 545kcal·나트륨 1,160mg.",
+          en:"A dry stir noodle dressed with soy sauce, butter and roasted garlic — savoury and mild. 545 kcal, 1,160 mg sodium."},
+    points:{
+      ko:["버터에 간장을 섞은 고소한 소스","구운 마늘 향이 뒤에서 받쳐 준다","국물 없이 비벼 먹는 담백한 쪽"],
+      en:["Butter and soy sauce in one savoury dressing","Roasted garlic sits underneath","Mixed dry, on the mild side"]},
+    reviews:[
+      {u:"파스타러", s:5, sp:2, t:{ko:"버터 향이 진해서 라면 같지 않아요.",en:"So buttery it barely tastes like instant noodles."}},
+      {u:"야식탐험가", s:4, sp:2, t:{ko:"맵지 않아서 아이도 먹어요.",en:"Not spicy, so my kid eats it too."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"양은 적은데 맛은 진해요.",en:"Small portion but a strong flavour."}}]
+  },
+  {
+    id:"paldofood-ari-bongole-cup", name:{ko:"아리 모던누들 봉골레 컵",en:"Ari Modern Noodle Vongole Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/paldofood-ari-bongole-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#5E8C6A",
+    taste:{heat:1, salt:4, savor:5, nutty:3, sweet:2, body:4, noodle:4, arom:3},
+    price:{bag:null, cup:null},
+    releasedAt:"2025-04",
+    desc:{ko:"바지락과 마늘, 올리브 오일로 낸 봉골레 볶음면의 컵 버전. 570kcal·나트륨 1,190mg.",
+          en:"The cup version of the vongole stir noodle — clam, garlic and olive oil. 570 kcal, 1,190 mg sodium."},
+    points:{
+      ko:["바지락 향이 살아 있는 봉골레 소스","기름에 비벼 먹는 파스타형 면","컵인데도 소스가 넉넉하다"],
+      en:["Clam-forward vongole sauce","Oil-dressed pasta-style noodle","Generous sauce for a cup"]},
+    reviews:[
+      {u:"파스타러", s:5, sp:2, t:{ko:"컵라면에서 조개 맛이 이렇게 나다니.",en:"Clam flavour this clear from a cup."}},
+      {u:"컵라면러", s:4, sp:2, t:{ko:"물 버리기 귀찮은 날 딱이에요.",en:"Perfect when you cannot be bothered draining."}},
+      {u:"치즈한장", s:4, sp:1, t:{ko:"좀 짜요. 물 조금 적게 넣는 게 좋아요.",en:"A bit salty — use a little less water."}}]
+  },
+  {
+    id:"paldofood-teumsae-ipmun", name:{ko:"틈새라면 입문용",en:"Teumsae Ramyeon Starter"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/paldofood-teumsae-ipmun.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#E23B2E",
+    taste:{heat:3, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:4},
+    price:{bag:null, cup:null},
+    releasedAt:"2025-06",
+    desc:{ko:"틈새라면의 매운맛을 낮춰 처음 먹는 사람도 들일 수 있게 만든 입문용 봉지. 120g 505kcal·나트륨 1,790mg.",
+          en:"A lower-heat Teumsae bag for first-timers: the same chili-forward broth, dialled back. 120 g, 505 kcal, 1,790 mg sodium."},
+    points:{
+      ko:["틈새 특유의 마늘·고추 향은 그대로","매운맛만 낮춰 입문자가 먹기 좋다","국물이 진해 밥 말아 먹기 좋다"],
+      en:["Keeps the garlic-and-chili aroma of Teumsae","Only the heat is lowered for beginners","Deep broth that takes rice well"]},
+    reviews:[
+      {u:"맵찔이", s:5, sp:3, t:{ko:"틈새는 무리였는데 이건 먹을 만해요.",en:"Teumsae was too much for me; this one works."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"기존 틈새보다 확실히 순해요.",en:"Clearly milder than the original."}},
+      {u:"국물파", s:5, sp:3, t:{ko:"국물이 진해서 좋아요.",en:"I like how deep the broth is."}}]
+  },
+  {
+    id:"paldofood-kimchi-kokkomyeon", name:{ko:"김치 꼬꼬면 왕컵",en:"Kimchi Kokkomyeon King Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/paldofood-kimchi-kkokkomyeon.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#D8261F",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{bag:null, cup:null},
+    releasedAt:"2023-03",
+    desc:{ko:"꼬꼬면의 닭 육수에 김치를 더한 왕컵. 450kcal·나트륨 1,790mg.",
+          en:"Kokkomyeon's chicken broth with kimchi in a king cup. 450 kcal, 1,790 mg sodium."},
+    points:{
+      ko:["닭 육수에 김치 산미가 얹힌 국물","왕컵이라 사리 추가 없이도 든든","얼큰하지만 김치 맛이 앞서지 않는다"],
+      en:["Chicken broth with a kimchi tang","A king cup that fills on its own","Spicy without the kimchi taking over"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"김치 맛이 은은하게 올라와요.",en:"The kimchi comes up gently."}},
+      {u:"컵라면러", s:4, sp:3, t:{ko:"양이 많아서 저녁으로 먹었어요.",en:"Big enough that I had it for dinner."}},
+      {u:"해물러버", s:3, sp:2, t:{ko:"닭 육수가 조금 약해요.",en:"The chicken broth is a little thin."}}]
+  },
+  {
+    id:"paldofood-ilpum-haemul-cup", name:{ko:"일품 해물라면왕컵",en:"Ilpum Seafood Ramyeon King Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/paldofood-ilpum-haemul-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#2C5C8A",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:3, arom:3},
+    price:{bag:null, cup:null},
+    releasedAt:"2022-09",
+    desc:{ko:"일품해물라면의 왕컵. 오징어·새우 건더기와 얼큰한 해물 국물. 485kcal·나트륨 1,680mg.",
+          en:"The king-cup take on Ilpum seafood ramyun: squid and shrimp flakes in a hot seafood broth. 485 kcal, 1,680 mg sodium."},
+    points:{
+      ko:["오징어·새우 건더기가 넉넉하다","시원하고 얼큰한 해물 국물","왕컵이라 면 양이 많다"],
+      en:["Plenty of squid and shrimp flakes","Bright, hot seafood broth","More noodle than a standard cup"]},
+    reviews:[
+      {u:"해물러버", s:5, sp:3, t:{ko:"해물 건더기가 진짜 들어 있어요.",en:"There is actual seafood in it."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"국물이 시원하고 얼큰해요.",en:"The broth is clean and hot."}},
+      {u:"가성비헌터", s:4, sp:2, t:{ko:"왕컵 중에서는 국물이 제일 나아요.",en:"Best broth among the king cups."}}]
+  },
+  {
+    id:"paldofood-teumsae-kimchi-cup", name:{ko:"틈새라면 매운김치 왕컵",en:"Teumsae Ramyeon Hot Kimchi King Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/paldofood-teumsae-kimchi-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#B3241C",
+    taste:{heat:5, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:5},
+    price:{bag:null, cup:null},
+    releasedAt:"2024-05",
+    desc:{ko:"틈새라면 매운김치의 왕컵. 김치와 고추 매운맛이 함께 오는 얼큰한 국물. 450kcal·나트륨 1,670mg.",
+          en:"The king cup of Teumsae hot-kimchi: kimchi and chili heat arriving together. 450 kcal, 1,670 mg sodium."},
+    points:{
+      ko:["김치 산미와 고추 매운맛이 같이 온다","왕컵이라 매운 국물을 오래 먹을 수 있다","해장용으로도 쓰는 맵기"],
+      en:["Kimchi tang and chili heat in the same spoon","A king cup lets the hot broth last","Hot enough to double as a hangover bowl"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"김치 맛과 매운맛이 따로 놀지 않아요.",en:"The kimchi and the heat actually work together."}},
+      {u:"숙취엔라면", s:4, sp:5, t:{ko:"다음 날 아침에 국물까지 먹었어요.",en:"I drank the broth the morning after."}},
+      {u:"맵찔이", s:3, sp:4, t:{ko:"맛은 좋은데 저한테는 너무 매워요.",en:"Tastes great, too hot for me."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -5529,6 +5707,25 @@ const S = {
   heroShuffle:["다른 라면 뽑기","Shuffle"],
   picked:["새 라면을 뽑았어요","New pick, check it out"],
   /* v12: 오늘 뭐 먹지? 조건 뽑기 + 비슷한 라면 */
+  cmpBar:["비교","Compare"],
+  cmpPick:["비교할 라면 2개를 고르세요","Pick two ramen to compare"],
+  cmpAdd:["비교에 담기","Add to compare"],
+  cmpAdded:["비교에 담김","In compare"],
+  cmpOpen:["나란히 비교","Compare side by side"],
+  cmpClear:["비우기","Clear"],
+  cmpFull:["2개까지 담을 수 있어요","Up to two only"],
+  cmpTitle:["2종 비교","Compare two"],
+  cmpRowBrand:["제조사","Brand"],
+  cmpRowCat:["종류","Type"],
+  cmpRowForm:["형태","Format"],
+  cmpRowPrice:["가격","Price"],
+  cmpRowKcal:["칼로리","Calories"],
+  cmpRowNa:["나트륨","Sodium"],
+  cmpRowHeat:["맵기","Heat"],
+  cmpRowScore:["평점","Rating"],
+  cmpRowReview:["리뷰","Reviews"],
+  cmpNone:["확인된 값 없음","Not listed"],
+  cmpClose:["닫기","Close"],
   pkTitle:["오늘 뭐 먹지?","What should I eat today?"],
   pkSub:["먹던 것만 고르지 않도록 조건을 걸고 한 봉지 뽑아 드려요.",
     "Set a few conditions and draw a bowl you would not usually pick."],
@@ -8985,6 +9182,8 @@ function renderList() {
           '<button class="card-t5' + (r5 ? " on" : "") + '" type="button" data-t5toggle="' + item.id + '" aria-pressed="' +
             (r5 ? "true" : "false") + '" aria-label="' + esc(t(r5 ? "t5SheetAt" : "t5SheetAdd").replace("{n}", r5)) + '">' +
             (r5 ? r5 : "★") + '</button>' +
+          '<button class="card-cmp' + (cmpHas(item.id) ? " on" : "") + '" type="button" data-cmp="' + item.id +
+            '" aria-pressed="' + (cmpHas(item.id) ? "true" : "false") + '" aria-label="' + esc(t(cmpHas(item.id) ? "cmpAdded" : "cmpAdd")) + '">⇄</button>' +
         '</span>' +
         '<span class="card-body">' +
           '<span class="card-top"><span class="card-name">' + esc(nm(item.name)) + '</span>' +
@@ -9007,6 +9206,7 @@ function renderList() {
   el.metaLeft.innerHTML = '<b>' + list.length + '</b>' + esc(t("metaCount").replace("{n}", ""));
   el.metaRight.textContent = t("metaMine").replace("{n}", myCount());
   renderCollect();
+  if (typeof renderCmpTray === "function") renderCmpTray();
   if (firstList) firstList = false;
   else el.grid.classList.add("still");
 }
@@ -10001,6 +10201,101 @@ function setTab(tab) {
   window.scrollTo(0, 0);
 }
 
+
+/* ---------- 2종 비교 (v22) ---------- */
+const cmpState = { ids: [] };
+function cmpHas(id) { return cmpState.ids.indexOf(id) >= 0; }
+function toggleCmp(id) {
+  if (!find(id)) return;
+  const i = cmpState.ids.indexOf(id);
+  if (i >= 0) cmpState.ids.splice(i, 1);
+  else if (cmpState.ids.length < 2) cmpState.ids.push(id);
+  else { toast(t("cmpFull")); return; }
+  renderCmpTray();
+  renderList();
+}
+function cmpTrayEl() {
+  let d = document.getElementById("cmpTray");
+  if (!d) {
+    d = document.createElement("div");
+    d.id = "cmpTray";
+    if (d.setAttribute) d.setAttribute("id", "cmpTray");
+    d.className = "cmp-tray";
+    if (d.setAttribute) d.setAttribute("class", "cmp-tray");
+    document.body.appendChild(d);
+  }
+  return d;
+}
+function renderCmpTray() {
+  const d = cmpTrayEl();
+  const items = cmpState.ids.map(find).filter(Boolean);
+  if (!items.length) { d.classList.remove("show"); d.innerHTML = ""; return; }
+  const chips = items.map(it =>
+    '<button class="cmp-chip" type="button" data-cmpdel="' + it.id + '">' + esc(shortName(nm(it.name))) +
+    ' <span aria-hidden="true">✕</span></button>').join("");
+  d.innerHTML =
+    '<span class="cmp-lead">⇄ ' + esc(t("cmpBar")) + ' <b>' + items.length + '/2</b></span>' + chips +
+    '<button class="cmp-go" type="button" data-cmpopen="1"' + (items.length < 2 ? " disabled" : "") + '>' +
+    esc(t("cmpOpen")) + '</button>' +
+    '<button class="cmp-reset" type="button" data-cmpclear="1" aria-label="' + esc(t("cmpClear")) + '">✕</button>';
+  d.classList.add("show");
+}
+function cmpModalEl() {
+  let d = document.getElementById("cmpModal");
+  if (!d) {
+    d = document.createElement("div");
+    d.id = "cmpModal";
+    if (d.setAttribute) d.setAttribute("id", "cmpModal");
+    d.className = "cmp-modal";
+    if (d.setAttribute) d.setAttribute("class", "cmp-modal");
+    d.innerHTML = '<div class="cmp-card" role="dialog" aria-modal="true"></div>';
+    d.addEventListener("click", e => {
+      if (e.target === d || e.target.closest("[data-cmpclose]")) closeCmpModal();
+    });
+    document.body.appendChild(d);
+  }
+  return d;
+}
+function closeCmpModal() {
+  const d = document.getElementById("cmpModal");
+  if (d) d.classList.remove("open");
+}
+function cmpPrice(it) {
+  const p = it.price || {};
+  const out = [];
+  if (p.bag) out.push(money(p.bag) + "/" + esc(unitShort("bag")));
+  if (p.cup) out.push(money(p.cup) + "/" + esc(unitShort("cup")));
+  return out.length ? out.join(" · ") : "";
+}
+function openCmpModal() {
+  const a = find(cmpState.ids[0]), b = find(cmpState.ids[1]);
+  if (!a || !b) { toast(t("cmpPick")); return; }
+  const pair = [a, b];
+  const head = pair.map(it =>
+    '<th><span class="cmp-shot">' + posterHTML(it, {cls:"cmp-poster"}) + '</span>' +
+    '<span class="cmp-name">' + esc(nm(it.name)) + '</span>' +
+    '<span class="cmp-brand">' + esc(nm(it.brand)) + '</span></th>').join("");
+  const row = (label, fn) => '<tr><th scope="row">' + esc(t(label)) + '</th>' +
+    pair.map(it => '<td>' + fn(it) + '</td>').join("") + '</tr>';
+  const na = '<span class="cmp-na">' + esc(t("cmpNone")) + '</span>';
+  const rows = [
+    row("cmpRowBrand", it => esc(nm(it.brand))),
+    row("cmpRowCat", it => esc(t(CAT[it.cat]))),
+    row("cmpRowForm", it => it.formats.map(f => esc(unitShort(f))).join(" · ")),
+    row("cmpRowPrice", it => { const v = cmpPrice(it); return v || na; }),
+    row("cmpRowKcal", it => { const n = nutriOf(it); return n && n.kcal ? n.kcal + " kcal" : na; }),
+    row("cmpRowNa", it => { const n = nutriOf(it); return n && n.na ? n.na + " mg" : na; }),
+    row("cmpRowHeat", it => flames(it.taste.heat) + ' <small>' + it.taste.heat + '/5</small>'),
+    row("cmpRowScore", it => '★' + fm(avgOf(it))),
+    row("cmpRowReview", it => String(allReviews(it).length))
+  ].join("");
+  cmpModalEl().querySelector(".cmp-card").innerHTML =
+    '<div class="cmp-head"><h3>' + esc(t("cmpTitle")) + '</h3>' +
+    '<button class="cmp-close" type="button" data-cmpclose="1" aria-label="' + esc(t("cmpClose")) + '">✕</button></div>' +
+    '<table class="cmp-table"><thead><tr><th></th>' + head + '</tr></thead><tbody>' + rows + '</tbody></table>';
+  cmpModalEl().classList.add("open");
+}
+
 /* ---------- events ---------- */
 function wire() {
   document.addEventListener("click", e => {
@@ -10080,6 +10375,12 @@ function wire() {
 
     const favBtn = e.target.closest("[data-fav]");
     if (favBtn) { toggleFav(favBtn.dataset.fav); return; }
+    const cmpBtn = e.target.closest("[data-cmp]");
+    if (cmpBtn) { toggleCmp(cmpBtn.dataset.cmp); return; }
+    const cmpDel = e.target.closest("[data-cmpdel]");
+    if (cmpDel) { toggleCmp(cmpDel.dataset.cmpdel); return; }
+    if (e.target.closest("[data-cmpopen]")) { openCmpModal(); return; }
+    if (e.target.closest("[data-cmpclear]")) { cmpState.ids = []; renderCmpTray(); renderList(); return; }
 
     const t5t = e.target.closest("[data-t5toggle]");
     if (t5t) { toggleTop5(t5t.dataset.t5toggle); return; }

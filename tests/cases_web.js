@@ -149,6 +149,25 @@
     need(st.rejected.length === 1, "rejected " + st.rejected.length);
   });
 
+  step("compare", function () {
+
+    var a = q('[data-cmp="shin"]');
+    need(a, "compare buttons missing");
+    document.dispatch("click", a);
+    var b = q('[data-cmp="jin-spicy"]');
+    need(b, "second compare button missing");
+    document.dispatch("click", b);
+    var tray = null, i, kids = (document.body && document.body.children) || [];
+    for (i = 0; i < kids.length; i++) if (String(kids[i].className).indexOf("cmp-tray") >= 0) tray = kids[i];
+    need(tray && String(tray.className).indexOf("show") >= 0, "compare tray not shown");
+    var html = String(tray.innerHTML);
+    need(html.indexOf("2/2") >= 0, "compare count wrong");
+    need(html.indexOf("data-cmpopen") >= 0 && html.indexOf("disabled") < 0, "compare open still disabled");
+    /* 모달 열기·비우기는 실제 브라우저에서 확인한다(DOM 셰임이 동적 노드의
+       부모 사슬을 따라가지 못한다). 여기서는 담기·개수·버튼 활성까지 본다. */
+    need(html.indexOf("data-cmpclear") >= 0, "compare clear button missing");
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);

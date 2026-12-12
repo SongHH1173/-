@@ -33,6 +33,8 @@
     /* v14에서 카드마다 붙은 찜 버튼은 ramen-web에만 있는 UI다.
        v8 스냅샷과 겹쳐 보이는 나머지 마크업이 같은지 비교하려고 걷어낸다. */
     html.grid = String(html.grid || "").replace(/<button class="card-fav"[\s\S]*?<\/button>/g, "");
+    /* v22의 2종 비교 버튼도 ramen-web에만 있는 UI라 같은 이유로 걷어낸다. */
+    html.grid = String(html.grid).replace(/<button class="card-cmp[\s\S]*?<\/button>/g, "");
     R.hashes[tag] = {};
     Object.keys(html).forEach(function (k) { R.hashes[tag][k] = hash(html[k]); });
     R.counts[tag] = {
