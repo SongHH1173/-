@@ -445,6 +445,12 @@ window.RAMEN_I18N = {
     sortPrice:  {zh:"价格从低到高", ja:"安い順", th:"ราคาต่ำสุด", vi:"Giá thấp nhất", es:"Precio: menor"},
     sortRating: {zh:"评分从高到低", ja:"評価の高い順", th:"คะแนนสูงสุด", vi:"Điểm cao nhất", es:"Mejor valorados"},
     sortHeat:   {zh:"辣度从高到低", ja:"辛い順", th:"เผ็ดที่สุด", vi:"Cay nhất", es:"Más picante"},
+    sortKcal:   {zh:"热量从低到高", ja:"カロリーが低い順", th:"แคลอรีต่ำสุด", vi:"Ít calo nhất", es:"Menos calorías"},
+    sortSodium: {zh:"钠含量从低到高", ja:"ナトリウムが少ない順", th:"โซเดียมต่ำสุด", vi:"Ít natri nhất", es:"Menos sodio"},
+    fLight:     {zh:"清淡一餐", ja:"軽めの一食", th:"มื้อเบา ๆ", vi:"Bữa nhẹ", es:"Comida ligera"},
+    nutriLine:  {zh:"{kcal}千卡 · 钠{na}毫克", ja:"{kcal}kcal・ナトリウム{na}mg", th:"{kcal} kcal · โซเดียม {na} mg", vi:"{kcal} kcal · natri {na} mg", es:"{kcal} kcal · {na} mg de sodio"},
+    nutriKcal:  {zh:"{kcal}千卡", ja:"{kcal}kcal", th:"{kcal} kcal", vi:"{kcal} kcal", es:"{kcal} kcal"},
+    suggHead:   {zh:"推荐搜索词", ja:"おすすめ検索語", th:"คำค้นแนะนำ", vi:"Gợi ý tìm kiếm", es:"Sugerencias"},
     pkRecent:   {zh:"排除最近看过的", ja:"最近見たものを除く", th:"ไม่เอาตัวที่ดูล่าสุด", vi:"Bỏ loại vừa xem", es:"Ocultar los vistos hace poco"},
     // __MORE_UI__
   },
@@ -496,7 +502,6 @@ window.RAMEN_I18N = {
     "baehongdong":   {zh:"裴洪东拌面", ja:"ベホンドンビビン麺"},
     "shin-rose":     {zh:"辛拉面 玫瑰", ja:"辛ラーメン ロゼ"},
     "shin-gold":     {zh:"辛拉面 黄金", ja:"辛ラーメン ゴールド"},
-    "neoguri-mayobokkeum":{zh:"蛋黄酱炒浣熊面", ja:"マヨ炒めノグリ"},
     "nongshim-jjapagetti-beombeok":{zh:"炸酱面 小杯", ja:"チャパゲティ 小カップ"},
     "nongshim-dongji-bibim":{zh:"拌冷面", ja:"ビビン冷麺"},
     "nongshim-sacheon-jjapagetti":{zh:"四川炸酱面", ja:"四川チャパゲティ"},
@@ -677,7 +682,14 @@ window.RAMEN_I18N = {
     "tanggle-shrimp-bigcup":{zh:"弹力 蒜香虾 蛋白意面 大杯", ja:"タングル ガーリックシュリンプ ビッグカップ", th:"ทังเกิล กะเทียมกุ้ง ถ้วยใหญ่", vi:"Tanggle pasta tôm tỏi cốc lớn", es:"Tanggle pasta gambón ajo vaso grande"},
     "shin-rose-big":{zh:"辛拉面 玫瑰 大碗", ja:"辛ラーメンロゼ ビッグカップ", th:"ชินรามยอนโรเซ ถ้วยใหญ่", vi:"Shin Ramyun Rosé tô lớn", es:"Shin Ramyun Rosé vaso grande"},
     "baekje-kimchi-cup58":{zh:"百济 泡菜米线杯", ja:"百済 キムチライスヌードル カップ", th:"แบคเจ ก๋วยเตี๋ยวข้าวคิมจี ถ้วย", vi:"Baekje bún gạo kimchi cốc", es:"Baekje fideo de arroz kimchi vaso"},
-    "rose-bigcup":{zh:"玫瑰火鸡面 大杯", ja:"ロゼブルダック 大カップ", th:"โรเซบuldak ถ้วยใหญ่", vi:"Buldak Rosé cốc lớn", es:"Buldak Rosé vaso grande"}
+    "rose-bigcup":{zh:"玫瑰火鸡面 大杯", ja:"ロゼブルダック 大カップ", th:"โรเซบuldak ถ้วยใหญ่", vi:"Buldak Rosé cốc lớn", es:"Buldak Rosé vaso grande"},
+    "samyang-1963-pagaejang":{zh:"三养1963 大杯 牛油大葱汤面", ja:"サムヤン1963 ビッグカップ 牛脂パゲジャン", th:"ซัมยาง1963 ถ้วยใหญ่ พาแคจังน้ำมันวัว", vi:"Samyang 1963 cốc lớn canh hành mỡ bò", es:"Samyang 1963 vaso grande sopa de cebolleta con grasa de res"},
+    "tanggle-basil-bag":{zh:"Tanggle 罗勒番茄 蛋白意面", ja:"タングル バジルトマト プロテインパスタ", th:"ทังเกิล พาสต้าโปรตีน มะเขือเทศโหระพา", vi:"Tanggle mì protein cà chua húng quế", es:"Tanggle pasta proteica tomate y albahaca"},
+    "tanggle-mushroom-bag":{zh:"Tanggle 蘑菇奶油 蛋白意面", ja:"タングル マッシュルームクリーム プロテインパスタ", th:"ทังเกิล พาสต้าโปรตีน ครีมเห็ด", vi:"Tanggle mì protein kem nấm", es:"Tanggle pasta proteica crema de champiñones"},
+    "tanggle-garlic-bag":{zh:"Tanggle 蒜香油 蛋白意面", ja:"タングル ガーリックオイル プロテインパスタ", th:"ทังเกิล พาสต้าโปรตีน น้ำมันกระเทียม", vi:"Tanggle mì protein dầu tỏi", es:"Tanggle pasta proteica aceite de ajo"},
+    "tanggle-basil-bigcup":{zh:"Tanggle 罗勒番茄 蛋白意面 大杯", ja:"タングル バジルトマト プロテインパスタ 大カップ", th:"ทังเกิล พาสต้าโปรตีน มะเขือเทศโหระพา ถ้วยใหญ่", vi:"Tanggle mì protein cà chua húng quế cốc lớn", es:"Tanggle pasta proteica tomate y albahaca vaso grande"},
+    "pulmuone-jjajang-gochu":{zh:"烘焙炸酱面 辣椒油", ja:"ロースティングジャジャン麺 唐辛子油", th:"บะหมี่จาจังคั่ว น้ำมันพริก", vi:"Mì jjajang rang dầu ớt", es:"Fideos jjajang tostados aceite de chile"},
+    "pulmuone-seoul-jjajang":{zh:"烘焙首尔炸酱面", ja:"ロースティングソウルジャジャン", th:"จาจังโซลคั่ว", vi:"Jjajang Seoul rang", es:"Jjajang Seúl tostado"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},

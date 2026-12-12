@@ -1588,24 +1588,6 @@ const RAMEN = [
       {u:"비빔면덕후", s:4, sp:2, t:{ko:"비빔면보다 산미가 있어서 질리지 않아요.",en:"Tarter than bibimmyeon, so it never cloys."}}]
   },
   {
-    id:"neoguri-mayobokkeum", name:{ko:"매콤마요 볶음너구리 큰사발면",en:"Neoguri Mayo Stir-fry Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
-    cat:"stir", formats:["cup"],
-    releasedAt:"2026-11",
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202611/c45f6b55c7076e3b99d5f31c35dd1084.jpg",
-    posterFrom:"농심몰", tone:"#E0701A",
-    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:3, body:5, noodle:3, arom:2},
-    price:{cup:1900},
-    desc:{ko:"너구리의 매운맛에 마요네즈 소스를 얹은 2026년 11월 볶음 큰사발면. 물을 버리고 비벼 마요 소스로 마무리해, 국물형 너구리와 전혀 다른 결이 난다.",
-          en:"A November 2026 big bowl: Neoguri's heat finished with a mayonnaise sauce, drained and tossed — a completely different register from the soup version."},
-    points:{
-      ko:["마요 소스가 매운맛을 감싸 부드럽게 만든다","너구리 특유의 굵은 면과 해물 향은 그대로","국물형을 기대하면 당황한다"],
-      en:["Mayo wraps the heat and softens it","Keeps Neoguri's thick noodle and seafood aroma","Surprising if you expected soup"]},
-    reviews:[
-      {u:"신상헌터", s:5, sp:4, t:{ko:"너구리인데 볶음이 되니까 완전 다른 라면이에요.",en:"It is Neoguri, yet a totally different ramyun."}},
-      {u:"크림러버", s:5, sp:3, t:{ko:"마요가 진짜 진해서 마지막 한 입까지 좋아요.",en:"The mayo is rich to the last bite."}},
-      {u:"국물파", s:3, sp:4, t:{ko:"저는 너구리는 국물이 좋아요.",en:"For me Neoguri means broth."}}]
-  },
-  {
     id:"rappokguri", name:{ko:"라뽁구리 큰사발면",en:"Rappokguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["cup"],
     releasedAt:"2026-01",
@@ -3892,9 +3874,11 @@ const RAMEN = [
   {
     id:"chal-bibim", name:{ko:"찰비빔면",en:"Chal Bibimmyeon"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"mix", formats:["bag"],
+    posterUrl:"images/chal-bibim.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#D2452F",
     taste:{heat: 2, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:955, cup:null},
     desc:{ko:"찹쌀을 넣어 면을 찰지게 만든 비빔면. 새콤달콤한 양념에 고추장이 더해져 매운맛이 은근히 올라온다. 130g 560kcal·나트륨 1,190mg.",
           en:"A bibimmyeon with glutinous rice for a stickier noodle; sweet-sour sauce with gochujang heat underneath. 130 g, 560 kcal, 1,190 mg sodium."},
     points:{
@@ -3909,9 +3893,11 @@ const RAMEN = [
   {
     id:"shinbokgeti-big", name:{ko:"신볶게티 큰사발면",en:"Shin Bokgeti Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"mix", formats:["cup"],
+    posterUrl:"images/shinbokgeti-big.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#6B2A18",
     taste:{heat: 3, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1480},
     desc:{ko:"신라면의 매운맛과 짜파게티의 짜장을 한 사발에 담았다. 짜장 단맛 뒤에 고추 매운맛이 따라온다. 107g 480kcal·나트륨 1,230mg.",
           en:"Shin Ramyun heat and Jjapagetti black-bean sauce in one bowl: sweetness first, chili after. 107 g, 480 kcal, 1,230 mg sodium."},
     points:{
@@ -3926,9 +3912,11 @@ const RAMEN = [
   {
     id:"pasta-bolognese", name:{ko:"파스타랑 볼로네제",en:"Pastarang Bolognese"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["bag"],
+    posterUrl:"images/pasta-bolognese.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#9B3A2A",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:3680, cup:null},
     desc:{ko:"굵은 면을 볶아 토마토·고기 소스에 버무리는 파스타형 라면. 산미와 고기 감칠맛이 앞서고 매운맛은 없다. 180g 480kcal·나트륨 1,430mg.",
           en:"Thick noodles stir-fried in tomato-and-meat sauce: acidity and meaty depth, no heat. 180 g, 480 kcal, 1,430 mg sodium."},
     points:{
@@ -3943,9 +3931,11 @@ const RAMEN = [
   {
     id:"pasta-mushroom", name:{ko:"파스타랑 버섯크림",en:"Pastarang Mushroom Cream"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["bag"],
+    posterUrl:"images/pasta-mushroom.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#8A7A5C",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:3680, cup:null},
     desc:{ko:"버섯 향이 진한 크림 소스에 굵은 면을 버무린다. 크림의 부드러움과 버섯의 구수함이 중심이다. 179g 465kcal·나트륨 1,100mg.",
           en:"Thick noodles in a deeply mushroomy cream sauce: soft cream with earthy mushroom at the centre. 179 g, 465 kcal, 1,100 mg sodium."},
     points:{
@@ -3960,9 +3950,11 @@ const RAMEN = [
   {
     id:"pasta-aglio", name:{ko:"파스타랑 알리오올리오",en:"Pastarang Aglio Olio"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["bag"],
+    posterUrl:"images/pasta-aglio.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#B59A44",
     taste:{heat: 2, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:3680, cup:null},
     desc:{ko:"마늘과 기름으로 볶아내는 알리오올리오형. 마늘 향과 고추의 알싸함이 살아 있고 국물은 없다. 128g 605kcal·나트륨 1,100mg.",
           en:"A garlic-and-oil pasta ramen: garlic aroma with a chili prickle, and no broth at all. 128 g, 605 kcal, 1,100 mg sodium."},
     points:{
@@ -4030,9 +4022,11 @@ const RAMEN = [
   {
     id:"yachae", name:{ko:"야채라면",en:"Yachae Ramyeon"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/yachae.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#5E8C3A",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 2, sweet: 1, body: 3, noodle: 3, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:1595, cup:null},
     desc:{ko:"건조 채소를 넣어 국물이 맑고 담백한 라면. 기름기가 적고 매운맛이 거의 없어 부담 없이 먹는다. 100g 350kcal·나트륨 1,640mg.",
           en:"Dried vegetables make this a clear, light ramen: low oil, almost no heat. 100 g, 350 kcal, 1,640 mg sodium."},
     points:{
@@ -4081,6 +4075,8 @@ const RAMEN = [
   {
     id:"hururuk-guksu", name:{ko:"후루룩 국수",en:"Hururuk Guksu"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/hururuk-guksu.jpg",
+    posterFrom:"농심몰 제품컷", posterFit:"contain",
     tone:"#C9B27A",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 2, sweet: 1, body: 3, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4098,6 +4094,8 @@ const RAMEN = [
   {
     id:"hururuk-kalguksu", name:{ko:"후루룩 칼국수",en:"Hururuk Kalguksu"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/hururuk-kalguksu.jpg",
+    posterFrom:"농심몰 제품컷", posterFit:"contain",
     tone:"#D0B880",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 2, sweet: 1, body: 3, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4115,6 +4113,8 @@ const RAMEN = [
   {
     id:"hururuk-miyeok", name:{ko:"후루룩쌀국수 미역국",en:"Hururuk Rice Noodle Miyeokguk"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/hururuk-miyeok.jpg",
+    posterFrom:"농심몰 제품컷", posterFit:"contain",
     tone:"#4C6B3C",
     taste:{heat: 1, salt: 3, savor: 3, nutty: 1, sweet: 1, body: 2, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4292,9 +4292,11 @@ const RAMEN = [
   {
     id:"neoguri-eolkeun", name:{ko:"얼큰한 너구리",en:"Eolkeun Neoguri"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/neoguri-eolkeun.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#A81F16",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:940, cup:null},
     desc:{ko:"너구리의 해물 국물에 고추를 더해 얼큰하게 만든 버전. 굵은 면과 다시마 건더기는 그대로다. 120g 490kcal·나트륨 1,760mg.",
           en:"Neoguri with extra chili: the same thick noodle and kelp, in a hotter seafood broth. 120 g, 490 kcal, 1,760 mg sodium."},
     points:{
@@ -4344,9 +4346,11 @@ const RAMEN = [
   {
     id:"jin-spicy-smallcup", name:{ko:"진라면 매운맛 소컵",en:"Jin Ramyun Spicy Small Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/jin-spicy-smallcup.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#D8431C",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:763},
     desc:{ko:"진라면 매운맛을 65g 소컵에 담았다. 100g당 나트륨이 봉지보다 높아 국물 간이 더 진하게 느껴진다. 65g 280kcal·나트륨 1,140mg.",
           en:"Spicy Jin Ramyun in a 65 g cup: sodium per 100 g runs higher than the bag, so the broth tastes saltier. 65 g, 280 kcal, 1,140 mg sodium."},
     points:{
@@ -4414,9 +4418,11 @@ const RAMEN = [
   {
     id:"yeol-smallcup", name:{ko:"열라면 소컵",en:"Yeol Ramyun Small Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/yeol-smallcup.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#C80F19",
     taste:{heat: 5, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:830},
     desc:{ko:"열라면을 62g 소컵에 담았다. 강한 고추 매운맛은 그대로고 나트륨은 1,450mg으로 높은 편이다. 62g 260kcal·나트륨 1,450mg.",
           en:"Yeol Ramyun in a 62 g cup: the hard chili heat is intact, with sodium at 1,450 mg. 62 g, 260 kcal, 1,450 mg sodium."},
     points:{
@@ -4552,9 +4558,11 @@ const RAMEN = [
   {
     id:"sunhuchu-spicy-cup", name:{ko:"순후추라면 매운맛 큰컵",en:"Sunhuchu Spicy Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/sunhuchu-spicy-cup.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#4A4A4A",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:2200},
     desc:{ko:"순후추라면의 후추 향에 고추 매운맛을 더한 큰컵. 후추의 알싸함이 국물 전체에 깔린다. 105g 475kcal·나트륨 1,790mg.",
           en:"Sunhuchu pepper aroma with added chili: the pepper prickle runs through the whole broth. 105 g, 475 kcal, 1,790 mg sodium."},
     points:{
@@ -4671,9 +4679,11 @@ const RAMEN = [
   {
     id:"fourcheese-bigcup", name:{ko:"4가지치즈불닭볶음면 큰컵",en:"Quattro Cheese Buldak Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/fourcheese-bigcup.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#E0B84A",
     taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1550},
     desc:{ko:"불닭에 모차렐라·체다 등 네 가지 치즈를 넣은 큰컵. 치즈가 매운맛을 잡아주고 고소함이 진하다. 110g 445kcal.",
           en:"Buldak with mozzarella, cheddar and two more cheeses: the cheese tames the heat and adds depth. 110 g, 445 kcal."},
     points:{
@@ -4911,6 +4921,8 @@ const RAMEN = [
   {
     id:"teumsae-gogi-cup", name:{ko:"틈새라면 고기짬뽕 컵",en:"Teumsae Gogi Jjamppong Cup"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/teumsae-gogi-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain",
     tone:"#B5431F",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -5167,9 +5179,11 @@ const RAMEN = [
   {
     id:"jinjjamppong-smallcup", name:{ko:"진짬뽕 컵",en:"Jin Jjamppong Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/jinjjamppong-smallcup.jpg",
+    posterFrom:"메가마트 제품컷", posterFit:"contain",
     tone:"#C0392B",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
-    price:{bag:null, cup:null},
+    price:{bag:null, cup:1267},
     desc:{ko:"진짬뽕을 75g 컵에 담았다. 불향과 해물 맛이 살아 있지만 큰컵보다 면과 건더기가 적다. 75g 300kcal.",
           en:"Jin Jjamppong in a 75 g cup: wok aroma and seafood, with less noodle and topping than the big cup 75 g, 300 kcal."},
     points:{
@@ -5295,6 +5309,132 @@ const RAMEN = [
       {u:"다이어트중", s:5, sp:2, t:{ko:"215kcal이라 야식으로도 죄책감이 덜해요.",en:"215 kcal, so late-night guilt is smaller."}},
       {u:"컵라면러", s:3, sp:2, t:{ko:"양이 적어서 한 끼로는 부족해요.",en:"Small portion — not enough for a meal."}}]
   }
+  {
+    id:"samyang-1963-pagaejang", name:{ko:"삼양1963 큰컵 우지파개장",en:"Samyang 1963 Wooji Pagaejang Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/samyang-1963-pagaejang.jpg",
+    posterFrom:"마켓컬리 제품컷", posterFit:"contain", tone:"#D8541E",
+    taste:{heat:3, salt:4, savor:4, nutty:4, sweet:2, body:4, noodle:4, arom:3},
+    price:{bag:null, cup:1780},
+    releasedAt:"2026-05",
+    desc:{ko:"삼양1963 라인의 큰컵. 우지(호주산 7.05%)와 팜유를 섞은 골든블렌드 오일로 튀긴 면에 대파·무·청양고추로 낸 파개장 국물을 부은 해장형 컵라면이다. 115g 475kcal, 컬리·롯데마트 1,780원·CU 1,950원.",
+          en:"The big cup of the Samyang 1963 line: noodles fried in a golden blend of beef tallow (7.05%, Australian) and palm oil, in a pagaejang broth of scallion, radish and green chili — a hangover-style cup. 115 g, 475 kcal; ₩1,780 on Kurly and at Lotte Mart, ₩1,950 at CU."},
+    points:{
+      ko:["우지 7.05% 골든블렌드로 튀긴 고소한 면","대파·무·청양고추의 얼큰한 파개장 국물","115g 475kcal 큰컵"],
+      en:["Noodles fried in the 7.05% beef-tallow golden blend","A hot pagaejang broth of scallion, radish and green chili","A 115 g, 475 kcal big cup"]},
+    reviews:[
+      {u:"국물파", s:5, sp:3, t:{ko:"우지라서 국물이 진하고 고소해요. 해장으로 딱이에요.",en:"The tallow makes the broth deep and nutty — a proper hangover bowl."}},
+      {u:"해장러", s:4, sp:3, t:{ko:"대파 향이 확 올라오는데 맵지는 않아요. 115g이라 든든해요.",en:"Big scallion lift without much heat, and 115 g is filling."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"1,780원이면 큰컵 중에서는 납득해요. CU는 1,950원이에요.",en:"₩1,780 is fair for a big cup; CU sells it at ₩1,950."}}]
+  },
+  {
+    id:"tanggle-basil-bag", name:{ko:"탱글 바질토마토 프로틴 파스타",en:"Tanggle Basil Tomato Protein Pasta"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"images/tanggle-basil-bag.jpg",
+    posterFrom:"탱글 공식 홈페이지 제품컷", posterFit:"contain", tone:"#E05573",
+    taste:{heat:1, salt:3, savor:4, nutty:3, sweet:3, body:3, noodle:5, arom:4},
+    price:{bag:null, cup:null},
+    releasedAt:"2025-04",
+    desc:{ko:"병아리콩 단백질과 식이섬유를 담은 건면 파스타. 링귀니 모양 면에 바질 향과 진한 토마토 소스를 붙였고, 끓는 물에 4분이면 완성된다. 105g 345kcal·나트륨 840mg·단백질 17g.",
+          en:"An air-dried pasta with chickpea protein and fibre: a linguine-style noodle in basil and deep tomato sauce, four minutes in boiling water. 105 g, 345 kcal, 840 mg sodium, 17 g protein."},
+    points:{
+      ko:["병아리콩 단백질 17g·식이섬유 4g","버진 올리브오일 대신 바질 향을 살린 토마토 소스","105g 345kcal·나트륨 840mg"],
+      en:["17 g chickpea protein and 4 g fibre","Basil-forward tomato sauce","105 g, 345 kcal, 840 mg sodium"]},
+    reviews:[
+      {u:"헬시플레저", s:5, sp:2, t:{ko:"단백질 17g인데 345kcal예요. 다이어트 중 파스타 당길 때 좋아요.",en:"17 g protein at 345 kcal — my pasta craving on a diet."}},
+      {u:"파스타러", s:4, sp:2, t:{ko:"면이 진짜 링귀니 같아요. 소스가 조금 더 있었으면 해요.",en:"The noodle really feels like linguine; I wanted more sauce."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"4분이면 끝이라 아침에 좋아요. 물 양은 꼭 지켜야 해요.",en:"Four minutes makes it a weekday breakfast — just measure the water."}}]
+  },
+  {
+    id:"tanggle-mushroom-bag", name:{ko:"탱글 머쉬룸크림 프로틴 파스타",en:"Tanggle Mushroom Cream Protein Pasta"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"images/tanggle-mushroom-bag.jpg",
+    posterFrom:"탱글 공식 홈페이지 제품컷", posterFit:"contain", tone:"#7E9BD0",
+    taste:{heat:1, salt:3, savor:4, nutty:3, sweet:2, body:4, noodle:5, arom:3},
+    price:{bag:null, cup:null},
+    releasedAt:"2025-03",
+    desc:{ko:"양송이·표고버섯과 트러플 향을 크림 소스에 담은 프로틴 파스타. 꾸덕한 소스가 링귀니 면에 붙고, 병아리콩 단백질과 식이섬유가 들어간다. 105g 370kcal·나트륨 860mg·단백질 15.8g.",
+          en:"Mushroom and truffle aroma in a thick cream sauce over linguine-style air-dried pasta, with chickpea protein and fibre. 105 g, 370 kcal, 860 mg sodium, 15.8 g protein."},
+    points:{
+      ko:["양송이·표고·트러플 향의 꾸덕한 크림","단백질 15.8g·식이섬유 6.3g","105g 370kcal·나트륨 860mg"],
+      en:["Thick cream with button, shiitake and truffle aroma","15.8 g protein and 6.3 g fibre","105 g, 370 kcal, 860 mg sodium"]},
+    reviews:[
+      {u:"크림러버", s:5, sp:1, t:{ko:"소스가 진짜 꾸덕해요. 물 310ml 맞추는 게 핵심이에요.",en:"Seriously thick sauce — hitting the 310 ml water mark is the trick."}},
+      {u:"버섯러버", s:5, sp:1, t:{ko:"트러플 향이 은은하게 올라와요. 컵라면이 아니라 파스타예요.",en:"A gentle truffle lift; this is pasta, not instant noodles."}},
+      {u:"다이어트중", s:4, sp:1, t:{ko:"370kcal에 단백질까지 챙겨서 한 끼로 좋아요.",en:"370 kcal with protein — a real meal replacement for me."}}]
+  },
+  {
+    id:"tanggle-garlic-bag", name:{ko:"탱글 갈릭오일 프로틴 파스타",en:"Tanggle Garlic Oil Protein Pasta"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"],
+    posterUrl:"images/tanggle-garlic-bag.jpg",
+    posterFrom:"탱글 공식 홈페이지 제품컷", posterFit:"contain", tone:"#E4A03A",
+    taste:{heat:2, salt:3, savor:4, nutty:3, sweet:1, body:3, noodle:5, arom:4},
+    price:{bag:null, cup:null},
+    releasedAt:"2025-04",
+    desc:{ko:"스페인산 올리브오일과 마늘, 레드페퍼로 만든 오일 파스타. 스파게티처럼 얇은 건면에 알싸한 오일 소스가 배어든다. 100g 370kcal·나트륨 960mg·단백질 16g.",
+          en:"An oil pasta of Spanish olive oil, garlic and red pepper on a thin air-dried spaghetti-style noodle. 100 g, 370 kcal, 960 mg sodium, 16 g protein."},
+    points:{
+      ko:["스페인산 올리브오일 + 마늘·레드페퍼","얇은 면에 배는 알싸한 오일 소스","100g 370kcal·단백질 16g"],
+      en:["Spanish olive oil with garlic and red pepper","A thin noodle that absorbs the peppery oil","100 g, 370 kcal, 16 g protein"]},
+    reviews:[
+      {u:"알리오러버", s:5, sp:2, t:{ko:"마늘 향이 진짜 강해요. 전자레인지로 돌리면 더 꾸덕해요.",en:"Seriously garlicky; the microwave makes it creamier."}},
+      {u:"파스타러", s:4, sp:2, t:{ko:"오일 파스타인데 느끼하지 않아요. 물 320ml 지켜 주세요.",en:"An oil pasta that stays light — stick to 320 ml of water."}},
+      {u:"야식탐험가", s:4, sp:2, t:{ko:"밤에 먹어도 부담 없어요. 레드페퍼가 칼칼해요.",en:"Easy at night, with a peppery bite from the red pepper."}}]
+  },
+  {
+    id:"tanggle-basil-bigcup", name:{ko:"탱글 바질토마토 프로틴파스타 큰컵",en:"Tanggle Basil Tomato Protein Pasta Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/tanggle-basil-bigcup.jpg",
+    posterFrom:"탱글 공식 홈페이지 제품컷", posterFit:"contain", tone:"#D94B6B",
+    taste:{heat:1, salt:3, savor:4, nutty:3, sweet:3, body:3, noodle:5, arom:4},
+    price:{bag:null, cup:1980},
+    releasedAt:"2025-06",
+    desc:{ko:"탱글 바질토마토를 큰컵으로. 뜨거운 물을 물선까지 붓고 3분 뒤 액상소스와 분말스프를 비벼 먹는다. 105g 345kcal·나트륨 840mg·단백질 17g, 컬리 1,980원.",
+          en:"The basil-tomato pasta in a big cup: hot water to the line, three minutes, then toss with the liquid sauce and powder. 105 g, 345 kcal, 840 mg sodium, 17 g protein; ₩1,980 on Kurly."},
+    points:{
+      ko:["끓이지 않고 물만 부으면 되는 큰컵","단백질 17g·345kcal","컬리 1,980원"],
+      en:["No boiling — just add water to the big cup","17 g protein at 345 kcal","₩1,980 on Kurly"]},
+    reviews:[
+      {u:"사무실러", s:5, sp:1, t:{ko:"회사에서 물만 부어 먹을 수 있어서 최고예요.",en:"Perfect at the office — water only, no stove."}},
+      {u:"헬시플레저", s:4, sp:1, t:{ko:"345kcal에 단백질까지. 소스가 조금 짜요.",en:"345 kcal with protein; the sauce runs a little salty."}},
+      {u:"컵라면러", s:4, sp:2, t:{ko:"3분이면 파스타가 나와요. 면이 진짜 쫄깃해요.",en:"Pasta in three minutes, and the noodle stays springy."}}]
+  },
+  {
+    id:"pulmuone-jjajang-gochu", name:{ko:"로스팅 짜장면 고추기름",en:"Roasting Jjajangmyeon Chili Oil"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"jjajang", formats:["bag"],
+    posterUrl:"images/pulmuone-jjajang-gochu.jpg",
+    posterFrom:"풀무원 공식몰 제품컷", posterFit:"contain", tone:"#B33A2A",
+    taste:{heat:3, salt:4, savor:5, nutty:4, sweet:3, body:4, noodle:4, arom:2},
+    price:{bag:1245, cup:null},
+    releasedAt:"2024-12",
+    desc:{ko:"로스팅 짜장면의 매운 버전. 트리플 로스팅한 춘장에 불맛 나는 고추기름을 따로 붙여, 기름을 나중에 넣고 매운맛을 조절할 수 있다. 튀기지 않은 건면. 102.5g 385kcal·나트륨 1,170mg, 4입 4,980원(개당 1,245원).",
+          en:"The spicy take on Pulmuone's roasting jjajangmyeon: triple-roasted chunjang with a separate chili oil so you control the heat at the end, on air-dried noodles. 102.5 g, 385 kcal, 1,170 mg sodium; ₩4,980 for four (₩1,245 each)."},
+    points:{
+      ko:["불맛 고추기름을 따로 붙인 매운 짜장","트리플 로스팅 춘장의 진한 맛","102.5g 385kcal·4입 4,980원"],
+      en:["A separate chili oil gives it a fire-roasted heat","Deep triple-roasted chunjang","102.5 g, 385 kcal, ₩4,980 for four"]},
+    reviews:[
+      {u:"짜장러", s:5, sp:3, t:{ko:"고추기름을 반만 넣으면 딱 좋아요. 짜장이 진해요.",en:"Half the chili oil is my sweet spot; the jjajang is deep."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"다 넣으면 꽤 매워요. 건면인데도 면이 쫄깃해요.",en:"All of it is properly hot, and the air-dried noodle stays chewy."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"개당 1,245원이면 짜장라면 중에서는 조금 비싼 편이에요.",en:"₩1,245 a pack is on the pricey side for jjajang ramyun."}}]
+  },
+  {
+    id:"pulmuone-seoul-jjajang", name:{ko:"로스팅 서울짜장",en:"Roasting Seoul Jjajang"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"jjajang", formats:["bag"],
+    posterUrl:"images/pulmuone-seoul-jjajang.jpg",
+    posterFrom:"풀무원 공식몰 제품컷", posterFit:"contain", tone:"#22262B",
+    taste:{heat:1, salt:4, savor:5, nutty:4, sweet:3, body:4, noodle:4, arom:2},
+    price:{bag:1363, cup:null},
+    releasedAt:"2024-01",
+    desc:{ko:"서울시와 풀무원이 함께 만든 서울시 공식 짜장라면. 발효 된장·돼지고기·양파로 만든 춘장을 마늘·양배추와 함께 100℃ 직화 솥에 네 번 볶았다. 튀기지 않은 건면. 99g 360kcal·나트륨 1,190mg, 4입 5,450원.",
+          en:"Seoul's official jjajang ramyun, made with the city government: chunjang of fermented soybean paste, pork and onion, stir-fried four times in a 100 °C iron pot with garlic and cabbage, on air-dried noodles. 99 g, 360 kcal, 1,190 mg sodium; ₩5,450 for four."},
+    points:{
+      ko:["서울시 공식 짜장라면","100℃ 직화 솥에 네 번 볶은 춘장","99g 360kcal·4입 5,450원"],
+      en:["Seoul's official jjajang ramyun","Chunjang roasted four times in a 100 °C iron pot","99 g, 360 kcal, ₩5,450 for four"]},
+    reviews:[
+      {u:"짜장러", s:5, sp:1, t:{ko:"중국집 짜장에 가까워요. 기름지지 않고 담백해요.",en:"Close to restaurant jjajang, and not greasy."}},
+      {u:"관광굿즈", s:4, sp:1, t:{ko:"포장이 예뻐서 선물용으로 좋아요. 맛도 무난해요.",en:"The pack is gift-worthy and the taste is safe."}},
+      {u:"가성비헌터", s:3, sp:1, t:{ko:"개당 1,363원은 조금 비싸요. 굿즈값이 붙은 것 같아요.",en:"₩1,363 a pack is pricey — you are paying for the souvenir."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -5760,7 +5900,14 @@ Object.assign(S, {
   sortDefault:["기본순","Default"],
   sortPrice:["가격 낮은 순","Lowest price"],
   sortRating:["평점 높은 순","Top rated"],
-  sortHeat:["맵기 순","Spiciest"]
+  sortHeat:["맵기 순","Spiciest"],
+  /* v21: 영양 기준 정렬·필터 + 검색 자동완성 */
+  sortKcal:["칼로리 낮은 순","Fewest calories"],
+  sortSodium:["나트륨 낮은 순","Least sodium"],
+  fLight:["가벼운 한 끼","Light meal"],
+  nutriLine:["{kcal}kcal · 나트륨 {na}mg","{kcal} kcal · {na} mg sodium"],
+  nutriKcal:["{kcal}kcal","{kcal} kcal"],
+  suggHead:["추천 검색어","Suggestions"]
 });
 
 /* ---------- v11 간편 제보 · 관리자 편집 · 개발자 피드백 문구 ---------- */
@@ -5857,7 +6004,8 @@ const FILTERS = [
   {id:"soup", key:"fSoup"},
   {id:"stir", key:"fStir"},
   {id:"jjajang", key:"fJjajang"},
-  {id:"hot", key:"fHot", hot:true}
+  {id:"hot", key:"fHot", hot:true},
+  {id:"light", key:"fLight", light:true}
 ];
 /* ---------- 먹어본 라면 기록 (v13) ----------
    리뷰·TOP5와 별개로 '이건 먹어봤다'만 모은다. 기기 저장 전용이라
@@ -5939,6 +6087,45 @@ function clearHist() {
   saveHist();
   renderSearchHist();
 }
+/* ---------- 검색 자동완성 (v21) ----------
+   입력한 글자로 시작하는 라면 이름과 제조사를 최대 6개 보여 준다. */
+function suggList() {
+  const q = ui.q.trim().toLowerCase();
+  if (!q) return [];
+  const out = [], seen = {};
+  const add = (label, val, kind) => {
+    const key = kind + "|" + val;
+    if (seen[key] || out.length >= 6) return;
+    seen[key] = 1;
+    out.push({label:label, val:val, kind:kind});
+  };
+  RAMEN.forEach(r => {
+    const hay = [r.name.ko, r.name.en, r.name[store.lang] || ""].filter(Boolean);
+    const hit = hay.filter(x => String(x).toLowerCase().indexOf(q) === 0)[0];
+    if (hit) add(nm(r.name), String(hit), "name");
+  });
+  BRANDS.forEach(b => {
+    const lab = nm({ko:b.ko, en:b.en});
+    if (String(lab).toLowerCase().indexOf(q) === 0) add(lab, lab, "brand");
+  });
+  return out;
+}
+function renderSugg() {
+  if (!el.sugg) return;
+  const list = suggList();
+  if (!list.length) { el.sugg.innerHTML = ""; el.sugg.hidden = true; return; }
+  el.sugg.innerHTML = '<div class="sugg-head">' + esc(t("suggHead")) + '</div>' + list.map(s =>
+    '<button class="sugg-item" type="button" data-sugg="' + esc(s.val) + '">' +
+      '<span class="sugg-kind">' + esc(s.kind === "brand" ? t("brandLbl") : "R") + '</span>' +
+      '<span class="sugg-txt">' + esc(s.label) + '</span></button>'
+  ).join("");
+  el.sugg.hidden = false;
+}
+function hideSugg() {
+  if (!el.sugg) return;
+  el.sugg.innerHTML = "";
+  el.sugg.hidden = true;
+}
 function renderSearchHist() {
   if (!el.hist) return;
   if (el.histLbl) el.histLbl.textContent = t("histTitle");
@@ -5950,6 +6137,35 @@ function renderSearchHist() {
     ).join("");
   }
   el.hist.hidden = !HIST.length;
+}
+/* ---------- 영양 정보 (v21) ----------
+   각 항목 설명(desc.ko)에 적어 둔 '###g ###kcal·나트륨 ###mg' 표기에서
+   칼로리와 나트륨을 읽어 정렬·필터에 쓴다. 확인된 값이 없는 항목은
+   미확인으로 두고 정렬에서 뒤로 보낸다(가격 미공개와 같은 방식). */
+const NUTRI = (() => {
+  const out = {};
+  RAMEN.forEach(r => {
+    const src = r.desc.ko || "";
+    const k = /(\d[\d,]*)\s*kcal/.exec(src);
+    const n = /나트륨\s*([\d,]+)\s*mg/.exec(src);
+    if (!k && !n) return;
+    out[r.id] = {kcal: k ? Number(k[1].replace(/,/g, "")) : null,
+                 na: n ? Number(n[1].replace(/,/g, "")) : null};
+  });
+  return out;
+})();
+const nutriOf = item => (item && NUTRI[item.id]) || null;
+const kcalOf = item => { const v = nutriOf(item); return v ? v.kcal : null; };
+const LIGHT_MAX = 400;
+function lightCount() {
+  return RAMEN.filter(r => { const k = kcalOf(r); return k !== null && k <= LIGHT_MAX; }).length;
+}
+function nutriTagHTML(item) {
+  const v = nutriOf(item);
+  if (!v) return "";
+  if (v.kcal && v.na) return '<span class="tag tag-nutri">' + esc(t("nutriLine").replace("{kcal}", v.kcal).replace("{na}", v.na)) + '</span>';
+  if (v.kcal) return '<span class="tag tag-nutri">' + esc(t("nutriKcal").replace("{kcal}", v.kcal)) + '</span>';
+  return "";
 }
 /* 상세 시트 조리 팁 배지 (컵라면) */
 const COOK_MICRO = ["ottogi-curry-cup"];
@@ -5964,7 +6180,9 @@ const SORTS = [
   {id:"default", key:"sortDefault"},
   {id:"price", key:"sortPrice"},
   {id:"rating", key:"sortRating"},
-  {id:"heat", key:"sortHeat"}
+  {id:"heat", key:"sortHeat"},
+  {id:"kcal", key:"sortKcal"},
+  {id:"sodium", key:"sortSodium"}
 ];
 /* 제조사 칩은 도감에 많이 담긴 순서로 */
 const BRANDS = (() => {
@@ -8292,7 +8510,7 @@ const el = {};
 function cache() {
   el.appTitle = $("#app-title"); el.appTag = $("#appTag");
   el.tabs = $("#tabs"); el.chips = $("#chips"); el.grid = $("#grid");
-  el.q = $("#q"); el.qClear = $("#qClear");
+  el.q = $("#q"); el.qClear = $("#qClear"); el.sugg = $("#sugg");
   el.hist = $("#searchHist"); el.histRow = $("#searchHistRow");
   el.histLbl = $("#searchHistLbl"); el.histClear = $("#searchHistClear");
   el.metaLeft = $("#metaLeft"); el.metaRight = $("#metaRight");
@@ -8440,7 +8658,7 @@ function renderSegs() {
 function renderChips() {
   el.chips.innerHTML = FILTERS.map(f =>
     '<button class="chip' + (ui.filter === f.id ? " on" : "") + '" type="button" data-filter="' + f.id + '" aria-pressed="' +
-    (ui.filter === f.id) + '">' + esc(t(f.key)) + (f.hot ? '<span class="hot">↑</span>' : '') + (f.eaten ? '<span class="ck" aria-hidden="true">✓</span>' : '') + (f.fav ? '<span class="ck fav-ck" aria-hidden="true">♥</span>' : '') + '</button>'
+    (ui.filter === f.id) + '">' + esc(t(f.key)) + (f.light ? '<span class="chip-n">' + lightCount() + '</span>' : '') + (f.hot ? '<span class="hot">↑</span>' : '') + (f.eaten ? '<span class="ck" aria-hidden="true">✓</span>' : '') + (f.fav ? '<span class="ck fav-ck" aria-hidden="true">♥</span>' : '') + '</button>'
   ).join("");
   renderBrandChips();
   renderFmtChips();
@@ -8703,6 +8921,7 @@ function matches(item, f) {
   if (f === "jjajang") return item.cat === "jjajang";
   if (f === "eaten") return isEaten(item.id);
   if (f === "fav") return isFav(item.id);
+  if (f === "light") { const k = kcalOf(item); return k !== null && k <= LIGHT_MAX; }
   return true;
 }
 function sortList(list) {
@@ -8720,6 +8939,16 @@ function sortList(list) {
   }
   if (ui.sort === "heat") {
     return list.slice().sort((a, b) => (b.taste.heat - a.taste.heat) || (avgOf(b) - avgOf(a)));
+  }
+  if (ui.sort === "kcal" || ui.sort === "sodium") {
+    const key = ui.sort === "kcal" ? "kcal" : "na";
+    return list.slice().sort((a, b) => {
+      const va = nutriOf(a) ? nutriOf(a)[key] : null, vb = nutriOf(b) ? nutriOf(b)[key] : null;
+      if (va === null && vb === null) return avgOf(b) - avgOf(a);
+      if (va === null) return 1;
+      if (vb === null) return -1;
+      return (va - vb) || (avgOf(b) - avgOf(a));
+    });
   }
   return list;
 }
@@ -9440,6 +9669,7 @@ function renderSheet(keepDraft) {
           (item.releasedAt ? '<span class="tag tag-date">' + esc(t("releasedOn").replace("{d}", fmtReleased(item.releasedAt))) + '</span>' : '') +
           (item.user ? '<span class="tag tag-user">' + esc(t("userTag")) + '</span>' : '') +
           cookTipHTML(item) +
+          nutriTagHTML(item) +
           '<span class="tag tag-brand">' + esc(nm(item.brand)) + '</span>' +
           '<span class="tag tag-cat">' + esc(t(CAT[item.cat])) + '</span>' +
         '</div>' +
@@ -9910,7 +10140,17 @@ function wire() {
 
     if (e.target.closest("#heroView")) { if (ui.heroId) openDetail(ui.heroId); return; }
     if (e.target.closest("#heroShuffle")) { shuffleHero(); return; }
-    if (e.target.closest("#qClear")) { el.q.value = ""; ui.q = ""; el.qClear.hidden = true; renderList(); el.q.focus(); return; }
+    if (e.target.closest("#qClear")) { el.q.value = ""; ui.q = ""; el.qClear.hidden = true; hideSugg(); renderList(); el.q.focus(); return; }
+    const suggBtn = e.target.closest("[data-sugg]");
+    if (suggBtn) {
+      const q = suggBtn.dataset.sugg;
+      el.q.value = q; ui.q = q; el.qClear.hidden = false;
+      hideSugg();
+      renderList();
+      addHist(q);
+      el.q.focus();
+      return;
+    }
     if (e.target.closest("#searchHistClear")) { clearHist(); return; }
     const hdel = e.target.closest("[data-histdel]");
     if (hdel) { removeHist(hdel.dataset.histdel); return; }
@@ -9949,17 +10189,21 @@ function wire() {
     ui.q = el.q.value;
     el.qClear.hidden = !el.q.value;
     renderList();
+    renderSugg();
     if (histTimer) clearTimeout(histTimer);
     const v = el.q.value;
     /* 손을 잠깐 멈추면 그때 친 검색어를 최근 검색어로 남긴다 */
     histTimer = setTimeout(() => { addHist(v); }, 1000);
   });
   el.q.addEventListener("keydown", e => {
+    if (e.key === "Escape") { hideSugg(); return; }
     if (e.key === "Enter") {
       if (histTimer) clearTimeout(histTimer);
       addHist(el.q.value);
+      hideSugg();
     }
   });
+  el.q.addEventListener("blur", () => { setTimeout(hideSugg, 400); });
 
   if (el.sortSel) el.sortSel.addEventListener("change", () => {
     ui.sort = SORTS.some(s => s.id === el.sortSel.value) ? el.sortSel.value : "default";
