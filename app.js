@@ -10285,7 +10285,7 @@ function openCmpModal() {
     row("cmpRowPrice", it => { const v = cmpPrice(it); return v || na; }),
     row("cmpRowKcal", it => { const n = nutriOf(it); return n && n.kcal ? n.kcal + " kcal" : na; }),
     row("cmpRowNa", it => { const n = nutriOf(it); return n && n.na ? n.na + " mg" : na; }),
-    row("cmpRowHeat", it => flames(it.taste.heat) + ' <small>' + it.taste.heat + '/5</small>'),
+    row("cmpRowHeat", it => '<span class="heats">' + flames(it.taste.heat) + '</span> <small>' + it.taste.heat + '/5</small>'),
     row("cmpRowScore", it => '★' + fm(avgOf(it))),
     row("cmpRowReview", it => String(allReviews(it).length))
   ].join("");
