@@ -3839,6 +3839,8 @@ const RAMEN = [
   {
     id:"gamja-big", name:{ko:"감자면 큰사발",en:"Gamjamyun Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/gamja-big.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#C9A227",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4005,6 +4007,8 @@ const RAMEN = [
   {
     id:"budae-big", name:{ko:"보글보글 부대찌개 큰사발",en:"Budae Jjigae Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
+    posterUrl:"images/budae-big.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#A83226",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -4041,6 +4045,8 @@ const RAMEN = [
   {
     id:"modum-haemul", name:{ko:"모듬 해물탕면",en:"Modum Haemultangmyeon"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/modum-haemul.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#2B6E8A",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -4313,6 +4319,8 @@ const RAMEN = [
   {
     id:"bokkeum-neoguri-big", name:{ko:"볶음너구리 큰사발",en:"Bokkeum Neoguri Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/bokkeum-neoguri-big.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#8C2A18",
     taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
@@ -4591,6 +4599,8 @@ const RAMEN = [
   {
     id:"cupnoodle-jjimdak", name:{ko:"컵누들 매콤찜닭맛",en:"Cup Noodle Spicy Jjimdak"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/cupnoodle-jjimdak.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#B0642A",
     taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
@@ -4608,6 +4618,8 @@ const RAMEN = [
   {
     id:"jin-jjajang-bigcup", name:{ko:"진짜장 큰컵",en:"Jin Jjajang Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"jjajang", formats:["cup"],
+    posterUrl:"images/jin-jjajang-bigcup.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#3A2418",
     taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -4809,6 +4821,8 @@ const RAMEN = [
   {
     id:"tanggle-bulgogi-alfredo", name:{ko:"탱글 불고기알프레도 프로틴 파스타",en:"Tangle Bulgogi Alfredo Protein Pasta"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["bag"],
+    posterUrl:"images/tanggle-bulgogi-alfredo.jpg",
+    posterFrom:"삼양 글로벌 제품컷", posterFit:"contain",
     tone:"#D8B07A",
     taste:{heat: 1, salt: 3, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
@@ -4862,6 +4876,8 @@ const RAMEN = [
   {
     id:"samyang-kimchi", name:{ko:"삼양 김치라면",en:"Samyang Kimchi Ramyeon"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/samyang-kimchi.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#B03A2A",
     taste:{heat: 3, salt: 4, savor: 3, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 4},
     price:{bag:null, cup:null},
@@ -5000,6 +5016,8 @@ const RAMEN = [
   {
     id:"kalkal-chicken", name:{ko:"칼칼닭면",en:"Kalkal Chicken Noodle"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/kalkal-chicken.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#C86A2A",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -5017,6 +5035,8 @@ const RAMEN = [
   {
     id:"kkoncho-bibim", name:{ko:"꼬간초 비빔면",en:"Kkoncho Bibimmyeon"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"mix", formats:["bag"],
+    posterUrl:"images/kkoncho-bibim.jpg",
+    posterFrom:"팔도 판매처 제품컷", posterFit:"contain",
     tone:"#B03050",
     taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -5034,6 +5054,8 @@ const RAMEN = [
   {
     id:"kkodeul-kim-bibim", name:{ko:"꼬들김 비빔면",en:"Kkodeul Gim Bibimmyeon"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"mix", formats:["bag"],
+    posterUrl:"images/kkodeul-kim-bibim.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#2A3A2A",
     taste:{heat: 2, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -5051,6 +5073,8 @@ const RAMEN = [
   {
     id:"teumsae-curry", name:{ko:"틈새라면 매운카레",en:"Teumsae Spicy Curry"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/teumsae-curry.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#C8862A",
     taste:{heat: 4, salt: 4, savor: 4, nutty: 3, sweet: 3, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -5068,6 +5092,8 @@ const RAMEN = [
   {
     id:"teumsae-jjajang", name:{ko:"틈새라면 매운짜장",en:"Teumsae Spicy Jjajang"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"jjajang", formats:["bag"],
+    posterUrl:"images/teumsae-jjajang.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#3A2A1E",
     taste:{heat: 4, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -5142,6 +5168,8 @@ const RAMEN = [
   {
     id:"gs-ghwahchun-samseon-jjamppong", name:{ko:"공화춘 삼선짬뽕",en:"Gonghwachun Samseon Jjamppong"}, brand:{ko:"GS25",en:"GS25"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/gs-ghwahchun-samseon-jjamppong.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#B03A24",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
     price:{bag:null, cup:null},
@@ -5178,6 +5206,8 @@ const RAMEN = [
   {
     id:"foody-black-jjajang-cup", name:{ko:"푸디버디 까망 짜장면 컵",en:"Foody Buddy Black Jjajang Cup"}, brand:{ko:"하림",en:"Harim"},
     cat:"jjajang", formats:["cup"],
+    posterUrl:"images/foody-black-jjajang-cup.jpg",
+    posterFrom:"판매처 제품컷", posterFit:"contain",
     tone:"#221A14",
     taste:{heat: 1, salt: 4, savor: 5, nutty: 4, sweet: 4, body: 4, noodle: 4, arom: 2},
     price:{bag:null, cup:null},
@@ -5351,8 +5381,8 @@ const RAMEN = [
     taste:{heat:3, salt:4, savor:4, nutty:4, sweet:2, body:4, noodle:4, arom:3},
     price:{bag:null, cup:1780},
     releasedAt:"2026-05",
-    desc:{ko:"삼양1963 라인의 큰컵. 우지(호주산 7.05%)와 팜유를 섞은 골든블렌드 오일로 튀긴 면에 대파·무·청양고추로 낸 파개장 국물을 부은 해장형 컵라면이다. 115g 475kcal, 컬리·롯데마트 1,780원·CU 1,950원.",
-          en:"The big cup of the Samyang 1963 line: noodles fried in a golden blend of beef tallow (7.05%, Australian) and palm oil, in a pagaejang broth of scallion, radish and green chili — a hangover-style cup. 115 g, 475 kcal; ₩1,780 on Kurly and at Lotte Mart, ₩1,950 at CU."},
+    desc:{ko:"삼양1963 라인의 큰컵. 우지(호주산 7.05%)와 팜유를 섞은 골든블렌드 오일로 튀긴 면에 대파·무·청양고추로 낸 파개장 국물을 부은 해장형 컵라면이다. 115g 475kcal·나트륨 1,890mg, 컬리·롯데마트 1,780원·CU 1,950원.",
+          en:"The big cup of the Samyang 1963 line: noodles fried in a golden blend of beef tallow (7.05%, Australian) and palm oil, in a pagaejang broth of scallion, radish and green chili — a hangover-style cup. 115 g, 475 kcal, 1,890 mg sodium; ₩1,780 on Kurly and at Lotte Mart, ₩1,950 at CU."},
     points:{
       ko:["우지 7.05% 골든블렌드로 튀긴 고소한 면","대파·무·청양고추의 얼큰한 파개장 국물","115g 475kcal 큰컵"],
       en:["Noodles fried in the 7.05% beef-tallow golden blend","A hot pagaejang broth of scallion, radish and green chili","A 115 g, 475 kcal big cup"]},
@@ -5613,6 +5643,176 @@ const RAMEN = [
       {u:"숙취엔라면", s:4, sp:5, t:{ko:"다음 날 아침에 국물까지 먹었어요.",en:"I drank the broth the morning after."}},
       {u:"맵찔이", s:3, sp:4, t:{ko:"맛은 좋은데 저한테는 너무 매워요.",en:"Tastes great, too hot for me."}}]
   },
+  {
+    id:"paldo-kkokomyeon-wangcup", name:{ko:"꼬꼬면 왕컵",en:"Kkokkomyeon King Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/paldo-kkokomyeon-wangcup.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#F2C51D",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:2},
+    price:{bag:null, cup:null},
+    desc:{ko:"닭 육수로 낸 담백한 꼬꼬면 국물을 왕컵에 담았다. 매운맛은 거의 없고 닭 국물의 구수함과 후추 향이 중심이다. 105g 455kcal·나트륨 1,610mg.",
+          en:"Kkokkomyeon's clean chicken broth in a king cup: barely any heat, all savoury chicken and pepper. 105 g, 455 kcal, 1,610 mg sodium."},
+    points:{
+      ko:["닭 육수와 후추 향의 담백한 국물","매운맛이 거의 없어 부담 없이 먹는다","105g 왕컵, 455kcal·나트륨 1,610mg"],
+      en:["Clean chicken-and-pepper broth","Almost no heat — an easy bowl","105 g king cup: 455 kcal, 1,610 mg sodium"]},
+    reviews:[
+      {u:"순한맛파", s:5, sp:1, t:{ko:"닭 국물이 진짜 닭 국물이에요. 매운 거 못 먹어도 이건 먹어요.",en:"The chicken broth actually tastes like chicken; even I can eat this."}},
+      {u:"숙취엔라면", s:4, sp:1, t:{ko:"해장으로 부드러워요. 후추 향이 좋아요.",en:"Gentle enough for a hangover; the pepper note is nice."}},
+      {u:"매운맛연구소", s:3, sp:1, t:{ko:"맛은 깔끔한데 저는 좀 심심해요.",en:"Clean, but a bit plain for me."}}]
+  },
+  {
+    id:"paldo-jjajangmyeon", name:{ko:"팔도짜장면",en:"Paldo Jjajangmyeon"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"jjajang", formats:["bag"],
+    posterUrl:"images/paldo-jjajangmyeon.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#5B3A24",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:3, body:4, noodle:4, arom:3},
+    price:{bag:null, cup:null},
+    desc:{ko:"팔도의 오래된 짜장 봉지면. 203g 한 봉지에 면과 춘장 소스가 넉넉히 들어 담백하고 구수한 짜장 맛을 낸다. 203g 595kcal·나트륨 1,250mg으로 짜장 중 나트륨은 낮은 편이다.",
+          en:"Paldo's long-running jjajang bag: a generous 203 g pack of noodles and chunjang sauce, savoury rather than sweet. 595 kcal, 1,250 mg sodium — low for jjajang."},
+    points:{
+      ko:["203g 한 봉지의 넉넉한 양","춘장의 구수함이 앞서는 담백한 짜장","595kcal·나트륨 1,250mg"],
+      en:["A generous 203 g pack","Savoury chunjang rather than sweet","595 kcal, 1,250 mg sodium"]},
+    reviews:[
+      {u:"짜장파", s:4, sp:1, t:{ko:"옛날 짜장면 맛이에요. 양이 많아서 좋아요.",en:"Tastes like old-school jjajangmyeon, and there is plenty of it."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"계란 올리고 밥 말아 먹으면 두 끼예요.",en:"An egg on top and rice after — that is two meals."}},
+      {u:"맵찔이", s:4, sp:1, t:{ko:"달지 않고 짭짤한 짜장이라 좋아요.",en:"Not sweet — a savoury jjajang, which I prefer."}}]
+  },
+  {
+    id:"paldo-namja-cup", name:{ko:"남자라면컵",en:"Namja Ramyun Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/paldo-namja-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#1C2A4A",
+    taste:{heat:4, salt:5, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{bag:null, cup:null},
+    desc:{ko:"남자라면의 진한 고추 국물을 컵으로 옮겼다. 짠맛과 매운맛이 앞에 서는 굵직한 맛으로, 440kcal·나트륨 1,840mg이다.",
+          en:"Namja Ramyun's heavy chili broth in a cup: salt and heat up front, a blunt, big-flavoured bowl at 440 kcal and 1,840 mg sodium."},
+    points:{
+      ko:["짠맛·매운맛이 앞서는 굵직한 국물","440kcal·나트륨 1,840mg","봉지 남자라면의 컵 버전"],
+      en:["Salt and heat lead — a blunt, big broth","440 kcal, 1,840 mg sodium","The cup version of bag Namja Ramyun"]},
+    reviews:[
+      {u:"국물파", s:4, sp:4, t:{ko:"봉지보다 국물이 더 짜고 진해요. 해장에 좋아요.",en:"Saltier and deeper than the bag; good for a hangover."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"옛날 라면 맛 그대로예요. 요즘 라면보다 투박해요.",en:"Exactly the old-school taste — rougher than modern ramyun."}},
+      {u:"맵찔이", s:3, sp:4, t:{ko:"맵고 짜서 물을 꼭 더 넣어야 해요.",en:"Hot and salty — you really need extra water."}}]
+  },
+  {
+    id:"paldo-bibimmyeon-cup", name:{ko:"팔도 비빔면컵",en:"Paldo Bibimmyeon Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"mix", formats:["cup"],
+    posterUrl:"images/paldo-bibimmyeon-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#2E6FB7",
+    taste:{heat:3, salt:3, savor:3, nutty:2, sweet:4, body:2, noodle:3, arom:3},
+    price:{bag:null, cup:null},
+    desc:{ko:"팔도비빔면의 새콤달콤한 양념을 컵에 담았다. 물을 버리고 비벼 먹는 115g 컵으로, 465kcal·나트륨 1,190mg이다.",
+          en:"Paldo Bibimmyeon's sweet-sour sauce in a cup: drain and toss, 115 g, 465 kcal, 1,190 mg sodium."},
+    points:{
+      ko:["새콤달콤한 팔도비빔면 양념 그대로","물 버리고 비비는 115g 컵","465kcal·나트륨 1,190mg"],
+      en:["The same sweet-sour bibimmyeon sauce","A 115 g drain-and-toss cup","465 kcal, 1,190 mg sodium"]},
+    reviews:[
+      {u:"비빔면덕후", s:5, sp:3, t:{ko:"봉지랑 맛이 똑같아요. 컵이라 더 편해요.",en:"Tastes exactly like the bag, only easier."}},
+      {u:"여름엔비빔", s:4, sp:3, t:{ko:"찬물에 헹구면 더 쫄깃해요. 양은 조금 적어요.",en:"Rinse in cold water for more bite; the portion is small."}},
+      {u:"맵찔이", s:4, sp:2, t:{ko:"달아서 먹기 편해요. 매운맛은 거의 없어요.",en:"Sweet and easy; barely any heat."}}]
+  },
+  {
+    id:"noodlefit-jjapaguri", name:{ko:"누들핏 짜파구리맛",en:"Noodlefit Jjapaguri"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/noodlefit-jjapaguri-cup.jpg",
+    posterFrom:"농심몰", posterFit:"contain", tone:"#3E7C2E",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:2, arom:3},
+    price:{bag:null, cup:1650},
+    desc:{ko:"농심 누들핏 라인의 짜파구리맛. 짜장과 너구리 해물 맛을 한 컵에 겹친 41.5g 소용량으로, 135kcal·나트륨 578mg이다. 농심몰 낱개 1,650원.",
+          en:"The jjapaguri flavour of Nongshim's light Noodlefit line: jjajang layered with Neoguri's seafood note in a 41.5 g cup, 135 kcal and 578 mg sodium. ₩1,650 a cup on Nongshim Mall."},
+    points:{
+      ko:["짜장+너구리 해물 맛을 한 컵에","41.5g·135kcal·나트륨 578mg의 소용량","농심몰 낱개 1,650원"],
+      en:["Jjajang plus Neoguri seafood in one cup","A small 41.5 g cup: 135 kcal, 578 mg sodium","₩1,650 a cup on Nongshim Mall"]},
+    reviews:[
+      {u:"다이어터", s:4, sp:2, t:{ko:"135kcal라 밤에 먹어도 부담이 없어요.",en:"At 135 kcal it is a guilt-free late snack."}},
+      {u:"짜파구리팬", s:4, sp:2, t:{ko:"짜파구리 맛이 나요. 양은 진짜 적어요.",en:"It really tastes like jjapaguri — just a tiny portion."}},
+      {u:"국물파", s:3, sp:2, t:{ko:"국물이 없어서 아쉽지만 맛은 좋아요.",en:"I miss the broth, but the flavour is good."}}]
+  },
+  {
+    id:"harim-yangpun-kimchi", name:{ko:"양푼 김치찌개면",en:"Yangpun Kimchi-jjigae Myeon"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"images/harim-yangpun-kimchi.jpg",
+    posterFrom:"하림 판매처 제품컷", posterFit:"contain", tone:"#B0231C",
+    taste:{heat:3, salt:5, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{bag:840, cup:null},
+    desc:{ko:"진한 돼지 김치찌개를 그대로 옮긴 하림 양푼 라인. 봉지 112g 480kcal·나트륨 1,630mg, 컵 102g 460kcal·나트륨 1,570mg으로 김치와 돼지고기 기름의 구수함이 진하다.",
+          en:"Harim's Yangpun line, built on a thick pork kimchi-jjigae: 112 g bag at 480 kcal and 1,630 mg sodium, 102 g cup at 460 kcal and 1,570 mg. Deep kimchi tang and pork fat."},
+    points:{
+      ko:["돼지고기 김치찌개를 옮긴 진한 국물","봉지 112g·480kcal, 컵 102g·460kcal","김치 산미와 돼지기름의 구수함"],
+      en:["A thick pork kimchi-jjigae broth","112 g bag, 480 kcal; 102 g cup, 460 kcal","Kimchi tang with pork-fat savour"]},
+    reviews:[
+      {u:"김치찌개파", s:5, sp:3, t:{ko:"김치찌개에 라면 넣은 맛이에요. 돼지기름이 진해요.",en:"Tastes like ramyun dropped into kimchi-jjigae — the pork fat is rich."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"봉지로 끓이고 밥 말면 두 끼예요. 짭짤해요.",en:"Boil the bag, add rice, and that is two meals. Quite salty."}},
+      {u:"맵찔이", s:3, sp:3, t:{ko:"맵지는 않은데 짠맛이 세서 물을 더 넣었어요.",en:"Not hot, but salty enough that I added water."}}]
+  },
+  {
+    id:"cupnoodle-jjajang", name:{ko:"컵누들 짜장맛",en:"Cup Noodle Jjajang"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"jjajang", formats:["cup"],
+    posterUrl:"images/cupnoodle-jjajang.jpg",
+    posterFrom:"오뚜기 판매처 제품컷", posterFit:"contain", tone:"#E8C21A",
+    taste:{heat:1, salt:3, savor:3, nutty:2, sweet:2, body:2, noodle:3, arom:2},
+    price:{bag:null, cup:null},
+    desc:{ko:"컵누들 라인의 짜장맛. 당면에 춘장 소스를 비벼 먹는 40.5g 소컵으로, 170kcal에 나트륨도 낮은 편이다. 가볍게 짜장이 당길 때 쓰는 컵.",
+          en:"The jjajang flavour of Cup Noodle: glass noodles tossed in chunjang sauce, 40.5 g and 170 kcal, with low sodium. A light jjajang fix."},
+    points:{
+      ko:["당면에 춘장 소스를 비비는 40.5g 소컵","170kcal로 가볍다","매운맛이 거의 없는 순한 짜장"],
+      en:["40.5 g cup of glass noodles in chunjang","Only 170 kcal","Almost no heat — a mild jjajang"]},
+    reviews:[
+      {u:"다이어터", s:4, sp:1, t:{ko:"170kcal인데 짜장 맛이 나서 좋아요.",en:"170 kcal and it still tastes like jjajang."}},
+      {u:"컵누들러", s:4, sp:1, t:{ko:"당면이라 금방 불어요. 양은 적어요.",en:"Glass noodles soften fast; the portion is small."}},
+      {u:"맵찔이", s:4, sp:1, t:{ko:"순하고 달지 않아서 먹기 편해요.",en:"Mild and not sweet — easy to eat."}}]
+  },
+  {
+    id:"nobrand-jjajang-hangeureut", name:{ko:"노브랜드 짜장한그릇",en:"No Brand Jjajang Hangreut"}, brand:{ko:"이마트 노브랜드",en:"E-mart No Brand"},
+    cat:"jjajang", formats:["bag"],
+    posterUrl:"images/nobrand-jjajang-hangeureut.jpg",
+    posterFrom:"노브랜드 판매처 제품컷", posterFit:"contain", tone:"#8A1E1E",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:3},
+    price:{bag:566, cup:null},
+    desc:{ko:"이마트 PB 노브랜드의 짜장 봉지면. 진한 춘장 소스와 밥에 비벼 먹기 좋은 진한 맛으로, 115g 475kcal이다. 5개입 2,830원(봉당 566원)에 판다.",
+          en:"E-mart's No Brand jjajang bag: a thick chunjang sauce made to go over rice, 115 g and 475 kcal. Sold as a five-pack for ₩2,830 (₩566 each)."},
+    points:{
+      ko:["진한 춘장 소스의 짜장한그릇","115g·475kcal, 5개입 2,830원","밥에 비벼 먹기 좋은 진한 맛"],
+      en:["A thick chunjang jjajang","115 g, 475 kcal; ₩2,830 for five","Rich enough to toss with rice"]},
+    reviews:[
+      {u:"가성비파", s:5, sp:1, t:{ko:"봉당 566원인데 맛이 좋아요. 밥 비벼 먹으면 최고.",en:"₩566 a pack and it tastes good — great over rice."}},
+      {u:"자취요리사", s:4, sp:1, t:{ko:"소스가 진해서 양념이 모자라지 않아요.",en:"The sauce is thick enough that you never run short."}},
+      {u:"짜장파", s:3, sp:1, t:{ko:"조금 짜요. 물 조절이 중요해요.",en:"A little salty — watch the water."}}]
+  },
+  {
+    id:"nobrand-haemul-hangeureut", name:{ko:"노브랜드 라면한그릇 해물맛",en:"No Brand Ramyun Hangreut Seafood"}, brand:{ko:"이마트 노브랜드",en:"E-mart No Brand"},
+    cat:"soup", formats:["bag"],
+    posterUrl:"images/nobrand-haemul-hangeureut.jpg",
+    posterFrom:"노브랜드 판매처 제품컷", posterFit:"contain", tone:"#E8501E",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{bag:566, cup:null},
+    desc:{ko:"이마트 PB 노브랜드의 건면 해물 라면. 94g 340kcal로 가볍고, 해물 국물에 건면 특유의 담백함이 살아 있다. 5개입 2,830원(봉당 566원).",
+          en:"No Brand's air-dried seafood ramyun: light at 94 g and 340 kcal, with a clean seafood broth over dried noodles. ₩2,830 for five (₩566 each)."},
+    points:{
+      ko:["건면이라 담백하고 부담이 적다","94g·340kcal의 가벼운 한 봉지","5개입 2,830원(봉당 566원)"],
+      en:["Air-dried noodles — light and clean","94 g, 340 kcal a pack","₩2,830 for five (₩566 each)"]},
+    reviews:[
+      {u:"가성비파", s:4, sp:2, t:{ko:"건면이라 국물이 깔끔해요. 가격도 좋아요.",en:"Dried noodles keep the broth clean, and the price is right."}},
+      {u:"다이어터", s:4, sp:2, t:{ko:"340kcal이라 야식으로 부담 없어요.",en:"340 kcal makes it an easy late-night bowl."}},
+      {u:"해물파", s:3, sp:2, t:{ko:"해물 향은 은은해요. 건더기는 적어요.",en:"The seafood note is subtle; not many toppings."}}]
+  },
+  {
+    id:"nobrand-wanmyeongak-jjamppong", name:{ko:"노브랜드 완면각 짬뽕",en:"No Brand Wanmyeongak Jjamppong"}, brand:{ko:"이마트 노브랜드",en:"E-mart No Brand"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/nobrand-wanmyeongak-jjamppong.jpg",
+    posterFrom:"노브랜드 판매처 제품컷", posterFit:"contain", tone:"#C8391F",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:4},
+    price:{bag:null, cup:970},
+    desc:{ko:"이마트 PB 노브랜드의 완면각 짬뽕. 얼큰한 해물 짬뽕 국물에 넓적한 완면각 면을 쓴 105g 컵으로, 410kcal·나트륨 1,890mg이다. 에누리 최저가 970원.",
+          en:"No Brand's Wanmyeongak jjamppong: a hot seafood jjamppong broth with wide wanmyeongak noodles in a 105 g cup, 410 kcal and 1,890 mg sodium; from ₩970 online."},
+    points:{
+      ko:["얼큰한 해물 짬뽕 국물","넓적한 완면각 면","105g·410kcal·나트륨 1,890mg, 970원"],
+      en:["A hot seafood jjamppong broth","Wide wanmyeongak noodles","105 g, 410 kcal, 1,890 mg sodium, from ₩970"]},
+    reviews:[
+      {u:"가성비파", s:4, sp:3, t:{ko:"970원인데 짬뽕 국물이 진해요. 면도 넓적해요.",en:"₩970 and the jjamppong broth is deep; the noodles are wide."}},
+      {u:"해물파", s:4, sp:3, t:{ko:"해물 건더기는 적지만 국물 맛은 좋아요.",en:"Few toppings, but the broth tastes right."}},
+      {u:"맵찔이", s:3, sp:3, t:{ko:"칼칼한데 많이 맵지는 않아요.",en:"It has a kick but is not too hot."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -5726,6 +5926,20 @@ const S = {
   cmpRowReview:["리뷰","Reviews"],
   cmpNone:["확인된 값 없음","Not listed"],
   cmpClose:["닫기","Close"],
+  /* v23: 내 취향 요약 */
+  tasteBtn:["내 취향 요약","My taste"],
+  tasteTitle:["내 라면 취향 요약","My ramen taste"],
+  tasteNeed:["먹어봤어요·찜한 라면이 3종 이상 쌓이면 취향을 요약해 드려요.","Mark at least three bowls as eaten or saved and I can summarise your taste."],
+  tasteBased:["{n}종 기준","from {n} bowls"],
+  tasteBrand:["가장 많이 고른 제조사","Most-picked brand"],
+  tasteForm:["자주 먹는 형태","Usual format"],
+  tasteHeat:["평균 맵기","Average heat"],
+  tasteKcal:["평균 칼로리","Average calories"],
+  tasteFlavor:["입맛의 중심","Flavour centre"],
+  tasteRec:["이런 라면 어때요","Try these next"],
+  tasteRecSub:["아직 안 먹어본 것 중 취향에 가까운 순","Closest to your taste among ones you have not marked"],
+  tasteNone:["확인된 값 없음","Not listed"],
+  tasteEmpty:["아직 요약할 기록이 없어요","Nothing recorded yet"],
   pkTitle:["오늘 뭐 먹지?","What should I eat today?"],
   pkSub:["먹던 것만 고르지 않도록 조건을 걸고 한 봉지 뽑아 드려요.",
     "Set a few conditions and draw a bowl you would not usually pick."],
@@ -8918,7 +9132,8 @@ function renderCollect() {
   const pct = total ? Math.round(done / total * 100) : 0;
   el.collect.innerHTML = '<div class="c-line"><span class="c-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
     '<span class="c-txt">' + esc(t("collectLine").replace("{done}", done).replace("{total}", total).replace("{pct}", pct)) + '</span>' +
-    (saved ? '<span class="c-fav" aria-live="polite">' + esc(t("favLine").replace("{n}", saved)) + '</span>' : '') + '</div>';
+    (saved ? '<span class="c-fav" aria-live="polite">' + esc(t("favLine").replace("{n}", saved)) + '</span>' : '') +
+    '<button class="t-btn" type="button" data-taste="1">' + esc(t("tasteBtn")) + '</button></div>';
 }
 function renderRankChips() {
   if (!el.rankChips) return;
@@ -10296,6 +10511,113 @@ function openCmpModal() {
   cmpModalEl().classList.add("open");
 }
 
+/* ---------- 내 라면 취향 요약 (v23) ----------
+   먹어봤어요(EAT)·찜(FAV)에 남긴 기록만 모아 제조사·형태·평균 맵기·평균 칼로리·
+   입맛의 중심 축을 내고, 아직 표시하지 않은 라면 중 취향 벡터에 가까운 3종을 권한다. */
+function tasteIds() {
+  const out = [];
+  RAMEN.forEach(r => { if (EAT[r.id] || FAV[r.id]) out.push(r.id); });
+  return out;
+}
+function tasteStats() {
+  const ids = tasteIds();
+  const items = ids.map(find).filter(Boolean);
+  if (items.length < 3) return null;
+  const brandN = {}, formN = {bag:0, cup:0};
+  let heat = 0, kcal = 0, kcalN = 0;
+  const vec = {};
+  AXES.forEach(a => { vec[a.k] = 0; });
+  items.forEach(it => {
+    brandN[it.brand.ko] = (brandN[it.brand.ko] || 0) + 1;
+    (it.formats || []).forEach(f => { if (formN[f] !== undefined) formN[f]++; });
+    heat += it.taste.heat || 0;
+    const n = nutriOf(it);
+    if (n && n.kcal) { kcal += n.kcal; kcalN++; }
+    AXES.forEach(a => { vec[a.k] += (it.taste[a.k] || 0); });
+  });
+  const brand = Object.keys(brandN).sort((a, b) => brandN[b] - brandN[a] || a.localeCompare(b, "ko"))[0];
+  const form = formN.cup > formN.bag ? "cup" : "bag";
+  let topAxis = AXES[0], topVal = -1;
+  AXES.forEach(a => { const v = vec[a.k] / items.length; if (v > topVal) { topVal = v; topAxis = a; } });
+  const seen = {};
+  ids.forEach(id => { seen[id] = 1; });
+  const recs = RAMEN.filter(r => !seen[r.id])
+    .map(r => {
+      let d = 0;
+      AXES.forEach(a => { const df = (r.taste[a.k] || 0) - vec[a.k] / items.length; d += df * df; });
+      if (r.brand.ko === brand) d -= 0.7;
+      return { r:r, d:d };
+    })
+    .sort((x, y) => x.d - y.d)
+    .slice(0, 3)
+    .map(x => x.r);
+  return { n:items.length, brand:brand, form:form, heat:heat / items.length,
+           kcal: kcalN ? Math.round(kcal / kcalN) : null, axis:topAxis, recs:recs };
+}
+function tasteModalEl() {
+  let d = document.getElementById("tasteModal");
+  if (!d) {
+    d = document.createElement("div");
+    d.id = "tasteModal";
+    if (d.setAttribute) d.setAttribute("id", "tasteModal");
+    d.className = "cmp-modal";
+    if (d.setAttribute) d.setAttribute("class", "cmp-modal");
+    d.innerHTML = '<div class="cmp-card taste-card" role="dialog" aria-modal="true"></div>';
+    d.addEventListener("click", e => {
+      const rec = e.target.closest("[data-trec]");
+      if (rec) {
+        e.stopPropagation();
+        closeTasteModal();
+        openDetail(rec.dataset.trec);
+        return;
+      }
+      if (e.target === d || e.target.closest("[data-tasteclose]")) closeTasteModal();
+    });
+    document.body.appendChild(d);
+  }
+  return d;
+}
+function closeTasteModal() {
+  const d = document.getElementById("tasteModal");
+  if (d) d.classList.remove("open");
+}
+function axisLabel(a) {
+  return (a && a.n && a.n[ui.lang]) ? a.n[ui.lang] : (a ? a.n.en : "");
+}
+function openTaste() {
+  const s = tasteStats();
+  const card = tasteModalEl().querySelector(".taste-card");
+  if (!s) {
+    card.innerHTML = '<div class="cmp-head"><h3>' + esc(t("tasteTitle")) + '</h3>' +
+      '<button class="cmp-close" type="button" data-tasteclose="1" aria-label="' + esc(t("cmpClose")) + '">✕</button></div>' +
+      '<p class="taste-empty">' + esc(t("tasteNeed")) + '</p>';
+    tasteModalEl().classList.add("open");
+    return;
+  }
+  const na = '<span class="cmp-na">' + esc(t("tasteNone")) + '</span>';
+  const tiles = [
+    ['tasteBrand', esc(nm({ko:s.brand, en:(RAMEN.filter(r => r.brand.ko === s.brand)[0] || {brand:{en:s.brand}}).brand.en}))],
+    ['tasteForm', esc(t(s.form === "cup" ? "fmtCup" : "fmtBag"))],
+    ['tasteHeat', '<span class="heats">' + flames(Math.round(s.heat)) + '</span> <small>' + fm(s.heat) + '/5</small>'],
+    ['tasteKcal', s.kcal ? s.kcal + " kcal" : na],
+    ['tasteFlavor', esc(axisLabel(s.axis))]
+  ].map(x => '<div class="t-tile"><b>' + esc(t(x[0])) + '</b><span>' + x[1] + '</span></div>').join("");
+  const recCards = s.recs.map(r =>
+    '<button class="t-rec" type="button" data-trec="' + r.id + '">' +
+    '<span class="t-rec-shot">' + posterHTML(r, {cls:"t-rec-poster"}) + '</span>' +
+    '<span class="t-rec-name">' + esc(nm(r.name)) + '</span>' +
+    '<span class="t-rec-brand">' + esc(nm(r.brand)) + '</span>' +
+    '<span class="t-rec-heat"><span class="heats">' + flames(r.taste.heat) + '</span></span></button>').join("");
+  card.innerHTML =
+    '<div class="cmp-head"><h3>' + esc(t("tasteTitle")) + '</h3>' +
+    '<button class="cmp-close" type="button" data-tasteclose="1" aria-label="' + esc(t("cmpClose")) + '">✕</button></div>' +
+    '<p class="taste-based">' + esc(t("tasteBased").replace("{n}", s.n)) + '</p>' +
+    '<div class="t-grid">' + tiles + '</div>' +
+    '<div class="t-rec-head"><b>' + esc(t("tasteRec")) + '</b><span>' + esc(t("tasteRecSub")) + '</span></div>' +
+    '<div class="t-recs">' + recCards + '</div>';
+  tasteModalEl().classList.add("open");
+}
+
 /* ---------- events ---------- */
 function wire() {
   document.addEventListener("click", e => {
@@ -10310,6 +10632,9 @@ function wire() {
     }
     const langBtn = e.target.closest("[data-lang]");
     if (langBtn) { setLang(langBtn.dataset.lang); return; }
+
+    const tasteBtn = e.target.closest("[data-taste]");
+    if (tasteBtn) { openTaste(); return; }
 
     const ctryBtn = e.target.closest("[data-ctry]");
     if (ctryBtn) { setRankCountry(ctryBtn.dataset.ctry); return; }

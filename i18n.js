@@ -431,6 +431,19 @@ window.RAMEN_I18N = {
     cmpRowReview: {"zh": "评论", "ja": "レビュー", "th": "รีวิว", "vi": "Đánh giá", "es": "Reseñas"},
     cmpNone: {"zh": "暂无数据", "ja": "データなし", "th": "ไม่มีข้อมูล", "vi": "Chưa có", "es": "Sin dato"},
     cmpClose: {"zh": "关闭", "ja": "閉じる", "th": "ปิด", "vi": "Đóng", "es": "Cerrar"},
+    tasteBtn:   {zh:"我的口味总结", ja:"好みのまとめ", th:"สรุปรสนิยมของฉัน", vi:"Tóm tắt khẩu vị", es:"Mi gusto"},
+    tasteTitle: {zh:"我的拉面口味", ja:"私のラーメンの好み", th:"รสนิยมราเมนของฉัน", vi:"Khẩu vị ramen của tôi", es:"Mi gusto en ramen"},
+    tasteNeed:  {zh:"把三种以上拉面标记为吃过或收藏后，就能总结口味。", ja:"食べた・保存済みを3種以上にすると好みをまとめます。", th:"ทำเครื่องหมายกินแล้วหรือบันทึกไว้ 3 อย่างขึ้นไป แล้วจะสรุปให้", vi:"Đánh dấu ít nhất ba loại đã ăn hoặc đã lưu để xem tóm tắt.", es:"Marca al menos tres como probadas o guardadas y verás tu resumen."},
+    tasteBased: {zh:"基于 {n} 种", ja:"{n}種から", th:"จาก {n} อย่าง", vi:"Từ {n} loại", es:"Con {n} tipos"},
+    tasteBrand: {zh:"最常选的品牌", ja:"よく選ぶメーカー", th:"แบรนด์ที่เลือกบ่อย", vi:"Hãng chọn nhiều nhất", es:"Marca favorita"},
+    tasteForm:  {zh:"常吃的形态", ja:"よく食べる形態", th:"รูปแบบที่กินบ่อย", vi:"Dạng thường ăn", es:"Formato habitual"},
+    tasteHeat:  {zh:"平均辣度", ja:"平均の辛さ", th:"ความเผ็ดเฉลี่ย", vi:"Độ cay trung bình", es:"Picante medio"},
+    tasteKcal:  {zh:"平均热量", ja:"平均カロリー", th:"แคลอรีเฉลี่ย", vi:"Calo trung bình", es:"Calorías medias"},
+    tasteFlavor:{zh:"口味重点", ja:"味の中心", th:"จุดเด่นของรส", vi:"Tâm vị", es:"Centro de sabor"},
+    tasteRec:   {zh:"试试这些", ja:"次はこれ", th:"ลองพวกนี้", vi:"Thử những loại này", es:"Prueba estos"},
+    tasteRecSub:{zh:"在还没标记的拉面中最接近你的口味", ja:"まだ記録していない中で好みに近い順", th:"ใกล้รสนิยมคุณที่สุดในรายการที่ยังไม่บันทึก", vi:"Gần khẩu vị bạn nhất trong số chưa đánh dấu", es:"Los más cercanos a tu gusto entre los no marcados"},
+    tasteNone:  {zh:"暂无数据", ja:"データなし", th:"ไม่มีข้อมูล", vi:"Chưa có dữ liệu", es:"Sin datos"},
+    tasteEmpty: {zh:"还没有可以总结的记录", ja:"まだまとめる記録がありません", th:"ยังไม่มีข้อมูลให้สรุป", vi:"Chưa có gì để tóm tắt", es:"Aún no hay nada que resumir"},
     pkTitle:    {zh:"今天吃什么？", ja:"今日は何にする？", th:"วันนี้กินอะไรดี", vi:"Hôm nay ăn gì?", es:"¿Qué como hoy?"},
     pkSub:      {zh:"定几个条件，抽一款平时不会拿的。", ja:"条件を決めて、いつもと違う一杯を引いてみましょう。", th:"ตั้งเงื่อนไขแล้วสุ่มซองที่ไม่ค่อยหยิบ", vi:"Đặt vài điều kiện rồi bốc gói bạn thường không chọn.", es:"Pon condiciones y saca uno que no elegirías."},
     pkFormat:   {zh:"包装", ja:"形態", th:"รูปแบบ", vi:"Loại", es:"Formato"},
@@ -716,7 +729,17 @@ window.RAMEN_I18N = {
     "tanggle-garlic-bag":{zh:"Tanggle 蒜香油 蛋白意面", ja:"タングル ガーリックオイル プロテインパスタ", th:"ทังเกิล พาสต้าโปรตีน น้ำมันกระเทียม", vi:"Tanggle mì protein dầu tỏi", es:"Tanggle pasta proteica aceite de ajo"},
     "tanggle-basil-bigcup":{zh:"Tanggle 罗勒番茄 蛋白意面 大杯", ja:"タングル バジルトマト プロテインパスタ 大カップ", th:"ทังเกิล พาสต้าโปรตีน มะเขือเทศโหระพา ถ้วยใหญ่", vi:"Tanggle mì protein cà chua húng quế cốc lớn", es:"Tanggle pasta proteica tomate y albahaca vaso grande"},
     "pulmuone-jjajang-gochu":{zh:"烘焙炸酱面 辣椒油", ja:"ロースティングジャジャン麺 唐辛子油", th:"บะหมี่จาจังคั่ว น้ำมันพริก", vi:"Mì jjajang rang dầu ớt", es:"Fideos jjajang tostados aceite de chile"},
-    "pulmuone-seoul-jjajang":{zh:"烘焙首尔炸酱面", ja:"ロースティングソウルジャジャン", th:"จาจังโซลคั่ว", vi:"Jjajang Seoul rang", es:"Jjajang Seúl tostado"}
+    "pulmuone-seoul-jjajang":{zh:"烘焙首尔炸酱面", ja:"ロースティングソウルジャジャン", th:"จาจังโซลคั่ว", vi:"Jjajang Seoul rang", es:"Jjajang Seúl tostado"},
+    "paldo-kkokomyeon-wangcup":{zh:"꼬꼬面 大杯", ja:"ココ麺 王カップ", th:"คโคคเมียน ถ้วยใหญ่", vi:"Kkokkomyeon cốc lớn", es:"Kkokkomyeon vaso grande"},
+    "paldo-jjajangmyeon":{zh:"八道炸酱面", ja:"パルドジャジャン麺", th:"พัลโด จาจังเมียน", vi:"Paldo jjajangmyeon", es:"Paldo jjajangmyeon"},
+    "paldo-namja-cup":{zh:"男子拉面 杯", ja:"ナムジャラーメン カップ", th:"นัมจาราเมน ถ้วย", vi:"Namja Ramyun cốc", es:"Namja Ramyun vaso"},
+    "paldo-bibimmyeon-cup":{zh:"八道拌面 杯", ja:"パルドビビン麺 カップ", th:"พัลโด บิบิมเมียน ถ้วย", vi:"Paldo bibimmyeon cốc", es:"Paldo bibimmyeon vaso"},
+    "noodlefit-jjapaguri":{zh:"Noodlefit 炸酱浣熊味", ja:"ヌードルフィット チャパグリ味", th:"นูดเดิลฟิต รสจาพากูรี", vi:"Noodlefit vị jjapaguri", es:"Noodlefit sabor jjapaguri"},
+    "harim-yangpun-kimchi":{zh:"Harim 大盆泡菜汤面", ja:"ハリム ヤンプン キムチチゲ麺", th:"ฮาริม ยางพุน คิมจิจีแก", vi:"Harim yangpun kimchi-jjigae", es:"Harim yangpun kimchi-jjigae"},
+    "cupnoodle-jjajang":{zh:"杯面 炸酱味", ja:"カップヌードル ジャジャン味", th:"คัพนูดเดิล รสจาจัง", vi:"Cup Noodle vị jjajang", es:"Cup Noodle sabor jjajang"},
+    "nobrand-jjajang-hangeureut":{zh:"No Brand 炸酱一碗", ja:"ノーブランド ジャジャン一杯", th:"โนแบรนด์ จาจังหนึ่งชาม", vi:"No Brand jjajang một bát", es:"No Brand jjajang un bol"},
+    "nobrand-haemul-hangeureut":{zh:"No Brand 海鲜一碗", ja:"ノーブランド 海鮮一杯", th:"โนแบรนด์ ซีฟู้ดหนึ่งชาม", vi:"No Brand hải sản một bát", es:"No Brand marisco un bol"},
+    "nobrand-wanmyeongak-jjamppong":{zh:"No Brand 完面角 炒码面", ja:"ノーブランド ワンミョンガク チャンポン", th:"โนแบรนด์ วันมยองนัก จัมปง", vi:"No Brand jjamppong wanmyeongak", es:"No Brand jjamppong wanmyeongak"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -731,6 +754,7 @@ window.RAMEN_I18N = {
     "CU": {zh:"CU", ja:"CU", th:"CU", vi:"CU", es:"CU"},
     "이마트24": {zh:"易买得24", ja:"イーマート24", th:"อีมาร์ท24", vi:"Emart24", es:"Emart24"},
     "백제":   {zh:"百济", ja:"百済", th:"แบคเจ", vi:"Baekje", es:"Baekje"},
-    "더본코리아": {zh:"TheBorn Korea", ja:"ザ・ボンコリア", th:"เดอะบอนโคเรีย", vi:"TheBorn Korea", es:"TheBorn Korea"}
+    "더본코리아": {zh:"TheBorn Korea", ja:"ザ・ボンコリア", th:"เดอะบอนโคเรีย", vi:"TheBorn Korea", es:"TheBorn Korea"},
+    "이마트 노브랜드": {zh:"易买得 No Brand", ja:"イーマート No Brand", th:"อีมาร์ท โนแบรนด์", vi:"E-mart No Brand", es:"E-mart No Brand"}
   }
 };

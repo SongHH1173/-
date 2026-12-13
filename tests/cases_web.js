@@ -168,6 +168,24 @@
     need(html.indexOf("data-cmpclear") >= 0, "compare clear button missing");
   });
 
+  step("taste", function () {
+    /* 카드의 찜 버튼 3개를 눌러 취향 기록을 만들고, 요약 버튼이 뜨고 모달이 열리는지까지 본다.
+       모달 내부 채우기·문구는 DOM 셰임이 따라가지 못해 실제 브라우저에서 확인한다. */
+    var ids = ["shin", "jin-spicy", "buldak"], i;
+    for (i = 0; i < ids.length; i++) {
+      var b = q('[data-fav="' + ids[i] + '"]');
+      need(b, "fav button missing " + ids[i]);
+      document.dispatch("click", b);
+    }
+    need(String((q('[data-fav="shin"]') || {}).className).indexOf("on") >= 0, "fav not saved");
+    var btn = q('[data-taste="1"]');
+    need(btn, "taste button missing");
+    document.dispatch("click", btn);
+    var m = null, kids = (document.body && document.body.children) || [];
+    for (i = 0; i < kids.length; i++) if (String(kids[i].className).indexOf("cmp-modal") >= 0) m = kids[i];
+    need(m && String(m.className).indexOf("open") >= 0, "taste modal not open");
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);
