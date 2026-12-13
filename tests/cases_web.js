@@ -186,6 +186,78 @@
     need(m && String(m.className).indexOf("open") >= 0, "taste modal not open");
   });
 
+  step("priceBand", function () {
+    /* v24: 가격대 칩 4개(전체·1,000원 이하·1,000~1,500원·1,500원 초과).
+       셰임의 querySelectorAll은 하위 선택자를 못 다루므로 그리드 HTML 문자열로 센다. */
+    var chips = all("[data-pband]");
+    need(chips.length === 4, "price band chips " + chips.length);
+
+    function gridHtml() { return String(q("#grid").innerHTML); }
+    function cardCount() {
+      var s = gridHtml(), n = 0, i = 0;
+      while ((i = s.indexOf("data-open=", i)) >= 0) { n++; i += 10; }
+      return n;
+    }
+    function pricesNow() {
+      var s = gridHtml(), out = [], i = 0, k;
+      while ((k = s.indexOf("card-price", i)) >= 0) {
+        var m = /<b>([\d,]+)원<\/b>/.exec(s.slice(k, k + 160));
+        if (m) out.push(Number(String(m[1]).replace(/,/g, "")));
+        i = k + 10;
+      }
+      return out;
+    }
+    var total = cardCount();
+    need(total > 300, "grid too small " + total);
+
+    document.dispatch("click", q('[data-pband="low"]'));
+    var low = pricesNow();
+    need(low.length > 0 && low.length < total, "low band count " + low.length + "/" + total);
+    var i;
+    for (i = 0; i < low.length; i++) need(low[i] <= 1000, "low band has " + low[i]);
+    need(String(q('[data-pband="low"]').className).indexOf("on") >= 0, "low chip not active");
+
+    document.dispatch("click", q('[data-pband="mid"]'));
+    var mid = pricesNow();
+    for (i = 0; i < mid.length; i++) need(mid[i] > 1000 && mid[i] <= 1500, "mid band has " + mid[i]);
+
+    document.dispatch("click", q('[data-pband="high"]'));
+    var high = pricesNow();
+    for (i = 0; i < high.length; i++) need(high[i] > 1500, "high band has " + high[i]);
+
+    document.dispatch("click", q('[data-pband="all"]'));
+    need(cardCount() === total, "all band did not restore");
+  });
+
+  step("shareLink", function () {
+    /* v24: 상세 시트 공유 버튼 → ?ramen=<id> 링크. 셰임에는 클립보드가 없으므로
+       토스트에 링크가 그대로 뜨는 경로(shareManual)까지 확인한다. */
+    var card = q('[data-open="soon-ansung"]');
+    need(card, "new item card missing");
+    document.dispatch("click", card);
+    var share = q('[data-share="soon-ansung"]');
+    need(share, "share button missing in sheet");
+    document.dispatch("click", share);
+    var msg = String(q("#toast").textContent);
+    need(msg.length > 0, "share toast empty");
+    need(msg.indexOf("ramen=soon-ansung") >= 0 || msg.indexOf("복사") >= 0, "share toast: " + msg);
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("newItems", function () {
+    /* v24 신규 10종이 도감에 있고 상세가 열리는지 */
+    var ids = ["soon-ansung", "saengsaeng-napjak-tteokbokki", "udon-sagol-gomtang", "hamhung-bibim",
+      "jinjja-jjolmyeon", "mashullang-maratang", "mashullang-maraxiangguo", "yeol-tteokbokki",
+      "cupnoodle-highprotein-maraxiangguo", "royal-cup"];
+    var i;
+    for (i = 0; i < ids.length; i++) {
+      need(q('[data-open="' + ids[i] + '"]'), "missing new item " + ids[i]);
+    }
+    document.dispatch("click", q('[data-open="royal-cup"]'));
+    need(String(q("#sheetInner").innerHTML).indexOf("로열라면") >= 0, "royal cup detail not opened");
+    document.dispatch("click", q(".d-close"));
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);

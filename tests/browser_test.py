@@ -78,7 +78,11 @@ NEW_ITEM_IDS = ["shin-geonmyeon", "shin-geonmyeon-cup", "soon-veggie", "baehongd
                 # v21 (308 -> 314)
                 "samyang-1963-pagaejang", "tanggle-basil-bag", "tanggle-mushroom-bag",
                 "tanggle-garlic-bag", "tanggle-basil-bigcup", "pulmuone-jjajang-gochu",
-                "pulmuone-seoul-jjajang"]
+                "pulmuone-seoul-jjajang",
+                # v24 (332 -> 342)
+                "soon-ansung", "saengsaeng-napjak-tteokbokki", "udon-sagol-gomtang", "hamhung-bibim",
+                "jinjja-jjolmyeon", "mashullang-maratang", "mashullang-maraxiangguo", "yeol-tteokbokki",
+                "cupnoodle-highprotein-maraxiangguo", "royal-cup"]
 
 from playwright.sync_api import sync_playwright
 
@@ -150,10 +154,10 @@ def run_local(browser, base):
     page.add_init_script("window.RAMEN_TODAY = '2026-12-09';")  # 신제품 배지 검사 고정 날짜
     page.goto(base + "/index.html", wait_until="load")
     page.wait_for_selector("#grid [data-open]", timeout=15000)
-    check("314종 렌더", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 314,
+    check("342종 렌더", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 342,
           page.eval_on_selector_all("#grid [data-open]", "els => els.length"))
     check("hero 표시", len(page.inner_text("#heroName")) > 1, page.inner_text("#heroName"))
-    check("순위 행", page.eval_on_selector_all("#rankList .rank-row", "e => e.length") == 314)
+    check("순위 행", page.eval_on_selector_all("#rankList .rank-row", "e => e.length") == 342)
     check("청원 7종", page.eval_on_selector_all("#petList .pet-card", "e => e.length") == 7)
     check("가격 행", page.eval_on_selector_all("#priceList .pr-row", "e => e.length") > 20)
     check("계정 버튼 = 로컬 모드", "로컬" in page.inner_text("#acctTxt"), page.inner_text("#acctTxt"))
@@ -244,7 +248,7 @@ def run_local(browser, base):
     page.click('#searchHistRow [data-hist="신라면"]')
     page.wait_for_timeout(150)
     check("최근 검색어 누르면 재검색", page.input_value("#q") == "신라면" and
-          page.eval_on_selector_all("#grid [data-open]", "e => e.length") < 314,
+          page.eval_on_selector_all("#grid [data-open]", "e => e.length") < 342,
           page.input_value("#q"))
     check("최근 검색어 누르면 개수 유지", page.eval_on_selector_all("#searchHistRow [data-hist]", "e => e.length") == 1)
     page.click('#searchHistRow [data-histdel="신라면"]')
@@ -283,23 +287,23 @@ def run_local(browser, base):
     # v13: 제조사 필터 + 먹어본 라면 기록
     check("제조사 칩 줄", page.eval_on_selector_all("#brandChips [data-brand]", "e => e.length") >= 7,
           page.eval_on_selector_all("#brandChips [data-brand]", "e => e.length"))
-    check("수집률 0/314", "0/314" in page.inner_text("#collect"), page.inner_text("#collect"))
+    check("수집률 0/342", "0/342" in page.inner_text("#collect"), page.inner_text("#collect"))
     page.click('#brandChips [data-brand="오뚜기"]')
     page.wait_for_timeout(120)
     n_ottogi = page.eval_on_selector_all("#grid [data-open]", "els => els.length")
-    check("제조사 필터 적용", 0 < n_ottogi < 314, n_ottogi)
+    check("제조사 필터 적용", 0 < n_ottogi < 342, n_ottogi)
     check("제조사 필터 유지", page.get_attribute('#brandChips [data-brand="오뚜기"]', "aria-pressed") == "true")
     page.click('#brandChips [data-brand="all"]')
     page.wait_for_timeout(120)
-    check("제조사 필터 해제", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 314)
+    check("제조사 필터 해제", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 342)
 
     # v15: 봉지·컵 빠른 필터
     check("형태 칩 3개", page.eval_on_selector_all("#fmtChips [data-dexfmt]", "e => e.length") == 3)
-    check("형태 칩 전체 314", page.inner_text('#fmtChips [data-dexfmt="all"] .chip-n').strip() == "314",
+    check("형태 칩 전체 342", page.inner_text('#fmtChips [data-dexfmt="all"] .chip-n').strip() == "342",
           page.inner_text('#fmtChips [data-dexfmt="all"] .chip-n'))
     bag_n = int(page.inner_text('#fmtChips [data-dexfmt="bag"] .chip-n'))
     cup_n = int(page.inner_text('#fmtChips [data-dexfmt="cup"] .chip-n'))
-    check("형태 칩 수", bag_n > 50 and cup_n > 50 and bag_n + cup_n >= 314, (bag_n, cup_n))
+    check("형태 칩 수", bag_n > 50 and cup_n > 50 and bag_n + cup_n >= 342, (bag_n, cup_n))
     page.click('#fmtChips [data-dexfmt="cup"]')
     page.wait_for_timeout(150)
     check("컵 필터 개수", page.eval_on_selector_all("#grid [data-open]", "e => e.length") == cup_n,
@@ -313,12 +317,12 @@ def run_local(browser, base):
           page.eval_on_selector_all("#grid [data-open]", "e => e.length"))
     page.click('#fmtChips [data-dexfmt="all"]')
     page.wait_for_timeout(150)
-    check("형태 필터 해제", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 314)
+    check("형태 필터 해제", page.eval_on_selector_all("#grid [data-open]", "els => els.length") == 342)
 
     # v21: 영양(칼로리·나트륨) 필터·정렬 + 검색 자동완성
     check("가벼운 한 끼 칩", page.eval_on_selector_all('#chips [data-filter="light"]', "e => e.length") == 1)
     light_n = int(page.inner_text('#chips [data-filter="light"] .chip-n').strip())
-    check("가벼운 한 끼 수", 10 < light_n < 314, light_n)
+    check("가벼운 한 끼 수", 10 < light_n < 342, light_n)
     page.click('#chips [data-filter="light"]')
     page.wait_for_timeout(150)
     check("가벼운 한 끼 필터 개수", page.eval_on_selector_all("#grid [data-open]", "e => e.length") == light_n,
@@ -328,7 +332,7 @@ def run_local(browser, base):
     page.wait_for_timeout(120)
     page.select_option("#sortSel", "kcal")
     page.wait_for_timeout(150)
-    check("칼로리 정렬 유지", page.eval_on_selector_all("#grid [data-open]", "e => e.length") == 314)
+    check("칼로리 정렬 유지", page.eval_on_selector_all("#grid [data-open]", "e => e.length") == 342)
     page.select_option("#sortSel", "default")
     page.wait_for_timeout(120)
     page.fill("#q", "신라")
@@ -345,7 +349,7 @@ def run_local(browser, base):
     page.click('#sheetInner [data-eat="shin"]')
     page.wait_for_timeout(150)
     check("먹어봄 기록 저장", page.evaluate("localStorage.getItem('ramenDex:eaten:v1')") not in (None, "{}"))
-    check("수집률 1/314", "1/314" in page.inner_text("#collect"), page.inner_text("#collect"))
+    check("수집률 1/342", "1/342" in page.inner_text("#collect"), page.inner_text("#collect"))
     check("상세 먹어봄 표시", "먹어봄" in page.inner_text('#sheetInner [data-eat="shin"]'),
           page.inner_text('#sheetInner [data-eat="shin"]'))
     page.click(".d-close")
@@ -420,7 +424,7 @@ def run_local(browser, base):
     page.wait_for_timeout(150)
 
     # v12: 오늘 뭐 먹지? 조건 뽑기 + 비슷한 라면
-    check("조건 뽑기 패널", page.is_visible("#picker") and "314" in page.inner_text("#picker .pk-pool"),
+    check("조건 뽑기 패널", page.is_visible("#picker") and "342" in page.inner_text("#picker .pk-pool"),
           page.inner_text("#picker .pk-pool"))
     page.click('[data-pk="fmt"][data-pkv="cup"]')
     page.click('[data-pk="heat"][data-pkv="hot"]')
@@ -635,7 +639,7 @@ def run_local(browser, base):
     us_top = top3()
     check("미국 순위가 한국과 다름", kr_top != us_top, "%s / %s" % (kr_top, us_top))
     check("미국 1위 = 까르보불닭", "까르보불닭" in us_top[0], us_top)
-    check("한국 순위 배지 314개", page3.eval_on_selector_all("#rankList .ctry-badge", "e => e.length") == 314,
+    check("한국 순위 배지 342개", page3.eval_on_selector_all("#rankList .ctry-badge", "e => e.length") == 342,
           page3.eval_on_selector_all("#rankList .ctry-badge", "e => e.length"))
     check("국가 헤드라인 표시", page3.is_visible("#ctryHead") and "까르보불닭" in page3.inner_text("#ctryHead"),
           page3.inner_text("#ctryHead"))
@@ -690,6 +694,46 @@ def run_local(browser, base):
     data = json.loads(page.evaluate("localStorage.getItem('ramenDex:v3')"))
     recs = [r for r in data["reviews"].get("shin", []) if r.get("country")]
     check("리뷰에 국가 저장", bool(recs) and recs[0]["country"] == "VN", data["reviews"].get("shin"))
+
+    # v24: 가격대 필터 (가격이 확인된 라면만, 카드에 보이는 최저가 기준)
+    page.click('[data-tab="dex"]')
+    page.wait_for_timeout(150)
+    check("가격대 칩 4개", page.eval_on_selector_all("#priceBandChips [data-pband]", "e => e.length") == 4,
+          page.eval_on_selector_all("#priceBandChips [data-pband]", "e => e.length"))
+    page.click('#priceBandChips [data-pband="low"]')
+    page.wait_for_timeout(200)
+    n_low = page.eval_on_selector_all("#grid [data-open]", "e => e.length")
+    low_prices = page.eval_on_selector_all("#grid .card-price b",
+                                           "els => els.map(e => Number(e.textContent.replace(/[^0-9]/g, '')))")
+    check("1,000원 이하 필터", 0 < n_low < 342, n_low)
+    check("1,000원 이하만", all(p <= 1000 for p in low_prices), [p for p in low_prices if p > 1000][:3])
+    page.screenshot(path=os.path.join(SHOTS, "ramen-local-priceband.png"))
+    page.click('#priceBandChips [data-pband="high"]')
+    page.wait_for_timeout(200)
+    high_prices = page.eval_on_selector_all("#grid .card-price b",
+                                            "els => els.map(e => Number(e.textContent.replace(/[^0-9]/g, '')))")
+    check("1,500원 초과만", high_prices and all(p > 1500 for p in high_prices),
+          [p for p in high_prices if p <= 1500][:3])
+    page.click('#priceBandChips [data-pband="all"]')
+    page.wait_for_timeout(150)
+    check("가격대 필터 해제", page.eval_on_selector_all("#grid [data-open]", "e => e.length") == 342)
+
+    # v24: 상세 시트 공유 버튼 → ?ramen=<id> 링크가 담긴다
+    page.click('#grid [data-open="soon-ansung"]')
+    page.wait_for_selector("#sheet.open")
+    check("공유 버튼 표시", page.is_visible('#sheetInner [data-share="soon-ansung"]'))
+    page.click('#sheetInner [data-share="soon-ansung"]')
+    page.wait_for_timeout(250)
+    toast = page.inner_text("#toast")
+    check("공유 토스트", bool(toast.strip()), toast)
+    page.click(".d-close")
+
+    # v24: 공유 링크로 열면 그 라면 상세가 바로 열린다
+    page2 = ctx.new_page()
+    page2.goto(base + "/index.html?lang=ko&ramen=royal-cup", wait_until="load")
+    page2.wait_for_selector("#sheet.open", timeout=15000)
+    check("딥링크 상세 열림", "로열라면" in page2.inner_text("#sheetInner"), page2.inner_text("#dTitle"))
+    page2.close()
 
     check("로컬 콘솔 오류 없음", not errors, errors[:3])
     ctx.close()

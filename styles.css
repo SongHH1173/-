@@ -462,6 +462,8 @@ svg{display:block}
 .t5-sheetbtn.on{background:#FDF3DF;border-color:#EFD8AE;color:#8A5A17}
 .t5-sheetbtn.on .st{color:var(--gold2)}
 .t5-sheetbtn:active{transform:scale(.97)}
+.share-sheetbtn{gap:4px}
+.share-sheetbtn svg{width:12px;height:12px;display:block}
 
 /* ---------- price view ---------- */
 .pr-wrap{margin:12px 16px 0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
