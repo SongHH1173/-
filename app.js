@@ -10582,7 +10582,8 @@ function closeTasteModal() {
   if (d) d.classList.remove("open");
 }
 function axisLabel(a) {
-  return (a && a.n && a.n[ui.lang]) ? a.n[ui.lang] : (a ? a.n.en : "");
+  if (!a || !a.n) return "";
+  return nm(a.n);
 }
 function openTaste() {
   const s = tasteStats();
