@@ -1246,3 +1246,27 @@ svg{display:block}
 .t-rec-heat{display:block;margin-top:2px}
 .t-rec-heat svg{width:8px;height:10px}
 @media (max-width:420px){.t-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- v25: 재출시 성공 아카이브 · 결과 공유 ---------- */
+.rev-arch{background:#FFF9EE;border:1px solid #F0DFC0;border-radius:14px;padding:10px 11px 9px;margin:0 0 10px}
+.rev-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;margin-bottom:7px}
+.rev-hd b{font-size:12px;font-weight:900;color:#8A5A12}
+.rev-hd span{font-size:9.5px;font-weight:700;color:#A98A56;line-height:1.4}
+.rev-rows{display:flex;flex-direction:column;gap:6px}
+.rev-row{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:#fff;
+  border:1px solid #EFE4D0;border-radius:11px;padding:7px 9px;cursor:pointer}
+.rev-row:hover{border-color:#E0492D}
+.rev-badge{flex:0 0 auto;background:#1F8A5B;color:#fff;font-size:9px;font-weight:900;
+  border-radius:999px;padding:3px 7px;letter-spacing:.2px;white-space:nowrap}
+.rev-main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.rev-main b{font-size:11.5px;font-weight:900;color:var(--ink)}
+.rev-meta{font-size:9.5px;font-weight:700;color:#8A9099;line-height:1.35;word-break:keep-all}
+.rev-go{flex:0 0 auto;color:#B9A98C;font-size:15px;font-weight:900}
+.pk-share{margin-top:8px;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:10.5px;font-weight:900;border-radius:999px;
+  padding:5px 11px;cursor:pointer}
+.pk-share:hover{border-color:#E0492D;color:#E0492D}
+.t5-share{margin-left:8px;display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:10px;font-weight:900;border-radius:999px;
+  padding:3.5px 9px;cursor:pointer}
+.t5-share:hover{border-color:#E0492D;color:#E0492D}

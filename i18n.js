@@ -493,6 +493,13 @@ window.RAMEN_I18N = {
     nutriKcal:  {zh:"{kcal}千卡", ja:"{kcal}kcal", th:"{kcal} kcal", vi:"{kcal} kcal", es:"{kcal} kcal"},
     suggHead:   {zh:"推荐搜索词", ja:"おすすめ検索語", th:"คำค้นแนะนำ", vi:"Gợi ý tìm kiếm", es:"Sugerencias"},
     pkRecent:   {zh:"排除最近看过的", ja:"最近見たものを除く", th:"ไม่เอาตัวที่ดูล่าสุด", vi:"Bỏ loại vừa xem", es:"Ocultar los vistos hace poco"},
+    revTitle:   {zh:"重新上市成功", ja:"再発売の成功", th:"กลับมาขายอีกครั้ง", vi:"Trở lại thành công", es:"Vuelve al mercado"},
+    revSub:     {zh:"下架请愿成真的拉面 — 现在能在图鉴里看到", ja:"廃盤請願が実ったラーメン — いま図鑑で見られます", th:"บะหมี่ที่คำร้องสำเร็จ — ตอนนี้อยู่ในสารานุกรม", vi:"Những đề xuất đã thành — giờ có trong sổ tay", es:"Peticiones que funcionaron — ya están en la guía"},
+    revBadge:   {zh:"重新上市", ja:"再発売", th:"กลับมาขาย", vi:"Trở lại", es:"Reeditado"},
+    pkShare:    {zh:"分享这个结果", ja:"この結果を共有", th:"แชร์ผลนี้", vi:"Chia sẻ kết quả này", es:"Compartir esta elección"},
+    pkShareHead:{zh:"今天的拉面：{name}", ja:"今日のラーメン：{name}", th:"บะหมี่วันนี้: {name}", vi:"Mì hôm nay: {name}", es:"Ramen de hoy: {name}"},
+    t5Share:    {zh:"分享我的TOP5", ja:"私のTOP5を共有", th:"แชร์ TOP 5 ของฉัน", vi:"Chia sẻ TOP 5 của tôi", es:"Compartir mi TOP 5"},
+    t5ShareHead:{zh:"我的拉面TOP5", ja:"私のラーメンTOP5", th:"ราเมน TOP 5 ของฉัน", vi:"TOP 5 mì của tôi", es:"Mi TOP 5 de ramen"}
     // __MORE_UI__
   },
     names: {
@@ -758,7 +765,18 @@ window.RAMEN_I18N = {
     "mashullang-maraxiangguo":{zh:"麻辣烫大师 麻辣香锅", ja:"マシュラン 麻辣香鍋", th:"มาชูลัง มะละเซี่ยงกั๋ว", vi:"Masullang mala xiangguo", es:"Masullang mala xiangguo"},
     "yeol-tteokbokki":{zh:"热 炒年糕面 原味", ja:"ヨル トッポッキ麺 オリジナル", th:"ยอล ต็อกบกกีเมียน ออริจินัล", vi:"Mì tteokbokki Yeol nguyên bản", es:"Fideos tteokbokki Yeol original"},
     "cupnoodle-highprotein-maraxiangguo":{zh:"高蛋白杯面 麻辣香锅味", ja:"高タンパクカップヌードル 麻辣香鍋味", th:"คัพนู้ดเดิลโปรตีนสูง มะละเซี่ยงกั๋ว", vi:"Cup Noodle protein cao mala xiangguo", es:"Cup Noodle alto en proteína mala xiangguo"},
-    "royal-cup":{zh:"Royal 辣芝士杯面", ja:"ロイヤルラーメン カップ", th:"รอยัลรามยอน ถ้วย", vi:"Royal Ramyun cốc", es:"Royal Ramyun vaso"}
+    "royal-cup":{zh:"Royal 辣芝士杯面", ja:"ロイヤルラーメン カップ", th:"รอยัลรามยอน ถ้วย", vi:"Royal Ramyun cốc", es:"Royal Ramyun vaso"},
+    "chickenking-cup":{zh:"Harim 鸡王拉面", ja:"ハリム チキンキングラーメン", th:"ฮาริม ชิคเกนคิงรามยอน", vi:"Harim Chicken King", es:"Harim Chicken King"},
+    "maptaeng-kimchi-bibim":{zh:"三养 冷辣泡菜拌面", ja:"三養 マップテン クールスパイシー キムチビビン麺", th:"ซัมยัง แม็บแท็ง คูลสไปซี่ คิมชีบิบิม", vi:"Samyang Maeptaeng Cool Spicy kimchi trộn", es:"Samyang Maeptaeng Cool Spicy kimchi"},
+    "rose-napjak-dangmyeon":{zh:"三养 玫瑰火鸡宽粉", ja:"三養 ロゼブルダック平打ち春雨", th:"ซัมยัง โรเซ่ บุลดัก เส้นใหญ่", vi:"Samyang Rosé Buldak miến dẹt", es:"Samyang Rosé Buldak fideos anchos"},
+    "cupnoodle-sesame":{zh:"不倒翁 杯面 芝麻拉面", ja:"オットギ カップヌードル ゴマラーメン", th:"อตโตกิ คัพนู้ดเดิล งา", vi:"Ottogi Cup Noodle mè", es:"Ottogi Cup Noodle sésamo"},
+    "cj-katsuo-udon":{zh:"CJ 鲣鱼乌冬一碗", ja:"CJ かつおうどん一杯", th:"CJ อุด้งคัตสึโอะ", vi:"CJ Udon katsuo", es:"CJ Udon katsuo"},
+    "cj-eolkeun-udon":{zh:"CJ 香辣乌冬一碗", ja:"CJ ピリ辛うどん一杯", th:"CJ อุด้งเผ็ด", vi:"CJ Udon cay", es:"CJ Udon picante"},
+    "themisik-bibim":{zh:"The美食 拌面", ja:"Theミシク ビビン麺", th:"The Misik บิบิมมยอน", vi:"The Misik mì trộn", es:"The Misik bibimyeon"},
+    "maptaeng-cheongyang":{zh:"三养 清阳辣椒大葱拉面", ja:"三養 マップテン チョンヤン唐辛子ネギラーメン", th:"ซัมยัง แมพแท็ง พริกชองยางต้นหอม", vi:"Samyang Maeptaeng ớt Cheongyang hành lá", es:"Samyang Maeptaeng chile Cheongyang y cebolleta"},
+    "cupnoodle-jinjjamppong":{zh:"不倒翁 杯面 真海鲜面", ja:"オットギ カップヌードル ジンチャンポン", th:"อตโตกิ คัพนู้ดเดิล จินจัมปง", vi:"Ottogi Cup Noodle Jin jjamppong", es:"Ottogi Cup Noodle jin jjamppong"},
+    "chungjungone-myeolchi":{zh:"清净园 鳀鱼杯米粉", ja:"チョンジョンウォン 煮干しカップビーフン", th:"ชองจองวอน ก๋วยเตี๋ยวเส้นหมี่ปลาไส้ตัน", vi:"Chungjungone bún cá cơm", es:"Chungjungone fideos de arroz con anchoa"},
+    "cupnoodle-yeol":{zh:"不倒翁 杯面 热拉面", ja:"オットギ カップヌードル ヨルラーメン", th:"อตโตกิ คัพนู้ดเดิล ยอลรามยอน", vi:"Ottogi Cup Noodle Yeol", es:"Ottogi Cup Noodle Yeol"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -774,6 +792,8 @@ window.RAMEN_I18N = {
     "이마트24": {zh:"易买得24", ja:"イーマート24", th:"อีมาร์ท24", vi:"Emart24", es:"Emart24"},
     "백제":   {zh:"百济", ja:"百済", th:"แบคเจ", vi:"Baekje", es:"Baekje"},
     "더본코리아": {zh:"TheBorn Korea", ja:"ザ・ボンコリア", th:"เดอะบอนโคเรีย", vi:"TheBorn Korea", es:"TheBorn Korea"},
-    "이마트 노브랜드": {zh:"易买得 No Brand", ja:"イーマート No Brand", th:"อีมาร์ท โนแบรนด์", vi:"E-mart No Brand", es:"E-mart No Brand"}
+    "이마트 노브랜드": {zh:"易买得 No Brand", ja:"イーマート No Brand", th:"อีมาร์ท โนแบรนด์", vi:"E-mart No Brand", es:"E-mart No Brand"},
+    "CJ제일제당": {zh:"CJ第一制糖", ja:"CJ第一製糖", th:"CJ เชอิลเจดัง", vi:"CJ CheilJedang", es:"CJ CheilJedang"},
+    "청정원": {zh:"清净园", ja:"チョンジョンウォン", th:"ชองจองวอน", vi:"Chungjungone", es:"Chungjungone"}
   }
 };

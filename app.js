@@ -42,7 +42,7 @@ const RAMEN = [
   {
     id:"shin-red", name:{ko:"신라면 더 레드",en:"Shin Ramyun The Red"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag","cup"],
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/d8d579fa8a385a84dd77085e2cc6e03d.jpg",
+    posterUrl:"images/shin-red.jpg",
     posterFrom:"농심몰", tone:"#8E0E1C",
     taste:{heat:5, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:3, arom:4},
     price:{bag:1500, cup:1800},
@@ -76,7 +76,7 @@ const RAMEN = [
   {
     id:"jin-mild", name:{ko:"진라면 순한맛",en:"Jin Ramyun Mild"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["bag","cup"],
-    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/1775615292397h7jTu.rhog5s5svh2x.jpg",
+    posterUrl:"images/jin-mild.jpg",
     posterFrom:"오뚜기몰", tone:"#1E3F7C",
     taste:{heat:1, salt:3, savor:3, nutty:3, sweet:2, body:3, noodle:3, arom:2},
     price:{bag:1000, cup:1300},
@@ -128,7 +128,7 @@ const RAMEN = [
     id:"rose", name:{ko:"로제불닭볶음면",en:"Rosé Buldak"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["bag","cup"],
     releasedAt:"2021-10-01",
-    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2024/02/100086_temp_17078010633063view.jpg",
+    posterUrl:"images/rose.jpg",
     posterFrom:"삼양식품 공식몰", tone:"#D0574F",
     taste:{heat:3, salt:3, savor:4, nutty:2, sweet:3, body:5, noodle:4, arom:3},
     price:{bag:1700, cup:1800},
@@ -162,7 +162,7 @@ const RAMEN = [
   {
     id:"jjapagetti-black", name:{ko:"짜파게티 더블랙",en:"Jjapagetti The Black"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"jjajang", formats:["bag","cup"],
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202608/a125393cb818131144fe40468079d9e2.jpg",
+    posterUrl:"images/jjapagetti-black.jpg",
     posterFrom:"농심몰", tone:"#191310",
     taste:{heat:1, salt:4, savor:5, nutty:5, sweet:3, body:5, noodle:4, arom:2},
     price:{bag:1700, cup:1600},
@@ -230,7 +230,7 @@ const RAMEN = [
   {
     id:"jinbibim", name:{ko:"진비빔면",en:"Jin Bibimmyeon"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"mix", formats:["bag","cup"],
-    posterUrl:"https://cdn.otokimall.com/data/product/detail/20221125/1789450128266kfnST.qhq5g2kyf9ys.jpg",
+    posterUrl:"images/jinbibim.jpg",
     posterFrom:"오뚜기몰", tone:"#D8431C",
     taste:{heat:3, salt:3, savor:3, nutty:4, sweet:3, body:2, noodle:2, arom:3},
     price:{bag:1300, cup:1700},
@@ -315,7 +315,7 @@ const RAMEN = [
   {
     id:"wangttukkeong", name:{ko:"왕뚜껑",en:"Wangttukkeong"}, brand:{ko:"팔도",en:"Paldo"},
     cat:"soup", formats:["bag","cup"],
-    posterUrl:"https://www.paldofood.co.kr/data/product/142144_noodle-005.png",
+    posterUrl:"images/wangttukkeong.jpg", posterFit:"contain",
     posterFrom:"팔도 공식 홈페이지", posterFit:"contain", tone:"#1D5CA0",
     taste:{heat:3, salt:4, savor:3, nutty:2, sweet:2, body:3, noodle:4, arom:3},
     price:{bag:1250, cup:1400},
@@ -332,7 +332,7 @@ const RAMEN = [
   {
     id:"yukgaejang", name:{ko:"육개장 사발면",en:"Yukgaejang Sabal"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["cup"],
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/2c69db514ca24883699640bd55f73ecb.jpg",
+    posterUrl:"images/yukgaejang.jpg",
     posterFrom:"농심몰", tone:"#8C1A17",
     taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:2, arom:3},
     price:{bag:null, cup:1100},
@@ -366,7 +366,7 @@ const RAMEN = [
   {
     id:"shin-black", name:{ko:"신라면 블랙",en:"Shin Ramyun Black"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag","cup"],
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202603/2840439a5d9a5e419db3a974974080a7.jpg",
+    posterUrl:"images/shin-black.jpg",
     posterFrom:"농심몰", tone:"#221A17",
     taste:{heat:4, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:4},
     price:{bag:1800, cup:2200},
@@ -383,7 +383,7 @@ const RAMEN = [
   {
     id:"baehongdong", name:{ko:"배홍동 비빔면",en:"Baehongdong Bibimmyeon"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"mix", formats:["bag"],
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/e6cebac92538b8a2a507a18d5b035000.jpg",
+    posterUrl:"images/baehongdong.jpg",
     posterFrom:"농심몰", tone:"#D8452A",
     taste:{heat:4, salt:3, savor:4, nutty:2, sweet:3, body:3, noodle:3, arom:4},
     price:{bag:1300, cup:null},
@@ -400,7 +400,7 @@ const RAMEN = [
   {
     id:"ojingeo", name:{ko:"오징어짬뽕",en:"Ojingeo Jjamppong"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag","cup"],
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202312/ea598406bbb65df652a2da17b7976f57.jpg",
+    posterUrl:"images/ojingeo.jpg",
     posterFrom:"농심몰", tone:"#C8321B",
     taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:3},
     price:{bag:1100, cup:1500},
@@ -417,7 +417,7 @@ const RAMEN = [
   {
     id:"gamja", name:{ko:"감자면",en:"Gamjamyun"}, brand:{ko:"농심",en:"Nongshim"},
     cat:"soup", formats:["bag"],
-    posterUrl:"https://m.nongshimmall.com/web/product/big/202407/417686f79bbcd2816cdfd4bbfc896255.jpg",
+    posterUrl:"images/gamja.jpg",
     posterFrom:"농심몰", tone:"#C7A24A",
     taste:{heat:2, salt:3, savor:3, nutty:2, sweet:2, body:3, noodle:3, arom:2},
     price:{bag:1150, cup:null},
@@ -434,7 +434,7 @@ const RAMEN = [
   {
     id:"jin-jjamppong", name:{ko:"진짬뽕",en:"Jin Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["bag","cup"],
-    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1793147830424H1SI3.t4yimtdhmk3b.jpg",
+    posterUrl:"images/jin-jjamppong.jpg",
     posterFrom:"오뚜기몰", tone:"#B3241C",
     taste:{heat:3, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:3, arom:4},
     price:{bag:1400, cup:1800},
@@ -451,7 +451,7 @@ const RAMEN = [
   {
     id:"jin-jjajang", name:{ko:"진짜장",en:"Jin Jjajang"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"jjajang", formats:["bag","cup"],
-    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782097517074KTQc3.qhvp28pd5mib.jpg",
+    posterUrl:"images/jin-jjajang.jpg",
     posterFrom:"오뚜기몰", tone:"#3A2417",
     taste:{heat:1, salt:4, savor:4, nutty:5, sweet:3, body:4, noodle:4, arom:2},
     price:{bag:1300, cup:1700},
@@ -468,7 +468,7 @@ const RAMEN = [
   {
     id:"cream-jjamppong", name:{ko:"크림진짬뽕",en:"Cream Jin Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["bag"],
-    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/179497977643433Rrx.1iv9d9hlk9wl3.jpg",
+    posterUrl:"images/cream-jjamppong.jpg",
     posterFrom:"오뚜기몰", tone:"#D89A7A",
     taste:{heat:3, salt:3, savor:4, nutty:3, sweet:2, body:5, noodle:3, arom:3},
     price:{bag:1500, cup:null},
@@ -502,7 +502,7 @@ const RAMEN = [
   {
     id:"curry", name:{ko:"오뚜기 카레면",en:"Ottogi Curry Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["bag"],
-    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1782181262935HiXpp.to2amtjzuibd.jpg",
+    posterUrl:"images/curry.jpg",
     posterFrom:"오뚜기몰", tone:"#C58B2A",
     taste:{heat:2, salt:3, savor:4, nutty:3, sweet:3, body:4, noodle:3, arom:4},
     price:{bag:1200, cup:null},
@@ -2770,8 +2770,8 @@ const RAMEN = [
     posterFrom:"농심 제품컷(이데일리)", tone:"#E08A1E",
     taste:{heat:1, salt:3, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:2},
     price:{bag:null, cup:null},
-    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 출시 예정이고 가격은 아직 공개되지 않았다. 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어가고, 2027년부터 농심몰에서도 판매할 계획이다.",
-          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. Scheduled for 14 December 2026; the price has not been announced. It goes first into about 60 stores in tourist areas such as Myeongdong, Busan and Jeju, with Nongshim Mall to follow in 2027."},
+    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 가격과 중량·열량·나트륨은 아직 공개되지 않았고, 농심몰 판매는 2027년 초 계획이다.",
+          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. Price, weight, calories and sodium have not been published; Nongshim Mall follows in early 2027."},
     points:{
       ko:["닭 육수에 인삼 향을 더한 삼계탕 국물", "쌀을 넣어 쫄깃하게 만든 면발", "마늘·파·청경채 큼직한 건더기"],
       en:["Chicken broth with ginseng aroma", "Rice added to the dough for a chewier noodle", "Big garlic, scallion and bok choy pieces"]},
@@ -4694,6 +4694,8 @@ const RAMEN = [
   {
     id:"rose-smallcup", name:{ko:"로제불닭볶음면 소컵",en:"Rose Buldak Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"stir", formats:["cup"],
+    posterUrl:"images/rose-smallcup.jpg",
+    posterFrom:"올리브영 판매처 컵",
     tone:"#D0574F",
     taste:{heat: 3, salt: 3, savor: 3, nutty: 2, sweet: 4, body: 3, noodle: 4, arom: 3},
     price:{bag:null, cup:null},
@@ -4895,6 +4897,8 @@ const RAMEN = [
   {
     id:"samyang-doenjang", name:{ko:"삼양 된장라면",en:"Samyang Doenjang Ramyeon"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["bag"],
+    posterUrl:"images/samyang-doenjang.jpg",
+    posterFrom:"삼양식품 제품컷", posterFit:"contain",
     tone:"#7A6A3A",
     taste:{heat: 2, salt: 4, savor: 4, nutty: 3, sweet: 2, body: 4, noodle: 3, arom: 2},
     price:{bag:null, cup:null},
@@ -5974,6 +5978,248 @@ const RAMEN = [
       {u:"자취요리사", s:4, sp:3, t:{ko:"물 조절만 잘하면 진짜 로제 파스타 같아요.",en:"Nail the water and it is almost rosé pasta."}}
     ]
   },
+  {
+    id:"chickenking-cup", name:{ko:"하림 치킨왕 라면",en:"Harim Chicken King Ramyun"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/chickenking-cup.jpg",
+    posterFrom:"하림 브랜드스토어 컷", tone:"#1D6FB8",
+    taste:{heat:1, salt:3, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:2},
+    price:{bag:null, cup:1800},
+    desc:{ko:"닭 육수로 반죽한 면에 국내산 닭육수 기반의 하얀 국물을 얹은 2026년 하림 용기면. 사골·양송이·표고버섯·풋고추·흑후추·마늘을 배합해 담백하고 시원한 감칠맛을 낸다. 102g 450kcal, 나트륨 1,560mg. 전자레인지 1,000W 2분 또는 끓는 물 4분 30초. CU·GS25 1,800원.",
+          en:"Harim's 2026 cup: noodles kneaded with chicken stock under a pale, clean chicken broth, built with beef bone, button and shiitake mushrooms, green chili, black pepper and garlic. 102 g, 450 kcal, 1,560 mg sodium. Microwave 1,000 W for 2 minutes or boiling water for 4 min 30 s. ₩1,800 at CU and GS25.",
+          zh:"哈林2026年杯面，面团用鸡肉高汤揉制，汤底以韩国产鸡高汤为基底，加入牛骨、香菇、青椒、黑胡椒和大蒜，味道清淡鲜爽。102g、450kcal、钠1,560mg。微波炉1,000W 2分钟或沸水4分30秒。CU、GS25售价1,800韩元。",
+          ja:"ハリムの2026年カップ麺。鶏だしで練った麺に、国産鶏だしベースの白いスープを合わせた。牛骨・マッシュルーム・しいたけ・青唐辛子・黒胡椒・にんにくを配合し、あっさりしたうま味に仕上げている。102g・450kcal・ナトリウム1,560mg。電子レンジ1,000Wで2分、または熱湯4分30秒。CU・GS25で1,800ウォン。",
+          th:"บะหมี่ถ้วยปี 2026 ของฮาริม เส้นนวดด้วยน้ำซุปไก่ ราดน้ำซุปไก่สีขาวจากไก่ในประเทศ ผสมกระดูกวัว เห็ดแชมปิญอง เห็ดชิอิตาเกะ พริกเขียว พริกไทยดำ และกระเทียม ให้รสอูมามิกลมกล่อม 102 กรัม 450 กิโลแคลอรี โซเดียม 1,560 มก. ไมโครเวฟ 1,000W 2 นาที หรือน้ำเดือด 4 นาที 30 วินาที CU และ GS25 1,800 วอน",
+          vi:"Bản cốc năm 2026 của Harim: sợi mì nhào với nước dùng gà, chan nước dùng gà trắng trong từ gà nội địa, phối xương bò, nấm mỡ, nấm hương, ớt xanh, tiêu đen và tỏi cho vị ngọt thanh. 102 g, 450 kcal, natri 1,560 mg. Lò vi sóng 1.000 W 2 phút hoặc nước sôi 4 phút 30 giây. CU và GS25 1.800 won.",
+          es:"Vaso de Harim de 2026: fideos amasados con caldo de pollo bajo un caldo blanco y limpio, con hueso de res, champiñón, shiitake, chile verde, pimienta negra y ajo. 102 g, 450 kcal, 1.560 mg de sodio. Microondas 1.000 W 2 minutos o agua hirviendo 4 min 30 s. 1.800 wones en CU y GS25."},
+    points:{
+      ko:["닭 육수로 반죽한 면과 하얀 닭 국물", "사골·버섯·후추로 낸 시원한 감칠맛", "102g 450kcal·나트륨 1,560mg"],
+      en:["Chicken-stock dough under a pale chicken broth", "Clean umami from bone, mushrooms and pepper", "102 g, 450 kcal, 1,560 mg sodium"]},
+    reviews:[
+      {u:"닭육수파", s:4, sp:1, t:{ko:"맵지 않고 담백해요. 국물이 생각보다 시원해요.",en:"No heat, just clean savoury — the broth is cooler than I expected."}},
+      {u:"전자레인지러", s:5, sp:1, t:{ko:"전자레인지 2분이면 면이 훨씬 쫄깃해요.",en:"Two minutes in the microwave makes the noodle far chewier."}},
+      {u:"편의점탐험", s:4, sp:1, t:{ko:"1,800원에 이 국물이면 자주 사게 돼요.",en:"For ₩1,800 this broth is a repeat buy."}}]
+  },
+  {
+    id:"maptaeng-kimchi-bibim", name:{ko:"삼양 맵탱 쿨스파이시 비빔면 김치맛",en:"Samyang Maeptaeng Cool Spicy Kimchi Bibim"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"images/maptaeng-kimchi-bibim.jpg",
+    posterFrom:"홈플러스 판매처 컷", tone:"#19B2A6",
+    taste:{heat:3, salt:3, savor:3, nutty:1, sweet:3, body:2, noodle:3, arom:4},
+    price:{bag:1400, cup:null},
+    desc:{ko:"맵탱 쿨스파이시 비빔면의 김치맛. 고추장·간장·참기름·마늘 양념장에 큐베브페퍼 오일을 더해 매운맛 뒤에 시원한 쿨링감이 남고, 김치와 청경채 후레이크가 아삭하게 씹힌다. 134g 545kcal, 나트륨 1,220mg. 면을 3분 삶아 찬물에 헹군 뒤 비벼 먹는다. CU·GS25 1,400원.",
+          en:"The kimchi version of Maeptaeng Cool Spicy. A gochujang, soy, sesame and garlic sauce gets cubed-pepper oil, so a cool sensation follows the heat, with crisp kimchi and bok choy flakes. 134 g, 545 kcal, 1,220 mg sodium. Boil three minutes, rinse cold, then toss. ₩1,400 at CU and GS25.",
+          zh:"冷辣拌面系列的泡菜味。辣椒酱、酱油、香油、大蒜酱汁加入荜茇油，辣味之后留下清凉感，泡菜与青梗菜碎带来脆爽口感。134g、545kcal、钠1,220mg。面煮3分钟后过冷水拌匀。CU、GS25售价1,400韩元。",
+          ja:"マップテン クールスパイシー ビビン麺のキムチ味。コチュジャン・醤油・ごま油・にんにくのタレにクベブペッパーオイルを加え、辛さのあとに清涼感が残る。キムチとチンゲン菜のフレークが歯ごたえを添える。134g・545kcal・ナトリウム1,220mg。3分ゆでて冷水で洗い、あえて食べる。CU・GS25で1,400ウォン。",
+          th:"บิบิมมยอนรสกิมจิจากแม็บแท็ง คูลสไปซี่ ซอสโคชูจัง ซีอิ๊ว น้ำมันงา และกระเทียม ผสมน้ำมันพริกคิวบีบ ให้ความเย็นตามหลังความเผ็ด พร้อมเกล็ดกิมจิและผักกวางตุ้งกรุบ 134 กรัม 545 กิโลแคลอรี โซเดียม 1,220 มก. ต้มเส้น 3 นาที ล้างน้ำเย็น แล้วคลุก CU และ GS25 1,400 วอน",
+          vi:"Bản kimchi của Maeptaeng Cool Spicy. Sốt gochujang, xì dầu, dầu mè, tỏi thêm dầu ớt cubeb nên sau vị cay là cảm giác mát, với kimchi và cải thìa sấy giòn. 134 g, 545 kcal, natri 1,220 mg. Luộc 3 phút, xả nước lạnh rồi trộn. CU và GS25 1.400 won.",
+          es:"La versión kimchi de Maeptaeng Cool Spicy. Salsa de gochujang, soja, aceite de sésamo y ajo con aceite de pimienta cubeb: tras el picante queda una sensación fresca, con kimchi y hojas de bok choy crujientes. 134 g, 545 kcal, 1.220 mg de sodio. Hervir 3 minutos, refrescar y mezclar. 1.400 wones en CU y GS25."},
+    points:{
+      ko:["매운맛 뒤에 남는 시원한 쿨링감", "김치·청경채 후레이크의 아삭한 식감", "고추장·참기름 베이스 양념장"],
+      en:["A cool finish that follows the heat", "Crisp kimchi and bok choy flakes", "Gochujang and sesame oil sauce"]},
+    reviews:[
+      {u:"여름비빔면", s:5, sp:3, t:{ko:"맵고 시원한 게 신기해요. 더울 때 생각나는 맛.",en:"Spicy and cooling at once — a hot-weather craving."}},
+      {u:"김치러버", s:4, sp:3, t:{ko:"김치 후레이크가 진짜 아삭해요.",en:"The kimchi flakes really do crunch."}},
+      {u:"호불호탐험", s:3, sp:3, t:{ko:"쿨링감은 호불호가 갈릴 것 같아요.",en:"The cooling sensation will divide people."}}]
+  },
+  {
+    id:"rose-napjak-dangmyeon", name:{ko:"삼양 로제불닭납작당면",en:"Samyang Rosé Buldak Flat Glass Noodles"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/rose-napjak-dangmyeon.jpg",
+    posterFrom:"올리브영 판매처 컵", tone:"#E7778C",
+    taste:{heat:3, salt:3, savor:4, nutty:2, sweet:4, body:4, noodle:4, arom:2},
+    price:{bag:null, cup:3500},
+    desc:{ko:"불닭 로제 소스에 납작당면을 비벼 먹는 전자레인지 전용 용기면. 169.4g 455kcal, 나트륨 1,480mg. 뜨거운 물을 표시선까지 붓고 전자레인지 1,000W 2분 30초(700W 3분 30초) 돌린 뒤 소스와 후첨분말을 넣고 비빈다. CU 3,500원.",
+          en:"A microwave-only cup of flat glass noodles tossed in Buldak rosé sauce. 169.4 g, 455 kcal, 1,480 mg sodium. Add hot water to the line, microwave 2 min 30 s at 1,000 W (3 min 30 s at 700 W), then stir in the sauce and finishing powder. ₩3,500 at CU.",
+          zh:"玫瑰火鸡酱拌宽粉的微波炉专用杯面。169.4g、455kcal、钠1,480mg。热水加到刻度线，微波炉1,000W 2分30秒（700W 3分30秒），再放入酱料和撒粉拌匀。CU售价3,500韩元。",
+          ja:"ロゼブルダックのタレで平打ち春雨をあえる、電子レンジ専用カップ麺。169.4g・455kcal・ナトリウム1,480mg。熱湯を線まで注ぎ、電子レンジ1,000Wで2分30秒（700Wで3分30秒）、タレと仕上げ粉を入れて混ぜる。CUで3,500ウォン。",
+          th:"บะหมี่ถ้วยสำหรับไมโครเวฟเท่านั้น เส้นใหญ่ทำจากถั่วเขียวคลุกซอสโรเซ่บุลดัก 169.4 กรัม 455 กิโลแคลอรี โซเดียม 1,480 มก. เติมน้ำร้อนถึงขีด ไมโครเวฟ 1,000W 2 นาที 30 วินาที (700W 3 นาที 30 วินาที) แล้วใส่ซอสและผงโรยคลุก CU 3,500 วอน",
+          vi:"Cốc chỉ dùng lò vi sóng: miến dẹt trộn sốt rosé Buldak. 169,4 g, 455 kcal, natri 1.480 mg. Rót nước nóng đến vạch, quay 1.000 W 2 phút 30 giây (700 W 3 phút 30 giây), rồi cho sốt và bột rắc vào trộn. CU 3.500 won.",
+          es:"Vaso solo para microondas: fideos anchos de glass noodles con salsa rosé Buldak. 169,4 g, 455 kcal, 1.480 mg de sodio. Añadir agua caliente hasta la línea, microondas 1.000 W 2 min 30 s (700 W 3 min 30 s) y mezclar la salsa y el polvo. 3.500 wones en CU."},
+    points:{
+      ko:["전자레인지로만 조리하는 납작당면", "로제 소스에 후첨분말을 두 번 넣는 구조", "169.4g 455kcal·나트륨 1,480mg"],
+      en:["Flat glass noodles, microwave only", "Rosé sauce plus a finishing powder", "169.4 g, 455 kcal, 1,480 mg sodium"]},
+    reviews:[
+      {u:"당면러버", s:5, sp:3, t:{ko:"납작당면이라 소스가 훨씬 잘 붙어요.",en:"The flat noodle holds the sauce far better."}},
+      {u:"전자레인지러", s:4, sp:3, t:{ko:"전자레인지만 되는데 조리가 더 간단해요.",en:"Microwave only, but that makes it simpler."}},
+      {u:"로제덕후", s:5, sp:3, t:{ko:"로제가 진하고 면이 쫄깃해서 만족.",en:"Deep rosé, chewy noodle — satisfied."}}]
+  },
+  {
+    id:"cupnoodle-sesame", name:{ko:"오뚜기 컵누들 참깨라면",en:"Ottogi Cup Noodle Sesame"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/cupnoodle-sesame.jpg",
+    posterFrom:"홈플러스 판매처 컵", tone:"#E8B62A",
+    taste:{heat:2, salt:3, savor:3, nutty:4, sweet:2, body:2, noodle:2, arom:2},
+    price:{bag:null, cup:2000},
+    desc:{ko:"참깨라면의 계란블럭과 참기름 유성스프를 그대로 쓰면서 감자·녹두 당면으로 칼로리를 낮춘 컵누들. 37.5g 140kcal, 나트륨 950mg. 전자레인지 겸용 용기라 그대로 데워도 된다. CU·이마트24 2,000원.",
+          en:"Cup Noodle built on Chamkkae Ramyun's egg block and sesame oil, with potato-and-mung-bean glass noodles to cut the calories. 37.5 g, 140 kcal, 950 mg sodium. The container is microwave-safe too. ₩2,000 at CU and Emart24.",
+          zh:"沿用芝麻拉面的鸡蛋块和香油调味油，改用马铃薯绿豆粉丝降低热量的杯面。37.5g、140kcal、钠950mg。容器可用于微波炉。CU、易买得24售价2,000韩元。",
+          ja:"チャムケラーメンの卵ブロックとごま油の油スープはそのままに、ジャガイモ・緑豆春雨でカロリーを抑えたカップヌードル。37.5g・140kcal・ナトリウム950mg。電子レンジ対応容器。CU・イーマート24で2,000ウォン。",
+          th:"คัพนู้ดเดิลที่ใช้ก้อนไข่และน้ำมันงาของชัมแกบะหมี่ แต่เปลี่ยนเป็นเส้นถั่วเขียวเพื่อลดแคลอรี 37.5 กรัม 140 กิโลแคลอรี โซเดียม 950 มก. ถ้วยใช้ไมโครเวฟได้ CU และอีมาร์ท24 2,000 วอน",
+          vi:"Cup Noodle dùng nguyên khối trứng và dầu mè của Chamkkae Ramyun, nhưng thay bằng miến khoai tây - đậu xanh để giảm calo. 37,5 g, 140 kcal, natri 950 mg. Cốc dùng được lò vi sóng. CU và Emart24 2.000 won.",
+          es:"Cup Noodle con el bloque de huevo y el aceite de sésamo de Chamkkae Ramyun, pero con fideos de patata y judía mungo para bajar calorías. 37,5 g, 140 kcal, 950 mg de sodio. El vaso vale para microondas. 2.000 wones en CU y Emart24."},
+    points:{
+      ko:["참깨라면의 계란블럭·참기름 스프 그대로", "감자·녹두 당면으로 140kcal", "전자레인지 겸용 용기"],
+      en:["Chamkkae Ramyun's egg block and sesame oil", "Potato and mung-bean noodles at 140 kcal", "Microwave-safe container"]},
+    reviews:[
+      {u:"참깨라면팬", s:5, sp:2, t:{ko:"참깨라면 맛 그대로인데 140칼로리예요.",en:"Tastes like Chamkkae Ramyun at 140 kcal."}},
+      {u:"다이어터", s:4, sp:2, t:{ko:"양은 적지만 국물 맛은 진해요.",en:"Small portion, but the broth is deep."}},
+      {u:"야식탐험가", s:4, sp:2, t:{ko:"밤에 먹어도 부담이 적어요.",en:"Easy to eat at night."}}]
+  },
+  {
+    id:"cj-katsuo-udon", name:{ko:"CJ 가쓰오우동 한그릇",en:"CJ Katsuo Udon"}, brand:{ko:"CJ제일제당",en:"CJ CheilJedang"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/cj-katsuo-udon.jpg",
+    posterFrom:"이마트24 판매처 컷", tone:"#7A6A4F",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:3, body:3, noodle:4, arom:2},
+    price:{bag:null, cup:3900},
+    desc:{ko:"가쓰오부시 육수에 우동면사리를 담은 냉장 숙면 용기면. 222.5g, 열량 354kcal, 나트륨 1,990mg(롯데마트 상품고시). 우동면사리가 80%를 차지하고 액상 가쓰오 소스와 튀김볼·대파 건더기가 들어간다. 전자레인지로 데워 먹는 한 그릇 우동, CU·GS25 3,900원.",
+          en:"A chilled fresh-noodle cup: udon noodles in katsuo dashi. 222.5 g, 354 kcal, 1,990 mg sodium (Lotte Mart product notice). Noodles are 80% of the pack, with liquid katsuo sauce, fried balls and scallion. Heat it in the microwave. ₩3,900 at CU and GS25.",
+          zh:"鲣鱼高汤配乌冬面块的冷藏熟面杯。222.5g、354kcal、钠1,990mg（乐天玛特商品标示）。乌冬面块占80%，附液态鲣鱼酱汁与炸丸、大葱配料。微波炉加热即可。CU、GS25售价3,900韩元。",
+          ja:"かつおだしにうどん玉を合わせた冷蔵生タイプのカップ麺。222.5g・354kcal・ナトリウム1,990mg（ロッテマート商品表示）。うどん玉が80%を占め、液体かつおだしソースと揚げ玉・ねぎの具が入る。電子レンジで温める一杯。CU・GS25で3,900ウォン。",
+          th:"บะหมี่ถ้วยเส้นสดแช่เย็น อุด้งในน้ำซุปคัตสึโอะ 222.5 กรัม 354 กิโลแคลอรี โซเดียม 1,990 มก. (ประกาศสินค้าโลตัส มาร์ท) เส้นอุด้ง 80% พร้อมซอสคัตสึโอะเหลวและเกล็ดทอด ต้นหอม อุ่นไมโครเวฟ CU และ GS25 3,900 วอน",
+          vi:"Cốc mì tươi bảo quản lạnh: udon trong nước dùng katsuo. 222,5 g, 354 kcal, natri 1.990 mg (nhãn hàng Lotte Mart). Sợi udon chiếm 80%, kèm sốt katsuo lỏng, bánh chiên và hành lá. Hâm bằng lò vi sóng. CU và GS25 3.900 won.",
+          es:"Vaso de fideo fresco refrigerado: udon en caldo katsuo. 222,5 g, 354 kcal, 1.990 mg de sodio (ficha de Lotte Mart). El udon es el 80%, con salsa líquida de katsuo, bolas fritas y cebolleta. Se calienta en microondas. 3.900 wones en CU y GS25."},
+    points:{
+      ko:["가쓰오부시 육수의 진한 향", "우동면사리 80%의 쫄깃한 식감", "전자레인지로 데우는 냉장 숙면"],
+      en:["Deep katsuo dashi aroma", "80% udon noodle, properly chewy", "Chilled fresh noodle, microwaved"]},
+    reviews:[
+      {u:"우동러버", s:5, sp:1, t:{ko:"가쓰오 향이 진짜 진해요. 편의점 우동 중 최고.",en:"The katsuo aroma is real — best convenience-store udon."}},
+      {u:"야식탐험가", s:4, sp:1, t:{ko:"3,900원이지만 면이 진짜 우동이에요.",en:"₩3,900, but the noodle is actual udon."}},
+      {u:"국물파", s:3, sp:1, t:{ko:"국물이 짠 편이라 다 마시긴 어려워요.",en:"The broth is salty enough that I cannot finish it."}}]
+  },
+  {
+    id:"cj-eolkeun-udon", name:{ko:"CJ 얼큰우동 한그릇",en:"CJ Eolkeun Udon"}, brand:{ko:"CJ제일제당",en:"CJ CheilJedang"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/cj-eolkeun-udon.jpg",
+    posterFrom:"이마트24 판매처 컷", tone:"#B23B2A",
+    taste:{heat:3, salt:5, savor:4, nutty:1, sweet:2, body:3, noodle:4, arom:3},
+    price:{bag:null, cup:3900},
+    desc:{ko:"청양고추와 홍고추를 올린 얼큰한 우동 용기면. 221g 350kcal, 나트륨 2,260mg(롯데마트 상품고시). 우동면사리 81%에 액상 소스와 칼칼한 건더기 스프를 더했고, 끓는 물 350ml를 부어 3분이면 된다. CU·GS25 3,900원.",
+          en:"A hot udon cup with cheongyang and red chili. 221 g, 350 kcal, 2,260 mg sodium (Lotte Mart notice). Noodles are 81%, with liquid sauce and a peppery topping sachet; add 350 ml boiling water and wait three minutes. ₩3,900 at CU and GS25.",
+          zh:"加入清阳辣椒与红辣椒的香辣乌冬杯。221g、350kcal、钠2,260mg（乐天玛特商品标示）。乌冬面块占81%，附液态酱汁与辣味配料，倒入350ml沸水等3分钟。CU、GS25售价3,900韩元。",
+          ja:"チョンヤン唐辛子と赤唐辛子をのせた辛口うどんカップ。221g・350kcal・ナトリウム2,260mg（ロッテマート商品表示）。うどん玉81%に液体ソースとピリ辛具材を添え、熱湯350mlを注いで3分。CU・GS25で3,900ウォン。",
+          th:"อุด้งถ้วยรสเผ็ด ใส่พริกชองยางและพริกแดง 221 กรัม 350 กิโลแคลอรี โซเดียม 2,260 มก. (ประกาศโลตัส มาร์ท) เส้นอุด้ง 81% พร้อมซอสเหลวและซองเครื่องเผ็ด เติมน้ำเดือด 350 มล. รอ 3 นาที CU และ GS25 3,900 วอน",
+          vi:"Cốc udon cay với ớt Cheongyang và ớt đỏ. 221 g, 350 kcal, natri 2.260 mg (nhãn Lotte Mart). Sợi udon 81%, sốt lỏng và gói topping cay; rót 350 ml nước sôi, chờ 3 phút. CU và GS25 3.900 won.",
+          es:"Vaso de udon picante con chile cheongyang y chile rojo. 221 g, 350 kcal, 2.260 mg de sodio (ficha de Lotte Mart). 81% de udon, salsa líquida y sobre de topping picante; 350 ml de agua hirviendo y tres minutos. 3.900 wones en CU y GS25."},
+    points:{
+      ko:["청양고추·홍고추의 칼칼한 매운맛", "우동면사리 81%에 액상 소스", "221g 350kcal·나트륨 2,260mg"],
+      en:["Peppery heat from cheongyang and red chili", "81% udon noodle with liquid sauce", "221 g, 350 kcal, 2,260 mg sodium"]},
+    reviews:[
+      {u:"해장러", s:5, sp:3, t:{ko:"국물이 칼칼해서 해장에 딱이에요.",en:"Peppery broth — perfect hangover food."}},
+      {u:"우동러버", s:4, sp:3, t:{ko:"면이 진짜 우동이라 좋아요. 국물은 짜요.",en:"Real udon noodle; the broth is salty."}},
+      {u:"맵찔이", s:3, sp:3, t:{ko:"생각보다 매워요. 고추 건더기가 강해요.",en:"Hotter than expected — the chili flakes are strong."}}]
+  },
+  {
+    id:"themisik-bibim", name:{ko:"하림 더미식 비빔면",en:"Harim The Misik Bibimmyeon"}, brand:{ko:"하림",en:"Harim"},
+    cat:"mix", formats:["bag"],
+    posterUrl:"images/themisik-bibim.jpg",
+    posterFrom:"더미식 공식몰 컷", tone:"#C0243C",
+    taste:{heat:2, salt:3, savor:3, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{bag:1700, cup:null},
+    desc:{ko:"하림 더미식의 비빔면. 138g 545kcal, 나트륨 1,270mg. 새콤달콤한 양념장에 고명을 올려 비벼 먹는 봉지면으로, 양념이 달지 않고 개운한 쪽이다. CU 1,700원, 롯데마트 4입 6,000원.",
+          en:"Harim's The Misik bibimmyeon. 138 g, 545 kcal, 1,270 mg sodium. A bag noodle tossed with a sweet-sour sauce and toppings, on the clean rather than sugary side. ₩1,700 at CU, ₩6,000 for four at Lotte Mart.",
+          zh:"哈林The美食拌面。138g、545kcal、钠1,270mg。酸甜酱汁配配料拌食的袋面，调味偏清爽不甜腻。CU售价1,700韩元，乐天玛特4包6,000韩元。",
+          ja:"ハリム Theミシクのビビン麺。138g・545kcal・ナトリウム1,270mg。甘酸っぱいタレと具をあえる袋麺で、甘さは控えめであっさりめ。CUで1,700ウォン、ロッテマート4袋6,000ウォン。",
+          th:"บิบิมมยอนของฮาริม The Misik 138 กรัม 545 กิโลแคลอรี โซเดียม 1,270 มก. บะหมี่ซองคลุกซอสเปรี้ยวหวานพร้อมเครื่อง หวานน้อยและสดชื่น CU 1,700 วอน โลตัส มาร์ท 4 ซอง 6,000 วอน",
+          vi:"Bibimmyeon The Misik của Harim. 138 g, 545 kcal, natri 1.270 mg. Mì gói trộn sốt chua ngọt cùng topping, vị ngọt nhẹ và thanh. CU 1.700 won, Lotte Mart 4 gói 6.000 won.",
+          es:"Bibimmyeon The Misik de Harim. 138 g, 545 kcal, 1.270 mg de sodio. Fideo de sobre mezclado con salsa agridulce y toppings, más limpio que dulce. 1.700 wones en CU, 6.000 por cuatro en Lotte Mart."},
+    points:{
+      ko:["달지 않고 개운한 양념장", "138g 545kcal·나트륨 1,270mg", "CU 1,700원의 가성비"],
+      en:["Clean, not overly sweet sauce", "138 g, 545 kcal, 1,270 mg sodium", "₩1,700 at CU"]},
+    reviews:[
+      {u:"비빔면덕후", s:4, sp:2, t:{ko:"달지 않아서 좋아요. 면이 좀 두꺼워요.",en:"Not sweet — I like that. The noodle is a bit thick."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"계란 올리면 딱 좋은 한 끼.",en:"With an egg on top it is a proper meal."}},
+      {u:"신상헌터", s:4, sp:2, t:{ko:"가격 생각하면 만족도 높아요.",en:"For the price, very satisfying."}}]
+  },
+  {
+    id:"maptaeng-cheongyang", name:{ko:"삼양 맵탱 청양고추대파라면",en:"Samyang Maeptaeng Cheongyang Chili & Scallion"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag","cup"],
+    posterUrl:"images/maptaeng-cheongyang.jpg",
+    posterFrom:"삼양식품 공식몰", tone:"#C43A2F",
+    taste:{heat:3, salt:3, savor:3, nutty:2, sweet:2, body:3, noodle:3, arom:4},
+    price:{bag:1500, cup:1800},
+    desc:{ko:"청양고추와 대파를 앞세운 맵탱의 국물 라면. 110g 470kcal, 나트륨 1,800mg(봉지), 큰컵은 110g 480kcal·나트륨 1,790mg. 봉지 1,500원·큰컵 1,800원(CU·GS25).",
+          en:"Maeptaeng's soup noodle built on cheongyang chili and scallion. The bag is 110 g, 470 kcal, 1,800 mg sodium; the big cup is 110 g, 480 kcal, 1,790 mg. ₩1,500 bag, ₩1,800 cup at CU and GS25.",
+          zh:"以清阳辣椒和大葱为主角的汤面。袋面110g、470kcal、钠1,800mg；大杯110g、480kcal、钠1,790mg。CU、GS25袋面1,500韩元、大杯1,800韩元。",
+          ja:"チョンヤン唐辛子と長ねぎを前面に出したマップテンのスープ麺。袋は110g・470kcal・ナトリウム1,800mg、大カップは110g・480kcal・1,790mg。CU・GS25で袋1,500ウォン、大カップ1,800ウォン。",
+          th:"บะหมี่น้ำของแม็บแท็งที่เน้นพริกชองยางและต้นหอม ซอง 110 กรัม 470 กิโลแคลอรี โซเดียม 1,800 มก. ถ้วยใหญ่ 110 กรัม 480 กิโลแคลอรี 1,790 มก. CU และ GS25 ซอง 1,500 วอน ถ้วย 1,800 วอน",
+          vi:"Mì nước Maeptaeng với ớt Cheongyang và hành lá. Gói 110 g, 470 kcal, natri 1.800 mg; cốc lớn 110 g, 480 kcal, 1.790 mg. CU và GS25: gói 1.500 won, cốc 1.800 won.",
+          es:"Sopa Maeptaeng con chile cheongyang y cebolleta. Sobre de 110 g, 470 kcal, 1.800 mg de sodio; vaso grande de 110 g, 480 kcal, 1.790 mg. 1.500 wones el sobre y 1.800 el vaso en CU y GS25."},
+    points:{
+      ko:["청양고추의 앞선 매운맛", "대파 향이 국물에 진하게 남는다", "봉지 470kcal·큰컵 480kcal"],
+      en:["Cheongyang chili leads the heat", "Scallion aroma stays in the broth", "470 kcal bag, 480 kcal big cup"]},
+    reviews:[
+      {u:"대파러버", s:5, sp:3, t:{ko:"대파 향이 진해서 좋아요. 국물이 깔끔해요.",en:"Strong scallion aroma and a clean broth."}},
+      {u:"맵찔이", s:3, sp:3, t:{ko:"청양고추라 은근히 매워요.",en:"The cheongyang chili creeps up on you."}},
+      {u:"편의점탐험", s:4, sp:3, t:{ko:"큰컵이 1,800원이면 괜찮아요.",en:"₩1,800 for the big cup is fair."}}]
+  },
+  {
+    id:"cupnoodle-jinjjamppong", name:{ko:"오뚜기 컵누들 진짬뽕",en:"Ottogi Cup Noodle Jin Jjamppong"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/cupnoodle-jinjjamppong.jpg",
+    posterFrom:"오뚜기몰 컵", tone:"#A93226",
+    taste:{heat:3, salt:3, savor:3, nutty:1, sweet:2, body:2, noodle:2, arom:4},
+    price:{bag:null, cup:2000},
+    desc:{ko:"진짬뽕의 맛을 당면 컵누들로 옮긴 제품. 38.2g 140kcal, 나트륨 980mg. 향미유와 과·채가공품이 들어가 매콤한 짬뽕 향이 살아 있고, 뜨거운 물만 부으면 된다. CU·GS25·이마트24 2,000원.",
+          en:"Jin Jjamppong moved onto Cup Noodle glass noodles. 38.2 g, 140 kcal, 980 mg sodium. Flavoured oil and dried vegetables keep the peppery jjamppong aroma; just add hot water. ₩2,000 at CU, GS25 and Emart24.",
+          zh:"把真海鲜面的味道搬到粉丝杯面。38.2g、140kcal、钠980mg。加入调味油与果蔬制品，辣味海鲜香明显，只需倒热水。CU、GS25、易买得24售价2,000韩元。",
+          ja:"ジンチャンポンの味を春雨カップヌードルに。38.2g・140kcal・ナトリウム980mg。香味油と野菜加工品が入り、ピリ辛のチャンポン香が立つ。熱湯を注ぐだけ。CU・GS25・イーマート24で2,000ウォン。",
+          th:"รสจินจัมปงในคัพนู้ดเดิลเส้นถั่วเขียว 38.2 กรัม 140 กิโลแคลอรี โซเดียม 980 มก. มีน้ำมันหอมและผักอบแห้ง ให้กลิ่นจัมปงเผ็ดชัด เติมน้ำร้อนอย่างเดียว CU GS25 และอีมาร์ท24 2,000 วอน",
+          vi:"Vị Jin Jjamppong trên miến Cup Noodle. 38,2 g, 140 kcal, natri 980 mg. Dầu hương và rau sấy giữ mùi jjamppong cay; chỉ cần nước sôi. CU, GS25 và Emart24 2.000 won.",
+          es:"El sabor de Jin Jjamppong en los fideos de Cup Noodle. 38,2 g, 140 kcal, 980 mg de sodio. Aceite aromatizado y verduras secas mantienen el aroma picante; solo agua caliente. 2.000 wones en CU, GS25 y Emart24."},
+    points:{
+      ko:["짬뽕 향이 살아 있는 향미유", "38.2g 140kcal로 가벼운 한 끼", "당면이라 국물을 적게 먹어도 된다"],
+      en:["Flavoured oil that carries the jjamppong aroma", "38.2 g, 140 kcal", "Glass noodles keep the sodium down if you skip the broth"]},
+    reviews:[
+      {u:"짬뽕러버", s:4, sp:3, t:{ko:"140칼로리인데 짬뽕 향이 진해요.",en:"140 kcal and the jjamppong aroma is strong."}},
+      {u:"다이어터", s:5, sp:3, t:{ko:"야식으로 딱이에요. 속도 편해요.",en:"Perfect late-night bowl, easy on the stomach."}},
+      {u:"맵찔이", s:3, sp:3, t:{ko:"매콤한 정도는 괜찮은데 양이 적어요.",en:"The heat is fine; the portion is small."}}]
+  },
+  {
+    id:"chungjungone-myeolchi", name:{ko:"청정원 멸치 컵쌀국수",en:"Chungjungone Anchovy Rice Noodle Cup"}, brand:{ko:"청정원",en:"Chungjungone"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/chungjungone-myeolchi.jpg",
+    posterFrom:"메가마트 판매처 컵", tone:"#D9CBB6",
+    taste:{heat:1, salt:4, savor:3, nutty:2, sweet:1, body:2, noodle:2, arom:2},
+    price:{bag:null, cup:2000},
+    desc:{ko:"국산 멸치 육수에 62시간 숙성한 쌀국수 면을 담은 컵. 92g 325kcal. 나트륨은 자료마다 1,530~1,840mg으로 갈려 단정하지 않고, 가격은 CU·이마트24 2,000원, 정원e샵 2,600원이다.",
+          en:"A cup of rice noodles aged 62 hours in a domestic anchovy broth. 92 g, 325 kcal. Sodium figures differ by source (1,530–1,840 mg), so none is asserted; ₩2,000 at CU and Emart24, ₩2,600 at Jeongwon e-Shop.",
+          zh:"国产鳀鱼高汤配62小时熟成米粉的杯面。92g、325kcal。钠含量各资料为1,530~1,840mg不等，故不作断定。CU、易买得24售价2,000韩元，净园eShop 2,600韩元。",
+          ja:"国産煮干しだしに62時間熟成させたライスヌードルを合わせたカップ。92g・325kcal。ナトリウムは資料により1,530〜1,840mgと幅があるため断定しない。CU・イーマート24で2,000ウォン、チョンウォンeショップ2,600ウォン。",
+          th:"ถ้วยเส้นหมี่ข้าวหมัก 62 ชั่วโมง ในน้ำซุปปลาไส้ตัน domestic 92 กรัม 325 กิโลแคลอรี โซเดียมแต่ละแหล่งระบุ 1,530–1,840 มก. จึงไม่สรุป CU และอีมาร์ท24 2,000 วอน จองวอนอีช็อป 2,600 วอน",
+          vi:"Cốc bún gạo ủ 62 giờ trong nước dùng cá cơm nội địa. 92 g, 325 kcal. Natri mỗi nguồn ghi 1.530–1.840 mg nên không khẳng định. CU và Emart24 2.000 won, Jeongwon e-Shop 2.600 won.",
+          es:"Vaso de fideos de arroz madurados 62 horas en caldo de anchoa nacional. 92 g, 325 kcal. El sodio varía según la fuente (1.530–1.840 mg), así que no se afirma. 2.000 wones en CU y Emart24, 2.600 en Jeongwon e-Shop."},
+    points:{
+      ko:["62시간 숙성 쌀국수 면", "국산 멸치 육수의 맑은 국물", "92g 325kcal의 가벼운 한 끼"],
+      en:["62-hour aged rice noodles", "Clean domestic anchovy broth", "92 g, 325 kcal"]},
+    reviews:[
+      {u:"쌀국수러버", s:5, sp:1, t:{ko:"멸치 국물이 진짜 깔끔해요. 속이 편해요.",en:"The anchovy broth is genuinely clean and easy."}},
+      {u:"해장러", s:4, sp:1, t:{ko:"아침 해장으로 좋아요. 면이 부드러워요.",en:"Good morning-after food; soft noodles."}},
+      {u:"다이어터", s:4, sp:1, t:{ko:"325칼로리라 부담 없어요. 국물은 조금 짜요.",en:"325 kcal is easy; the broth is a little salty."}}]
+  },
+  {
+    id:"cupnoodle-yeol", name:{ko:"오뚜기 컵누들 열라면",en:"Ottogi Cup Noodle Yeol Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/cupnoodle-yeol.jpg",
+    posterFrom:"이마트 에브리데이 판매처 컵", tone:"#D8452C",
+    taste:{heat:3, salt:3, savor:3, nutty:1, sweet:2, body:2, noodle:2, arom:3},
+    price:{bag:null, cup:2000},
+    desc:{ko:"열라면의 얼큰한 맛을 당면 컵누들로 만든 2026년 제품. 35g 120kcal, 나트륨 890mg. 매운맛은 남기고 중량과 칼로리를 줄였다. CU·GS25·이마트24 2,000원.",
+          en:"A 2026 Cup Noodle that puts Yeol Ramyun's heat on glass noodles. 35 g, 120 kcal, 890 mg sodium. The burn stays; the weight and calories come down. ₩2,000 at CU, GS25 and Emart24.",
+          zh:"把热拉面的辣味做成粉丝杯面的2026年产品。35g、120kcal、钠890mg。保留辣味，减少重量与热量。CU、GS25、易买得24售价2,000韩元。",
+          ja:"ヨルラーメンの辛さを春雨カップヌードルにした2026年の商品。35g・120kcal・ナトリウム890mg。辛さはそのままに、重量とカロリーを抑えた。CU・GS25・イーマート24で2,000ウォン。",
+          th:"คัพนู้ดเดิลปี 2026 ที่ยกความเผ็ดของยอลรามยอนมาใส่เส้นถั่วเขียว 35 กรัม 120 กิโลแคลอรี โซเดียม 890 มก. คงความเผ็ดไว้ ลดน้ำหนักและแคลอรี CU GS25 และอีมาร์ท24 2,000 วอน",
+          vi:"Cup Noodle năm 2026 đưa vị cay của Yeol Ramyun lên miến. 35 g, 120 kcal, natri 890 mg. Giữ độ cay, giảm khối lượng và calo. CU, GS25 và Emart24 2.000 won.",
+          es:"Cup Noodle de 2026 que lleva el picante de Yeol Ramyun a los fideos de glass noodles. 35 g, 120 kcal, 890 mg de sodio. El ardor se queda; el peso y las calorías bajan. 2.000 wones en CU, GS25 y Emart24."},
+    points:{
+      ko:["열라면 특유의 얼큰한 매운맛", "35g 120kcal로 가벼운 야식", "당면이라 면발이 부드럽다"],
+      en:["Yeol Ramyun's familiar hot kick", "35 g and 120 kcal for a light late-night bowl", "Soft glass noodle"]},
+    reviews:[
+      {u:"열라면팬", s:5, sp:3, t:{ko:"열라면 느낌이 나요. 120칼로리라 좋아요.",en:"It tastes like Yeol Ramyun at 120 kcal."}},
+      {u:"맵찔이", s:3, sp:3, t:{ko:"면은 부드러운데 국물은 꽤 매워요.",en:"Soft noodle, but the broth is properly hot."}},
+      {u:"다이어터", s:4, sp:3, t:{ko:"양은 적지만 맵기가 있어서 만족.",en:"Small, but the heat makes it satisfying."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -6040,6 +6286,21 @@ const DISC = [
           en:"The ambitious first ramyun of Lotte Industrial, Nongshim's predecessor. A trademark fight with the comic 'Walsun Ajimae' ended in a court ban, and it vanished. It was also shipped to Vietnam as military supplies."}
   }
 ];
+
+/* =========================================================
+   재출시 성공 아카이브 (v25)
+   단종됐다가 실제로 다시 판매가 시작된 라면. 확정된 사실만 적는다.
+   catalogId = 지금 도감(RAMEN)에서 볼 수 있는 항목 id
+   ========================================================= */
+const REVIVED = [
+  {catalogId:"nongshim-bokkeum-neoguri", name:{ko:"볶음너구리",en:"Bokkeum Neoguri"}, brand:{ko:"농심",en:"Nongshim"},
+   off:{ko:"2000년대 단종",en:"Off the shelf since the 2000s"},
+   back:{ko:"2026년 10월 한정 재출시 후 11월 17일 정식 판매",en:"Limited return in Oct 2026, regular sale from 17 Nov 2026"}},
+  {catalogId:"kokomen", name:{ko:"꼬꼬면",en:"Kkokkomyeon"}, brand:{ko:"팔도",en:"Paldo"},
+   off:{ko:"2010년대 단종",en:"Off the shelf since the 2010s"},
+   back:{ko:"2025년 봄 새 포장으로 재출시",en:"Back in spring 2025 in new packaging"}}
+];
+
 /* =========================================================
    라면도감 · Ramen Dex  — v2 logic
    ========================================================= */
@@ -6486,6 +6747,13 @@ Object.assign(S, {
   shareCopy:["이 라면 링크 복사","Copy link to this ramen"],
   shareCopied:["링크를 복사했어요. 붙여넣으면 이 라면이 바로 열려요.","Link copied — paste it and this ramen opens right away."],
   shareManual:["링크: {url}","Link: {url}"],
+  revTitle:["재출시 성공","Back from discontinuation"],
+  revSub:["단종 청원이 이뤄진 라면 — 지금 도감에서 볼 수 있어요","Petitions that worked — these are back on the shelf"],
+  revBadge:["재출시 성공","Revived"],
+  pkShare:["이 결과 공유","Share this pick"],
+  pkShareHead:["오늘의 라면: {name}","Today’s pick: {name}"],
+  t5Share:["TOP 5 공유","Share my TOP 5"],
+  t5ShareHead:["나만의 라면 TOP 5","My ramen TOP 5"],
   nutriLine:["{kcal}kcal · 나트륨 {na}mg","{kcal} kcal · {na} mg sodium"],
   nutriKcal:["{kcal}kcal","{kcal} kcal"],
   suggHead:["추천 검색어","Suggestions"]
@@ -9155,7 +9423,7 @@ function cache() {
   el.olyHome = $("#olyHome"); el.olyPlay = $("#olyPlay"); el.olyWin = $("#olyWin");
   el.olyCats = $("#olyCats"); el.olySizes = $("#olySizes"); el.olyHint = $("#olyHint");
   el.olyStart = $("#olyStart"); el.olyHist = $("#olyHist");
-  el.petTitle = $("#petTitle"); el.petSub = $("#petSub"); el.petList = $("#petList");
+  el.petTitle = $("#petTitle"); el.petSub = $("#petSub"); el.petList = $("#petList"); el.revArch = $("#revArch"); el.t5ShareRow = $("#t5ShareRow");
   el.petSum = $("#petSum"); el.petBack = $("#petBack"); el.petNote = $("#petNote");
   el.t5Badge = $("#t5Badge"); el.t5List = $("#t5List"); el.t5Legend = $("#t5Legend"); el.t5Sum = $("#t5Sum");
   el.t5Picker = $("#t5Picker"); el.t5PickerList = $("#t5PickerList"); el.t5q = $("#t5q");
@@ -9482,7 +9750,8 @@ function renderPicker() {
       '<button class="btn btn-light pk-roll" type="button" id="pkRoll">' + esc(t(picked && pool.length ? "pkAgain" : "pkRoll")) + '</button>' +
     '</div>' +
     (pool.length ? '<p class="pk-pool">' + esc(t("pkPool").replace("{n}", pool.length)) + '</p>' : '') +
-    '<div class="pk-result" id="pkResult" aria-live="polite">' + res + '</div>';
+    '<div class="pk-result" id="pkResult" aria-live="polite">' + res +
+      (picked && pool.some(r => r.id === picked.id) ? '<button class="pk-share" type="button" data-pkshare="' + picked.id + '">' + LINKICON + esc(t("pkShare")) + '</button>' : '') + '</div>';
 }
 function rollPicker() {
   const pool = pickerPool();
@@ -9744,11 +10013,23 @@ function petRowHTML(r) {
       '</span>' + form + memoTail +
     '</span></article>';
 }
+/* 재출시 성공 사례 — 단종 청원 탭 맨 위에 붙인다 */
+function revArchiveHTML() {
+  const rows = REVIVED.map(r =>
+    '<button class="rev-row" type="button" data-open="' + r.catalogId + '">' +
+      '<span class="rev-badge">' + esc(t("revBadge")) + '</span>' +
+      '<span class="rev-main"><b>' + esc(nm(r.name)) + '</b>' +
+        '<span class="rev-meta">' + esc(nm(r.brand)) + ' · ' + esc(nm(r.off)) + ' → ' + esc(nm(r.back)) + '</span></span>' +
+      '<span class="rev-go" aria-hidden="true">›</span></button>').join("");
+  return '<div class="rev-arch"><div class="rev-hd"><b>' + esc(t("revTitle")) + '</b><span>' + esc(t("revSub")) + '</span></div>' +
+    '<div class="rev-rows">' + rows + '</div></div>';
+}
 function renderPetition() {
   if (!el.petList) return;
   el.petSum.innerHTML = '<span>' + t("petSumMine").replace("{n}", myCheerCount()) + '</span>' +
     '<span class="dotsep">·</span><span>' + t("petSumTotal").replace("{n}", num(totalCheers())) + '</span>' +
     '<span class="sortpill">▲ ' + esc(t("petSort")) + '</span>';
+  if (el.revArch) el.revArch.innerHTML = revArchiveHTML();
   el.petList.innerHTML = petRows().map(petRowHTML).join("");
   el.petBack.innerHTML = '<b>' + esc(t("petBackTitle")) + '</b><p>' + esc(t("petBackBody")) + '</p>';
   el.petNote.textContent = t("petNote");
@@ -9851,6 +10132,8 @@ function renderTop5() {
     esc(t("t5LegendRank").replace("{n}", i + 1).replace("{p}", p)) + '</span>').join("");
   el.t5Sum.innerHTML = '<span class="cnt">' + esc(t("t5Count").replace("{n}", list.length)) + '</span>' +
     (list.length ? '<span class="live"><i></i>' + esc(t("t5Live")) + '</span>' : '');
+  if (el.t5ShareRow) el.t5ShareRow.innerHTML = list.length
+    ? '<button class="t5-share" type="button" data-t5share="1">' + LINKICON + esc(t("t5Share")) + '</button>' : '';
 }
 function renderTop5Picker() {
   if (!el.t5PickerList) return;
@@ -10407,6 +10690,36 @@ function shareItem(id) {
   const ok = copyText(url);
   toast(ok ? t("shareCopied") : t("shareManual").replace("{url}", url));
 }
+/* v25: ‘오늘 뭐 먹지?’ 결과와 나만의 TOP 5를 글로 공유한다. */
+function siteBase() {
+  try {
+    return (typeof location !== "undefined" && location && location.origin && location.pathname)
+      ? location.origin + location.pathname : "https://ten-gilt-86.vercel.app/";
+  } catch (e) { return "https://ten-gilt-86.vercel.app/"; }
+}
+function pickShareText() {
+  const it = find(ui.pk.id);
+  if (!it) return "";
+  const best = cheapest(it);
+  const lines = [t("pkShareHead").replace("{name}", nm(it.name)),
+    nm(it.brand) + " · " + t(CAT[it.cat]) + " · " + t("spice") + " " + it.taste.heat + "/5" +
+      (best ? " · " + money(best.unit) + "/" + unitShort(best.fmt) : ""),
+    shareURL(it.id)];
+  return lines.join("\n");
+}
+function t5ShareText() {
+  const list = top5List();
+  if (!list.length) return "";
+  const lines = [t("t5ShareHead")];
+  list.forEach((id, i) => { const it = find(id); if (it) lines.push((i + 1) + ". " + nm(it.name) + " (" + nm(it.brand) + ")"); });
+  lines.push(siteBase());
+  return lines.join("\n");
+}
+function shareTextNow(txt) {
+  if (!txt) return;
+  const ok = copyText(txt);
+  toast(ok ? t("shareCopied") : t("shareManual").replace("{url}", txt));
+}
 function toggleFav(id) {
   if (!find(id)) return;
   if (FAV[id]) delete FAV[id];
@@ -10934,6 +11247,12 @@ function wire() {
 
     const shareBtn = e.target.closest("[data-share]");
     if (shareBtn) { shareItem(shareBtn.dataset.share); return; }
+
+    const pkShare = e.target.closest("[data-pkshare]");
+    if (pkShare) { shareTextNow(pickShareText()); return; }
+
+    const t5Share = e.target.closest("[data-t5share]");
+    if (t5Share) { shareTextNow(t5ShareText()); return; }
 
     const pband = e.target.closest("[data-pband]");
     if (pband) {

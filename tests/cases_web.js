@@ -258,6 +258,63 @@
     document.dispatch("click", q(".d-close"));
   });
 
+  step("v25Items", function () {
+    /* v25 신규 11종이 도감에 있고 상세가 열리는지 */
+    var ids = ["chickenking-cup", "maptaeng-kimchi-bibim", "rose-napjak-dangmyeon",
+      "cupnoodle-sesame", "cj-katsuo-udon", "cj-eolkeun-udon", "themisik-bibim",
+      "maptaeng-cheongyang", "cupnoodle-jinjjamppong", "chungjungone-myeolchi", "cupnoodle-yeol"];
+    var i;
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v25 item " + ids[i]);
+    document.dispatch("click", q('[data-open="chickenking-cup"]'));
+    need(String(q("#sheetInner").innerHTML).indexOf("치킨왕") >= 0, "chicken king detail not opened");
+    document.dispatch("click", q(".d-close"));
+    /* 신규 포스터는 로컬 images/ 경로를 쓴다 */
+    var html = String(q("#grid").innerHTML);
+    need(html.indexOf("images/chickenking-cup.jpg") >= 0, "v25 poster not local");
+    need(html.indexOf("images/cj-katsuo-udon.jpg") >= 0, "v25 poster not local (udon)");
+  });
+
+  step("revivalArchive", function () {
+    /* v25: 단종 청원 탭 맨 위 재출시 성공 아카이브 */
+    var box = q("#revArch");
+    need(box, "revArch missing");
+    var html = String(box.innerHTML);
+    need(html.indexOf("볶음너구리") >= 0, "revival list missing bokkeum neoguri");
+    need(html.indexOf("꼬꼬면") >= 0, "revival list missing kokomen");
+    need(html.indexOf('data-open="nongshim-bokkeum-neoguri"') >= 0, "revival link missing");
+    document.dispatch("click", q('[data-open="nongshim-bokkeum-neoguri"]'));
+    need(String(q("#sheetInner").innerHTML).indexOf("볶음너구리") >= 0, "revival card did not open catalog item");
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("pickShare", function () {
+    /* v25: ‘오늘 뭐 먹지?’ 결과를 글로 공유 */
+    document.dispatch("click", q('[data-tab="price"]'));
+    need(q("#pkRoll"), "pk roll missing");
+    document.dispatch("click", q("#pkRoll"));
+    var btn = q("[data-pkshare]");
+    need(btn, "pick share button missing");
+    document.dispatch("click", btn);
+    var msg = String(q("#toast").textContent);
+    need(msg.indexOf("ramen=") >= 0 || msg.indexOf("공유") >= 0 || msg.indexOf("복사") >= 0, "pick share toast: " + msg);
+    document.dispatch("click", q('[data-tab="dex"]'));
+  });
+
+  step("top5Share", function () {
+    /* v25: 나만의 TOP 5 공유 — 두 종을 담은 뒤 버튼이 생기는지 */
+    document.dispatch("click", q('[data-tab="top5"]'));
+    document.dispatch("click", q("#t5Add"));
+    var a = q('[data-t5pick="shin"]'), b = q('[data-t5pick="jin-spicy"]');
+    need(a && b, "top5 picker rows missing");
+    document.dispatch("click", a);
+    document.dispatch("click", q('[data-t5pick="jin-spicy"]'));
+    var btn = q("[data-t5share]");
+    need(btn, "top5 share button missing");
+    document.dispatch("click", btn);
+    var msg = String(q("#toast").textContent);
+    need(msg.indexOf("TOP 5") >= 0 || msg.indexOf("ramen=") >= 0 || msg.indexOf("공유") >= 0, "top5 share toast: " + msg);
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);
