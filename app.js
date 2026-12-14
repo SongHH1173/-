@@ -485,7 +485,7 @@ const RAMEN = [
   {
     id:"real-cheese", name:{ko:"리얼치즈라면",en:"Real Cheese Ramyun"}, brand:{ko:"오뚜기",en:"Ottogi"},
     cat:"soup", formats:["bag"],
-    posterUrl:"https://cdn.otokimall.com/data/product/origin/20221125/1773626811731nb4dy.1ji28s1qwpsv9.jpg",
+    posterUrl:"images/real-cheese.jpg",
     posterFrom:"오뚜기몰", tone:"#E0A93B",
     taste:{heat:2, salt:3, savor:4, nutty:3, sweet:3, body:4, noodle:3, arom:2},
     price:{bag:1400, cup:null},
@@ -519,7 +519,7 @@ const RAMEN = [
   {
     id:"nagasaki", name:{ko:"나가사끼짬뽕",en:"Nagasaki Jjamppong"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["bag"],
-    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/_temp_16902615245757view.jpg",
+    posterUrl:"images/nagasaki-curry.jpg",
     posterFrom:"삼양식품 공식몰", tone:"#E4C87A",
     taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:4},
     price:{bag:1100, cup:null},
@@ -536,7 +536,7 @@ const RAMEN = [
   {
     id:"buldak-tang", name:{ko:"불닭볶음탕면",en:"Buldak Bokkeumtang"}, brand:{ko:"삼양",en:"Samyang"},
     cat:"soup", formats:["bag"],
-    posterUrl:"https://www.samyangfoods.co.kr/data/goods/1/2023/07/100009_2023072617153715.jpg",
+    posterUrl:"images/buldak-tang.jpg",
     posterFrom:"삼양식품 공식몰", tone:"#A81C15",
     taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:5, noodle:4, arom:3},
     price:{bag:1500, cup:null},
