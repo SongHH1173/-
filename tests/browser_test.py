@@ -30,7 +30,10 @@ def new_items_from_app():
     return out
 
 
-NEW_ITEM_IDS = ["shin-geonmyeon", "shin-geonmyeon-cup", "soon-veggie", "baehongdong-makguksu",
+NEW_ITEM_IDS = ["shin-toomba-big", "baehongdong-big", "gamjatang-big", "gamja-spicy-big",
+                "cupnoodle-vietnam", "light-cupnoodle-yeoldak", "jin-slight-smallcup",
+                "cj-kkudeok-chicken", "themisik-bibim-cup", "wow-saewoo-smallcup", "ottogi-chu-ramyeon",
+                "shin-geonmyeon", "shin-geonmyeon-cup", "soon-veggie", "baehongdong-makguksu",
                 "rappokguri", "olive-jjapagetti", "noodlefit-saewootang",
                 "noodlefitw-maratang", "noodlefitw-jjamppong", "shin-toomba", "shin-tomyum",
                 "buldak-cheese", "buldak-extreme", "buldak-curry", "buldak-mala", "buldak-corn",

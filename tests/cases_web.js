@@ -315,6 +315,54 @@
     need(msg.indexOf("TOP 5") >= 0 || msg.indexOf("ramen=") >= 0 || msg.indexOf("공유") >= 0, "top5 share toast: " + msg);
   });
 
+  step("v26Items", function () {
+    /* v26 신규 11종이 도감에 있고, 포스터·가격·영양 표기가 붙었는지 */
+    var ids = ["shin-toomba-big", "baehongdong-big", "gamjatang-big", "gamja-spicy-big",
+      "cupnoodle-vietnam", "light-cupnoodle-yeoldak", "jin-slight-smallcup",
+      "cj-kkudeok-chicken", "themisik-bibim-cup", "wow-saewoo-smallcup", "ottogi-chu-ramyeon"];
+    var i;
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v26 item " + ids[i]);
+    document.dispatch("click", q('[data-open="shin-toomba-big"]'));
+    var html = String(q("#sheetInner").innerHTML);
+    need(html.indexOf("툼바") >= 0, "toomba detail not opened");
+    need(html.indexOf("1,110") >= 0 || html.indexOf("1110") >= 0, "toomba sodium missing");
+    document.dispatch("click", q(".d-close"));
+    var grid = String(q("#grid").innerHTML);
+    need(grid.indexOf("images/shin-toomba-big.jpg") >= 0, "v26 poster not local");
+    need(grid.indexOf("images/gamjatang-big.jpg") >= 0, "v26 poster not local (gamjatang)");
+  });
+
+  step("tastePick", function () {
+    /* v26: 취향 요약에서 바로 ‘오늘 뭐 먹지?’ 조건을 잡고 한 종 뽑기.
+       셰임은 동적 id를 못 찾아 모달이 여러 개 생기므로, 내용이 찬 모달에서 버튼을 찾는다. */
+    var open = q('[data-taste="1"]');
+    need(open, "taste open button missing");
+    document.dispatch("click", open);
+    var kk = (document.body && document.body.children) || [], i, btn = null;
+    for (i = 0; i < kk.length; i++) {
+      if (String(kk[i].className).indexOf("cmp-modal") < 0) continue;
+      var b = kk[i].querySelector("[data-tastepick]");
+      if (b) btn = b;
+    }
+    need(btn, "taste pick button missing");
+    document.dispatch("click", btn);
+    need(!q("#view-dex").hidden, "dex tab not shown");
+    var pkHtml = String(q("#picker").innerHTML);
+    need(pkHtml.indexOf("pk-seg on") >= 0, "picker conditions not applied");
+    need(q("[data-pkopen]"), "no pick result after taste pick");
+  });
+
+  step("t5CloseLabel", function () {
+    /* v26: TOP5 선택창 닫기 버튼 aria-label 이 언어에 따라 바뀐다 */
+    var close = q("#t5PickClose");
+    need(close, "t5 close missing");
+    need(close.getAttribute("aria-label") === "닫기", "ko label: " + close.getAttribute("aria-label"));
+    document.dispatch("click", q('[data-lang="en"]'));
+    need(close.getAttribute("aria-label") === "Close", "en label: " + close.getAttribute("aria-label"));
+    document.dispatch("click", q('[data-lang="ko"]'));
+    need(close.getAttribute("aria-label") === "닫기", "ko label restored: " + close.getAttribute("aria-label"));
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);

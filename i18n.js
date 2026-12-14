@@ -443,6 +443,8 @@ window.RAMEN_I18N = {
     tasteRec:   {zh:"试试这些", ja:"次はこれ", th:"ลองพวกนี้", vi:"Thử những loại này", es:"Prueba estos"},
     tasteRecSub:{zh:"在还没标记的拉面中最接近你的口味", ja:"まだ記録していない中で好みに近い順", th:"ใกล้รสนิยมคุณที่สุดในรายการที่ยังไม่บันทึก", vi:"Gần khẩu vị bạn nhất trong số chưa đánh dấu", es:"Los más cercanos a tu gusto entre los no marcados"},
     tasteNone:  {zh:"暂无数据", ja:"データなし", th:"ไม่มีข้อมูล", vi:"Chưa có dữ liệu", es:"Sin datos"},
+    tastePick:  {zh:"按这个口味决定今天吃什么", ja:"この好みで今日の一杯を引く", th:"สุ่มวันนี้ตามรสนิยมนี้", vi:"Chọn món hôm nay theo khẩu vị này", es:"Elegir el de hoy según mi gusto"},
+    tastePickSub:{zh:"按常吃的形态和辣度设定条件，抽出一款", ja:"よく食べる形態と辛さで条件を決めて一杯引きます", th:"ตั้งรูปแบบและความเผ็ดจากพฤติกรรมของคุณ แล้วสุ่มหนึ่งถ้วย", vi:"Đặt hình thức và độ cay theo thói quen của bạn rồi rút một gói", es:"Ajusto formato y picante a tu costumbre y saco uno"},
     tasteEmpty: {zh:"还没有可以总结的记录", ja:"まだまとめる記録がありません", th:"ยังไม่มีข้อมูลให้สรุป", vi:"Chưa có gì để tóm tắt", es:"Aún no hay nada que resumir"},
     pkTitle:    {zh:"今天吃什么？", ja:"今日は何にする？", th:"วันนี้กินอะไรดี", vi:"Hôm nay ăn gì?", es:"¿Qué como hoy?"},
     pkSub:      {zh:"定几个条件，抽一款平时不会拿的。", ja:"条件を決めて、いつもと違う一杯を引いてみましょう。", th:"ตั้งเงื่อนไขแล้วสุ่มซองที่ไม่ค่อยหยิบ", vi:"Đặt vài điều kiện rồi bốc gói bạn thường không chọn.", es:"Pon condiciones y saca uno que no elegirías."},
@@ -776,7 +778,18 @@ window.RAMEN_I18N = {
     "maptaeng-cheongyang":{zh:"三养 清阳辣椒大葱拉面", ja:"三養 マップテン チョンヤン唐辛子ネギラーメン", th:"ซัมยัง แมพแท็ง พริกชองยางต้นหอม", vi:"Samyang Maeptaeng ớt Cheongyang hành lá", es:"Samyang Maeptaeng chile Cheongyang y cebolleta"},
     "cupnoodle-jinjjamppong":{zh:"不倒翁 杯面 真海鲜面", ja:"オットギ カップヌードル ジンチャンポン", th:"อตโตกิ คัพนู้ดเดิล จินจัมปง", vi:"Ottogi Cup Noodle Jin jjamppong", es:"Ottogi Cup Noodle jin jjamppong"},
     "chungjungone-myeolchi":{zh:"清净园 鳀鱼杯米粉", ja:"チョンジョンウォン 煮干しカップビーフン", th:"ชองจองวอน ก๋วยเตี๋ยวเส้นหมี่ปลาไส้ตัน", vi:"Chungjungone bún cá cơm", es:"Chungjungone fideos de arroz con anchoa"},
-    "cupnoodle-yeol":{zh:"不倒翁 杯面 热拉面", ja:"オットギ カップヌードル ヨルラーメン", th:"อตโตกิ คัพนู้ดเดิล ยอลรามยอน", vi:"Ottogi Cup Noodle Yeol", es:"Ottogi Cup Noodle Yeol"}
+    "cupnoodle-yeol":{zh:"不倒翁 杯面 热拉面", ja:"オットギ カップヌードル ヨルラーメン", th:"อตโตกิ คัพนู้ดเดิล ยอลรามยอน", vi:"Ottogi Cup Noodle Yeol", es:"Ottogi Cup Noodle Yeol"},
+    "shin-toomba-big":{zh:"辛拉面 通巴 大碗", ja:"シンラーメン トゥンバ 大碗", th:"ชินรามยอน ทุมบา ถ้วยใหญ่", vi:"Shin Ramyun Toomba tô lớn", es:"Shin Ramyun Toomba vaso grande"},
+    "baehongdong-big":{zh:"裴洪洞 大碗", ja:"ペホンドン 大碗", th:"แพฮงดง ถ้วยใหญ่", vi:"Baehongdong tô lớn", es:"Baehongdong vaso grande"},
+    "gamjatang-big":{zh:"土豆排骨汤 大碗", ja:"カムジャタン 大碗", th:"คัมจาทัง ถ้วยใหญ่", vi:"Gamjatang tô lớn", es:"Gamjatang vaso grande"},
+    "gamja-spicy-big":{zh:"土豆面 辣味 大碗", ja:"カムジャ麺 辛口 大碗", th:"คัมจามยอน เผ็ด ถ้วยใหญ่", vi:"Mì khoai tây cay tô lớn", es:"Gamja fideos picantes vaso grande"},
+    "cupnoodle-vietnam":{zh:"杯面 越南米粉", ja:"カップヌードル ベトナムフォー", th:"คัพนู้ดเดิล เฝอเวียดนาม", vi:"Cup Noodle phở Việt", es:"Cup Noodle fideos vietnamitas"},
+    "light-cupnoodle-yeoldak":{zh:"LIGHT&JOY 低糖杯面 辣鸡味", ja:"LIGHT&JOY 低糖カップヌードル ヨルダック味", th:"LIGHT&JOY คัพนู้ดเดิลน้ำตาลต่ำ รสไก่เผ็ด", vi:"Cup Noodle ít đường vị gà cay", es:"Cup Noodle bajo en azúcar sabor pollo picante"},
+    "jin-slight-smallcup":{zh:"真拉面 微辣 小杯", ja:"ジンラーメン やや辛 小カップ", th:"จินรามยอน เผ็ดน้อย ถ้วยเล็ก", vi:"Jin Ramyun hơi cay cốc nhỏ", es:"Jin Ramyun poco picante vaso pequeño"},
+    "cj-kkudeok-chicken":{zh:"浓稠扁面 炭烤鸡", ja:"クドク 平打ち麺 炭火焼きチキン", th:"เส้นแบนเข้มข้น ไก่ย่างถ่าน", vi:"Mì bản dẹt sốt gà nướng", es:"Fideo plano pollo a la brasa"},
+    "themisik-bibim-cup":{zh:"THE美食 拌面 杯", ja:"ザ・ミシク ビビン麺 カップ", th:"เดอะมิชิก บะหมี่คลุก ถ้วย", vi:"The Mishik mì trộn cốc", es:"The Mishik fideos mixtos vaso"},
+    "wow-saewoo-smallcup":{zh:"WOW 虾仁真炒码面 小杯", ja:"WOW 海老ジンジャンポン 小カップ", th:"WOW จินจัมปงกุ้ง ถ้วยเล็ก", vi:"WOW Jjambbong tôm cốc nhỏ", es:"WOW Jjambbong de gambas vaso pequeño"},
+    "ottogi-chu-ramyeon":{zh:"Chu Ramyun 大杯", ja:"チュラーメン 大カップ", th:"ชูรามยอน ถ้วยใหญ่", vi:"Chu Ramyun cốc lớn", es:"Chu Ramyun vaso grande"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},

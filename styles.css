@@ -1270,3 +1270,7 @@ svg{display:block}
   background:#fff;color:var(--ink);font-size:10px;font-weight:900;border-radius:999px;
   padding:3.5px 9px;cursor:pointer}
 .t5-share:hover{border-color:#E0492D;color:#E0492D}
+/* v26: 취향 요약에서 바로 조건 뽑기 */
+.t-pick-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;padding-top:11px;border-top:1px dashed var(--line)}
+.t-pick-btn{font-size:11.5px;font-weight:900;padding:8px 14px}
+.t-pick-sub{font-size:9.5px;font-weight:700;color:var(--muted2);line-height:1.4;word-break:keep-all;flex:1 1 140px}
