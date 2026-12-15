@@ -66,6 +66,7 @@ python3 tests/browser_test.py     # 헤드리스 Chromium: 로컬 + 클라우드
 - **같은 맛, 더 가벼운 선택**: 상세 시트 ‘이 라면이 좋다면’ 아래에, 맛 지표가 가까우면서(같은 분류 우선) 칼로리 40kcal 이상 또는 나트륨 150mg 이상 낮은 라면을 최대 2종 보여 줍니다. `▼ n kcal 적음`·`나트륨 n mg 적음` 배지를 붙여 얼마나 가벼운지 바로 보이고, 누르면 그 라면 상세로 이동합니다. 영양 정보가 확인된 라면끼리만 비교합니다.
 - **필터 초기화**: 검색어·종류·제조사·형태·가격대·정렬 중 하나라도 걸려 있으면 목록 위에 `필터 초기화 n` 버튼이 나타나고, 한 번에 모두 풀립니다(적용 개수 표시, 7개국어).
 - **포스터**: 신규 10종 전부를 800×800 JPEG로 `images/`에 로컬 저장했습니다(이마트 에브리데이·홈플러스·농심몰·SSG·에누리 제품컷). 도감 포스터는 로컬 248 / 외부 핫링크 117 / 색상 타일 9종입니다.
+- **캐시 무효화**: `index.html`의 styles.css·config.js·i18n.js·app.js를 `?v=27.1`로 올려, Vercel 장기 캐시에 남아 있던 이전 스크립트가 새 화면을 덮지 않게 했습니다.
 - **다국어·시드**: 신규 10종 이름을 zh/ja/th/vi/es에, 새 UI 문구 6개(`lighterTitle`·`lighterSub`·`lighterKcal`·`lighterNa`·`filterReset`·`filterResetToast`)를 5개 언어에 넣고 `seed.sql`을 374 insert + 138 update로 동기화했습니다.
 - **검증**: esprima 문법(2파일) · QuickJS 패리티 131검사 + `v27Items`·`lighterPick`·`filterReset` 시나리오 · pglast 374 insert/138 update(516문) 통과(실패 0).
 
