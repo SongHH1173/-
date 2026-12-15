@@ -36,6 +36,7 @@ window.RAMEN_I18N = {
     fJjajang:   {zh:"炸酱", ja:"ジャジャン", th:"จาจัง", vi:"Jjajang", es:"Jjajang"},
     fHot:       {zh:"辣度排序", ja:"辛さ順", th:"เรียงตามความเผ็ด", vi:"Theo độ cay", es:"Más picante"},
     eatenOnly:  {zh:"只显示吃过的", ja:"食べたものだけ", th:"เฉพาะที่เคยกิน", vi:"Chỉ món đã ăn", es:"Solo probados"},
+    uneatenOnly:{zh:"只看没吃过的", ja:"食べていないものだけ", th:"เฉพาะที่ยังไม่เคยกิน", vi:"Chỉ món chưa ăn", es:"Solo sin probar"},
     eatenBadge: {zh:"吃过", ja:"食べた", th:"เคยกิน", vi:"Đã ăn", es:"Probado"},
     eatBtn:     {zh:"我吃过", ja:"食べたことある", th:"เคยกินแล้ว", vi:"Tôi đã ăn", es:"Ya lo probé"},
     eatBtnOn:   {zh:"已吃过", ja:"食べた", th:"เคยกิน", vi:"Đã ăn", es:"Probado"},
@@ -431,6 +432,8 @@ window.RAMEN_I18N = {
     cmpRowReview: {"zh": "评论", "ja": "レビュー", "th": "รีวิว", "vi": "Đánh giá", "es": "Reseñas"},
     cmpNone: {"zh": "暂无数据", "ja": "データなし", "th": "ไม่มีข้อมูล", "vi": "Chưa có", "es": "Sin dato"},
     cmpClose: {"zh": "关闭", "ja": "閉じる", "th": "ปิด", "vi": "Đóng", "es": "Cerrar"},
+    cmpWinTally: {"zh": "占优项目 A {a} · B {b}", "ja": "優勢項目 A {a} · B {b}", "th": "รายการที่เหนือกว่า A {a} · B {b}", "vi": "Mục chiếm ưu thế — A {a} · B {b}", "es": "Filas ganadas — A {a} · B {b}"},
+    cmpWinHint: {"zh": "标色的一侧在该项占优。热量、钠为每份包装基准。", "ja": "色付きの側がその項目で優勢。カロリー・ナトリウムは1個あたりの表示値。", "th": "ด้านที่มีสีคือฝ่ายที่เหนือกว่าในรายการนั้น แคลอรีและโซเดียมเป็นค่าต่อหนึ่งซอง", "vi": "Bên được tô màu là bên nhỉnh hơn ở mục đó. Calo và natri tính theo một gói.", "es": "El lado resaltado gana esa fila. Calorías y sodio son por envase."},
     tasteBtn:   {zh:"我的口味总结", ja:"好みのまとめ", th:"สรุปรสนิยมของฉัน", vi:"Tóm tắt khẩu vị", es:"Mi gusto"},
     tasteTitle: {zh:"我的拉面口味", ja:"私のラーメンの好み", th:"รสนิยมราเมนของฉัน", vi:"Khẩu vị ramen của tôi", es:"Mi gusto en ramen"},
     tasteNeed:  {zh:"把三种以上拉面标记为吃过或收藏后，就能总结口味。", ja:"食べた・保存済みを3種以上にすると好みをまとめます。", th:"ทำเครื่องหมายกินแล้วหรือบันทึกไว้ 3 อย่างขึ้นไป แล้วจะสรุปให้", vi:"Đánh dấu ít nhất ba loại đã ăn hoặc đã lưu để xem tóm tắt.", es:"Marca al menos tres como probadas o guardadas y verás tu resumen."},
@@ -805,7 +808,18 @@ window.RAMEN_I18N = {
     "ottogi-chik-naengmyeon":{zh:"不倒翁 葛根冷面", ja:"オットギ 葛冷麺", th:"อตโตกิ แฮงมยอนกุด", vi:"Ottogi naengmyeon sắn dây", es:"Ottogi naengmyeon de kuzu"},
     "ottogi-jjol-naengmyeon":{zh:"不倒翁 筋道冷面", ja:"オットギ チョル冷麺", th:"อตโตกิ จอลแฮงมยอน", vi:"Ottogi jjol naengmyeon", es:"Ottogi jjol naengmyeon"},
     "koko-curry-udon":{zh:"CoCo壱番屋 咖喱乌冬", ja:"ココイチバンヤ カレーうどん", th:"โคโคอิจิบันยะ คาเรอุดง", vi:"CoCo Ichibanya cà ri udon", es:"CoCo Ichibanya curry udon"},
-    "ottogi-chamkkae-bigcup":{zh:"不倒翁 芝麻拉面 大杯", ja:"オットギ ゴマラーメン 大カップ", th:"อตโตกิ ชัมเกรามยอน ถ้วยใหญ่", vi:"Ottogi Chamkkae cốc lớn", es:"Ottogi Chamkkae vaso grande"}
+    "ottogi-chamkkae-bigcup":{zh:"不倒翁 芝麻拉面 大杯", ja:"オットギ ゴマラーメン 大カップ", th:"อตโตกิ ชัมเกรามยอน ถ้วยใหญ่", vi:"Ottogi Chamkkae cốc lớn", es:"Ottogi Chamkkae vaso grande"},
+    "ottogi-chamkkaeran-bokki":{zh:"Kok Kok Kok 芝麻炒面", ja:"コッコッコッ ゴマ炒め麺", th:"คกคกคก บะหมี่ผัดงา", vi:"Kok Kok Kok mì trộn mè", es:"Kok Kok Kok fideo salteado de sésamo"},
+    "harim-hula":{zh:"Harim 呼啦面", ja:"ハリム フラーメン", th:"ฮาริม ฮูลารามยอน", vi:"Harim Hula Ramyun", es:"Harim Hula Ramyun"},
+    "harim-hula-cup":{zh:"Harim 呼啦面 杯", ja:"ハリム フラーメン カップ", th:"ฮาริม ฮูลารามยอน ถ้วย", vi:"Harim Hula Ramyun cốc", es:"Harim Hula Ramyun vaso"},
+    "maeil-double-beef":{zh:"双倍拉面 香辣牛肉", ja:"ダブルラーメン 辛口牛肉", th:"ดับเบิลรามยอน เนื้อวัวเผ็ด", vi:"Double Ramyun bò cay", es:"Double Ramyun res picante"},
+    "maeil-double-jjajang":{zh:"双倍拉面 炸酱", ja:"ダブルラーメン ジャジャン", th:"ดับเบิลรามยอน จาจัง", vi:"Double Ramyun jjajang", es:"Double Ramyun jjajang"},
+    "ottogi-bunsik-kim":{zh:"小吃店 紫菜拉面", ja:"粉食屋 海苔ラーメン", th:"บะหมี่สาหร่ายร้านบุนซิก", vi:"Mì rong biển quán bunsik", es:"Fideo de alga de puesto"},
+    "kimzzi-myeon":{zh:"金渍面", ja:"キムチ面", th:"กิมจีมยอน", vi:"Kimjjimyeon", es:"Kimjjimyeon"},
+    "emart24-ttangs-budae":{zh:"Ttangs 部队锅拉面", ja:"トゥンス プデチゲ麺", th:"ทังซึ พูแดชิเก", vi:"Ttangs budae jjigae", es:"Ttangs budae jjigae"},
+    "emart24-daebak-bulgmat":{zh:"大朴阁 火味炒码面", ja:"デバクカク 火香チャンポン", th:"แดบักกัก จัมปงกลิ่นไฟ", vi:"Daebakgak jjamppong lửa", es:"Daebakgak jjamppong al fuego"},
+    "emart24-daebak-gochu":{zh:"大朴阁 辣椒炸酱面", ja:"デバクカク 唐辛子ジャジャン", th:"แดบักกัก จาจังพริก", vi:"Daebakgak jjajang ớt", es:"Daebakgak jjajang de chile"},
+    "samlip-haimyeon-onmyeon":{zh:"三立 海面 安东式香辣温面", ja:"サムリプ ハイミョン 安東式辛口温麺", th:"ซัมลิป ไฮมยอน อนมยอนเผ็ดอันดง", vi:"SAMLIP Haimyeon onmyeon cay", es:"SAMLIP Haimyeon onmyeon picante"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -823,6 +837,8 @@ window.RAMEN_I18N = {
     "더본코리아": {zh:"TheBorn Korea", ja:"ザ・ボンコリア", th:"เดอะบอนโคเรีย", vi:"TheBorn Korea", es:"TheBorn Korea"},
     "이마트 노브랜드": {zh:"易买得 No Brand", ja:"イーマート No Brand", th:"อีมาร์ท โนแบรนด์", vi:"E-mart No Brand", es:"E-mart No Brand"},
     "CJ제일제당": {zh:"CJ第一制糖", ja:"CJ第一製糖", th:"CJ เชอิลเจดัง", vi:"CJ CheilJedang", es:"CJ CheilJedang"},
-    "청정원": {zh:"清净园", ja:"チョンジョンウォン", th:"ชองจองวอน", vi:"Chungjungone", es:"Chungjungone"}
+    "청정원": {zh:"清净园", ja:"チョンジョンウォン", th:"ชองจองวอน", vi:"Chungjungone", es:"Chungjungone"},
+    "매일식품": {zh:"每日食品", ja:"メイル食品", th:"แมอิลฟู้ดส์", vi:"Maeil Foods", es:"Maeil Foods"},
+    "삼립": {zh:"三立", ja:"サムリプ", th:"ซัมลิป", vi:"SAMLIP", es:"SAMLIP"}
   }
 };

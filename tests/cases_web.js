@@ -404,6 +404,51 @@
     need(left === before, "grid not restored: " + left + " vs " + before);
   });
 
+  step("v28Items", function () {
+    /* v28 신규 11종과 로컬 포스터·영양 표기 */
+    var ids = ["ottogi-chamkkaeran-bokki", "harim-hula", "harim-hula-cup", "maeil-double-beef",
+      "maeil-double-jjajang", "ottogi-bunsik-kim", "kimzzi-myeon", "emart24-ttangs-budae",
+      "emart24-daebak-bulgmat", "emart24-daebak-gochu", "samlip-haimyeon-onmyeon"];
+    var i;
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v28 item " + ids[i]);
+    document.dispatch("click", q('[data-open="kimzzi-myeon"]'));
+    var html = String(q("#sheetInner").innerHTML);
+    need(html.indexOf("김찌면") >= 0, "kimzzi detail not opened");
+    need(html.indexOf("1,840") >= 0 || html.indexOf("1840") >= 0, "kimzzi sodium missing");
+    need(html.indexOf("480") >= 0, "kimzzi kcal missing");
+    need(html.indexOf("images/kimzzi-myeon.jpg") >= 0, "v28 poster not local");
+    document.dispatch("click", q(".d-close"));
+    var grid = String(q("#grid").innerHTML);
+    need(grid.indexOf("images/ottogi-chamkkaeran.jpg") >= 0, "v28 poster not local (chamkkaeran)");
+  });
+
+  step("untriedOnly", function () {
+    /* v28: '안 먹어본 것만' 필터 — 먹어봄 표시한 라면은 목록에서 빠진다
+       셰임은 385장 카드를 한 번에 다시 파싱하면 메모리가 부족하므로
+       검색어로 목록을 줄여 놓고 확인한다. */
+    function cnt(s) { return String(s).split("data-open=").length - 1; }
+    var search = q("#q");
+    need(search, "search input missing");
+    search.value = "하림";
+    document.dispatch("input", search);
+    var before = cnt(q("#grid").innerHTML);
+    need(before > 1, "search did not narrow the list: " + before);
+    document.dispatch("click", q('[data-open="harim-hula"]'));
+    var eat = q('[data-eat="harim-hula"]');
+    need(eat, "eat button missing");
+    document.dispatch("click", eat);
+    document.dispatch("click", q(".d-close"));
+    var chip = q('[data-filter="untried"]');
+    need(chip, "untried chip missing");
+    document.dispatch("click", chip);
+    var after = cnt(q("#grid").innerHTML);
+    need(after === before - 1, "untried filter rows " + after + " vs " + before);
+    document.dispatch("click", q('[data-filter="eaten"]'));
+    var eaten = cnt(q("#grid").innerHTML);
+    need(eaten === 1, "eaten filter rows " + eaten);
+    need(String(q("#metaLeft").innerHTML).indexOf("1") >= 0, "eaten meta lost");
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);
