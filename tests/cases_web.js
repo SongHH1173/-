@@ -363,6 +363,47 @@
     need(close.getAttribute("aria-label") === "닫기", "ko label restored: " + close.getAttribute("aria-label"));
   });
 
+  step("v27Items", function () {
+    /* v27 신규 10종과 로컬 포스터·영양 표기 */
+    var ids = ["shin-kimchi-bokkeum", "shin-superstar-cup", "cj-seup-kimchi", "ottogi-ttaengcho-cream",
+      "harim-dak-kalguksu", "harim-sagol-ssal", "ottogi-chik-naengmyeon", "ottogi-jjol-naengmyeon",
+      "koko-curry-udon", "ottogi-chamkkae-bigcup"];
+    var i;
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v27 item " + ids[i]);
+    document.dispatch("click", q('[data-open="cj-seup-kimchi"]'));
+    var html = String(q("#sheetInner").innerHTML);
+    need(html.indexOf("습 김치볶음면") >= 0, "seup detail not opened");
+    need(html.indexOf("1,600") >= 0 || html.indexOf("1600") >= 0, "seup sodium missing");
+    need(html.indexOf("images/cj-seup-kimchi.jpg") >= 0, "v27 poster not local");
+    need(html.indexOf("580") >= 0, "seup kcal missing");
+  });
+
+  step("lighterPick", function () {
+    /* v27: 같은 맛, 더 가벼운 선택 — 영양 정보가 있는 라면의 상세 시트에만 나온다 */
+    var html = String(q("#sheetInner").innerHTML);
+    need(html.indexOf("더 가벼운") >= 0, "lighter section missing");
+    var sims = q(".d-body").querySelectorAll("[data-sim]");
+    need(sims && sims.length > 0, "no lighter candidates");
+    var deltas = String(q("#sheetInner").innerHTML);
+    need(deltas.indexOf("kcal 적음") >= 0 || deltas.indexOf("mg 적음") >= 0, "delta tag missing");
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("filterReset", function () {
+    /* v27: 필터를 걸면 초기화 버튼이 나타나고, 누르면 전부 풀린다 */
+    var btn = q("#filterReset");
+    need(btn, "filter reset button missing");
+    need(!!btn.hidden, "reset button shown with no filter");
+    var before = String(q("#metaLeft").innerHTML);
+    document.dispatch("click", q('[data-filter="soup"]'));
+    need(!btn.hidden, "reset button hidden with filter");
+    need(String(btn.textContent).indexOf("필터 초기화") >= 0, "reset label: " + btn.textContent);
+    document.dispatch("click", btn);
+    need(!!btn.hidden, "reset button still shown after reset");
+    var left = String(q("#metaLeft").innerHTML);
+    need(left === before, "grid not restored: " + left + " vs " + before);
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);

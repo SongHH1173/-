@@ -216,6 +216,12 @@ svg{display:block}
 .listmeta{display:flex;align-items:center;justify-content:space-between;gap:8px;
   padding:12px 18px 2px;font-size:10.5px;font-weight:700;color:var(--muted2);letter-spacing:.1px}
 .listmeta b{color:var(--ink2)}
+.listmeta-right{display:inline-flex;align-items:center;gap:8px;min-width:0}
+/* v27: 필터 초기화 버튼 */
+.f-reset{border:1px solid var(--line);background:var(--tint2);color:var(--ink2);
+  font-size:10px;font-weight:800;letter-spacing:-.1px;padding:4px 9px;border-radius:999px;
+  cursor:pointer;white-space:nowrap;transition:.16s}
+.f-reset:active{transform:scale(.97);background:var(--tint)}
 
 /* ---------- format pills ---------- */
 .fmt{display:inline-flex;gap:3px;align-items:center;vertical-align:middle}
@@ -1124,6 +1130,9 @@ svg{display:block}
 .sim-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
 .sim-name{font-size:12.5px;font-weight:800;letter-spacing:-.2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sim-brand{font-size:10px;font-weight:700;color:var(--muted2)}
+.sim-delta{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+.tag-light{font-size:9px;font-weight:800;color:#1B7A45;background:#E8F6ED;border:1px solid #CBE9D7;
+  padding:2px 6px;border-radius:999px;line-height:1.2;white-space:nowrap}
 
 /* ---------- v13: 제조사 필터 + 먹어본 라면 기록 ---------- */
 .brandrow{display:flex;align-items:center;padding-left:16px;margin-top:-2px}
