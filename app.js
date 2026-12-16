@@ -7185,6 +7185,212 @@ const RAMEN = [
       {u:"자취요리사", s:4, sp:1, t:{ko:"스프 하나뿐이라 계란·파는 필수예요.",en:"Only one soup pack, so egg and scallion are a must."}},
       {u:"라면연구소", s:3, sp:1, t:{ko:"면이 얇아서 금방 불어요. 끓자마자 먹어야 해요.",en:"The noodle is thin and softens fast — eat it straight away."}}]
   },
+  {
+    id:"ottogi-jin-akyak-cup", name:{ko:"진라면 약간매운맛 용기면",en:"Jin Ramyun Slightly Spicy Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/ottogi-jin-akyak-cup.jpg",
+    posterFrom:"오뚜기몰 제품컷",
+    releasedAt:"2026-06-03",
+    tone:"#1B4E9B",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":1300},
+    desc:{ko:"2025년 봉지면으로 나온 진라면 약간매운맛을 2026년 6월 3일 큰컵 규격으로 낸 제품. 매운맛과 순한맛 사이의 적당한 얼큰함에 진한 소고기 맛을 살렸다. 110g 495kcal·나트륨 1,550mg. 편의점 1,400원, 오뚜기몰 1,380원, 롯데마트 1,300원.",
+          en:"The bag version of Jin Ramyun Slightly Spicy from 2025 became this big cup on 3 June 2026. The heat sits between Jin's mild and hot, over a deep beef base. 110 g, 495 kcal, 1,550 mg sodium. ₩1,400 at convenience stores, ₩1,380 on Ottogi Mall, ₩1,300 at Lotte Mart.",
+          zh:"2025年以袋面上市的眞拉面微辣，2026年6月3日推出大杯规格。辣度介于原味与辣味之间，突出浓郁的牛肉味。110g、495kcal、钠1,550mg。便利店1,400韩元，不倒翁商城1,380韩元，乐天玛特1,300韩元。",
+          ja:"2025年に袋麺で登場したジンラーメン少し辛いの大カップ版（2026年6月3日）。辛口とマイルドの中間の辛さに、濃い牛肉の旨み。110g・495kcal・ナトリウム1,550mg。コンビニ1,400ウォン、オットギモール1,380ウォン、ロッテマート1,300ウォン。",
+          th:"จินรามยอนเผ็ดน้อยแบบซองออกปี 2025 ต่อยอดเป็นถ้วยใหญ่เมื่อ 3 มิถุนายน 2026 ความเผ็ดอยู่ระหว่างรสอ่อนกับรสเผ็ด พร้อมรสเนื้อวัวเข้มข้น 110 กรัม 495 กิโลแคลอรี โซเดียม 1,550 มก. ร้านสะดวกซื้อ 1,400 วอน ออตโตกิมอลล์ 1,380 วอน ล็อตเตมาร์ท 1,300 วอน",
+          vi:"Bản gói Jin Ramyun hơi cay (2025) lên cốc lớn ngày 3/6/2026. Độ cay nằm giữa vị dịu và cay, nền thịt bò đậm. 110 g, 495 kcal, natri 1.550 mg. Cửa hàng tiện lợi 1.400 won, Ottogi Mall 1.380 won, Lotte Mart 1.300 won.",
+          es:"La versión en sobre de Jin Ramyun poco picante (2025) pasó a vaso grande el 3 de junio de 2026. El picante queda entre el suave y el fuerte, sobre una base de res profunda. 110 g, 495 kcal, 1.550 mg de sodio. 1.400 wones en tiendas, 1.380 en Ottogi Mall y 1.300 en Lotte Mart."},
+    points:{
+      ko:["매운맛·순한맛 사이의 적당한 얼큰함", "진한 소고기 국물에 110g 큰컵", "110g 495kcal·나트륨 1,550mg, 1,300원부터"],
+      en:["Heat between Jin's mild and hot", "Deep beef broth in a 110 g big cup", "110 g, 495 kcal, 1,550 mg sodium; from ₩1,300"]},
+    reviews:[
+      {u:"진라면덕후", s:5, sp:2, t:{ko:"봉지 약매보다 국물이 진해요. 큰컵이라 양도 충분해요.",en:"Deeper broth than the bag version, and the big cup is filling."}},
+      {u:"점심러", s:4, sp:2, t:{ko:"1,400원에 이 정도면 회사 점심으로 최고예요.",en:"At ₩1,400 this is a great office lunch."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"약간매운맛이라기엔 꽤 얼큰해요. 순한맛 파는 분은 주의.",en:"Plenty hot for 'slightly spicy' — mild fans be careful."}}]
+  },
+  {
+    id:"nongshim-shin-cup", name:{ko:"신라면컵",en:"Shin Ramyun Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/nongshim-shin-cup.jpg",
+    posterFrom:"에누리 제품컷",
+    tone:"#C8202C",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":955},
+    desc:{ko:"신라면을 작은 컵에 담은 클래식 소컵. 굵고 매끄러운 면발과 매콤하고 깔끔한 국물이 그대로다. 65g 300kcal·나트륨 1,290mg. 12개 11,460원(개당 955원).",
+          en:"The classic small cup of Shin Ramyun: thick, smooth noodles and the same clean, peppery broth. 65 g, 300 kcal, 1,290 mg sodium. ₩11,460 for twelve (₩955 each).",
+          zh:"把辛拉面装进小杯的经典版本。粗而滑的面条与香辣清爽的汤头原样保留。65g、300kcal、钠1,290mg。12个11,460韩元（每个955韩元）。",
+          ja:"辛ラーメンを小カップにした定番。太くつるりとした麺と、辛くすっきりしたスープはそのまま。65g・300kcal・ナトリウム1,290mg。12個11,460ウォン（1個955ウォン）。",
+          th:"ชินรามยอนถ้วยเล็กแบบคลาสสิก เส้นหนาเนียนและน้ำซุปเผ็ดสะอาดเหมือนเดิม 65 กรัม 300 กิโลแคลอรี โซเดียม 1,290 มก. 12 ถ้วย 11,460 วอน (ถ้วยละ 955 วอน)",
+          vi:"Shin Ramyun cốc nhỏ kinh điển: sợi mì dày mịn và nước dùng cay trong đúng vị gốc. 65 g, 300 kcal, natri 1.290 mg. 12 cốc 11.460 won (955 won/cốc).",
+          es:"El vaso pequeño clásico de Shin Ramyun: fideo grueso y suave con el mismo caldo limpio y picante. 65 g, 300 kcal, 1.290 mg de sodio. 11.460 wones por doce (955 cada uno)."},
+    points:{
+      ko:["신라면 그대로의 소컵", "65g 300kcal·나트륨 1,290mg", "12개 11,460원(개당 955원)"],
+      en:["The original Shin Ramyun in a small cup", "65 g, 300 kcal, 1,290 mg sodium", "₩11,460 for twelve (₩955 each)"]},
+    reviews:[
+      {u:"소컵파", s:5, sp:3, t:{ko:"한 끼론 부족하지만 간식으로는 딱이에요.",en:"Not a full meal, but a perfect snack."}},
+      {u:"캠퍼", s:4, sp:3, t:{ko:"짐 적게 들고 갈 때 좋아요. 국물이 진해요.",en:"Great for a light pack; the broth is deep."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"개당 955원이면 납득이에요.",en:"₩955 a cup is fair."}}]
+  },
+  {
+    id:"ottogi-jin-sunhan-cup", name:{ko:"진라면컵 순한맛",en:"Jin Ramyun Mild Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/ottogi-jin-sunhan-cup.jpg",
+    posterFrom:"에누리 제품컷",
+    tone:"#1F5FA8",
+    taste:{heat:2, salt:4, savor:3, nutty:2, sweet:2, body:3, noodle:3, arom:2},
+    price:{"bag":null, "cup":633},
+    desc:{ko:"진라면 순한맛을 작은 컵으로 낸 제품. 고추의 매운 기운을 낮추고 진한 소고기 국물을 살려 매운 것을 잘 못 먹는 사람도 부담 없이 먹는다. 65g 280kcal·나트륨 1,170mg. 15개 9,490원(개당 633원).",
+          en:"Jin Ramyun Mild in a small cup: the chili is toned down and the beef broth kept deep, so it suits people who avoid heat. 65 g, 280 kcal, 1,170 mg sodium. ₩9,490 for fifteen (₩633 each).",
+          zh:"眞拉面温和味的小杯版。降低辣椒的辣度、保留浓郁牛肉汤，怕辣的人也能轻松吃。65g、280kcal、钠1,170mg。15个9,490韩元（每个633韩元）。",
+          ja:"ジンラーメンまろやかの小カップ。唐辛子の辛さを抑え、濃い牛肉スープを残したので辛いものが苦手でも食べやすい。65g・280kcal・ナトリウム1,170mg。15個9,490ウォン（1個633ウォン）。",
+          th:"จินรามยอนรสอ่อนถ้วยเล็ก ลดความเผ็ดของพริกแต่คงน้ำซุปเนื้อวัวเข้มข้น กินง่ายแม้ไม่ชอบเผ็ด 65 กรัม 280 กิโลแคลอรี โซเดียม 1,170 มก. 15 ถ้วย 9,490 วอน (ถ้วยละ 633 วอน)",
+          vi:"Jin Ramyun vị dịu cốc nhỏ: giảm độ cay, giữ nước dùng bò đậm nên hợp cả người ăn nhẹ. 65 g, 280 kcal, natri 1.170 mg. 15 cốc 9.490 won (633 won/cốc).",
+          es:"Jin Ramyun suave en vaso pequeño: menos picante y con caldo de res profundo, apto para quien evita el picante. 65 g, 280 kcal, 1.170 mg de sodio. 9.490 wones por quince (633 cada uno)."},
+    points:{
+      ko:["매운맛을 낮춘 순한 소컵", "65g 280kcal·나트륨 1,170mg", "15개 9,490원(개당 633원)"],
+      en:["Mild, small and easy", "65 g, 280 kcal, 1,170 mg sodium", "₩9,490 for fifteen (₩633 each)"]},
+    reviews:[
+      {u:"순한맛러버", s:5, sp:2, t:{ko:"아이 간식으로 좋아요. 국물이 부드러워요.",en:"Good for kids — a soft, gentle broth."}},
+      {u:"야근러", s:4, sp:2, t:{ko:"밤에 하나 먹기 딱 좋은 양이에요.",en:"Just the right size for a late-night bite."}},
+      {u:"매운맛연구소", s:3, sp:2, t:{ko:"순한맛이라 국물이 조금 심심해요. 후추를 뿌렸어요.",en:"Mild means a plainer broth — I add pepper."}}]
+  },
+  {
+    id:"samyang-matitneun-small", name:{ko:"맛있는라면 작은컵",en:"Matitneun Ramyun Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/samyang-matitneun-small.jpg",
+    posterFrom:"에누리 제품컷",
+    tone:"#D8402F",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":880},
+    desc:{ko:"매운 고추 베이스에 육개장 양념과 콩나물 엑기스를 더한 삼양 맛있는라면의 작은 컵. 국물이 칼칼하고 건더기가 알차다. 65g 285kcal·나트륨 1,210mg. 단품 880원.",
+          en:"Samyang's Matitneun Ramyun in a small cup: a hot chili base with yukgaejang seasoning and bean-sprout extract. Sharp broth with a generous garnish. 65 g, 285 kcal, 1,210 mg sodium. ₩880 a cup.",
+          zh:"三养美味拉面的小杯版，辣椒底味加部队汤式调味与豆芽浓缩汁。汤头香辣、配料实在。65g、285kcal、钠1,210mg。单价880韩元。",
+          ja:"サムヤンおいしいラーメンの小カップ。唐辛子ベースにユッケジャン調味とモヤシエキス。辛く香ばしいスープに具も多め。65g・285kcal・ナトリウム1,210mg。1個880ウォン。",
+          th:"มัทอิดนึนรามยอนถ้วยเล็กของซัมยาง ฐานพริกเผ็ดกับเครื่องยุกคาเจียงและสารสกัดถั่วงอก น้ำซุปเผ็ดหอม เครื่องแน่น 65 กรัม 285 กิโลแคลอรี โซเดียม 1,210 มก. ถ้วยละ 880 วอน",
+          vi:"Matitneun Ramyun cốc nhỏ của Samyang: nền ớt cay với gia vị yukgaejang và chiết xuất giá đỗ. Nước dùng cay thơm, topping đầy. 65 g, 285 kcal, natri 1.210 mg. 880 won/cốc.",
+          es:"Matitneun Ramyun de Samyang en vaso pequeño: base de chile picante con condimento yukgaejang y extracto de brote de soja. Caldo vivo y bien guarnecido. 65 g, 285 kcal, 1.210 mg de sodio. 880 wones."},
+    points:{
+      ko:["고추·육개장 양념의 칼칼한 국물", "65g 285kcal·나트륨 1,210mg", "단품 880원"],
+      en:["Chili and yukgaejang seasoning", "65 g, 285 kcal, 1,210 mg sodium", "₩880 a cup"]},
+    reviews:[
+      {u:"삼양팬", s:5, sp:2, t:{ko:"작은데도 국물이 진해요. 삼양 특유의 향이 좋아요.",en:"Small but the broth is deep, with that Samyang aroma."}},
+      {u:"매운맛연구소", s:4, sp:2, t:{ko:"칼칼한데 부담 없어요. 880원이면 자주 사요.",en:"Sharp but easy; at ₩880 I buy often."}},
+      {u:"소컵파", s:3, sp:2, t:{ko:"면이 얇아서 금방 불어요.",en:"Thin noodle softens quickly."}}]
+  },
+  {
+    id:"nongshim-shin-red-big", name:{ko:"신라면 더 레드 큰사발면",en:"Shin Ramyun The Red Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/nongshim-shin-red-big.jpg",
+    posterFrom:"농심몰 제품컷",
+    releasedAt:"2023-12-01",
+    tone:"#B3161F",
+    taste:{heat:5, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":1540},
+    desc:{ko:"2023년 12월 신라면의 매운맛을 한 단계 끌어올린 신라면 더 레드의 큰사발면. 고추기름 풍미가 강하고 국물이 칼칼하다. 117g 520kcal·나트륨 1,680mg. 롯데마트 1,540원, 이마트 에브리데이 1,580원, 농심몰 1,870원.",
+          en:"The big bowl of Shin Ramyun The Red, the hotter Shin that arrived in December 2023. Strong chili-oil aroma and a sharp broth. 117 g, 520 kcal, 1,680 mg sodium. ₩1,540 at Lotte Mart, ₩1,580 at Emart Everyday, ₩1,870 on Nongshim Mall.",
+          zh:"2023年12月将辛拉面辣度再提高一档的辛拉面 The Red 大碗。辣椒油香气浓、汤头辛辣。117g、520kcal、钠1,680mg。乐天玛特1,540韩元，易买得Everyday1,580韩元，农心商城1,870韩元。",
+          ja:"2023年12月に辛さを一段上げた辛ラーメン ザ・レッドの大どんぶり。唐辛子油の香りが強く、スープは鋭く辛い。117g・520kcal・ナトリウム1,680mg。ロッテマート1,540ウォン、イーマートエブリデイ1,580ウォン、農心モール1,870ウォン。",
+          th:"ชามใหญ่ของชินรามยอน เดอะเรด ที่เพิ่มความเผ็ดอีกขั้นเมื่อธันวาคม 2023 กลิ่นน้ำมันพริกแรง น้ำซุปเผ็ดคม 117 กรัม 520 กิโลแคลอรี โซเดียม 1,680 มก. ล็อตเตมาร์ท 1,540 วอน อีมาร์ทเอฟวรี่เดย์ 1,580 วอน นงชิมมอลล์ 1,870 วอน",
+          vi:"Tô lớn Shin Ramyun The Red — bản cay hơn ra tháng 12/2023. Mùi dầu ớt mạnh, nước dùng cay sắc. 117 g, 520 kcal, natri 1.680 mg. Lotte Mart 1.540 won, Emart Everyday 1.580 won, Nongshim Mall 1.870 won.",
+          es:"El cuenco grande de Shin Ramyun The Red, la versión más picante de diciembre de 2023. Aroma fuerte a aceite de chile y caldo vivo. 117 g, 520 kcal, 1.680 mg de sodio. 1.540 wones en Lotte Mart, 1.580 en Emart Everyday y 1.870 en Nongshim Mall."},
+    points:{
+      ko:["고추기름 풍미를 강화한 더 레드", "117g 520kcal·나트륨 1,680mg", "롯데마트 1,540원"],
+      en:["Chili oil turned up", "117 g, 520 kcal, 1,680 mg sodium", "₩1,540 at Lotte Mart"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:3, t:{ko:"신라면보다 확실히 매워요. 국물이 칼칼해요.",en:"Clearly hotter than Shin, with a sharp broth."}},
+      {u:"대식가", s:4, sp:3, t:{ko:"117g이라 양이 넉넉해요. 1,540원 값은 해요.",en:"117 g fills you up; worth ₩1,540."}},
+      {u:"국물파", s:3, sp:3, t:{ko:"나트륨 1,680mg이라 국물은 절반만 마셔요.",en:"1,680 mg of sodium, so I drink half the broth."}}]
+  },
+  {
+    id:"harim-mazesoba", name:{ko:"하림 마제소바라면",en:"Harim Mazesoba Ramyun"}, brand:{ko:"하림",en:"Harim"},
+    cat:"stir", formats:["bag"],
+    releasedAt:"2025-11-14",
+    tone:"#3B3A38",
+    taste:{heat:2, salt:4, savor:5, nutty:3, sweet:3, body:4, noodle:4, arom:4},
+    price:{"bag":1245, "cup":null},
+    desc:{ko:"하림이 홈플러스와 함께 2025년 11월 홈플러스 단독으로 낸 일본식 마제소바 라면. 볶은 양파와 마늘을 더한 특제 간장 소스에 가쓰오부시·새우·참치·다시마를 넣어 감칠맛을 냈고, 파와 구운 김 후레이크를 따로 붙였다. 118g 510kcal·나트륨 1,410mg. 4입 4,980원(봉당 1,245원).",
+          en:"Harim's Japanese-style mazesoba, a Homeplus exclusive from November 2025. A soy sauce built with roasted onion and garlic gets katsuobushi, shrimp, tuna and kelp for depth, with scallion and toasted seaweed sprinkled at the end. 118 g, 510 kcal, 1,410 mg sodium. ₩4,980 for four (₩1,245 each).",
+          zh:"哈林与Homeplus合作、2025年11月Homeplus独家推出的日式拌面。酱油酱汁加炒洋葱与大蒜，再放柴鱼、虾、金枪鱼、海带提鲜，另附葱与烤海苔碎。118g、510kcal、钠1,410mg。4包4,980韩元（每包1,245韩元）。",
+          ja:"ハリムがホームプラスと組み、2025年11月にホームプラス限定で出した和風まぜそば。炒め玉ねぎとニンニクを加えた特製醤油だれに鰹節・エビ・マグロ・昆布で旨みを重ね、ネギと焼き海苔のふりかけを別添。118g・510kcal・ナトリウム1,410mg。4袋4,980ウォン（1袋1,245ウォン）。",
+          th:"มาเซโซบะญี่ปุ่นของฮาริม ออกเฉพาะโฮมพลัสเมื่อพฤศจิกายน 2025 ซอสโชยุผัดหอมหัวใหญ่กับกระเทียม เติมคัตสึโอะบุชิ กุ้ง ทูน่า และสาหร่ายคอมบุให้กลมกล่อม พร้อมต้นหอมและสาหร่ายย่าง 118 กรัม 510 กิโลแคลอรี โซเดียม 1,410 มก. 4 ซอง 4,980 วอน (ซองละ 1,245 วอน)",
+          vi:"Mazesoba kiểu Nhật của Harim, độc quyền Homeplus từ 11/2025. Sốt xì dầu với hành tây rang và tỏi, thêm cá bào, tôm, cá ngừ, tảo bẹ cho vị sâu, rắc hành lá và rong biển nướng. 118 g, 510 kcal, natri 1.410 mg. 4 gói 4.980 won (1.245 won/gói).",
+          es:"Mazesoba japonés de Harim, exclusivo de Homeplus desde noviembre de 2025. Salsa de soja con cebolla asada y ajo, más katsuobushi, gamba, atún y alga kombu, con cebolleta y alga tostada al final. 118 g, 510 kcal, 1.410 mg de sodio. 4.980 wones por cuatro (1.245 cada uno)."},
+    points:{
+      ko:["볶은 양파·마늘을 더한 특제 간장 소스", "가쓰오부시·새우·참치·다시마의 감칠맛", "118g 510kcal·나트륨 1,410mg, 봉당 1,245원"],
+      en:["Soy sauce with roasted onion and garlic", "Katsuobushi, shrimp, tuna and kelp", "118 g, 510 kcal, 1,410 mg sodium; ₩1,245 a pack"]},
+    reviews:[
+      {u:"일식러버", s:5, sp:1, t:{ko:"가쓰오 향이 진해요. 계란 노른자 넣으니 전문점 맛이에요.",en:"Deep katsuobushi aroma — an egg yolk makes it restaurant-like."}},
+      {u:"비빔면러", s:4, sp:1, t:{ko:"국물 없이 비비니 깔끔해요. 파 고명이 좋아요.",en:"No broth, clean finish, and the scallion garnish works."}},
+      {u:"매운맛연구소", s:3, sp:1, t:{ko:"살짝 매콤한 정도예요. 매운 걸 기대하면 심심해요.",en:"Only mildly spicy — don't expect heat."}}]
+  },
+  {
+    id:"seven-takamatsu-udon", name:{ko:"정호영 다카마쓰 우동",en:"Jeong Hoyoung Takamatsu Udon"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/seven-takamatsu-udon.jpg",
+    posterFrom:"에누리 제품컷",
+    releasedAt:"2026-03-19",
+    tone:"#2B2B2B",
+    taste:{heat:1, salt:3, savor:4, nutty:2, sweet:1, body:4, noodle:5, arom:3},
+    price:{"bag":null, "cup":2200},
+    desc:{ko:"세븐일레븐이 정호영 셰프·오뚜기·진에어와 함께 2026년 3월 내놓은 프리미엄 컵우동. 사누키식 두툼한 우동면에 가쓰오와 멸치로 낸 맑은 국물을 담았다. 100g 430kcal·나트륨 1,670mg. 세븐일레븐 2,200원.",
+          en:"A premium cup udon 7-Eleven launched in March 2026 with chef Jeong Hoyoung, Ottogi and Jin Air. Thick sanuki-style udon in a clear katsuobushi and anchovy broth. 100 g, 430 kcal, 1,670 mg sodium. ₩2,200 at 7-Eleven.",
+          zh:"7-ELEVEN与郑浩英厨师、不倒翁、真航空于2026年3月推出的高级杯乌冬。讃岐式粗乌冬配柴鱼与鳀鱼清汤。100g、430kcal、钠1,670mg。7-ELEVEN 2,200韩元。",
+          ja:"セブン-イレブンがチョン・ホヨンシェフ、オットギ、ジンエアーと2026年3月に発売したプレミアムカップうどん。讃岐式の太いうどんに鰹と煮干しの澄んだだし。100g・430kcal・ナトリウム1,670mg。2,200ウォン。",
+          th:"อุด้งถ้วยพรีเมียมที่เซเว่น-อีเลฟเว่นออกเมื่อมีนาคม 2026 ร่วมกับเชฟช็องโฮยอง ออตโตกิ และจินแอร์ อุด้งซานุกิเส้นหนาในน้ำซุปคัตสึโอะและปลาไส้ตันใส 100 กรัม 430 กิโลแคลอรี โซเดียม 1,670 มก. 2,200 วอน",
+          vi:"Udon cốc cao cấp 7-Eleven ra tháng 3/2026 cùng đầu bếp Jeong Hoyoung, Ottogi và Jin Air. Udon sanuki sợi dày trong nước dùng cá bào và cá cơm trong. 100 g, 430 kcal, natri 1.670 mg. 2.200 won.",
+          es:"Udon en vaso premium que 7-Eleven lanzó en marzo de 2026 con el chef Jeong Hoyoung, Ottogi y Jin Air. Udon sanuki grueso en caldo claro de katsuobushi y anchoa. 100 g, 430 kcal, 1.670 mg de sodio. 2.200 wones."},
+    points:{
+      ko:["사누키식 두툼한 우동면", "가쓰오·멸치의 맑은 국물", "100g 430kcal·나트륨 1,670mg, 2,200원"],
+      en:["Thick sanuki udon", "Clear katsuobushi and anchovy broth", "100 g, 430 kcal, 1,670 mg sodium; ₩2,200"]},
+    reviews:[
+      {u:"우동러버", s:5, sp:2, t:{ko:"면이 진짜 쫄깃해요. 편의점 우동 중 최고예요.",en:"Properly chewy — the best convenience-store udon."}},
+      {u:"해장러", s:4, sp:2, t:{ko:"국물이 맑고 담백해요. 다음 날 아침에 좋아요.",en:"Clean, light broth — good the morning after."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"2,200원은 조금 비싸요. 2+1 할 때 사요.",en:"₩2,200 is steep; I wait for 2+1."}}]
+  },
+  {
+    id:"seven-gyodong-jjamppong", name:{ko:"정통강릉 교동짬뽕",en:"Jeongtong Gangneung Gyodong Jjamppong"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"soup", formats:["cup"],
+    releasedAt:"2026-10-12",
+    tone:"#B02A20",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:2, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":2000},
+    desc:{ko:"2014년부터 13년 가까이 팔린 세븐일레븐 강릉 교동반점 짬뽕 컵라면을 2026년 10월 12일 리뉴얼한 제품. 국물 베이스를 진하게, 면발을 두툼하게 바꾸고 후추의 얼큰함을 살렸다. 105g 430kcal. 세븐일레븐 2,000원. 나트륨은 포장에 1일 기준치의 90%로만 적혀 있어 mg 값을 비웠다.",
+          en:"A 2026 renewal of 7-Eleven's Gangneung Gyodangban jjamppong cup, on sale since 2014: a deeper broth base, a thicker noodle and a peppery sting. 105 g, 430 kcal. ₩2,000 at 7-Eleven. Sodium is printed only as 90% of the daily value, so the mg figure is left blank.",
+          zh:"把2014年起卖了近13年的7-ELEVEN江陵校洞炒码面杯面于2026年10月12日翻新的产品。汤底更浓、面条更粗，突出胡椒的辛辣。105g、430kcal。7-ELEVEN 2,000韩元。钠只标为每日参考值的90%，故未填mg数值。",
+          ja:"2014年から13年近く売られてきたセブン-イレブンの江陵校洞チャンポンカップを2026年10月12日に刷新。スープを濃く、麺を太くし、胡椒の辛さを強調。105g・430kcal。2,000ウォン。ナトリウムは1日基準値の90%表示のみのためmg値は空欄。",
+          th:"จัมปงถ้วยคังนึงคโยดงของเซเว่น-อีเลฟเว่นที่ขายมาเกือบ 13 ปีตั้งแต่ 2014 ได้รับการปรับใหม่ 12 ตุลาคม 2026 น้ำซุปเข้มขึ้น เส้นหนาขึ้น เติมความเผ็ดของพริกไทย 105 กรัม 430 กิโลแคลอรี 2,000 วอน โซเดียมระบุเพียง 90% ของเกณฑ์ต่อวัน จึงเว้นค่า มก.",
+          vi:"Bản làm mới 12/10/2026 của jjamppong cốc Gangneung Gyodong (bán từ 2014): nước dùng đậm hơn, sợi mì dày hơn, thêm vị tiêu cay. 105 g, 430 kcal. 2.000 won. Natri chỉ ghi 90% giá trị hằng ngày nên để trống mg.",
+          es:"Renovación de octubre de 2026 del jjamppong en vaso Gangneung Gyodong de 7-Eleven (en venta desde 2014): caldo más profundo, fideo más grueso y un toque de pimienta. 105 g, 430 kcal. 2.000 wones. El sodio solo figura como 90% del valor diario, así que los mg quedan en blanco."},
+    points:{
+      ko:["국물을 진하게 바꾼 2026 리뉴얼", "두툼해진 면과 후추의 얼큰함", "105g 430kcal, 세븐일레븐 2,000원"],
+      en:["A deeper broth in the 2026 renewal", "Thicker noodle and peppery heat", "105 g, 430 kcal; ₩2,000 at 7-Eleven"]},
+    reviews:[
+      {u:"짬뽕러버", s:4, sp:2, t:{ko:"국물이 예전보다 진해졌어요. 면도 쫄깃해요.",en:"Deeper than before, and the noodle has more bite."}},
+      {u:"편의점단골", s:4, sp:2, t:{ko:"2,000원에 2+1 하면 좋아요. 후추 향이 살아 있어요.",en:"Good on 2+1; the pepper really comes through."}},
+      {u:"불맛러", s:3, sp:2, t:{ko:"교동반점 특유의 불맛을 기대하면 조금 순해요.",en:"If you want that wok char, it feels mild."}}]
+  },
+  {
+    id:"emart24-yellow-seafood-noodle", name:{ko:"옐로우 해물멸치맛 쌀국수",en:"Yellow Seafood Anchovy Rice Noodle"}, brand:{ko:"이마트24",en:"Emart24"},
+    cat:"soup", formats:["cup"],
+    tone:"#E0A21A",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":1800},
+    desc:{ko:"이마트24의 가성비 PB '옐로우'에서 나온 해물멸치맛 쌀국수 큰컵(제조 백제). 멸치와 해물로 낸 맑은 국물에 쌀국수 면을 담아 가볍게 먹기 좋다. 98g 355kcal. 이마트24 1,800원. 나트륨은 공개된 표기가 없어 비웠다.",
+          en:"A big cup of seafood-and-anchovy rice noodles from Emart24's value own brand Yellow (made by Baekje). A clear anchovy and seafood broth over rice noodles — a light bowl. 98 g, 355 kcal. ₩1,800 at Emart24. No sodium figure is published, so it is left blank.",
+          zh:"易买得24性价比自有品牌Yellow的海鲜鳀鱼味米线大杯（百济制造）。鳀鱼与海鲜清汤配米线，吃起来清爽。98g、355kcal。易买得24 1,800韩元。钠无公开标示，故留空。",
+          ja:"イーマート24のコスパPB「イエロー」の海鮮煮干し味フォー大カップ（ペクジェ製造）。煮干しと海鮮の澄んだスープにライスヌードル。軽く食べたいときに。98g・355kcal。1,800ウォン。ナトリウムは公開表示がないため空欄。",
+          th:"ก๋วยเตี๋ยวเส้นข้าวถ้วยใหญ่รสอันโชวี่ทะเลจากแบรนด์Yellowของอีมาร์ท24 (ผลิตโดยแพ็กเจ) น้ำซุปอันโชวี่และ seafood ใสกับเส้นข้าว กินเบา ๆ 98 กรัม 355 กิโลแคลอรี 1,800 วอน ไม่มีประกาศค่าโซเดียมจึงเว้นไว้",
+          vi:"Phở cốc lớn vị hải sản cá cơm của nhãn Yellow (Emart24, Baekje sản xuất). Nước dùng cá cơm và hải sản trong với bánh phở — nhẹ bụng. 98 g, 355 kcal. 1.800 won. Không công bố natri nên để trống.",
+          es:"Vaso grande de fideos de arroz sabor marisco y anchoa de la marca económica Yellow de Emart24 (fabricado por Baekje). Caldo claro de anchoa y marisco con fideos de arroz, ligero. 98 g, 355 kcal. 1.800 wones. Sin dato de sodio publicado."},
+    points:{
+      ko:["멸치·해물로 낸 맑은 국물", "98g 355kcal의 가벼운 큰컵", "이마트24 1,800원"],
+      en:["Clear anchovy and seafood broth", "A light 98 g, 355 kcal big cup", "₩1,800 at Emart24"]},
+    reviews:[
+      {u:"쌀국수러버", s:4, sp:2, t:{ko:"국물이 담백해요. 숙주 넣으면 더 좋아요.",en:"Clean broth — better with bean sprouts."}},
+      {u:"다이어터", s:4, sp:2, t:{ko:"355kcal라 밤에도 부담 없어요.",en:"355 kcal makes it an easy late-night bowl."}},
+      {u:"면러버", s:3, sp:2, t:{ko:"쌀국수라 면이 부드러워요. 쫄깃한 맛은 없어요.",en:"Rice noodles are soft, not chewy."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -7494,7 +7700,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v29","Ramen Dex · v29"],
+  foot:["Ramen Dex · v30","Ramen Dex · v30"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -7722,6 +7928,16 @@ Object.assign(S, {
   fLight:["가벼운 한 끼","Light meal"],
   fMicro:["전자레인지","Microwave"],
   pbLbl:["가격대","Price"],
+  heatLbl:["맵기","Heat"],
+  heat1:["안 매움","Mild"],
+  heat2:["약간","Light"],
+  heat3:["보통","Medium"],
+  heat4:["매움","Hot"],
+  heat5:["아주 매움","Very hot"],
+  distTitle:["도감 분포","What's inside"],
+  distBadge:["400종 돌파","Past 400"],
+  distLine:["도감 {n}종 · 봉지 {b} · 컵 {c}","{n} ramyun · {b} bag · {c} cup"],
+  distBrands:["제조사 {n}곳 · 많이 담긴 셋","{n} makers · top three"],
   pbAll:["전체 가격","Any price"],
   pbLow:["1,000원 이하","₩1,000 or less"],
   pbMid:["1,000~1,500원","₩1,000–1,500"],
@@ -8187,7 +8403,7 @@ const store = {lang:"ko", country:"KR", countryPicked:false, reviews:{}, top5:[]
   /* v11: 관리자가 고친 라면 정보(item id -> patch), 개발자에게 온 한마디 */
   itemEdits:{}, feedback:[]};
 const ui = {
-  q:"", filter:"all", brand:"all", fmt:"all", priceBand:"all", sort:"default", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
+  q:"", filter:"all", brand:"all", fmt:"all", priceBand:"all", heat:"all", sort:"default", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
   priceFmt:"bag", t5q:"", langOpen:false,
   petMemo:null, petDraft:"",
   compareId:"", form:{stars:0, spice:1, taste:null, base:null, touched:false},
@@ -10405,6 +10621,8 @@ function cache() {
   el.brandChips = $("#brandChips"); el.brandLbl = $("#brandLbl"); el.collect = $("#collect");
   el.fmtChips = $("#fmtChips"); el.fmtLbl = $("#fmtLbl");
   el.priceBandChips = $("#priceBandChips"); el.pbandLbl = $("#pbandLbl");
+  el.heatChips = $("#heatChips"); el.heatLbl = $("#heatLbl");
+  el.distCard = $("#distCard"); el.distBadge = $("#distBadge"); el.distTitle = $("#distTitle"); el.distBody = $("#distBody");
   el.recent = $("#recent"); el.recentRow = $("#recentRow"); el.recentLbl = $("#recentLbl"); el.recentClear = $("#recentClear");
   el.sortSel = $("#sortSel"); el.sortLbl = $("#sortLbl");
   el.heroName = $("#heroName"); el.heroLine = $("#heroLine");
@@ -10553,6 +10771,8 @@ function renderChips() {
   renderBrandChips();
   renderFmtChips();
   renderPriceBands();
+  renderHeatChips();
+  renderDist();
 }
 /* ---------- 필터 초기화 (v27) ----------
    검색어·종류·제조사·형태·가격대·정렬 중 하나라도 걸려 있으면 목록 위에 초기화 버튼을 보여 준다. */
@@ -10563,6 +10783,7 @@ function activeFilterCount() {
   if (ui.brand !== "all") n++;
   if (ui.fmt !== "all") n++;
   if (ui.priceBand !== "all") n++;
+  if (ui.heat !== "all") n++;
   if (ui.sort !== "default") n++;
   return n;
 }
@@ -10574,7 +10795,7 @@ function renderResetBtn() {
   el.filterReset.setAttribute("aria-label", t("filterReset") + (n ? " (" + n + ")" : ""));
 }
 function resetFilters() {
-  ui.q = ""; ui.filter = "all"; ui.brand = "all"; ui.fmt = "all"; ui.priceBand = "all"; ui.sort = "default";
+  ui.q = ""; ui.filter = "all"; ui.brand = "all"; ui.fmt = "all"; ui.priceBand = "all"; ui.heat = "all"; ui.sort = "default";
   if (el.q) el.q.value = "";
   if (el.qClear) el.qClear.hidden = true;
   hideSugg();
@@ -10593,6 +10814,63 @@ function renderPriceBands() {
   ).join("");
   if (el.pbandLbl) el.pbandLbl.textContent = t("pbLbl");
   if (el.priceBandChips.setAttribute) el.priceBandChips.setAttribute("aria-label", t("pbLbl"));
+}
+/* ---------- 맵기 단계 필터 (v30) ----------
+   맛 지표의 heat(1~5)를 그대로 단계로 쓴다. 다른 필터·검색과 함께 걸리고,
+   칩 옆에는 그 단계의 도감 수를 붙인다. */
+const HEAT_LEVELS = [
+  {id:"all", key:"all"},
+  {id:"1", key:"heat1"},
+  {id:"2", key:"heat2"},
+  {id:"3", key:"heat3"},
+  {id:"4", key:"heat4"},
+  {id:"5", key:"heat5"}
+];
+function heatLevelCount(n) {
+  return RAMEN.filter(r => r.taste && r.taste.heat === n).length;
+}
+function renderHeatChips() {
+  if (!el.heatChips) return;
+  el.heatChips.innerHTML = HEAT_LEVELS.map(h =>
+    '<button class="chip brand-chip heat-chip' + (ui.heat === h.id ? " on" : "") + '" type="button" data-heat="' + h.id +
+    '" aria-pressed="' + (ui.heat === h.id) + '">' + esc(t(h.key)) +
+    (h.id === "all" ? '' : '<span class="chip-n">' + heatLevelCount(Number(h.id)) + '</span>') + '</button>'
+  ).join("");
+  if (el.heatLbl) el.heatLbl.textContent = t("heatLbl");
+  if (el.heatChips.setAttribute) el.heatChips.setAttribute("aria-label", t("heatLbl"));
+}
+/* ---------- 도감 분포 요약 (v30) ----------
+   400종을 넘은 시점에 맞춰 형태·분류·제조사 분포를 한 줄로 보여 주고,
+   분류와 상위 제조사는 눌러서 바로 그 필터로 이동한다. */
+function distBrandsTop() {
+  return BRANDS.slice().sort((a, b) => (b.n - a.n) || a.ko.localeCompare(b.ko)).slice(0, 3);
+}
+function renderDist() {
+  if (!el.distCard || !el.distBody) return;
+  const n = RAMEN.length;
+  const bag = fmtCount("bag"), cup = fmtCount("cup");
+  const soup = RAMEN.filter(r => r.cat === "soup").length;
+  const stir = RAMEN.filter(r => r.cat === "stir" || r.cat === "mix").length;
+  const jja = RAMEN.filter(r => r.cat === "jjajang").length;
+  const brands = BRANDS.length;
+  if (el.distTitle) el.distTitle.textContent = t("distTitle");
+  if (el.distBadge) el.distBadge.textContent = t("distBadge");
+  const cats = [
+    {key:"catSoup", f:"soup", n:soup},
+    {key:"catStir", f:"stir", n:stir},
+    {key:"catJjajang", f:"jjajang", n:jja}
+  ];
+  el.distBody.innerHTML =
+    '<span class="dist-line">' + esc(t("distLine").replace("{n}", n).replace("{b}", bag).replace("{c}", cup)) + '</span>' +
+    '<span class="dist-cats">' + cats.map(c =>
+      '<button class="chip brand-chip dist-chip' + (ui.filter === c.f ? " on" : "") + '" type="button" data-filter="' + c.f +
+      '" aria-pressed="' + (ui.filter === c.f) + '">' + esc(t(c.key)) + '<span class="chip-n">' + c.n + '</span></button>'
+    ).join("") + '</span>' +
+    '<span class="dist-line dist-brands">' + esc(t("distBrands").replace("{n}", brands)) + '</span>' +
+    '<span class="dist-cats">' + distBrandsTop().map(b =>
+      '<button class="chip brand-chip dist-chip' + (ui.brand === b.ko ? " on" : "") + '" type="button" data-brand="' + esc(b.ko) +
+      '" aria-pressed="' + (ui.brand === b.ko) + '">' + esc(nm(b)) + '<span class="chip-n">' + b.n + '</span></button>'
+    ).join("") + '</span>';
 }
 /* v15: 봉지·컵 빠른 필터. 제조사 칩과 같은 줄 모양을 쓰고,
    칩 이름 옆에 그 형태의 도감 수를 붙여 지금 몇 종인지 바로 보이게 한다. */
@@ -10936,7 +11214,8 @@ function sortList(list) {
 function visibleList() {
   const q = ui.q.trim().toLowerCase();
   let list = RAMEN.filter(r => matches(r, ui.filter) && (ui.brand === "all" || r.brand.ko === ui.brand)
-    && (ui.fmt === "all" || r.formats.indexOf(ui.fmt) >= 0) && inPriceBand(r, ui.priceBand));
+    && (ui.fmt === "all" || r.formats.indexOf(ui.fmt) >= 0) && inPriceBand(r, ui.priceBand)
+    && (ui.heat === "all" || (r.taste && r.taste.heat === Number(ui.heat))));
   if (q) {
     list = list.filter(r => {
       const hay = [r.name.ko, r.name.en, r.name[store.lang] || "", r.brand.ko, r.brand.en, r.brand[store.lang] || "",
@@ -12407,6 +12686,15 @@ function wire() {
       return;
     }
 
+    const heatChip = e.target.closest("[data-heat]");
+    if (heatChip) {
+      ui.heat = heatChip.dataset.heat;
+      renderHeatChips();
+      renderDist();
+      renderList();
+      return;
+    }
+
     const chip = e.target.closest("[data-filter]");
     if (chip) {
       ui.filter = chip.dataset.filter;
@@ -12421,6 +12709,7 @@ function wire() {
     if (brandBtn) {
       ui.brand = brandBtn.dataset.brand;
       renderBrandChips();
+      renderDist();
       renderList();
       return;
     }

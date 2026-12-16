@@ -520,6 +520,70 @@
     document.dispatch("click", pk);
   });
 
+  step("v30Items", function () {
+    /* v30 신규 9종·로컬 포스터·가격/영양 표기 */
+    var ids = ["ottogi-jin-akyak-cup", "nongshim-shin-cup", "ottogi-jin-sunhan-cup",
+      "samyang-matitneun-small", "nongshim-shin-red-big", "harim-mazesoba",
+      "seven-takamatsu-udon", "seven-gyodong-jjamppong", "emart24-yellow-seafood-noodle"];
+    var i;
+    var sb = q("#q");
+    if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v30 item " + ids[i]);
+    document.dispatch("click", q('[data-open="ottogi-jin-akyak-cup"]'));
+    var html = String(q("#sheetInner").innerHTML);
+    need(html.indexOf("진라면 약간매운맛 용기면") >= 0, "v30 detail not opened");
+    need(html.indexOf("495") >= 0, "jin akyak kcal missing");
+    need(html.indexOf("1,550") >= 0 || html.indexOf("1550") >= 0, "jin akyak sodium missing");
+    need(html.indexOf("images/ottogi-jin-akyak-cup.jpg") >= 0, "v30 poster not local");
+    document.dispatch("click", q(".d-close"));
+    var grid = String(q("#grid").innerHTML);
+    need(grid.indexOf("images/nongshim-shin-red-big.jpg") >= 0, "v30 poster not local (red big)");
+    document.dispatch("click", q('[data-open="harim-mazesoba"]'));
+    var hb = String(q("#sheetInner").innerHTML);
+    need(hb.indexOf("1,245") >= 0 || hb.indexOf("1245") >= 0, "mazesoba price missing");
+    need(hb.indexOf("1,410") >= 0 || hb.indexOf("1410") >= 0, "mazesoba sodium missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="seven-gyodong-jjamppong"]'));
+    var hg = String(q("#sheetInner").innerHTML);
+    need(hg.indexOf("430") >= 0, "gyodong kcal missing");
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("heatFilter", function () {
+    /* v30: 맵기 단계 칩 — 칩에 적힌 종수만큼만 보이고, 다른 단계는 빠진다 */
+    function cnt(s) { return String(s).split("data-open=").length - 1; }
+    var chips = String(q("#heatChips").innerHTML);
+    need(chips.indexOf('data-heat="5"') >= 0, "heat chips missing");
+    need(chips.indexOf('data-heat="all"') >= 0, "heat all chip missing");
+    var m5 = /data-heat="5"[^>]*>[^<]*<span class="chip-n">(\d+)</.exec(chips);
+    need(m5, "heat 5 count missing: " + chips.slice(-300));
+    var n5 = Number(m5[1]);
+    need(n5 > 0, "heat 5 count zero");
+    document.dispatch("click", q('[data-heat="5"]'));
+    var rows = cnt(q("#grid").innerHTML);
+    need(rows === n5, "heat 5 rows " + rows + " vs " + n5);
+    var listed = String(q("#grid").innerHTML);
+    need(listed.indexOf('data-open="nongshim-shin-red-big"') >= 0, "heat filter lost shin red big");
+    need(listed.indexOf('data-open="shin"') < 0, "heat filter kept a medium-heat ramyun");
+    need(String(q("#filterReset").innerHTML || q("#filterReset").textContent).indexOf("1") >= 0, "heat filter not counted in reset");
+    document.dispatch("click", q('[data-heat="all"]'));
+    need(cnt(q("#grid").innerHTML) > n5, "heat all did not restore list");
+  });
+
+  step("distCard", function () {
+    /* v30: 400종 초과 분포 요약 + 분류/제조사 바로가기 (셰임은 중첩 innerHTML 을 읽지 못해 카드 문자열로 확인) */
+    var body = String(q("#distBody").innerHTML);
+    var dm = /dist-line[^>]*>[^0-9]*(\d+)/.exec(body);
+    need(dm && Number(dm[1]) >= 403, "dist total not 403+: " + body.slice(0, 160));
+    need(body.indexOf('data-filter="soup"') >= 0, "dist soup jump missing");
+    need(body.indexOf('data-filter="jjajang"') >= 0, "dist jjajang jump missing");
+    need(body.indexOf("data-brand=") >= 0, "dist brand jump missing");
+    need(body.indexOf("chip-n") >= 0, "dist counts missing");
+    var badge = String(q("#distBadge").innerHTML || q("#distBadge").textContent);
+    need(badge.length > 0, "dist badge empty");
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);
