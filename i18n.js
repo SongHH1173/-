@@ -22,7 +22,8 @@ window.RAMEN_I18N = {
     histDel:    {zh:"删除搜索词", ja:"検索語を削除", th:"ลบคำค้น", vi:"Xóa từ khóa", es:"Quitar búsqueda"},
     cookCupSoup:{zh:"杯面 · 热水3~5分钟", ja:"カップ・お湯3〜5分", th:"ถ้วย · น้ำร้อน 3~5 นาที", vi:"Cốc · nước sôi 3–5 phút", es:"Vaso · agua caliente 3–5 min"},
     cookCupDry: {zh:"杯面 · 倒水拌匀", ja:"カップ・湯切りして混ぜる", th:"ถ้วย · เทน้ำออกแล้วคลุก", vi:"Cốc · chắt nước rồi trộn", es:"Vaso · escurrir y mezclar"},
-    cookCupMicro:{zh:"杯面 · 微波3分钟", ja:"カップ・レンジ3分", th:"ถ้วย · ไมโครเวฟ 3 นาที", vi:"Cốc · lò vi sóng 3 phút", es:"Vaso · microondas 3 min"},
+    cookCupMicro:{zh:"杯面 · 微波{min}分钟", ja:"カップ・レンジ{min}分", th:"ถ้วย · ไมโครเวฟ {min} นาที", vi:"Cốc · lò vi sóng {min} phút", es:"Vaso · microondas {min} min"},
+    cookCupMicroOk:{zh:"杯面 · 可微波", ja:"カップ・レンジ対応", th:"ถ้วย · ใช้ไมโครเวฟได้", vi:"Cốc · dùng được lò vi sóng", es:"Vaso · apto para microondas"},
     clear:      {zh:"清除", ja:"クリア", th:"ล้าง", vi:"Xóa", es:"Borrar"},
     kicker:     {zh:"今日挑战", ja:"今日の挑戦", th:"ท้าทายวันนี้", vi:"Thử thách hôm nay", es:"Reto de hoy"},
     hook:       {zh:"总是那一款？试试这个", ja:"いつものじゃなくて、これどう？", th:"เบื่อของเดิม ลองอันนี้ไหม", vi:"Chán loại quen? Thử cái này", es:"¿Cansado de lo de siempre? Prueba esto"},
@@ -491,6 +492,7 @@ window.RAMEN_I18N = {
     sortKcal:   {zh:"热量从低到高", ja:"カロリーが低い順", th:"แคลอรีต่ำสุด", vi:"Ít calo nhất", es:"Menos calorías"},
     sortSodium: {zh:"钠含量从低到高", ja:"ナトリウムが少ない順", th:"โซเดียมต่ำสุด", vi:"Ít natri nhất", es:"Menos sodio"},
     fLight:     {zh:"清淡一餐", ja:"軽めの一食", th:"มื้อเบา ๆ", vi:"Bữa nhẹ", es:"Comida ligera"},
+    fMicro:     {zh:"微波", ja:"レンジ", th:"ไมโครเวฟ", vi:"Lò vi sóng", es:"Microondas"},
     pbLbl:      {zh:"价格区间", ja:"価格帯", th:"ช่วงราคา", vi:"Khoảng giá", es:"Rango de precio"},
     pbAll:      {zh:"全部价格", ja:"すべての価格", th:"ทุกราคา", vi:"Mọi mức giá", es:"Cualquier precio"},
     pbLow:      {zh:"1,000韩元以下", ja:"1,000ウォン以下", th:"ไม่เกิน 1,000 วอน", vi:"Từ 1.000 won trở xuống", es:"1.000 wones o menos"},
@@ -504,6 +506,7 @@ window.RAMEN_I18N = {
     nutriKcal:  {zh:"{kcal}千卡", ja:"{kcal}kcal", th:"{kcal} kcal", vi:"{kcal} kcal", es:"{kcal} kcal"},
     suggHead:   {zh:"推荐搜索词", ja:"おすすめ検索語", th:"คำค้นแนะนำ", vi:"Gợi ý tìm kiếm", es:"Sugerencias"},
     pkRecent:   {zh:"排除最近看过的", ja:"最近見たものを除く", th:"ไม่เอาตัวที่ดูล่าสุด", vi:"Bỏ loại vừa xem", es:"Ocultar los vistos hace poco"},
+    pkMicro:    {zh:"只要可微波的", ja:"レンジ対応だけ", th:"เฉพาะที่ใช้ไมโครเวฟได้", vi:"Chỉ loại dùng lò vi sóng", es:"Solo aptos para microondas"},
     revTitle:   {zh:"重新上市成功", ja:"再発売の成功", th:"กลับมาขายอีกครั้ง", vi:"Trở lại thành công", es:"Vuelve al mercado"},
     revSub:     {zh:"下架请愿成真的拉面 — 现在能在图鉴里看到", ja:"廃盤請願が実ったラーメン — いま図鑑で見られます", th:"บะหมี่ที่คำร้องสำเร็จ — ตอนนี้อยู่ในสารานุกรม", vi:"Những đề xuất đã thành — giờ có trong sổ tay", es:"Peticiones que funcionaron — ya están en la guía"},
     revBadge:   {zh:"重新上市", ja:"再発売", th:"กลับมาขาย", vi:"Trở lại", es:"Reeditado"},
@@ -819,7 +822,16 @@ window.RAMEN_I18N = {
     "emart24-ttangs-budae":{zh:"Ttangs 部队锅拉面", ja:"トゥンス プデチゲ麺", th:"ทังซึ พูแดชิเก", vi:"Ttangs budae jjigae", es:"Ttangs budae jjigae"},
     "emart24-daebak-bulgmat":{zh:"大朴阁 火味炒码面", ja:"デバクカク 火香チャンポン", th:"แดบักกัก จัมปงกลิ่นไฟ", vi:"Daebakgak jjamppong lửa", es:"Daebakgak jjamppong al fuego"},
     "emart24-daebak-gochu":{zh:"大朴阁 辣椒炸酱面", ja:"デバクカク 唐辛子ジャジャン", th:"แดบักกัก จาจังพริก", vi:"Daebakgak jjajang ớt", es:"Daebakgak jjajang de chile"},
-    "samlip-haimyeon-onmyeon":{zh:"三立 海面 安东式香辣温面", ja:"サムリプ ハイミョン 安東式辛口温麺", th:"ซัมลิป ไฮมยอน อนมยอนเผ็ดอันดง", vi:"SAMLIP Haimyeon onmyeon cay", es:"SAMLIP Haimyeon onmyeon picante"}
+    "samlip-haimyeon-onmyeon":{zh:"三立 海面 安东式香辣温面", ja:"サムリプ ハイミョン 安東式辛口温麺", th:"ซัมลิป ไฮมยอน อนมยอนเผ็ดอันดง", vi:"SAMLIP Haimyeon onmyeon cay", es:"SAMLIP Haimyeon onmyeon picante"},
+    "harim-tsuyang-ginaesik":{zh:"Tsuyang 机内餐拉面", ja:"ツヤン 機内食ラーメン", th:"ซือยาง บะหมี่机上", vi:"Tsuyang mì máy bay", es:"Tsuyang ramyun de a bordo"},
+    "baek-kimchi-jjigae-cup":{zh:"白种元 泡菜汤拉面", ja:"ペク・ジョンウォン キムチチゲ麺", th:"แพ็กจงวอน กิมจิชิเก", vi:"Baek Jong-won kimchi jjigae", es:"Baek Jong-won kimchi jjigae"},
+    "odeng-budae-cup":{zh:"鱼饼食堂 部队锅拉面", ja:"オデン食堂 プデチゲ麺", th:"โอเด็งชิกดัง พูแดชิเก", vi:"Odeng Sikdang budae jjigae", es:"Odeng Sikdang budae jjigae"},
+    "seven-daepa-yeol-cup":{zh:"7-Select 大葱热拉面", ja:"セブンセレクト ネギヨルラーメン", th:"เซเว่นซีเลกต์ ต้นหอมยอลรามยอน", vi:"7-Select hành lá Yeol", es:"7-Select cebolleta Yeol"},
+    "nobrand-geonmyeon-original":{zh:"No Brand 一碗面 干面原味", ja:"ノーブランド 一杯麺 乾麺オリジナル", th:"โนแบรนด์ หนึ่งถ้วย เส้นแห้งออริจินัล", vi:"No Brand mì khô nguyên bản", es:"No Brand fideo seco original"},
+    "ichunsam-jjajang":{zh:"Simplus 李春三 炸酱面", ja:"シンプラス イチュンサム ジャジャン麺", th:"ซิมพลัส อีชุนซัม จาจัง", vi:"Simplus Ichunsam jjajang", es:"Simplus Ichunsam jjajang"},
+    "ihaebong-jjamppong":{zh:"Simplus 李海峰 炒码面", ja:"シンプラス イヘボン チャンポン", th:"ซิมพลัส อีแฮบง จัมปง", vi:"Simplus Ihaebong jjamppong", es:"Simplus Ihaebong jjamppong"},
+    "ijinguk-sogogi":{zh:"Simplus 李真国 牛肉面", ja:"シンプラス イジングク 牛肉麺", th:"ซิมพลัส อีจินกุก เนื้อวัว", vi:"Simplus Ijinguk mì bò", es:"Simplus Ijinguk fideo de res"},
+    "emart24-minsaeng-ramen":{zh:"民生拉面", ja:"民生ラーメン", th:"มินแซงรามยอน", vi:"Minsaeng ramyun", es:"Minsaeng ramyun"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -839,6 +851,7 @@ window.RAMEN_I18N = {
     "CJ제일제당": {zh:"CJ第一制糖", ja:"CJ第一製糖", th:"CJ เชอิลเจดัง", vi:"CJ CheilJedang", es:"CJ CheilJedang"},
     "청정원": {zh:"清净园", ja:"チョンジョンウォン", th:"ชองจองวอน", vi:"Chungjungone", es:"Chungjungone"},
     "매일식품": {zh:"每日食品", ja:"メイル食品", th:"แมอิลฟู้ดส์", vi:"Maeil Foods", es:"Maeil Foods"},
-    "삼립": {zh:"三立", ja:"サムリプ", th:"ซัมลิป", vi:"SAMLIP", es:"SAMLIP"}
+    "삼립": {zh:"三立", ja:"サムリプ", th:"ซัมลิป", vi:"SAMLIP", es:"SAMLIP"},
+    "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"}
   }
 };

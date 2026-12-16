@@ -449,6 +449,77 @@
     need(String(q("#metaLeft").innerHTML).indexOf("1") >= 0, "eaten meta lost");
   });
 
+  step("v29Items", function () {
+    /* v29 신규 9종·하림 간장비빔면 138g 보강 */
+    var ids = ["harim-tsuyang-ginaesik", "baek-kimchi-jjigae-cup", "odeng-budae-cup",
+      "seven-daepa-yeol-cup", "nobrand-geonmyeon-original", "ichunsam-jjajang",
+      "ihaebong-jjamppong", "ijinguk-sogogi", "emart24-minsaeng-ramen"];
+    var i;
+    /* 앞 단계(untriedOnly)가 남긴 검색어·필터를 먼저 되돌린다 */
+    var sb = q("#q");
+    if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v29 item " + ids[i]);
+    document.dispatch("click", q('[data-open="harim-tsuyang-ginaesik"]'));
+    var html = String(q("#sheetInner").innerHTML);
+    need(html.indexOf("쯔양 기내식라면") >= 0, "tsuyang detail not opened");
+    need(html.indexOf("1,900") >= 0 || html.indexOf("1900") >= 0, "tsuyang sodium missing");
+    need(html.indexOf("575") >= 0, "tsuyang kcal missing");
+    need(html.indexOf("images/harim-tsuyang-ginaesik.jpg") >= 0, "v29 poster not local");
+    document.dispatch("click", q(".d-close"));
+    var grid = String(q("#grid").innerHTML);
+    need(grid.indexOf("images/ichunsam-jjajang.jpg") >= 0, "v29 poster not local (ichunsam)");
+    document.dispatch("click", q('[data-open="harim-ganjang-bibim"]'));
+    var hb = String(q("#sheetInner").innerHTML);
+    need(hb.indexOf("138") >= 0, "ganjang bibim weight not 138g");
+    need(hb.indexOf("1,450") >= 0 || hb.indexOf("1450") >= 0, "ganjang bibim price missing");
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("microFilter", function () {
+    /* v29: 전자레인지 조리 배지·필터·뽑기 토글 */
+    function cnt(s) { return String(s).split("data-open=").length - 1; }
+    var chip = q('[data-filter="micro"]');
+    need(chip, "micro chip missing");
+    /* 셰임은 중첩 요소의 innerHTML 을 읽지 못하므로 컨테이너 문자열에서 확인한다 */
+    var chips = String(q("#chips").innerHTML);
+    need(chips.indexOf('data-filter="micro"') >= 0, "micro chip missing in chips row");
+    need(/data-filter="micro"[^>]*>[^<]*<span class="chip-n">21</.test(chips), "micro chip count not 21: " + chips.slice(-400));
+    var n = 21;
+    document.dispatch("click", chip);
+    var rows = cnt(q("#grid").innerHTML);
+    need(rows === n, "micro filter rows " + rows + " vs " + n);
+    var listed = String(q("#grid").innerHTML);
+    need(listed.indexOf('data-open="ottogi-curry-cup"') >= 0, "micro filter lost curry cup");
+    need(listed.indexOf('data-open="shin"') < 0, "micro filter kept a bag ramyun");
+    document.dispatch("click", q('[data-open="ottogi-curry-cup"]'));
+    var sheet = String(q("#sheetInner").innerHTML);
+    need(sheet.indexOf("전자레인지 3분") >= 0, "micro badge text missing: " + sheet.slice(0, 200));
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-filter="all"]'));
+    /* 앞 단계(tastePick)가 남긴 뽑기 조건을 '전체'로 되돌린다 */
+    var segs = document.querySelectorAll('[data-pk]');
+    var si;
+    for (si = 0; si < segs.length; si++) {
+      if (segs[si].getAttribute("data-pkv") === "any") document.dispatch("click", segs[si]);
+    }
+    var pk = q('[data-pktoggle="micro"]');
+    need(pk, "picker micro toggle missing");
+    document.dispatch("click", pk);
+    var pool = String(q("#picker").innerHTML);
+    need(pool.indexOf("21") >= 0, "picker pool did not narrow to 21");
+    document.dispatch("click", q("#pkRoll"));
+    var picked = q("[data-pkopen]");
+    need(picked, "picker produced no result");
+    var pid = picked.getAttribute("data-pkopen");
+    need(pid && pid.length > 0, "picker result id missing");
+    document.dispatch("click", picked);
+    var ps = String(q("#sheetInner").innerHTML);
+    need(ps.indexOf("전자레인지") >= 0, "picked ramen is not microwave-safe");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", pk);
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);

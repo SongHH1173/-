@@ -40,7 +40,7 @@ def run(app_source, ids, btns, label):
              (json.dumps(json.dumps(ids, ensure_ascii=False)),
               json.dumps(json.dumps(btns, ensure_ascii=False))))
     errors = []
-    ctx.set_memory_limit(1024 * 1024 * 1024)
+    ctx.set_memory_limit(2048 * 1024 * 1024)
     ctx.eval(SHIM)
     try:
         ctx.eval(app_source)
@@ -65,7 +65,7 @@ def run_web_extra(app_source, ids, btns, label):
     ctx.eval("globalThis.__IDS__ = %s; globalThis.__BTNS__ = %s;" %
              (json.dumps(json.dumps(ids, ensure_ascii=False)),
               json.dumps(json.dumps(btns, ensure_ascii=False))))
-    ctx.set_memory_limit(1024 * 1024 * 1024)
+    ctx.set_memory_limit(2048 * 1024 * 1024)
     ctx.eval(SHIM)
     try:
         ctx.eval(app_source)

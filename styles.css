@@ -185,6 +185,7 @@ svg{display:block}
 .hist-x{width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:var(--tint);color:var(--muted);font-size:10px;line-height:1;cursor:pointer;padding:0}
 .hist-x:hover{background:#E4E6EA;color:var(--ink)}
 .tag-cook{border-color:#DCE6DA;background:#F3F8F1;color:#3F6B3A}
+.tag-micro{border-color:#D6E2F2;background:#F1F6FC;color:#2F5C8F}
 .tag-nutri{border-color:#E6E1D2;background:#FBF7EA;color:#6B5B22}
 /* v21: 검색 자동완성 */
 .sugg{margin:6px 16px 0;border:1px solid var(--line2);border-radius:14px;background:#fff;
