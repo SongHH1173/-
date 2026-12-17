@@ -637,6 +637,59 @@
     need(cnt(q("#grid").innerHTML) === all, "fresh reset did not restore list");
   });
 
+  step("v32Items", function () {
+    /* v32 신규 9종·로컬 포스터·영양/가격 표기 */
+    var ids = ["indomie-migoreng", "nissin-cupnoodle-seafood", "mama-cup-shrimp-tomyum",
+      "gs25-myeonwang", "theborn-baek-jjajang-cup", "cu-chocobi-jjajang",
+      "cu-heundungi-white-soup", "samlip-myeongin-udon", "cj-gome-jungwha-jjamppong"];
+    var i;
+    var sb = q("#q");
+    if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v32 item " + ids[i]);
+    document.dispatch("click", q('[data-open="indomie-migoreng"]'));
+    var h1 = String(q("#sheetInner").innerHTML);
+    need(h1.indexOf("423") >= 0, "indomie kcal missing");
+    need(h1.indexOf("808") >= 0, "indomie sodium missing");
+    need(h1.indexOf("696") >= 0, "indomie price missing");
+    need(h1.indexOf("images/indomie-migoreng.jpg") >= 0, "v32 poster not local");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="cj-gome-jungwha-jjamppong"]'));
+    var h2 = String(q("#sheetInner").innerHTML);
+    need(h2.indexOf("464") >= 0, "gome kcal missing");
+    need(h2.indexOf("2,340") >= 0 || h2.indexOf("2340") >= 0, "gome sodium missing");
+    need(h2.indexOf("2,988") >= 0 || h2.indexOf("2988") >= 0, "gome price missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="samlip-myeongin-udon"]'));
+    var h3 = String(q("#sheetInner").innerHTML);
+    need(h3.indexOf("2,230") >= 0 || h3.indexOf("2230") >= 0, "samlip sodium missing");
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("originFilter", function () {
+    /* v32: 원산 칩 — 수입 라면만 골라 보고 초기화로 돌아온다 */
+    function cnt(s) { return String(s).split("data-open=").length - 1; }
+    var chips = String(q("#originChips").innerHTML);
+    need(chips.indexOf('data-origin="import"') >= 0, "origin chip missing");
+    need(chips.indexOf('data-origin="kr"') >= 0, "domestic chip missing");
+    var m = /data-origin="import"[^>]*>[^<]*<span class="chip-n">(\d+)</.exec(chips);
+    need(m, "origin count missing: " + chips.slice(-200));
+    var n = Number(m[1]);
+    need(n >= 8, "origin count too small: " + n);
+    var all = cnt(q("#grid").innerHTML);
+    document.dispatch("click", q('[data-origin="import"]'));
+    var rows = cnt(q("#grid").innerHTML);
+    need(rows === n, "origin rows " + rows + " vs " + n);
+    var listed = String(q("#grid").innerHTML);
+    need(listed.indexOf('data-open="indomie-migoreng"') >= 0, "origin filter lost imported item");
+    need(listed.indexOf('data-open="shin"') < 0, "origin filter kept a domestic item");
+    need(String(q("#filterReset").innerHTML || q("#filterReset").textContent).indexOf("1") >= 0, "origin filter not counted in reset");
+    var dist = String(q("#distBody").innerHTML);
+    need(dist.indexOf('data-origin="import"') >= 0, "dist import chip missing");
+    document.dispatch("click", q("#filterReset"));
+    need(cnt(q("#grid").innerHTML) === all, "origin reset did not restore list");
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);

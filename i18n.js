@@ -502,6 +502,11 @@ window.RAMEN_I18N = {
     heat5:      {zh:"很辣", ja:"とても辛い", th:"เผ็ดมาก", vi:"Rất cay", es:"Muy picante"},
     freshLbl:   {zh:"上市", ja:"発売", th:"วางขาย", vi:"Phát hành", es:"Lanzamiento"},
     fresh2026:  {zh:"2026新品", ja:"2026新作", th:"ใหม่ปี 2026", vi:"Mới 2026", es:"Nuevo 2026"},
+    originLbl:  {zh:"产地", ja:"原産", th:"แหล่งผลิต", vi:"Xuất xứ", es:"Origen"},
+    originDomestic: {zh:"国内制造", ja:"国内製造", th:"ผลิตในเกาหลี", vi:"Sản xuất tại Hàn", es:"Hecho en Corea"},
+    originImport: {zh:"进口·海外", ja:"輸入・海外", th:"นำเข้า·ต่างประเทศ", vi:"Nhập khẩu", es:"Importado"},
+    distImport: {zh:"进口面", ja:"輸入ラーメン", th:"บะหมี่นำเข้า", vi:"Nhập khẩu", es:"Importados"},
+    distImportNote: {zh:"只看海外品牌·进口产品", ja:"海外ブランド・輸入品だけを見る", th:"ดูเฉพาะแบรนด์ต่างประเทศ·สินค้านำเข้า", vi:"Chỉ xem thương hiệu ngoại và hàng nhập", es:"Ver solo marcas extranjeras e importados"},
     dailyTitle: {zh:"每日参考值", ja:"1日の基準値", th:"เกณฑ์ต่อวัน", vi:"Giá trị tham chiếu ngày", es:"Referencia diaria"},
     dailyKcal:  {zh:"热量 {k}%", ja:"カロリー {k}%", th:"แคลอรี {k}%", vi:"{k}% calo", es:"{k}% de calorías"},
     dailyNa:    {zh:"钠 {n}%", ja:"ナトリウム {n}%", th:"โซเดียม {n}%", vi:"{n}% natri", es:"{n}% de sodio"},
@@ -865,7 +870,16 @@ window.RAMEN_I18N = {
     "tanghwakungfu-mala-ramen":{zh:"汤火功夫 麻辣拉面", ja:"タンファクンフー 麻辣ラーメン", th:"ถังฮัวกงฟู มะล่าราเมน", vi:"Tanghuo Kungfu mì malatang", es:"Tanghuo Kungfu ramen mala"},
     "tanghwakungfu-mala-bokkeum":{zh:"汤火功夫 麻辣拌面", ja:"タンファクンフー 麻辣焼きそば", th:"ถังฮัวกงฟู บะหมี่ผัดหม่าล่า", vi:"Tanghuo Kungfu mì xào mala", es:"Tanghuo Kungfu fideos salteados mala"},
     "kkondae-gosaron":{zh:"拉面老顽固×三多水 高山蕨菜拉面", ja:"ラーメンこんだて×三多水 コサロンラーメン", th:"ราเมนคนดแท x ซัมดาซู โคซารง", vi:"Ramyeon Kkondae x Samdasoo Gosaron", es:"Ramyeon Kkondae x Samdasoo Gosaron"},
-    "choe-spicy-cream-jjamppong":{zh:"崔贤锡主厨 香辣奶油炒码面", ja:"チェ・ヒョンソクシェフ 辛口クリームチャンポン", th:"เชฟชเวฮยอนซอก จัมปงครีมเผ็ด", vi:"Chef Choi Hyeonseok jjamppong kem cay", es:"Jjamppong cremoso picante del chef Choi"}
+    "choe-spicy-cream-jjamppong":{zh:"崔贤锡主厨 香辣奶油炒码面", ja:"チェ・ヒョンソクシェフ 辛口クリームチャンポン", th:"เชฟชเวฮยอนซอก จัมปงครีมเผ็ด", vi:"Chef Choi Hyeonseok jjamppong kem cay", es:"Jjamppong cremoso picante del chef Choi"},
+    "indomie-migoreng":{zh:"Indomie 干拌面", ja:"インドミー ミーゴレン", th:"อินโดมี หมี่โกเรง", vi:"Indomie Mi Goreng", es:"Indomie Mi Goreng"},
+    "nissin-cupnoodle-seafood":{zh:"日清 杯面 海鲜味", ja:"日清カップヌードル シーフード", th:"นิสชิน คัพนู้ดเดิล ซีฟู้ด", vi:"Nissin Cup Noodle hải sản", es:"Nissin Cup Noodle marisco"},
+    "mama-cup-shrimp-tomyum":{zh:"MAMA 杯面 冬阴功虾味", ja:"MAMA カップ トムヤムシュリンプ", th:"MAMA คัพ กุ้งต้มยำ", vi:"MAMA cốc tôm tom yum", es:"MAMA vaso gambas tom yum"},
+    "gs25-myeonwang":{zh:"Yours 面王", ja:"ユアーズ 麺王", th:"ยัวร์ส เมี่ยนวัง", vi:"Yours Myeonwang", es:"Yours Myeonwang"},
+    "theborn-baek-jjajang-cup":{zh:"白钟元 炸酱杯面", ja:"ベク・チャジャン カップ", th:"แพ็กจาจัง คัพ", vi:"Baek Jjajang cốc", es:"Baek Jjajang vaso"},
+    "cu-chocobi-jjajang":{zh:"巧克力比 炸酱面", ja:"チョコビ ジャージャー麺", th:"โชโคบี จาจังรามยอน", vi:"Chocobi jjajang", es:"Chocobi jjajang"},
+    "cu-heundungi-white-soup":{zh:"小白 白汤拉面", ja:"シロ 白湯ラーメン", th:"ชิโร ราเมนน้ำซุปขาว", vi:"Shiro ramyun nước dùng trắng", es:"Shiro ramyun caldo blanco"},
+    "samlip-myeongin-udon":{zh:"三立 名人乌冬", ja:"サムリップ 名人うどん", th:"ซัมลิป อูด้งเมียงอิน", vi:"Samlip udon Myeongin", es:"Samlip udon Myeongin"},
+    "cj-gome-jungwha-jjamppong":{zh:"Gome 中华炒码面", ja:"コメ 中華チャンポン", th:"โกเมะ จัมปงจีน", vi:"Gome jjamppong Trung Hoa", es:"Gome jjamppong chino"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -889,6 +903,9 @@ window.RAMEN_I18N = {
     "ISDG": {zh:"ISDG", ja:"ISDG", th:"ISDG", vi:"ISDG", es:"ISDG"},
     "오마치": {zh:"Omachi", ja:"オマチ", th:"Omachi", vi:"Omachi", es:"Omachi"},
     "탕화쿵푸": {zh:"汤火功夫", ja:"タンファクンフー", th:"ถังฮัวกงฟู", vi:"Tanghuo Kungfu", es:"Tanghuo Kungfu"},
+    "인도미": {zh:"Indomie", ja:"インドミー", th:"อินโดมี", vi:"Indomie", es:"Indomie"},
+    "닛신": {zh:"日清", ja:"日清", th:"นิสชิน", vi:"Nissin", es:"Nissin"},
+    "마마": {zh:"MAMA", ja:"MAMA", th:"MAMA", vi:"MAMA", es:"MAMA"},
     "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"}
   }
 };
