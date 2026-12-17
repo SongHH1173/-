@@ -484,8 +484,9 @@
     /* 셰임은 중첩 요소의 innerHTML 을 읽지 못하므로 컨테이너 문자열에서 확인한다 */
     var chips = String(q("#chips").innerHTML);
     need(chips.indexOf('data-filter="micro"') >= 0, "micro chip missing in chips row");
-    need(/data-filter="micro"[^>]*>[^<]*<span class="chip-n">21</.test(chips), "micro chip count not 21: " + chips.slice(-400));
-    var n = 21;
+    need(/data-filter="micro"[^>]*>[^<]*<span class="chip-n">(\d+)</.test(chips), "micro chip count missing: " + chips.slice(-400));
+    var n = Number(/data-filter="micro"[^>]*>[^<]*<span class="chip-n">(\d+)</.exec(chips)[1]);
+    need(n >= 21, "micro count shrank: " + n);
     document.dispatch("click", chip);
     var rows = cnt(q("#grid").innerHTML);
     need(rows === n, "micro filter rows " + rows + " vs " + n);
@@ -507,7 +508,7 @@
     need(pk, "picker micro toggle missing");
     document.dispatch("click", pk);
     var pool = String(q("#picker").innerHTML);
-    need(pool.indexOf("21") >= 0, "picker pool did not narrow to 21");
+    need(pool.indexOf(String(n)) >= 0, "picker pool did not narrow to " + n);
     document.dispatch("click", q("#pkRoll"));
     var picked = q("[data-pkopen]");
     need(picked, "picker produced no result");
@@ -582,6 +583,58 @@
     need(body.indexOf("chip-n") >= 0, "dist counts missing");
     var badge = String(q("#distBadge").innerHTML || q("#distBadge").textContent);
     need(badge.length > 0, "dist badge empty");
+  });
+
+  step("v31Items", function () {
+    /* v31 신규 9종·로컬 포스터·영양/가격 표기 */
+    var ids = ["isdg-junghwabang-malat", "gs25-sagol-carbonara", "baekje-eolkeun-rice-noodle",
+      "yaeju-omachi-beef-cup", "yaeju-omachi-pork-cup", "tanghwakungfu-mala-ramen",
+      "tanghwakungfu-mala-bokkeum", "kkondae-gosaron", "choe-spicy-cream-jjamppong"];
+    var i;
+    var sb = q("#q");
+    if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v31 item " + ids[i]);
+    document.dispatch("click", q('[data-open="gs25-sagol-carbonara"]'));
+    var html = String(q("#sheetInner").innerHTML);
+    need(html.indexOf("631") >= 0, "sagol kcal missing");
+    need(html.indexOf("1,180") >= 0 || html.indexOf("1180") >= 0, "sagol sodium missing");
+    need(html.indexOf("4,200") >= 0 || html.indexOf("4200") >= 0, "sagol price missing");
+    need(html.indexOf("images/gs25-sagol-carbonara.jpg") >= 0, "v31 poster not local");
+    need(html.indexOf("1일 기준치") >= 0, "daily reference block missing");
+    need(html.indexOf("32%") >= 0, "sagol daily kcal share missing");
+    need(html.indexOf("59%") >= 0, "sagol daily sodium share missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="isdg-junghwabang-malat"]'));
+    var hm = String(q("#sheetInner").innerHTML);
+    need(hm.indexOf("331") >= 0, "malatang kcal missing");
+    need(hm.indexOf("2,900") >= 0 || hm.indexOf("2900") >= 0, "malatang price missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="kkondae-gosaron"]'));
+    var hg = String(q("#sheetInner").innerHTML);
+    need(hg.indexOf("1,828") >= 0 || hg.indexOf("1828") >= 0, "gosaron sodium missing");
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("freshFilter", function () {
+    /* v31: 2026 신제품 칩 — 칩에 적힌 종수만큼만 보이고, 초기화로 돌아온다 */
+    function cnt(s) { return String(s).split("data-open=").length - 1; }
+    var chips = String(q("#freshChips").innerHTML);
+    need(chips.indexOf('data-fresh="2026"') >= 0, "fresh chip missing");
+    var m = /data-fresh="2026"[^>]*>[^<]*<span class="chip-n">(\d+)</.exec(chips);
+    need(m, "fresh count missing: " + chips.slice(-200));
+    var n = Number(m[1]);
+    need(n >= 60, "fresh count too small: " + n);
+    var all = cnt(q("#grid").innerHTML);
+    document.dispatch("click", q('[data-fresh="2026"]'));
+    var rows = cnt(q("#grid").innerHTML);
+    need(rows === n, "fresh rows " + rows + " vs " + n);
+    var listed = String(q("#grid").innerHTML);
+    need(listed.indexOf('data-open="gs25-sagol-carbonara"') >= 0, "fresh filter lost 2026 item");
+    need(listed.indexOf('data-open="shin"') < 0, "fresh filter kept an undated item");
+    need(String(q("#filterReset").innerHTML || q("#filterReset").textContent).indexOf("1") >= 0, "fresh filter not counted in reset");
+    document.dispatch("click", q("#filterReset"));
+    need(cnt(q("#grid").innerHTML) === all, "fresh reset did not restore list");
   });
 
   R.info.adminVisible = !q("#openAdmin").hidden;

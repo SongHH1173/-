@@ -500,6 +500,12 @@ window.RAMEN_I18N = {
     heat3:      {zh:"中辣", ja:"普通", th:"ปานกลาง", vi:"Vừa", es:"Medio"},
     heat4:      {zh:"辣", ja:"辛い", th:"เผ็ด", vi:"Cay", es:"Picante"},
     heat5:      {zh:"很辣", ja:"とても辛い", th:"เผ็ดมาก", vi:"Rất cay", es:"Muy picante"},
+    freshLbl:   {zh:"上市", ja:"発売", th:"วางขาย", vi:"Phát hành", es:"Lanzamiento"},
+    fresh2026:  {zh:"2026新品", ja:"2026新作", th:"ใหม่ปี 2026", vi:"Mới 2026", es:"Nuevo 2026"},
+    dailyTitle: {zh:"每日参考值", ja:"1日の基準値", th:"เกณฑ์ต่อวัน", vi:"Giá trị tham chiếu ngày", es:"Referencia diaria"},
+    dailyKcal:  {zh:"热量 {k}%", ja:"カロリー {k}%", th:"แคลอรี {k}%", vi:"{k}% calo", es:"{k}% de calorías"},
+    dailyNa:    {zh:"钠 {n}%", ja:"ナトリウム {n}%", th:"โซเดียม {n}%", vi:"{n}% natri", es:"{n}% de sodio"},
+    dailyNote:  {zh:"以每日2,000kcal·2,000mg钠为基准的比例。", ja:"1日2,000kcal・ナトリウム2,000mgを基準にした割合。", th:"สัดส่วนเทียบเกณฑ์ต่อวัน 2,000 กิโลแคลอรี · โซเดียม 2,000 มก.", vi:"Tỷ lệ so với mức 2.000 kcal và 2.000 mg natri mỗi ngày.", es:"Proporción sobre 2.000 kcal y 2.000 mg de sodio al día."},
     distTitle:  {zh:"图鉴分布", ja:"図鑑の内訳", th:"ภาพรวมสารานุกรม", vi:"Phân bố sổ tay", es:"Reparto de la guía"},
     distBadge:  {zh:"突破400种", ja:"400種突破", th:"เกิน 400 ชนิด", vi:"Vượt 400 loại", es:"Más de 400"},
     distLine:   {zh:"图鉴{n}种 · 袋面{b} · 杯面{c}", ja:"図鑑{n}種・袋{b}・カップ{c}", th:"สารานุกรม {n} ชนิด · ซอง {b} · ถ้วย {c}", vi:"{n} loại · gói {b} · cốc {c}", es:"{n} tipos · sobre {b} · vaso {c}"},
@@ -850,7 +856,16 @@ window.RAMEN_I18N = {
     "harim-mazesoba":{zh:"Harim 日式拌面", ja:"ハリム まぜそばラーメン", th:"ฮาริม มาเซโซบะ", vi:"Harim mazesoba", es:"Harim mazesoba"},
     "seven-takamatsu-udon":{zh:"郑浩英 高松乌冬", ja:"チョン・ホヨン 高松うどん", th:"ช็องโฮยอง อุด้งทาคามัตสึ", vi:"Jeong Hoyoung udon Takamatsu", es:"Jeong Hoyoung udon Takamatsu"},
     "seven-gyodong-jjamppong":{zh:"正统江陵 校洞炒码面", ja:"正統江陵 校洞チャンポン", th:"คังนึง คโยดง จัมปง", vi:"Gangneung Gyodong jjamppong", es:"Gangneung Gyodong jjamppong"},
-    "emart24-yellow-seafood-noodle":{zh:"Yellow 海鲜鳀鱼味米线", ja:"イエロー 海鮮煮干し味フォー", th:"เยลโล่ ก๋วยเตี๋ยวเส้นข้าว รสอันโชวี่ทะเล", vi:"Yellow phở hải sản cá cơm", es:"Yellow fideo de arroz marisco y anchoa"}
+    "emart24-yellow-seafood-noodle":{zh:"Yellow 海鲜鳀鱼味米线", ja:"イエロー 海鮮煮干し味フォー", th:"เยลโล่ ก๋วยเตี๋ยวเส้นข้าว รสอันโชวี่ทะเล", vi:"Yellow phở hải sản cá cơm", es:"Yellow fideo de arroz marisco y anchoa"},
+    "isdg-junghwabang-malat":{zh:"中华坊 麻辣烫", ja:"中華坊 麻辣湯", th:"จงฮวาบัง หม่าล่าทัง", vi:"Malatang Trung Hoa Phường", es:"Malatang Junghwabang"},
+    "gs25-sagol-carbonara":{zh:"牛骨卡邦尼", ja:"サゴルカルボナーラ", th:"ซากลคาร์โบนารา", vi:"Carbonara xương ống", es:"Carbonara de hueso"},
+    "baekje-eolkeun-rice-noodle":{zh:"百济 香辣米粉", ja:"ペクジェ 辛口フォー", th:"เป็กเจ ก๋วยเตี๋ยวเส้นข้าวเผ็ด", vi:"Phở cay Baekje", es:"Fideo de arroz picante Baekje"},
+    "yaeju-omachi-beef-cup":{zh:"Omachi 牛肉小杯", ja:"オマチ 牛肉小カップ", th:"Omachi ถ้วยเล็กเนื้อวัว", vi:"Omachi cốc nhỏ thịt bò", es:"Omachi vaso pequeño de res"},
+    "yaeju-omachi-pork-cup":{zh:"Omachi 猪排骨小杯", ja:"オマチ ポーク小カップ", th:"Omachi ถ้วยเล็กหมู", vi:"Omachi cốc nhỏ thịt heo", es:"Omachi vaso pequeño de cerdo"},
+    "tanghwakungfu-mala-ramen":{zh:"汤火功夫 麻辣拉面", ja:"タンファクンフー 麻辣ラーメン", th:"ถังฮัวกงฟู มะล่าราเมน", vi:"Tanghuo Kungfu mì malatang", es:"Tanghuo Kungfu ramen mala"},
+    "tanghwakungfu-mala-bokkeum":{zh:"汤火功夫 麻辣拌面", ja:"タンファクンフー 麻辣焼きそば", th:"ถังฮัวกงฟู บะหมี่ผัดหม่าล่า", vi:"Tanghuo Kungfu mì xào mala", es:"Tanghuo Kungfu fideos salteados mala"},
+    "kkondae-gosaron":{zh:"拉面老顽固×三多水 高山蕨菜拉面", ja:"ラーメンこんだて×三多水 コサロンラーメン", th:"ราเมนคนดแท x ซัมดาซู โคซารง", vi:"Ramyeon Kkondae x Samdasoo Gosaron", es:"Ramyeon Kkondae x Samdasoo Gosaron"},
+    "choe-spicy-cream-jjamppong":{zh:"崔贤锡主厨 香辣奶油炒码面", ja:"チェ・ヒョンソクシェフ 辛口クリームチャンポン", th:"เชฟชเวฮยอนซอก จัมปงครีมเผ็ด", vi:"Chef Choi Hyeonseok jjamppong kem cay", es:"Jjamppong cremoso picante del chef Choi"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -871,6 +886,9 @@ window.RAMEN_I18N = {
     "청정원": {zh:"清净园", ja:"チョンジョンウォン", th:"ชองจองวอน", vi:"Chungjungone", es:"Chungjungone"},
     "매일식품": {zh:"每日食品", ja:"メイル食品", th:"แมอิลฟู้ดส์", vi:"Maeil Foods", es:"Maeil Foods"},
     "삼립": {zh:"三立", ja:"サムリプ", th:"ซัมลิป", vi:"SAMLIP", es:"SAMLIP"},
+    "ISDG": {zh:"ISDG", ja:"ISDG", th:"ISDG", vi:"ISDG", es:"ISDG"},
+    "오마치": {zh:"Omachi", ja:"オマチ", th:"Omachi", vi:"Omachi", es:"Omachi"},
+    "탕화쿵푸": {zh:"汤火功夫", ja:"タンファクンフー", th:"ถังฮัวกงฟู", vi:"Tanghuo Kungfu", es:"Tanghuo Kungfu"},
     "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"}
   }
 };

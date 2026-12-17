@@ -705,6 +705,14 @@ svg{display:block}
 .d-rate{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;font-size:12px;color:var(--muted)}
 .d-rate .num{font-size:15px;font-weight:800;color:var(--ink)}
 .d-body{padding:16px 20px 0}
+/* v31: 1일 기저치 대부 영양 비율 */
+.d-ref{margin-top:8px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#FCFBF8}
+.d-ref-t{display:block;font-size:10px;font-weight:800;color:var(--muted);letter-spacing:.8px;text-transform:uppercase}
+.d-ref-row{display:flex;gap:16px;margin-top:6px;flex-wrap:wrap}
+.d-ref-item{display:flex;flex-direction:column;gap:1px}
+.d-ref-item b{font-size:16px;font-weight:800;color:var(--ink);letter-spacing:-.3px}
+.d-ref-item span{font-size:10.5px;font-weight:700;color:var(--muted2)}
+.d-ref-note{display:block;margin-top:6px;font-size:10.5px;line-height:1.5;color:var(--muted2);word-break:keep-all}
 .d-desc{font-size:13px;line-height:1.65;color:var(--ink2);word-break:keep-all}
 .sec-t{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:800;color:var(--muted);
   letter-spacing:1px;text-transform:uppercase;margin:20px 0 8px}
