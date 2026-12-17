@@ -2966,7 +2966,7 @@ const RAMEN = [
     taste:{heat:3, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:3},
     price:{bag:null, cup:3900},
     releasedAt:"2026-12-16",
-    desc:{ko:"놀면 시리즈 2탄으로 2026년 12월 16일 출시하는 소고기 육개장 칼면. 큼직한 소고기와 숙주·대파를 넣은 특대 동결건조 블록에 두툼하고 쫄깃한 칼국수 면을 썼고, 표고버섯·양배추·대파·청경채 등 채소 건더기를 일반 라면의 두 배로 넣었다. 성시경이 원재료 배합과 10여 차례 블라인드 테스트에 참여했다. 가격은 3,900원이다.",
+    desc:{ko:"놀면 시리즈 2탄으로 2026년 12월 16일 출시하는 소고기 육개장 칼면. 큼직한 소고기와 숙주·대파를 넣은 특대 동결건조 블록에 두툼하고 쫄깃한 칼국수 면을 썼고, 표고버섯·양배추·대파·청경채 등 채소 건더기를 일반 라면의 두 배로 넣었다. 성시경이 원재료 배합과 10여 차례 블라인드 테스트에 참여했다. 가격은 3,900원이고, 2026년 12월 17일까지 중량·열량·나트륨은 공개되지 않았다.",
           en:"The second Nolmyeon, out on 16 December 2026: a beef yukgaejang with kalguksu noodles. An extra-large freeze-dried block of beef, bean sprouts and scallion comes with thick, chewy knife-cut noodles and twice the usual vegetable garnish (shiitake, cabbage, scallion, bok choy). Sung Si-kyung took part in the ingredient blend and about ten blind tastings. It sells for ₩3,900."},
     points:{
       ko:["특대 동결건조 블록의 소고기·숙주·대파","두툼한 칼국수 면","채소 건더기 일반 라면의 2배"],
