@@ -841,12 +841,12 @@ const RAMEN = [
     posterUrl:"images/haemul-eomuk.jpg",
     posterFrom:"농심몰", posterFit:"contain", tone:"#C0392B",
     taste:{heat:4, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:3, arom:3},
-    price:{bag:1500},
-    desc:{ko:"신라면 40주년 한정판. 셰프 에드워드 리와 함께 만든 두 안 가운데 소비자 투표(약 6만명 중 55%)로 뽑힌 해물·어묵 조합으로, 11월 30일부터 2027년 1분기까지 판매된다.",
-          en:"A 40th-anniversary Shin limited edition: the seafood-and-fishcake version that won a 60,000-person vote, developed with chef Edward Lee. On sale from 30 November through Q1 2027."},
+    price:{bag:1900},
+    desc:{ko:"신라면 40주년 한정판. 셰프 에드워드 리와 함께 만든 두 안 가운데 소비자 투표(약 6만명 중 55%)로 뽑힌 해물·어묵 조합이다. 사골·해산물·야채 육수에 신라면의 매운맛과 어묵 풍미를 더했다. 2026년 11월 30일 출시돼 2027년 1분기까지 한정 판매한다. 129g 550kcal·나트륨 1,780mg. 물 500ml에 4분 30초 끓이고 마지막에 대파 풍미유를 넣는다. 편의점 1,900원, 4입 6,150원(봉당 약 1,537원).",
+          en:"A 40th-anniversary Shin limited edition: the seafood-and-fishcake version that won a 60,000-person vote, developed with chef Edward Lee. Beef-bone, seafood and vegetable broth with Shin heat and fishcake savour. On sale from 30 November 2026 through Q1 2027. 129 g, 550 kcal, 1,780 mg sodium. Boil 500 ml for 4 min 30 s and add the scallion oil at the end. ₩1,900 at convenience stores, ₩6,150 for four (about ₩1,537 each)."},
     points:{
-      ko:["신라면 국물에 해물 향과 어묵 건더기","한정판이라 매대에서 보이면 사게 된다"],
-      en:["Shin broth with seafood aroma and fishcake pieces","Limited, so you buy it when you see it"]},
+      ko:["신라면 국물에 해물 향과 어묵 건더기","129g 550kcal·나트륨 1,780mg","편의점 1,900원, 4입 6,150원"],
+      en:["Shin broth with seafood aroma and fishcake pieces","129 g, 550 kcal, 1,780 mg sodium","₩1,900 at convenience stores, ₩6,150 for four"]},
     reviews:[
       {u:"신상헌터", s:5, sp:4, t:{ko:"투표로 뽑혔다길래 사봤는데 어묵이 진짜 들어 있어요.",en:"Bought it because it won a vote — the fishcake is really in there."}},
       {u:"국물파", s:4, sp:4, t:{ko:"해물 향이 신라면 국물과 생각보다 잘 어울려요.",en:"The seafood sits better with Shin than I expected."}}]
@@ -2385,8 +2385,8 @@ const RAMEN = [
     taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:3, noodle:2, arom:2},
     price:{bag:1245, cup:null},
     releasedAt:"2026-12-07",
-    desc:{ko:"밥 말아 먹기 좋은 스낵면에 국산 현미 100% 누룽지를 더한 2026년 12월 신제품. 곡물을 부풀리는 팽화 기술로 만든 퍼핑 누룽지라 국물을 빨아 죽처럼 되지 않고 부드럽게 씹힌다. 125g 540kcal, 끓는 물에 2분.",
-          en:"December 2026: Snackmyeon with 100% domestic brown-rice nurungji. The puffed nurungji stays light instead of soaking the broth into porridge; 125 g, 540 kcal, two minutes."},
+    desc:{ko:"밥 말아 먹기 좋은 스낵면에 국산 현미 100% 누룽지를 더한 2026년 12월 제품. 곡물을 부풀리는 팽화 기술로 만든 퍼핑 누룽지라 국물을 빨아 죽처럼 되지 않고 부드럽게 씹힌다. 125g 540kcal·나트륨 1,740mg, 끓는 물에 2분. 쿠팡 사전예약 4입 4,980원(봉당 1,245원), 오뚜기몰·롯데마트 4입 5,480원.",
+          en:"December 2026: Snackmyeon with 100% domestic brown-rice nurungji. The puffed nurungji stays light instead of soaking the broth into porridge; 125 g, 540 kcal, 1,740 mg sodium, two minutes. ₩4,980 for four on Coupang pre-order (₩1,245 each); ₩5,480 for four at Ottogi Mall and Lotte Mart."},
     points:{
       ko:["국산 현미 100% 퍼핑 누룽지","쇠고기 국물과 얇고 꼬들한 스낵면","125g·540kcal, 2분 조리"],
       en:["Puffed nurungji from 100% domestic brown rice","Beef broth with thin, springy Snackmyeon noodles","125 g, 540 kcal, two minutes"]},
@@ -2770,8 +2770,8 @@ const RAMEN = [
     posterFrom:"농심 제품컷(이데일리)", tone:"#E08A1E",
     taste:{heat:1, salt:3, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:2},
     price:{bag:1600, cup:null},
-    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 2026년 12월 15일 기준 CU 편의점 판매가 1,600원이며, 봉지 중량·열량·나트륨은 아직 공개되지 않았다(수출용 사발면은 85g 360kcal·나트륨 1,630mg). 농심몰 판매는 2027년 초 계획이다.",
-          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. It sells for ₩1,600 at CU as of 15 December 2026; the bag's weight, calories and sodium are still unpublished (the export cup is 85 g, 360 kcal, 1,630 mg sodium). Nongshim Mall follows in early 2027."},
+    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 2026년 12월 15일 기준 CU 편의점 판매가 1,600원이며, 봉지 1입은 121g(4입 484g)으로 확인됐지만 2026년 12월 19일까지 열량·나트륨은 공개되지 않았다(수출용 사발면의 영양정보는 봉지면과 달라 옮겨 적지 않았다). 농심몰 판매는 2027년 초 계획이다.",
+          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. It sells for ₩1,600 at CU as of 15 December 2026. The bag is 121 g (484 g for four); calories and sodium were still unpublished as of 19 December 2026. The export cup's nutrition is not transferred here. Nongshim Mall follows in early 2027."},
     points:{
       ko:["닭 육수에 인삼 향을 더한 삼계탕 국물", "쌀을 넣어 쫄깃하게 만든 면발", "마늘·파·청경채 큼직한 건더기", "CU 1,600원(2026-12-15 기준), 봉지 영양정보 미공개"],
       en:["Chicken broth with ginseng aroma", "Rice added to the dough for a chewier noodle", "Big garlic, scallion and bok choy pieces", "₩1,600 at CU (15 Dec 2026); bag nutrition unpublished"]},
@@ -2966,8 +2966,8 @@ const RAMEN = [
     taste:{heat:3, salt:4, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:3},
     price:{bag:null, cup:3900},
     releasedAt:"2026-12-16",
-    desc:{ko:"놀면 시리즈 2탄으로 2026년 12월 16일 출시하는 소고기 육개장 칼면. 큼직한 소고기와 숙주·대파를 넣은 특대 동결건조 블록에 두툼하고 쫄깃한 칼국수 면을 썼고, 표고버섯·양배추·대파·청경채 등 채소 건더기를 일반 라면의 두 배로 넣었다. 성시경이 원재료 배합과 10여 차례 블라인드 테스트에 참여했다. 가격은 3,900원이고, 2026년 12월 17일까지 중량·열량·나트륨은 공개되지 않았다.",
-          en:"The second Nolmyeon, out on 16 December 2026: a beef yukgaejang with kalguksu noodles. An extra-large freeze-dried block of beef, bean sprouts and scallion comes with thick, chewy knife-cut noodles and twice the usual vegetable garnish (shiitake, cabbage, scallion, bok choy). Sung Si-kyung took part in the ingredient blend and about ten blind tastings. It sells for ₩3,900."},
+    desc:{ko:"놀면 시리즈 2탄으로 2026년 12월 16일 출시하는 소고기 육개장 칼면. 큼직한 소고기와 숙주·대파를 넣은 특대 동결건조 블록에 두툼하고 쫄깃한 칼국수 면을 썼고, 표고버섯·양배추·대파·청경채 등 채소 건더기를 일반 라면의 두 배로 넣었다. 성시경이 원재료 배합과 10여 차례 블라인드 테스트에 참여했다. 가격은 3,900원이고, 2026년 12월 19일까지 중량·열량·나트륨은 공개되지 않았다. 전자레인지 조리법도 함께 안내한다.",
+          en:"The second Nolmyeon, out on 16 December 2026: a beef yukgaejang with kalguksu noodles. An extra-large freeze-dried block of beef, bean sprouts and scallion comes with thick, chewy knife-cut noodles and twice the usual vegetable garnish (shiitake, cabbage, scallion, bok choy). Sung Si-kyung took part in the ingredient blend and about ten blind tastings. It sells for ₩3,900. A microwave cooking method is also provided."},
     points:{
       ko:["특대 동결건조 블록의 소고기·숙주·대파","두툼한 칼국수 면","채소 건더기 일반 라면의 2배"],
       en:["Extra-large block of beef, sprouts and scallion","Thick kalguksu-style noodles","Twice the usual vegetable garnish"]},
@@ -4791,9 +4791,9 @@ const RAMEN = [
     posterFrom:"에누리 판매처 제품컷", posterFit:"contain",
     tone:"#2A4A6A",
     taste:{heat: 3, salt: 4, savor: 4, nutty: 2, sweet: 1, body: 4, noodle: 3, arom: 3},
-    price:{bag:null, cup:null},
-    desc:{ko:"맵탱 마늘조개라면을 65g 컵에 담았다. 마늘 향과 조개 국물이 어우러져 짭짤하고 얼큰하다. 65g 265kcal.",
-          en:"Maeptang garlic clam in a 65 g cup: garlic and clam broth, salty and warm. 65 g, 265 kcal."},
+    price:{bag:null, cup:1300},
+    desc:{ko:"맵탱 마늘조개라면을 65g 컵에 담았다. 마늘 향과 조개 국물이 어우러져 짭짤하고 얼큰하다. 65g 265kcal. 편의점·컬리 1,300원.",
+          en:"Maeptang garlic clam in a 65 g cup: garlic and clam broth, salty and warm. 65 g, 265 kcal. ₩1,300 at convenience stores and Kurly."},
     points:{
       ko:["마늘조개맛을 65g 컵으로","컵 하나로 바로 끓인다","65g 265kcal"],
       en:["Garlic clam in a 65 g cup","One cup, no pot needed","65 g, 265 kcal"]},
@@ -8054,6 +8054,245 @@ const RAMEN = [
       {u:"너구리팬", s:4, sp:3, t:{ko:"너구리 면발에 김치찌개 맛이에요. 색다른 조합.",en:"Neoguri noodles tasting of kimchi stew — a fun twist."}},
       {u:"전자레인지파", s:4, sp:3, t:{ko:"물 안 버리고 3분이면 끝이라 편해요.",en:"No draining, three minutes — very convenient."}}]
   },
+  {
+    id:"nongshim-shin-burger-cup", name:{ko:"신라면 햄버거컵",en:"Shin Ramyun Burger Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/nongshim-shin-burger-cup.jpg",
+    posterFrom:"농심 상세페이지 제품컷",
+    releasedAt:"2025-12-10",
+    tone:"#2E7D32",
+    taste:{heat:3, salt:5, savor:5, nutty:2, sweet:3, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":1300},
+    desc:{ko:"농심이 넷플릭스 애니메이션 '케이팝 데몬 헌터스'에 나오는 라면을 현실로 만든 신라면컵 3종 가운데 조이 버전. 2025년 12월 10일 한정 출시됐다. 체더치즈·토마토·볶음양파·파프리카·치폴레에 훈연 소고기 패티 풍미를 더해 라면과 햄버거를 합친 매콤달콤한 맛을 냈다. 65g 285kcal·나트륨 1,240mg. 편의점 1,300원, 농심몰 1,430원.",
+          en:"One of three Shin Ramyun cups that Nongshim turned into real products from the Netflix animation KPop Demon Hunters — the Zoey version. A limited run from 10 December 2025. Cheddar, tomato, fried onion, paprika and chipotle with smoked beef-patty flavour give it a sweet-spicy ramen-meets-hamburger taste. 65 g, 285 kcal, 1,240 mg sodium. ₩1,300 at convenience stores, ₩1,430 at Nongshim Mall.",
+          zh:"农心把奈飞动画《K-Pop：猎魔女团》中出现的拉面变成现实的辛拉面杯3种之一，Zoey（乔伊）版。2025年12月10日限定上市。车达芝士、番茄、炒洋葱、彩椒和奇波雷辣椒加上烟熏牛肉饼风味，做出辛辣微甜的拉面汉堡味。65g、285kcal、钠1,240mg。便利店1,300韩元，农心商城1,430韩元。",
+          ja:"農心がNetflixアニメ『K-POP：デーモンハンターズ』に出てくるラーメンを現実にした辛ラーメンカップ3種のひとつ、ジョイ版。2025年12月10日に限定発売された。チェダーチーズ、トマト、炒め玉ねぎ、パプリカ、チポトレに燻製ビーフパティの風味を加え、ラーメンとハンバーガーを合わせた甘辛い味に仕上げた。65g・285kcal・ナトリウム1,240mg。コンビニ1,300ウォン、農心モール1,430ウォン。",
+          th:"หนึ่งในสามถ้วยชินรามยอนที่ 농심ทำออกมาจริงจากอนิเมชัน KPop Demon Hunters บน Netflix — เวอร์ชัน Zoey เปิดตัวแบบจำกัดวันที่ 10 ธันวาคม 2025 ชีสเชดดาร์ มะเขือเทศ หัวหอมผัด พริกหวาน และชิพพ็อตเล่ ผสมกลิ่นเนื้อเบอร์เกอร์รมควัน ให้รสเผ็ดหวานแบบบะหมี่ผสมแฮมเบอร์เกอร์ 65 กรัม 285 กิโลแคลอรี โซเดียม 1,240 มก. ร้านสะดวกซื้อ 1,300 วอน หนองชิมมอลล์ 1,430 วอน",
+          vi:"Một trong ba cốc Shin Ramyun mà Nongshim biến thành sản phẩm thật từ phim hoạt hình KPop Demon Hunters trên Netflix — phiên bản Zoey. Ra mắt giới hạn ngày 10/12/2025. Phô mai cheddar, cà chua, hành phi, ớt chuông và chipotle cùng hương thịt bò hun khói tạo vị cay ngọt của mì kết hợp hamburger. 65 g, 285 kcal, natri 1.240 mg. Cửa hàng tiện lợi 1.300 won, Nongshim Mall 1.430 won.",
+          es:"Uno de los tres vasos Shin Ramyun que Nongshim convirtió en producto real a partir de la animación KPop Demon Hunters de Netflix: la versión de Zoey. Edición limitada lanzada el 10 de diciembre de 2025. Queso cheddar, tomate, cebolla frita, pimentón y chipotle con sabor a filete de res ahumado logran un gusto dulce y picante de fideos con hamburguesa. 65 g, 285 kcal, 1.240 mg de sodio. 1.300 wones en tiendas de conveniencia, 1.430 en Nongshim Mall."},
+    points:{
+      ko:["케이팝 데몬 헌터스 조이 버전 한정판", "체더치즈·치폴레·훈연 소고기 패티 풍미", "65g 285kcal·나트륨 1,240mg, 1,300원"],
+      en:["Limited KPop Demon Hunters Zoey edition", "Cheddar, chipotle and smoked beef patty flavour", "65 g, 285 kcal, 1,240 mg sodium; ₩1,300"]},
+    reviews:[
+      {u:"신상헌터", s:4, sp:3, t:{ko:"햄버거 맛이 은근히 진해요. 치즈 향이 먼저 나요.",en:"The burger flavour is real — cheese comes first."}},
+      {u:"케데헌팬", s:5, sp:3, t:{ko:"영화에 나온 그 컵 그대로예요. 조이 캐릭터가 귀여워요.",en:"It looks just like the cup in the film; Zoey's art is cute."}},
+      {u:"라면원리주의", s:3, sp:3, t:{ko:"햄버거라고 하기엔 국물이 밍밍해요. 호기심에 한 번은 먹어볼 만해요.",en:"As a burger it is thin, but worth one try out of curiosity."}}]
+  },
+  {
+    id:"nongshim-shin-spicyqueen-cup", name:{ko:"신라면 스파이시퀸컵",en:"Shin Ramyun Spicy Queen Cup"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/nongshim-shin-spicyqueen-cup.jpg",
+    posterFrom:"농심 상세페이지 제품컷",
+    releasedAt:"2025-12-10",
+    tone:"#D32F2F",
+    taste:{heat:5, salt:5, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":1300},
+    desc:{ko:"케이팝 데몬 헌터스 신라면컵 3종 가운데 미라 버전. 2025년 12월 10일 한정 출시됐다. 하늘초·청양고추 등 여러 고추 풍미를 더해 오리지널 신라면컵보다 맵기를 2배 강화했다. 65g 280kcal·나트륨 1,390mg. 편의점 1,300원, 농심몰 1,430원.",
+          en:"The Mira version of Nongshim's three KPop Demon Hunters Shin Ramyun cups, a limited run from 10 December 2025. Cheoncho, cheongyang chili and other peppers double the heat of the original Shin Ramyun cup. 65 g, 280 kcal, 1,390 mg sodium. ₩1,300 at convenience stores, ₩1,430 at Nongshim Mall.",
+          zh:"《K-Pop：猎魔女团》辛拉面杯3种中的Mira（米拉）版。2025年12月10日限定上市。加入朝天椒、青阳辣椒等多种辣椒，辣度是原版辛拉面杯的2倍。65g、280kcal、钠1,390mg。便利店1,300韩元，农心商城1,430韩元。",
+          ja:"『K-POP：デーモンハンターズ』辛ラーメンカップ3種のうちミラ版。2025年12月10日に限定発売された。チョンチョ（空の青唐辛子）やチョンヤン唐辛子など複数の唐辛子風味を加え、通常の辛ラーメンカップの2倍の辛さにした。65g・280kcal・ナトリウム1,390mg。コンビニ1,300ウォン、農心モール1,430ウォン。",
+          th:"เวอร์ชัน Mira ของชินรามยอนคัพ 3 รสจาก KPop Demon Hunters ของ 농심 เปิดตัวแบบจำกัด 10 ธันวาคม 2025 พริก천초와 청양พริกหลากชนิดเพิ่มความเผ็ดเป็นสองเท่าของชินรามยอนคัพปกติ 65 กรัม 280 กิโลแคลอรี โซเดียม 1,390 มก. ร้านสะดวกซื้อ 1,300 วอน หนองชิมมอลล์ 1,430 วอน",
+          vi:"Phiên bản Mira trong ba cốc Shin Ramyun KPop Demon Hunters của Nongshim, ra mắt giới hạn ngày 10/12/2025. Ớt thiên thảo, ớt cheongyang và nhiều loại ớt khác nhân đôi độ cay so với Shin Ramyun cup gốc. 65 g, 280 kcal, natri 1.390 mg. Cửa hàng tiện lợi 1.300 won, Nongshim Mall 1.430 won.",
+          es:"La versión de Mira de los tres vasos Shin Ramyun de KPop Demon Hunters de Nongshim, edición limitada del 10 de diciembre de 2025. Chiles cheoncho, cheongyang y otros duplican el picante del Shin Ramyun cup original. 65 g, 280 kcal, 1.390 mg de sodio. 1.300 wones en tiendas de conveniencia, 1.430 en Nongshim Mall."},
+    points:{
+      ko:["케이팝 데몬 헌터스 미라 버전 한정판", "하늘초·청양고추로 맵기를 2배 강화", "65g 280kcal·나트륨 1,390mg, 1,300원"],
+      en:["Limited KPop Demon Hunters Mira edition", "Cheoncho and cheongyang chili double the heat", "65 g, 280 kcal, 1,390 mg sodium; ₩1,300"]},
+    reviews:[
+      {u:"맵부심", s:5, sp:5, t:{ko:"신라면컵보다 확실히 매워요. 하늘초 향이 좋아요.",en:"Clearly hotter than the Shin cup; the cheoncho aroma is nice."}},
+      {u:"케데헌팬", s:4, sp:4, t:{ko:"미라 캐릭터 패키지가 예뻐요. 맵기는 정말 세요.",en:"Mira's packaging is lovely — and the heat is strong."}},
+      {u:"맵찔이", s:2, sp:5, t:{ko:"스프를 반만 넣어도 매워요. 기본 국물은 신라면 그대로예요.",en:"Even half the powder is hot; the base is pure Shin."}}]
+  },
+  {
+    id:"samyang-maptaeng-cheongyang-small", name:{ko:"맵탱 청양고추대파라면 소컵",en:"Maeptang Cheongyang Chili & Scallion Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/samyang-maptaeng-cheongyang-small.jpg",
+    posterFrom:"컬리 제품컷",
+    tone:"#F47B20",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":1300},
+    desc:{ko:"맵탱 청양고추대파라면을 65g 소컵에 담은 제품. 청양고추의 매운맛과 대파 향이 어우러진 국물 라면이다. 65g 275kcal·나트륨 1,190mg. 편의점 1,300원, 컬리 1,300원.",
+          en:"Maeptaeng's cheongyang chili and scallion soup noodle in a 65 g small cup: the chili heat meets scallion aroma in a clear broth. 65 g, 275 kcal, 1,190 mg sodium. ₩1,300 at convenience stores and Kurly.",
+          zh:"把青阳辣椒大葱拉面装进65g小杯的版本。青阳辣椒的辣味与大葱香气融合的汤面。65g、275kcal、钠1,190mg。便利店1,300韩元，Kurly 1,300韩元。",
+          ja:"メプテン青陽唐辛子ネギラーメンを65gの小カップにした商品。青陽唐辛子の辛さとネギの香りが合わさったスープ麺。65g・275kcal・ナトリウム1,190mg。コンビニ1,300ウォン、Kurly 1,300ウォン。",
+          th:"เมพแทงบะหมี่รสพริก청양ต้นหอมในถ้วยเล็ก 65 กรัม ความเผ็ดของพริก청양ผสานกับกลิ่นต้นหอมในน้ำซุป 65 กรัม 275 กิโลแคลอรี โซเดียม 1,190 มก. ร้านสะดวกซื้อ 1,300 วอน และ Kurly 1,300 วอน",
+          vi:"Maeptaeng vị ớt cheongyang hành lá trong cốc nhỏ 65 g: vị cay của ớt cheongyang hòa cùng hương hành lá trong nước dùng. 65 g, 275 kcal, natri 1.190 mg. Cửa hàng tiện lợi 1.300 won, Kurly 1.300 won.",
+          es:"El fideo de caldo de Maeptaeng con chile cheongyang y cebolleta en un vaso pequeño de 65 g: el picante del chile y el aroma de cebolleta en un caldo claro. 65 g, 275 kcal, 1.190 mg de sodio. 1.300 wones en tiendas de conveniencia y Kurly."},
+    points:{
+      ko:["청양고추의 매운맛과 대파 향", "110g 큰컵을 65g 소컵으로", "65g 275kcal·나트륨 1,190mg, 1,300원"],
+      en:["Cheongyang chili heat with scallion aroma", "The 110 g cup in a 65 g small size", "65 g, 275 kcal, 1,190 mg sodium; ₩1,300"]},
+    reviews:[
+      {u:"대파러버", s:4, sp:4, t:{ko:"국물이 깔끔하면서 매워요. 양은 작아요.",en:"Clear broth with real heat; the portion is small."}},
+      {u:"맵찔이", s:3, sp:4, t:{ko:"작은컵이라 부담 없어요. 청양고추는 은근해요.",en:"Easy small cup; the cheongyang creeps up."}},
+      {u:"편의점탐험", s:4, sp:4, t:{ko:"1,300원이면 간식으로 딱 좋아요.",en:"At ₩1,300 it is a neat snack."}}]
+  },
+  {
+    id:"harim-dokushima-ramen", name:{ko:"도쿠시마 라면",en:"Tokushima Ramen"}, brand:{ko:"하림",en:"Harim"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/harim-dokushima-ramen.jpg",
+    posterFrom:"세븐일레븐 제품 사진",
+    releasedAt:"2025-05-28",
+    tone:"#1B5E9E",
+    taste:{heat:2, salt:5, savor:5, nutty:2, sweet:2, body:5, noodle:3, arom:3},
+    price:{"bag":null, "cup":2200},
+    desc:{ko:"세븐일레븐이 이스타항공·하림과 손잡고 일본 도쿠시마 라멘을 한국식 컵라면으로 재해석해 2025년 5월 28일 내놓은 세븐일레븐 단독 제품. 간장 베이스 소유 라멘에 돼지뼈 육수를 더한 진한 국물에 계란 블록을 넣었고, 도쿠시마 특산품인 청귤 소스를 별첨해 감칠맛을 올린다. 111g 475kcal·나트륨 1,710mg. 2,200원.",
+          en:"A 7-Eleven exclusive released on 28 May 2025, made with Eastar Jet and Harim: Japanese Tokushima ramen rebuilt as a Korean cup noodle. Soy-based shoyu ramen meets pork-bone broth, with an egg block and a separate sudachi (green citrus) sachet — a Tokushima speciality — to lift the umami. 111 g, 475 kcal, 1,710 mg sodium. ₩2,200.",
+          zh:"7-ELEVEN与易斯达航空、Harim合作，把日本德岛拉面重新做成韩式杯面，于2025年5月28日推出，为7-ELEVEN独家商品。酱油底汤加猪骨浓汤，放入蛋粒，并另附德岛特产青橘酱提鲜。111g、475kcal、钠1,710mg。2,200韩元。",
+          ja:"セブンイレブンがイースター航空・ハリムと手を組み、日本の徳島ラーメンを韓国式カップ麺に仕立てて2025年5月28日に出したセブンイレブン限定商品。醤油ベースの豚骨スープに卵ブロックを入れ、徳島名物のすだちソースを別添して旨みを添える。111g・475kcal・ナトリウム1,710mg。2,200ウォン。",
+          th:"สินค้าเฉพาะเซเว่นอีเลฟเว่น เปิดตัว 28 พฤษภาคม 2025 ร่วมกับ Eastar Jet และ Harim นำราเมนโทกูชิมะของญี่ปุ่นมาทำเป็นบะหมี่ถ้วยเกาหลี น้ำซุปโชยุผสมน้ำซุปกระดูกหมู ใส่ก้อนไข่ และซองน้ำส้มซูดาจิ (청귤) พร้อมแยกต่างหากซึ่งเป็นของขึ้นชื่อโทกูชิมะ 111 กรัม 475 กิโลแคลอรี โซเดียม 1,710 มก. 2,200 วอน",
+          vi:"Sản phẩm độc quyền của 7-Eleven ra ngày 28/5/2025, hợp tác với Eastar Jet và Harim: ramen Tokushima của Nhật được làm lại thành mì cốc kiểu Hàn. Nước dùng shoyu gốc đậu nành kết hợp nước xương heo, có khối trứng và gói nước tắc xanh (sudachi) riêng — đặc sản Tokushima — để tăng vị umami. 111 g, 475 kcal, natri 1.710 mg. 2.200 won.",
+          es:"Exclusivo de 7-Eleven lanzado el 28 de mayo de 2025 con Eastar Jet y Harim: el ramen de Tokushima (Japón) rehecho como vaso coreano. Caldo shoyu de soja con caldo de hueso de cerdo, bloque de huevo y un sobre aparte de sudachi (cítrico verde), especialidad de Tokushima, que realza el umami. 111 g, 475 kcal, 1.710 mg de sodio. 2.200 wones."},
+    points:{
+      ko:["간장 소유 라멘과 돈코츠의 진한 국물", "도쿠시마 특산 청귤 소스 별첨", "111g 475kcal·나트륨 1,710mg, 2,200원"],
+      en:["Shoyu ramen plus rich tonkotsu broth", "A separate sudachi citrus sachet from Tokushima", "111 g, 475 kcal, 1,710 mg sodium; ₩2,200"]},
+    reviews:[
+      {u:"일본여행러", s:5, sp:2, t:{ko:"도쿠시마에서 먹어본 맛이 나요. 청귤 소스가 포인트예요.",en:"Tastes like the bowl I had in Tokushima; the sudachi is the touch."}},
+      {u:"국물파", s:4, sp:2, t:{ko:"국물이 진하고 계란이 고소해요.",en:"Deep broth and a savoury egg block."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"2,200원이면 살 만하지만 면은 조금 퍼져요.",en:"Fair at ₩2,200, though the noodle softens fast."}}]
+  },
+  {
+    id:"maruchan-mochi-udon", name:{ko:"마루짱 치카라 모찌 우동",en:"Maruchan Chikara Mochi Udon"}, brand:{ko:"마루짱",en:"Maruchan"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/maruchan-mochi-udon.jpg",
+    posterFrom:"판매처 제품컷",
+    releasedAt:"2025-09-30",
+    tone:"#D71920",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:2},
+    price:{"bag":null, "cup":3500},
+    desc:{ko:"세븐일레븐이 일본 현지 인기 상품을 직소싱해 2025년 9월 30일 들여온 일본 마루짱(동양수산) 컵우동. 뜨거운 물을 부으면 큼직한 모찌가 쫀득하게 늘어나는 것이 특징이다. 109g 424kcal·나트륨 1,850mg. 세븐일레븐 3,500원.",
+          en:"Japanese Maruchan (Toyo Suisan) cup udon that 7-Eleven import-sourced and brought in on 30 September 2025. Add hot water and a big piece of mochi turns soft and stretchy. 109 g, 424 kcal, 1,850 mg sodium. ₩3,500 at 7-Eleven.",
+          zh:"7-ELEVEN直接引进日本当地人气商品，于2025年9月30日上架的日本丸酱（东洋水产）杯乌冬。倒入热水后大块麻糬变得软糯拉丝。109g、424kcal、钠1,850mg。7-ELEVEN 3,500韩元。",
+          ja:"セブンイレブンが日本現地の人気商品を直輸入し、2025年9月30日に導入した日本のマルちゃん（東洋水産）カップうどん。お湯を注ぐと大きなお餅がとろけて伸びる。109g・424kcal・ナトリウム1,850mg。セブンイレブン3,500ウォン。",
+          th:"มารุจัง (Toyo Suisan) อูด้งถ้วยญี่ปุ่นที่เซเว่นอีเลฟเว่นนำเข้าโดยตรงและวางขาย 30 กันยายน 2025 ใส่น้ำร้อนแล้วโมจิชิ้นโตจะนุ่มหนึบยืด 109 กรัม 424 กิโลแคลอรี โซเดียม 1,850 มก. เซเว่นอีเลฟเว่น 3,500 วอน",
+          vi:"Udon cốc Maruchan (Toyo Suisan) Nhật Bản do 7-Eleven nhập khẩu trực tiếp, lên kệ ngày 30/9/2025. Rót nước sôi vào, miếng mochi lớn mềm dẻo kéo sợi. 109 g, 424 kcal, natri 1.850 mg. 7-Eleven 3.500 won.",
+          es:"Udon en vaso Maruchan (Toyo Suisan) de Japón, importado directamente por 7-Eleven y puesto a la venta el 30 de septiembre de 2025. Al añadir agua caliente, un trozo grande de mochi se vuelve blando y elástico. 109 g, 424 kcal, 1.850 mg de sodio. 3.500 wones en 7-Eleven."},
+    points:{
+      ko:["뜨거운 물에 쫀득하게 늘어나는 큼직한 모찌", "일본 현지 인기 컵우동 직소싱", "109g 424kcal·나트륨 1,850mg, 3,500원"],
+      en:["A big piece of mochi that stretches in hot water", "Import-sourced Japanese convenience-store favourite", "109 g, 424 kcal, 1,850 mg sodium; ₩3,500"]},
+    reviews:[
+      {u:"일본편의점러", s:5, sp:1, t:{ko:"일본 세븐에서 먹던 그 맛이에요. 모찌가 진짜 큼직해요.",en:"Tastes just like the one at 7-Eleven Japan — the mochi is huge."}},
+      {u:"우동러버", s:4, sp:1, t:{ko:"국물이 짭짤하고 모찌가 쫄깃해요.",en:"Salty broth and chewy mochi."}},
+      {u:"가성비헌터", s:3, sp:1, t:{ko:"3,500원은 좀 비싸요. 모찌 값이겠죠.",en:"₩3,500 is pricey — you are paying for the mochi."}}]
+  },
+  {
+    id:"doll-chomyeonwang-chili", name:{ko:"돌 초면왕 칠리소스맛",en:"DOLL Chomyeonwang Chili Sauce"}, brand:{ko:"돌",en:"DOLL"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/doll-chomyeonwang-chili.jpg",
+    posterFrom:"판매처 제품컷",
+    releasedAt:"2026-05",
+    tone:"#C62828",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":2500},
+    desc:{ko:"세븐일레븐이 홍콩 컵라면 1위 브랜드 '돌(DOLL)'의 볶음면 '초면왕'을 2026년 5월 국내에 처음 단독 출시한 수입 컵라면. 칠리소스맛은 매콤한 칠리 소스에 볶음면을 비벼 먹는 제품이다. 120g 485kcal. 세븐일레븐 2,500원.",
+          en:"An imported cup noodle: 7-Eleven brought Hong Kong's top cup-noodle brand DOLL and its stir-fried Chomyeonwang to Korea for the first time in May 2026. The chili-sauce version tosses fried noodles in a hot chili sauce. 120 g, 485 kcal. ₩2,500 at 7-Eleven.",
+          zh:"7-ELEVEN于2026年5月首次在韩国独家引进香港杯面第一品牌“DOLL（돌）”的炒面“炒面王”。辣椒酱味是拌着香辣辣椒酱吃的炒面。120g、485kcal。7-ELEVEN 2,500韩元。",
+          ja:"セブンイレブンが香港のカップ麺1位ブランド「DOLL（ドル）」の炒め麺「炒面王」を2026年5月に韓国へ初上陸させた輸入カップ麺。チリソース味は辛いチリソースで炒め麺を和えて食べる。120g・485kcal。セブンイレブン2,500ウォン。",
+          th:"บะหมี่ถ้วยนำเข้า: เซเว่นอีเลฟเว่นนำแบรนด์บะหมี่ถ้วยอันดับหนึ่งของฮ่องกง DOLL และบะหมี่ผัด Chomyeonwang เข้ามาเกาหลีครั้งแรกเมื่อพฤษภาคม 2026 รสซอสชิลีคลุกบะหมี่ผัดกับซอสชิลีเผ็ด 120 กรัม 485 กิโลแคลอรี เซเว่นอีเลฟเว่น 2,500 วอน",
+          vi:"Mì cốc nhập khẩu: tháng 5/2026, 7-Eleven lần đầu đưa thương hiệu mì cốc số 1 Hồng Kông DOLL và món mì xào Chomyeonwang về Hàn Quốc. Vị sốt ớt trộn mì xào với sốt ớt cay. 120 g, 485 kcal. 7-Eleven 2.500 won.",
+          es:"Vaso de fideos importado: en mayo de 2026, 7-Eleven trajo por primera vez a Corea la marca DOLL, líder en vasos de fideos de Hong Kong, y su Chomyeonwang salteado. La versión con salsa de chile mezcla fideos fritos con una salsa picante. 120 g, 485 kcal. 2.500 wones en 7-Eleven."},
+    points:{
+      ko:["홍콩 컵라면 1위 브랜드 돌(DOLL) 직수입", "매콤한 칠리 소스 볶음면", "120g 485kcal, 2,500원"],
+      en:["Direct import of Hong Kong's top cup-noodle brand DOLL", "Stir-fried noodles in hot chili sauce", "120 g, 485 kcal; ₩2,500"]},
+    reviews:[
+      {u:"홍콩여행러", s:5, sp:4, t:{ko:"홍콩에서 먹어본 맛 그대로예요. 칠리 소스가 매콤해요.",en:"Just like the one in Hong Kong; the chili sauce kicks."}},
+      {u:"볶음면팬", s:4, sp:4, t:{ko:"면이 쫄깃하고 짭짤해요. 양은 적편이에요.",en:"Chewy, savoury noodles; the portion runs small."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"2,500원 1+1이면 괜찮은데 정가는 조금 비싸요.",en:"Fine on 1+1 at ₩2,500; full price is a bit steep."}}]
+  },
+  {
+    id:"doll-chomyeonwang-oyster", name:{ko:"돌 초면왕 해산물 굴소스맛",en:"DOLL Chomyeonwang Seafood Oyster Sauce"}, brand:{ko:"돌",en:"DOLL"},
+    cat:"stir", formats:["cup"],
+    posterUrl:"images/doll-chomyeonwang-oyster.jpg",
+    posterFrom:"판매처 제품컷",
+    releasedAt:"2026-05",
+    tone:"#1565C0",
+    taste:{heat:2, salt:5, savor:5, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":2500},
+    desc:{ko:"홍콩 '돌(DOLL)' 초면왕 2종 가운데 해산물 굴소스맛. 2026년 5월 세븐일레븐에서 단독으로 처음 선보인 볶음면 컵라면이다. 120g 505kcal. 세븐일레븐 2,500원.",
+          en:"The seafood oyster-sauce version of Hong Kong DOLL's Chomyeonwang, one of two flavours that 7-Eleven brought in exclusively in May 2026. A stir-fried cup noodle. 120 g, 505 kcal. ₩2,500 at 7-Eleven.",
+          zh:"香港“DOLL（돌）”炒面王2种中的海鲜蚝油味。2026年5月由7-ELEVEN独家首次推出的炒面杯面。120g、505kcal。7-ELEVEN 2,500韩元。",
+          ja:"香港「DOLL（ドル）」炒面王2種のうち海鮮オイスターソース味。2026年5月にセブンイレブンで独占初登場した炒め麺カップ麺。120g・505kcal。セブンイレブン2,500ウォン。",
+          th:"รสซีฟู้ดน้ำมันหอยของ Chomyeonwang แบรนด์ DOLL ฮ่องกง หนึ่งในสองรสที่เซเว่นอีเลฟเว่นนำเข้ามาแบบเอ็กซ์คลูซีฟครั้งแรกพฤษภาคม 2026 เป็นบะหมี่ถ้วยแบบผัด 120 กรัม 505 กิโลแคลอรี เซเว่นอีเลฟเว่น 2,500 วอน",
+          vi:"Vị hải sản sốt dầu hào của Chomyeonwang thuộc thương hiệu DOLL Hồng Kông, một trong hai vị 7-Eleven nhập độc quyền lần đầu tháng 5/2026. Mì cốc xào. 120 g, 505 kcal. 7-Eleven 2.500 won.",
+          es:"La versión de marisco con salsa de ostras del Chomyeonwang de DOLL (Hong Kong), uno de los dos sabores que 7-Eleven trajo en exclusiva en mayo de 2026. Vaso de fideos salteados. 120 g, 505 kcal. 2.500 wones en 7-Eleven."},
+    points:{
+      ko:["홍콩 컵라면 1위 브랜드 돌(DOLL) 직수입", "해산물과 굴소스의 짭짤한 볶음면", "120g 505kcal, 2,500원"],
+      en:["Direct import of Hong Kong's top cup-noodle brand DOLL", "Savoury stir-fried noodles with seafood and oyster sauce", "120 g, 505 kcal; ₩2,500"]},
+    reviews:[
+      {u:"홍콩여행러", s:5, sp:2, t:{ko:"굴소스 향이 진해요. 해산물 볶음면 느낌이에요.",en:"Strong oyster sauce — tastes like a seafood stir-fry."}},
+      {u:"볶음면팬", s:4, sp:2, t:{ko:"칠리맛보다 덜 맵고 짭짤해요. 호불호 없어요.",en:"Milder than the chili and savoury — easy for anyone."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"양이 적어서 한 끼로는 부족해요.",en:"Too small to be a full meal."}}]
+  },
+  {
+    id:"mijungdang-vietnam-rice-noodle", name:{ko:"미정당 베트남쌀국수",en:"Mijungdang Vietnamese Rice Noodle"}, brand:{ko:"미정당",en:"Mijungdang"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/mijungdang-vietnam-rice-noodle.jpg",
+    posterFrom:"CU 상품 이미지",
+    releasedAt:"2026-10-12",
+    tone:"#6B8E23",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:4, arom:2},
+    price:{"bag":null, "cup":4900},
+    desc:{ko:"CU가 미정당과 함께 2026년 10월 선보인 냉장 베트남 쌀국수. 고기와 대파 토핑, 소스를 함께 담았고 쌀국수 92%의 쌀국수면을 썼다. 231g 355kcal·단백질 13g. CU 4,900원.",
+          en:"A chilled Vietnamese rice-noodle bowl that CU launched with Mijungdang in October 2026. Meat and scallion toppings and sauce come with rice noodles made of 92% rice. 231 g, 355 kcal, 13 g protein. ₩4,900 at CU.",
+          zh:"CU与미정당于2026年10月推出的冷藏越南米线。内含肉片、大葱配料和酱汁，米线面含92%大米。231g、355kcal、蛋白质13g。CU 4,900韩元。",
+          ja:"CUがミジョンダンと2026年10月に発売した冷蔵ベトナムライスヌードル。肉とネギのトッピング、ソースが付き、ライスヌードル92%の麺を使う。231g・355kcal・たんぱく質13g。CU 4,900ウォン。",
+          th:"ก๋วยเตี๋ยวข้าวเวียดนามแช่เย็นที่ CU เปิดตัวกับ Mijungdang ตุลาคม 2026 มาพร้อมเนื้อวัวและต้นหอม และเส้นข้าว 92% 231 กรัม 355 กิโลแคลอรี โปรตีน 13 กรัม CU 4,900 วอน",
+          vi:"Bún gạo Việt Nam bảo quản lạnh do CU ra mắt cùng Mijungdang tháng 10/2026. Kèm thịt, hành lá và nước sốt, sợi bún làm từ 92% gạo. 231 g, 355 kcal, protein 13 g. CU 4.900 won.",
+          es:"Fideos de arroz vietnamitas refrigerados que CU lanzó con Mijungdang en octubre de 2026. Incluye carne, cebolleta y salsa, con fideos de arroz al 92 %. 231 g, 355 kcal, 13 g de proteína. 4.900 wones en CU."},
+    points:{
+      ko:["쌀국수 92%의 쫄깃한 면", "고기·대파 토핑과 소스가 함께", "231g 355kcal·단백질 13g, 4,900원"],
+      en:["Chewy noodles made of 92% rice", "Meat and scallion toppings plus sauce", "231 g, 355 kcal, 13 g protein; ₩4,900"]},
+    reviews:[
+      {u:"베트남러버", s:4, sp:1, t:{ko:"국물이 담백해요. 고기 양이 넉넉해요.",en:"Clean broth and a generous amount of meat."}},
+      {u:"쌀국수러버", s:4, sp:1, t:{ko:"편의점 쌀국수 중에서 면이 진짜 쌀국수예요.",en:"Among convenience-store rice noodles, this one is the real deal."}},
+      {u:"가성비헌터", s:3, sp:1, t:{ko:"4,900원이라 매일은 부담돼요. 맛은 괜찮아요.",en:"At ₩4,900 it is not an everyday buy, but it tastes good."}}]
+  },
+  {
+    id:"samlip-haimyeon-chongqing-malatang", name:{ko:"삼립 하이면 충칭식 마라탕면",en:"Samlip Haimyeon Chongqing Malatang Noodles"}, brand:{ko:"삼립",en:"SAMLIP"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/samlip-haimyeon-chongqing-malatang.jpg",
+    posterFrom:"판매처 제품컷",
+    releasedAt:"2026-10-31",
+    tone:"#B71C1C",
+    taste:{heat:4, salt:4, savor:5, nutty:3, sweet:1, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":8500},
+    desc:{ko:"삼립 하이면의 충칭식 마라탕면 2인분(446g). 냉장 숙면으로, CU가 2026년 10월 31일 공식 신상품 목록에 올렸고 8,500원에 판다. 롯데마트에서는 446g 6,980원.",
+          en:"Samlip Haimyeon Chongqing-style malatang noodles for two (446 g). A chilled fresh noodle; CU listed it among its new products on 31 October 2026 at ₩8,500. Lotte Mart sells the 446 g pack for ₩6,980.",
+          zh:"三立Haimyeon重庆式麻辣烫面2人份（446g）。冷藏熟面，CU于2026年10月31日列入官方新品，售价8,500韩元。乐天玛特446g售6,980韩元。",
+          ja:"サムリップ・ハイミョンの重慶式マーラータン麺2人前（446g）。冷蔵熟麺で、CUが2026年10月31日に公式新商品に掲載し8,500ウォンで販売。ロッテマートでは446g 6,980ウォン。",
+          th:"บะหมี่หม่าล่าทังสไตล์ฉงชิ่งของ Samlip Haimyeon สำหรับ 2 คน (446 กรัม) เป็นเส้นสดแช่เย็น CU ขึ้นทะเบียนสินค้าใหม่ทางการวันที่ 31 ตุลาคม 2026 ราคา 8,500 วอน โลตั้มาร์ท 446 กรัม 6,980 วอน",
+          vi:"Mì malatang kiểu Trùng Khánh Haimyeon của Samlip cho 2 người (446 g). Mì tươi bảo quản lạnh; CU đưa vào danh sách hàng mới ngày 31/10/2026, giá 8.500 won. Lotte Mart bán gói 446 g giá 6.980 won.",
+          es:"Fideos malatang estilo Chongqing de Samlip Haimyeon para dos (446 g). Fideos frescos refrigerados; CU lo incluyó entre sus novedades el 31 de octubre de 2026 a 8.500 wones. Lotte Mart vende el paquete de 446 g por 6.980 wones."},
+    points:{
+      ko:["삼립 하이면의 충칭식 마라탕면 2인분", "냉장 숙면 446g", "CU 8,500원, 롯데마트 6,980원"],
+      en:["Samlip Haimyeon Chongqing malatang for two", "446 g chilled fresh noodles", "₩8,500 at CU, ₩6,980 at Lotte Mart"]},
+    reviews:[
+      {u:"마라러버", s:4, sp:4, t:{ko:"마라 향이 진해요. 2인분이라 양도 넉넉해요.",en:"Deep mala aroma, and two servings is a lot of food."}},
+      {u:"냉장면팬", s:4, sp:3, t:{ko:"면이 쫄깃해요. 국물 내기가 조금 번거로워요.",en:"Chewy noodles; making the broth takes a bit of effort."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"CU보다 롯데마트가 싸요. 2인분이면 그럴 만해요.",en:"Cheaper at Lotte Mart; fair for two servings."}}]
+  },
+  {
+    id:"bobae-banjeom-jjamppong-eomuk-cup", name:{ko:"보배반점 짬뽕어묵탕컵",en:"Bobae Banjeom Jjamppong Fishcake Soup Cup"}, brand:{ko:"보배반점",en:"Bobae Banjeom"},
+    cat:"soup", formats:["cup"],
+    posterUrl:"images/bobae-banjeom-jjamppong-eomuk-cup.jpg",
+    posterFrom:"판매처 제품컷",
+    releasedAt:"2026-03-06",
+    tone:"#C62828",
+    taste:{heat:3, salt:5, savor:5, nutty:2, sweet:1, body:4, noodle:2, arom:4},
+    price:{"bag":null, "cup":5000},
+    desc:{ko:"중식 프랜차이즈 보배반점이 CU와 협업해 2026년 3월 6일 선보인 짬뽕어묵탕. 깊고 진한 짬뽕 국물에 큼직한 어묵을 담았고, 전자레인지로만 조리한다. 329g. CU 5,000원.",
+          en:"Jjamppong fishcake soup made by Chinese restaurant chain Bobae Banjeom with CU, launched on 6 March 2026. A deep, rich jjamppong broth with big pieces of fishcake, cooked only in the microwave. 329 g. ₩5,000 at CU.",
+          zh:"中餐连锁“보배반점”与CU合作于2026年3月6日推出的炒码面鱼糕汤。浓郁深厚的炒码面汤配大块鱼糕，只能用微波炉加热。329g。CU 5,000韩元。",
+          ja:"中華料理チェーンのボベバンジョムがCUと組んで2026年3月6日に出したチャンポンおでん。深いチャンポンスープに大きなかまぼこを入れ、電子レンジだけで調理する。329g。CU 5,000ウォン。",
+          th:"ซุปจัมปงลูกชิ้นปลาของเครือร้านจีน Bobae Banjeom ร่วมกับ CU เปิดตัว 6 มีนาคม 2026 น้ำซุปจัมปงเข้มข้นพร้อมลูกชิ้นปลาชิ้นใหญ่ ปรุงด้วยไมโครเวฟเท่านั้น 329 กรัม CU 5,000 วอน",
+          vi:"Súp jjamppong chả cá của chuỗi nhà hàng Trung Hoa Bobae Banjeom hợp tác với CU, ra mắt 6/3/2026. Nước dùng jjamppong đậm đà với chả cá miếng lớn, chỉ nấu bằng lò vi sóng. 329 g. CU 5.000 won.",
+          es:"Sopa jjamppong con pastel de pescado de la cadena china Bobae Banjeom en colaboración con CU, lanzada el 6 de marzo de 2026. Caldo jjamppong profundo con trozos grandes de pastel de pescado; solo se cocina en microondas. 329 g. 5.000 wones en CU."},
+    points:{
+      ko:["보배반점 짬뽕 노하우를 담은 진한 국물", "큼직한 어묵을 넉넉하게", "전자레인지 조리, 329g, 5,000원"],
+      en:["Deep jjamppong broth from restaurant chain Bobae Banjeom", "Generous big pieces of fishcake", "Microwave only; 329 g, ₩5,000"]},
+    reviews:[
+      {u:"짬뽕러버", s:4, sp:3, t:{ko:"국물이 진짜 짬뽕 같아요. 어묵이 큼직해요.",en:"The broth really tastes of jjamppong, and the fishcakes are big."}},
+      {u:"전자레인지파", s:4, sp:3, t:{ko:"전자레인지로만 되니까 편해요. 양이 많아요.",en:"Microwave only makes it easy, and it is a big portion."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"5,000원이라 자주는 부담돼요. 어묵은 많아요.",en:"₩5,000 is a lot for often, but the fishcakes are plentiful."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -8216,6 +8455,8 @@ const S = {
   pkRecent:["최근 본 라면 빼고","Hide ones I viewed recently"],
   pkMicro:["전자레인지만","Microwave only"],
   pkLowNa:["저나트륨 (1,500mg 이하)","Low sodium (≤1,500 mg)"],
+  pkValue:["가성비 (1,500원 이하)","Best value (≤ ₩1,500)"],
+  pkLight:["저칼로리 (400kcal 이하)","Low-calorie (≤ 400 kcal)"],
   pkRoll:["한 봉지 뽑기","Draw one"],
   pkAgain:["다시 뽑기","Draw again"],
   pkPool:["조건에 맞는 {n}종","{n} match your filters"],
@@ -8246,6 +8487,9 @@ const S = {
   eatBtn:["먹어봤어요","I tried this"],
   eatBtnOn:["먹어봄","Tried"],
   collectLine:["{done}/{total}종 먹어봄 · {pct}%","{done}/{total} tried · {pct}%"],
+  stampTitle:["제조사 도장깨기","Maker stamps"],
+  stampSummary:["{done}/{total}곳 완주","{done}/{total} completed"],
+  stampHint:["먹어봤어요(✓)를 표시하면 제조사별 도장이 쌓여요","Mark bowls as tried (✓) to fill each maker's stamp"],
   brandLbl:["제조사","Brand"],
   fmtLbl:["형태","Format"],
   eatSaved:["도감에 기록했어요","Saved to your dex"],
@@ -8364,7 +8608,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v33","Ramen Dex · v33"],
+  foot:["Ramen Dex · v34","Ramen Dex · v34"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -8615,7 +8859,7 @@ Object.assign(S, {
   dailyNa:["나트륨 {n}%","{n}% of sodium"],
   dailyNote:["1일 기준 2,000kcal·나트륨 2,000mg과 비교한 비율이에요.","Share of a 2,000 kcal / 2,000 mg daily reference."],
   distTitle:["도감 분포","What's inside"],
-  distBadge:["430종 돌파","Past 430"],
+  distBadge:["440종 돌파","Past 440"],
   distLine:["도감 {n}종 · 봉지 {b} · 컵 {c}","{n} ramyun · {b} bag · {c} cup"],
   distBrands:["제조사 {n}곳 · 많이 담긴 셋","{n} makers · top three"],
   distImportNote:["해외 브랜드·수입 제품만 따로 보기","See only imported and overseas brands"],
@@ -9105,7 +9349,7 @@ const ui = {
   adTab:"queue", adEdit:null, adSearch:"", adFmt:{bag:true, cup:false}, adPhoto:"",
   adFbLoaded:false, adFbErr:false, fbSent:false,
   /* v12 조건 뽑기: 형태·종류·맵기·미평가만 */
-  pk:{fmt:"any", cat:"any", heat:"any", unseen:false, recent:false, micro:false, lowNa:false, id:null}
+  pk:{fmt:"any", cat:"any", heat:"any", unseen:false, recent:false, micro:false, lowNa:false, value:false, light:false, id:null}
 };
 let openId = null, lastFocus = null, uid = 0, toastTimer = null, shuffling = false, firstList = true;
 
@@ -11569,7 +11813,8 @@ const IMPORT_IDS = new Set([
   "yaeju-omachi-beef-cup", "yaeju-omachi-pork-cup",
   "tanghwakungfu-mala-ramen", "tanghwakungfu-mala-bokkeum",
   "isdg-junghwabang-malat",
-  "indomie-migoreng", "nissin-cupnoodle-seafood", "mama-cup-shrimp-tomyum"
+  "indomie-migoreng", "nissin-cupnoodle-seafood", "mama-cup-shrimp-tomyum",
+  "maruchan-mochi-udon", "doll-chomyeonwang-chili", "doll-chomyeonwang-oyster"
 ]);
 function isImport(item) {
   return !!(item && IMPORT_IDS.has(item.id));
@@ -11597,6 +11842,12 @@ const LOW_NA_MAX = 1500;
 function naOf(item) { const v = nutriOf(item); return v ? v.na : null; }
 function isLowNa(item) { const n = naOf(item); return n !== null && n <= LOW_NA_MAX; }
 function lowNaCount() { return RAMEN.filter(isLowNa).length; }
+/* v34: 가성비(최저가 1,500원 이하)·저칼로리(400kcal 이하) 뽑기 조건 */
+const VALUE_MAX = 1500;
+function isValuePick(item) { const c = cheapest(item); return !!(c && c.unit <= VALUE_MAX); }
+function isLightPick(item) { const k = kcalOf(item); return k !== null && k <= LIGHT_MAX; }
+function valuePickCount() { return RAMEN.filter(isValuePick).length; }
+function lightPickCount() { return RAMEN.filter(isLightPick).length; }
 function renderNaChips() {
   if (!el.naChips) return;
   const items = [{id:"all", key:"all", n:RAMEN.length},
@@ -11702,14 +11953,50 @@ function renderSort() {
   if (el.sortLbl) el.sortLbl.textContent = t("sortLbl");
   el.sortSel.setAttribute("aria-label", t("sortLbl"));
 }
+function brandStamps() {
+  const out = [];
+  BRANDS.forEach(b => {
+    let total = 0, done = 0;
+    RAMEN.forEach(r => { if (r.brand.ko === b.ko) { total++; if (isEaten(r.id)) done++; } });
+    if (done > 0) out.push({ko:b.ko, en:b.en, done:done, total:total});
+  });
+  out.sort((a, b) => ((b.done === b.total) - (a.done === a.total)) || (b.done / b.total - a.done / a.total) ||
+    (b.done - a.done) || a.ko.localeCompare(b.ko));
+  return out;
+}
+function brandStampDone() {
+  let n = 0;
+  BRANDS.forEach(b => {
+    let total = 0, done = 0;
+    RAMEN.forEach(r => { if (r.brand.ko === b.ko) { total++; if (isEaten(r.id)) done++; } });
+    if (total > 0 && done === total) n++;
+  });
+  return n;
+}
 function renderCollect() {
   if (!el.collect) return;
   const total = RAMEN.length, done = eatenCount(), saved = favCount();
   const pct = total ? Math.round(done / total * 100) : 0;
+  const stamps = brandStamps();
+  const stampHTML = '<div class="bstamp">' +
+    '<div class="bstamp-head"><span class="bstamp-title">' + esc(t("stampTitle")) + '</span>' +
+      '<span class="bstamp-sum">' + esc(t("stampSummary").replace("{done}", brandStampDone()).replace("{total}", BRANDS.length)) + '</span></div>' +
+    (stamps.length
+      ? '<div class="bstamp-row">' + stamps.map(s => {
+          const sp = Math.round(s.done / s.total * 100);
+          const full = s.done === s.total;
+          return '<button class="bstamp-chip' + (full ? " done" : "") + (ui.brand === s.ko ? " on" : "") +
+            '" type="button" data-brand="' + esc(s.ko) + '" aria-pressed="' + (ui.brand === s.ko) + '">' +
+            '<span class="bstamp-name">' + esc(nm({ko:s.ko, en:s.en})) + '</span>' +
+            '<span class="bstamp-n">' + s.done + '/' + s.total + (full ? ' ✓' : '') + '</span>' +
+            '<span class="bstamp-bar" aria-hidden="true"><i style="width:' + sp + '%"></i></span></button>';
+        }).join("") + '</div>'
+      : '<p class="bstamp-hint">' + esc(t("stampHint")) + '</p>') +
+    '</div>';
   el.collect.innerHTML = '<div class="c-line"><span class="c-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
     '<span class="c-txt">' + esc(t("collectLine").replace("{done}", done).replace("{total}", total).replace("{pct}", pct)) + '</span>' +
     (saved ? '<span class="c-fav" aria-live="polite">' + esc(t("favLine").replace("{n}", saved)) + '</span>' : '') +
-    '<button class="t-btn" type="button" data-taste="1">' + esc(t("tasteBtn")) + '</button></div>';
+    '<button class="t-btn" type="button" data-taste="1">' + esc(t("tasteBtn")) + '</button></div>' + stampHTML;
 }
 function renderRankChips() {
   if (!el.rankChips) return;
@@ -11797,6 +12084,8 @@ function pickerPool() {
     if (p.recent && RECENT.indexOf(r.id) >= 0) return false;
     if (p.micro && !isMicro(r)) return false;
     if (p.lowNa && !isLowNa(r)) return false;
+    if (p.value && !isValuePick(r)) return false;
+    if (p.light && !isLightPick(r)) return false;
     return true;
   });
 }
@@ -11844,6 +12133,10 @@ function renderPicker() {
         '<span class="box" aria-hidden="true">' + (ui.pk.micro ? "✓" : "") + '</span>' + esc(t("pkMicro")) + '</button>' +
       '<button class="pk-toggle' + (ui.pk.lowNa ? " on" : "") + '" type="button" data-pktoggle="lowNa" aria-pressed="' + (!!ui.pk.lowNa) + '">' +
         '<span class="box" aria-hidden="true">' + (ui.pk.lowNa ? "✓" : "") + '</span>' + esc(t("pkLowNa")) + '</button>' +
+      '<button class="pk-toggle' + (ui.pk.value ? " on" : "") + '" type="button" data-pktoggle="value" aria-pressed="' + (!!ui.pk.value) + '">' +
+        '<span class="box" aria-hidden="true">' + (ui.pk.value ? "✓" : "") + '</span>' + esc(t("pkValue")) + '</button>' +
+      '<button class="pk-toggle' + (ui.pk.light ? " on" : "") + '" type="button" data-pktoggle="light" aria-pressed="' + (!!ui.pk.light) + '">' +
+        '<span class="box" aria-hidden="true">' + (ui.pk.light ? "✓" : "") + '</span>' + esc(t("pkLight")) + '</button>' +
       '<button class="btn btn-light pk-roll" type="button" id="pkRoll">' + esc(t(picked && pool.length ? "pkAgain" : "pkRoll")) + '</button>' +
     '</div>' +
     (pool.length ? '<p class="pk-pool">' + esc(t("pkPool").replace("{n}", pool.length)) + '</p>' : '') +
@@ -11859,7 +12152,7 @@ function rollPicker() {
   renderPicker();
 }
 function setPk(key, val) {
-  if (key === "unseen" || key === "recent" || key === "micro" || key === "lowNa") {
+  if (key === "unseen" || key === "recent" || key === "micro" || key === "lowNa" || key === "value" || key === "light") {
     ui.pk[key] = !ui.pk[key];
   } else {
     ui.pk[key] = val;

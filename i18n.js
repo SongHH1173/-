@@ -511,6 +511,11 @@ window.RAMEN_I18N = {
     distLowNa:  {zh:"低钠拉面", ja:"低塩分ラーメン", th:"บะหมี่โซเดียมต่ำ", vi:"Mì ít natri", es:"Ramen bajo en sodio"},
     distLowNaNote: {zh:"只看钠1,500mg以下的拉面", ja:"ナトリウム1,500mg以下のラーメンだけを見る", th:"ดูเฉพาะบะหมี่โซเดียมไม่เกิน 1,500 มก.", vi:"Chỉ xem mì có natri từ 1.500 mg trở xuống", es:"Ver solo ramen con 1.500 mg de sodio o menos"},
     pkLowNa:    {zh:"低钠（1,500mg以下）", ja:"低塩分（1,500mg以下）", th:"โซเดียมต่ำ (≤1,500 มก.)", vi:"Ít natri (≤1.500 mg)", es:"Bajo en sodio (≤1.500 mg)"},
+    pkValue: {zh:"性价比（1,500韩元以下）", ja:"コスパ（1,500ウォン以下）", th:"คุ้มค่า (ไม่เกิน 1,500 วอน)", vi:"Đáng tiền (≤ 1.500 won)", es:"Buena relación (≤ 1.500 wones)"},
+    pkLight: {zh:"低卡（400kcal以下）", ja:"低カロリー（400kcal以下）", th:"แคลอรีต่ำ (ไม่เกิน 400 kcal)", vi:"Ít calo (≤ 400 kcal)", es:"Baja en calorías (≤ 400 kcal)"},
+    stampTitle: {zh:"制造商集章", ja:"メーカー制覇スタンプ", th:"สะสมตราผู้ผลิต", vi:"Bộ tem hãng sản xuất", es:"Sellos por fabricante"},
+    stampSummary: {zh:"{done}/{total}家已通关", ja:"{done}/{total}社 制覇", th:"ครบ {done}/{total} ราย", vi:"Hoàn thành {done}/{total} hãng", es:"{done}/{total} completados"},
+    stampHint: {zh:"勾选“吃过”就会积累各制造商的印章", ja:"「食べた」にチェックするとメーカー別のスタンプがたまります", th:"กดเครื่องหมายเคยกิน (✓) แล้วตราของแต่ละผู้ผลิตจะค่อย ๆ เต็ม", vi:"Đánh dấu đã ăn (✓) để tích tem từng hãng", es:"Marca «Ya lo probé» (✓) para llenar los sellos de cada fabricante"},
     distImport: {zh:"进口面", ja:"輸入ラーメン", th:"บะหมี่นำเข้า", vi:"Nhập khẩu", es:"Importados"},
     distImportNote: {zh:"只看海外品牌·进口产品", ja:"海外ブランド・輸入品だけを見る", th:"ดูเฉพาะแบรนด์ต่างประเทศ·สินค้านำเข้า", vi:"Chỉ xem thương hiệu ngoại và hàng nhập", es:"Ver solo marcas extranjeras e importados"},
     dailyTitle: {zh:"每日参考值", ja:"1日の基準値", th:"เกณฑ์ต่อวัน", vi:"Giá trị tham chiếu ngày", es:"Referencia diaria"},
@@ -518,7 +523,7 @@ window.RAMEN_I18N = {
     dailyNa:    {zh:"钠 {n}%", ja:"ナトリウム {n}%", th:"โซเดียม {n}%", vi:"{n}% natri", es:"{n}% de sodio"},
     dailyNote:  {zh:"以每日2,000kcal·2,000mg钠为基准的比例。", ja:"1日2,000kcal・ナトリウム2,000mgを基準にした割合。", th:"สัดส่วนเทียบเกณฑ์ต่อวัน 2,000 กิโลแคลอรี · โซเดียม 2,000 มก.", vi:"Tỷ lệ so với mức 2.000 kcal và 2.000 mg natri mỗi ngày.", es:"Proporción sobre 2.000 kcal y 2.000 mg de sodio al día."},
     distTitle:  {zh:"图鉴分布", ja:"図鑑の内訳", th:"ภาพรวมสารานุกรม", vi:"Phân bố sổ tay", es:"Reparto de la guía"},
-    distBadge:  {zh:"突破430种", ja:"430種突破", th:"เกิน 430 ชนิด", vi:"Vượt 430 loại", es:"Más de 430"},
+    distBadge:  {zh:"突破440种", ja:"440種突破", th:"เกิน 440 ชนิด", vi:"Vượt 440 loại", es:"Más de 440"},
     distLine:   {zh:"图鉴{n}种 · 袋面{b} · 杯面{c}", ja:"図鑑{n}種・袋{b}・カップ{c}", th:"สารานุกรม {n} ชนิด · ซอง {b} · ถ้วย {c}", vi:"{n} loại · gói {b} · cốc {c}", es:"{n} tipos · sobre {b} · vaso {c}"},
     distBrands: {zh:"制造商{n}家 · 收录最多的三家", ja:"メーカー{n}社・多く収録した3社", th:"ผู้ผลิต {n} ราย · สามอันดับแรก", vi:"{n} hãng · ba hãng nhiều nhất", es:"{n} fabricantes · tres primeros"},
     pbAll:      {zh:"全部价格", ja:"すべての価格", th:"ทุกราคา", vi:"Mọi mức giá", es:"Cualquier precio"},
@@ -895,7 +900,17 @@ window.RAMEN_I18N = {
     "kidari-beef-rice-noodle":{zh:"Seyimyeon 牛肉米线", ja:"セイミョン 牛肉ライスヌードル", th:"Seyimyeon บะหมี่ข้าวเนื้อวัว", vi:"Mì gạo thịt bò Seyimyeon", es:"Fideos de arroz con ternera Seyimyeon"},
     "kidari-jungwha-jjamppong":{zh:"Seyimyeon 中华米炒码面", ja:"セイミョン 中華米チャンポン", th:"Seyimyeon บะหมี่ข้าวจัมปงจีน", vi:"Mì gạo jjamppong Trung Hoa Seyimyeon", es:"Fideos de arroz jjamppong chino Seyimyeon"},
     "kidari-janchi-rice-noodle":{zh:"Seyimyeon 宴席米线", ja:"セイミョン ジャンチ米麺", th:"Seyimyeon บะหมี่ข้าวจันชิ", vi:"Mì gạo janchi Seyimyeon", es:"Fideos de arroz janchi Seyimyeon"},
-    "nongshim-kimchi-jjaguri":{zh:"农心 泡菜炖菜大碗面", ja:"農心 キムチチゲ風 ビッグボウル", th:"นงชิม บะหมี่กิมจิจิกึลี ชามใหญ่", vi:"Mì bát lớn kimchi jjaguri Nongshim", es:"Kimchi jjaguri tazón grande Nongshim"}
+    "nongshim-kimchi-jjaguri":{zh:"农心 泡菜炖菜大碗面", ja:"農心 キムチチゲ風 ビッグボウル", th:"นงชิม บะหมี่กิมจิจิกึลี ชามใหญ่", vi:"Mì bát lớn kimchi jjaguri Nongshim", es:"Kimchi jjaguri tazón grande Nongshim"},
+    "nongshim-shin-burger-cup":{zh:"农心 辛拉面 汉堡杯（Zoey版）", ja:"農心 辛ラーメン ハンバーガーカップ（ジョイ版）", th:"นงชิม ชินราเมยอน แฮมเบอร์เกอร์คัพ (Zoey)", vi:"Shin Ramyun Burger Cup (Zoey) Nongshim", es:"Shin Ramyun Burger Cup (Zoey) Nongshim"},
+    "nongshim-shin-spicyqueen-cup":{zh:"农心 辛拉面 辣妹杯（Mira版）", ja:"農心 辛ラーメン スパイシークイーンカップ（ミラ版）", th:"นงชิม ชินราเมยอน สไปซีควีนคัพ (Mira)", vi:"Shin Ramyun Spicy Queen Cup (Mira) Nongshim", es:"Shin Ramyun Spicy Queen Cup (Mira) Nongshim"},
+    "samyang-maptaeng-cheongyang-small":{zh:"三养 辣汤 青阳辣椒大葱 小杯", ja:"サムヤン メプテン 青陽唐辛子ネギ 小カップ", th:"ซัมยาง แมพแทง พริก청양ต้นหอม ถ้วยเล็ก", vi:"Maeptaeng ớt cheongyang hành lá cốc nhỏ Samyang", es:"Maeptaeng chile cheongyang cebolleta vaso pequeño Samyang"},
+    "harim-dokushima-ramen":{zh:"Harim 德岛拉面", ja:"ハリム 徳島ラーメン", th:"Harim ราเมนโทกูชิมะ", vi:"Ramen Tokushima Harim", es:"Ramen Tokushima Harim"},
+    "maruchan-mochi-udon":{zh:"丸酱 力麻糬乌冬", ja:"マルちゃん 力もちうどん", th:"มารุจัง ชิคาระโมจิอูด้ง", vi:"Maruchan udon mochi Chikara", es:"Maruchan udon mochi Chikara"},
+    "doll-chomyeonwang-chili":{zh:"DOLL 炒面王 辣椒酱味", ja:"DOLL 炒面王 チリソース味", th:"DOLL Chomyeonwang ซอสชิลี", vi:"DOLL Chomyeonwang sốt ớt", es:"DOLL Chomyeonwang salsa de chile"},
+    "doll-chomyeonwang-oyster":{zh:"DOLL 炒面王 海鲜蚝油味", ja:"DOLL 炒面王 海鮮オイスターソース味", th:"DOLL Chomyeonwang ซีฟู้ดน้ำมันหอย", vi:"DOLL Chomyeonwang hải sản sốt dầu hào", es:"DOLL Chomyeonwang marisco salsa de ostras"},
+    "mijungdang-vietnam-rice-noodle":{zh:"米情堂 越南米线", ja:"ミジョンダン ベトナムライスヌードル", th:"Mijungdang ก๋วยเตี๋ยวข้าวเวียดนาม", vi:"Bún gạo Việt Nam Mijungdang", es:"Fideos de arroz Vietnam Mijungdang"},
+    "samlip-haimyeon-chongqing-malatang":{zh:"三立 Haimyeon 重庆式麻辣烫面", ja:"サムリップ ハイミョン 重慶式マーラータン麺", th:"Samlip Haimyeon บะหมี่หม่าล่าทังสไตล์ฉงชิ่ง", vi:"Malatang Trùng Khánh Haimyeon Samlip", es:"Malatang Chongqing Haimyeon Samlip"},
+    "bobae-banjeom-jjamppong-eomuk-cup":{zh:"宝贝饭店 炒码面鱼糕汤杯", ja:"ボベバンジョム チャンポンおでんカップ", th:"Bobae Banjeom ซุปจัมปงลูกชิ้นปลาถ้วย", vi:"Cốc súp jjamppong chả cá Bobae Banjeom", es:"Vaso sopa jjamppong de pastel de pescado Bobae Banjeom"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -925,6 +940,10 @@ window.RAMEN_I18N = {
     "테이스티키친": {zh:"Tasty Kitchen", ja:"テイスティキッチン", th:"Tasty Kitchen", vi:"Tasty Kitchen", es:"Tasty Kitchen"},
     "오늘부터": {zh:"Oneulbuto", ja:"オヌルブト", th:"โอนึลบูทอ", vi:"Oneulbuto", es:"Oneulbuto"},
     "키다리식품": {zh:"Kidari Foods", ja:"キダリ食品", th:"คิดารีฟู้ดส์", vi:"Kidari Foods", es:"Kidari Foods"},
+    "마루짱": {zh:"Maruchan", ja:"マルちゃん", th:"มารุจัง", vi:"Maruchan", es:"Maruchan"},
+    "돌": {zh:"DOLL", ja:"DOLL", th:"DOLL", vi:"DOLL", es:"DOLL"},
+    "미정당": {zh:"Mijungdang", ja:"ミジョンダン", th:"Mijungdang", vi:"Mijungdang", es:"Mijungdang"},
+    "보배반점": {zh:"Bobae Banjeom", ja:"ボベバンジョム", th:"Bobae Banjeom", vi:"Bobae Banjeom", es:"Bobae Banjeom"},
     "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"}
   }
 };

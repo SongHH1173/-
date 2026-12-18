@@ -105,6 +105,14 @@
     get: function () { return this._html; },
     set: function (v) {
       this._html = String(v == null ? "" : v);
+      /* 이전 자식들을 전역 목록(ALL)에서도 걷어낸다 — 반복 렌더 시 DOM 셰임의 메모리 누수 방지 */
+      if (this.children && this.children.length) {
+        var old = new Set();
+        (function mark(list) {
+          for (var i = 0; i < list.length; i++) { old.add(list[i]); mark(list[i].children || []); }
+        })(this.children);
+        ALL = ALL.filter(function (el) { return !old.has(el); });
+      }
       this.children = [];
       parseInto(this, this._html);
     }

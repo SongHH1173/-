@@ -765,6 +765,128 @@
     document.dispatch("click", q('[data-pktoggle="lowNa"]'));
   });
 
+  step("v34Items", function () {
+    /* v34 신규 10종·로컬 포스터·영양/가격, 기존 5종 보강치 */
+    var ids = ["nongshim-shin-burger-cup", "nongshim-shin-spicyqueen-cup",
+      "samyang-maptaeng-cheongyang-small", "harim-dokushima-ramen", "maruchan-mochi-udon",
+      "doll-chomyeonwang-chili", "doll-chomyeonwang-oyster", "mijungdang-vietnam-rice-noodle",
+      "samlip-haimyeon-chongqing-malatang", "bobae-banjeom-jjamppong-eomuk-cup"];
+    var i;
+    var sb = q("#q");
+    if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v34 item " + ids[i]);
+    var grid = String(q("#grid").innerHTML);
+    need(grid.indexOf("images/nongshim-shin-burger-cup.jpg") >= 0, "v34 poster not local (burger)");
+    need(grid.indexOf("images/doll-chomyeonwang-chili.jpg") >= 0, "v34 poster not local (doll)");
+    document.dispatch("click", q('[data-open="nongshim-shin-burger-cup"]'));
+    var h1 = String(q("#sheetInner").innerHTML);
+    need(h1.indexOf("285") >= 0, "burger kcal missing");
+    need(h1.indexOf("1,240") >= 0 || h1.indexOf("1240") >= 0, "burger sodium missing");
+    need(h1.indexOf("1,300") >= 0 || h1.indexOf("1300") >= 0, "burger price missing");
+    need(h1.indexOf("images/nongshim-shin-burger-cup.jpg") >= 0, "burger poster not local");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="harim-dokushima-ramen"]'));
+    var h2 = String(q("#sheetInner").innerHTML);
+    need(h2.indexOf("475") >= 0, "dokushima kcal missing");
+    need(h2.indexOf("1,710") >= 0 || h2.indexOf("1710") >= 0, "dokushima sodium missing");
+    need(h2.indexOf("2,200") >= 0 || h2.indexOf("2200") >= 0, "dokushima price missing");
+    need(h2.indexOf("images/harim-dokushima-ramen.jpg") >= 0, "dokushima poster not local");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="samlip-haimyeon-chongqing-malatang"]'));
+    var h3 = String(q("#sheetInner").innerHTML);
+    need(h3.indexOf("446") >= 0, "haimyeon weight missing");
+    need(h3.indexOf("8,500") >= 0 || h3.indexOf("8500") >= 0, "haimyeon price missing");
+    need(h3.indexOf("images/samlip-haimyeon-chongqing-malatang.jpg") >= 0, "haimyeon poster not local");
+    document.dispatch("click", q(".d-close"));
+    /* 보강: 신라면 해물&어묵(영양·가격), 스낵면 누룽지(나트륨), 맵탱 마늘조개 컵(가격) */
+    document.dispatch("click", q('[data-open="haemul-eomuk"]'));
+    var h4 = String(q("#sheetInner").innerHTML);
+    need(h4.indexOf("550") >= 0, "haemul kcal missing");
+    need(h4.indexOf("1,780") >= 0 || h4.indexOf("1780") >= 0, "haemul sodium missing");
+    need(h4.indexOf("1,900") >= 0 || h4.indexOf("1900") >= 0, "haemul price missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="snackmyeon-nurungji"]'));
+    var h5 = String(q("#sheetInner").innerHTML);
+    need(h5.indexOf("1,740") >= 0 || h5.indexOf("1740") >= 0, "snackmyeon sodium missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="maptang-cup"]'));
+    var h6 = String(q("#sheetInner").innerHTML);
+    need(h6.indexOf("1,300") >= 0 || h6.indexOf("1300") >= 0, "maptang cup price missing");
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("v34Picker", function () {
+    /* v34: '오늘 뭐 먹지?' 가성비(1,500원 이하)·저칼로리(400kcal 이하) 토글 */
+    function poolTxt() {
+      var h = String(q("#picker").innerHTML);
+      var m = /class="pk-pool">([^<]*)</.exec(h);
+      return m ? m[1] : "";
+    }
+    var base = poolTxt();
+    need(base.length > 0, "picker pool missing");
+    var vt = q('[data-pktoggle="value"]');
+    var lt = q('[data-pktoggle="light"]');
+    need(vt && lt, "v34 picker toggles missing");
+    document.dispatch("click", vt);
+    var vPool = poolTxt();
+    need(vPool !== base && vPool.length > 0, "value toggle did not change pool: " + base + " -> " + vPool);
+    need(q('[data-pktoggle="value"]').getAttribute("aria-pressed") === "true", "value toggle not pressed");
+    document.dispatch("click", q('[data-pktoggle="light"]'));
+    var both = poolTxt();
+    need(both !== vPool && both.length > 0, "light toggle did not shrink value pool: " + vPool + " -> " + both);
+    document.dispatch("click", q('[data-pktoggle="value"]'));
+    document.dispatch("click", q('[data-pktoggle="light"]'));
+    need(poolTxt() === base, "picker toggles did not restore pool");
+  });
+
+  step("v34BrandStamp", function () {
+    /* v34: 제조사 도장깨기 — 먹어본 라면이 있는 제조사 칩과 완주 표시 */
+    var c0 = String(q("#collect").innerHTML);
+    var allCount = String(q("#grid").innerHTML).split("data-open=").length - 1;
+    need(allCount >= 441, "catalog count too small: " + allCount);
+    need(c0.indexOf("도장깨기") >= 0, "brand stamp title missing");
+    need(c0.indexOf("곳 완주") >= 0, "brand stamp summary missing");
+    var sb = q("#q");
+    if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    /* 앞 단계에서 하림 1종을 먹어봄 표시했다 → 하림 칩이 보여야 한다 */
+    need(c0.indexOf('data-brand="하림"') >= 0, "harim stamp missing after eating one");
+    /* 새 브랜드 '돌'의 2종을 모두 먹어봄 표시 → 2/2 완주 */
+    var o1 = q('[data-open="doll-chomyeonwang-chili"]');
+    need(o1, "doll chili card missing");
+    document.dispatch("click", o1);
+    var e1 = q('[data-eat="doll-chomyeonwang-chili"]');
+    need(e1, "doll chili eat button missing; sheet=" + String(q("#sheetInner").innerHTML).slice(0, 120));
+    document.dispatch("click", e1);
+    document.dispatch("click", q(".d-close"));
+    var o2 = q('[data-open="doll-chomyeonwang-oyster"]');
+    need(o2, "doll oyster card missing");
+    document.dispatch("click", o2);
+    var e2 = q('[data-eat="doll-chomyeonwang-oyster"]');
+    need(e2, "doll oyster eat button missing");
+    document.dispatch("click", e2);
+    document.dispatch("click", q(".d-close"));
+    var c1 = String(q("#collect").innerHTML);
+    var m = /<button class="bstamp-chip[^"]*done[^"]*" type="button" data-brand="돌"/.exec(c1);
+    need(m, "doll stamp not marked done: " + c1.slice(0, 400));
+    need(c1.indexOf("2/2 ✓") >= 0, "doll stamp progress missing");
+    need(c1.indexOf("1/32곳 완주") >= 0, "brand completion count wrong");
+    /* 도장 칩을 누르면 그 제조사로 거른다 */
+    var stampBtn = q("#collect").querySelector('[data-brand="돌"]');
+    need(stampBtn, "doll stamp button missing");
+    document.dispatch("click", stampBtn);
+    var rows = String(q("#grid").innerHTML).split("data-open=").length - 1;
+    need(rows === 2, "brand stamp filter rows " + rows);
+    var listed = String(q("#grid").innerHTML);
+    need(listed.indexOf('data-open="doll-chomyeonwang-chili"') >= 0, "stamp filter lost chili");
+    need(listed.indexOf('data-open="doll-chomyeonwang-oyster"') >= 0, "stamp filter lost oyster");
+    need(String(q("#filterReset").innerHTML || q("#filterReset").textContent).indexOf("1") >= 0, "brand filter not counted in reset");
+    document.dispatch("click", q("#filterReset"));
+    var restored = String(q("#grid").innerHTML).split("data-open=").length - 1;
+    need(restored === allCount, "brand reset did not restore list: " + restored + " vs " + allCount);
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);
