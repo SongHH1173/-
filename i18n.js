@@ -505,6 +505,12 @@ window.RAMEN_I18N = {
     originLbl:  {zh:"产地", ja:"原産", th:"แหล่งผลิต", vi:"Xuất xứ", es:"Origen"},
     originDomestic: {zh:"国内制造", ja:"国内製造", th:"ผลิตในเกาหลี", vi:"Sản xuất tại Hàn", es:"Hecho en Corea"},
     originImport: {zh:"进口·海外", ja:"輸入・海外", th:"นำเข้า·ต่างประเทศ", vi:"Nhập khẩu", es:"Importado"},
+    naLbl:      {zh:"钠", ja:"ナトリウム", th:"โซเดียม", vi:"Natri", es:"Sodio"},
+    naLow:      {zh:"1,500mg以下", ja:"1,500mg以下", th:"≤1,500 มก.", vi:"≤1.500 mg", es:"≤1.500 mg"},
+    lowNaTag:   {zh:"低钠", ja:"低塩分", th:"โซเดียมต่ำ", vi:"Ít natri", es:"Bajo en sodio"},
+    distLowNa:  {zh:"低钠拉面", ja:"低塩分ラーメン", th:"บะหมี่โซเดียมต่ำ", vi:"Mì ít natri", es:"Ramen bajo en sodio"},
+    distLowNaNote: {zh:"只看钠1,500mg以下的拉面", ja:"ナトリウム1,500mg以下のラーメンだけを見る", th:"ดูเฉพาะบะหมี่โซเดียมไม่เกิน 1,500 มก.", vi:"Chỉ xem mì có natri từ 1.500 mg trở xuống", es:"Ver solo ramen con 1.500 mg de sodio o menos"},
+    pkLowNa:    {zh:"低钠（1,500mg以下）", ja:"低塩分（1,500mg以下）", th:"โซเดียมต่ำ (≤1,500 มก.)", vi:"Ít natri (≤1.500 mg)", es:"Bajo en sodio (≤1.500 mg)"},
     distImport: {zh:"进口面", ja:"輸入ラーメン", th:"บะหมี่นำเข้า", vi:"Nhập khẩu", es:"Importados"},
     distImportNote: {zh:"只看海外品牌·进口产品", ja:"海外ブランド・輸入品だけを見る", th:"ดูเฉพาะแบรนด์ต่างประเทศ·สินค้านำเข้า", vi:"Chỉ xem thương hiệu ngoại và hàng nhập", es:"Ver solo marcas extranjeras e importados"},
     dailyTitle: {zh:"每日参考值", ja:"1日の基準値", th:"เกณฑ์ต่อวัน", vi:"Giá trị tham chiếu ngày", es:"Referencia diaria"},
@@ -512,7 +518,7 @@ window.RAMEN_I18N = {
     dailyNa:    {zh:"钠 {n}%", ja:"ナトリウム {n}%", th:"โซเดียม {n}%", vi:"{n}% natri", es:"{n}% de sodio"},
     dailyNote:  {zh:"以每日2,000kcal·2,000mg钠为基准的比例。", ja:"1日2,000kcal・ナトリウム2,000mgを基準にした割合。", th:"สัดส่วนเทียบเกณฑ์ต่อวัน 2,000 กิโลแคลอรี · โซเดียม 2,000 มก.", vi:"Tỷ lệ so với mức 2.000 kcal và 2.000 mg natri mỗi ngày.", es:"Proporción sobre 2.000 kcal y 2.000 mg de sodio al día."},
     distTitle:  {zh:"图鉴分布", ja:"図鑑の内訳", th:"ภาพรวมสารานุกรม", vi:"Phân bố sổ tay", es:"Reparto de la guía"},
-    distBadge:  {zh:"突破400种", ja:"400種突破", th:"เกิน 400 ชนิด", vi:"Vượt 400 loại", es:"Más de 400"},
+    distBadge:  {zh:"突破430种", ja:"430種突破", th:"เกิน 430 ชนิด", vi:"Vượt 430 loại", es:"Más de 430"},
     distLine:   {zh:"图鉴{n}种 · 袋面{b} · 杯面{c}", ja:"図鑑{n}種・袋{b}・カップ{c}", th:"สารานุกรม {n} ชนิด · ซอง {b} · ถ้วย {c}", vi:"{n} loại · gói {b} · cốc {c}", es:"{n} tipos · sobre {b} · vaso {c}"},
     distBrands: {zh:"制造商{n}家 · 收录最多的三家", ja:"メーカー{n}社・多く収録した3社", th:"ผู้ผลิต {n} ราย · สามอันดับแรก", vi:"{n} hãng · ba hãng nhiều nhất", es:"{n} fabricantes · tres primeros"},
     pbAll:      {zh:"全部价格", ja:"すべての価格", th:"ทุกราคา", vi:"Mọi mức giá", es:"Cualquier precio"},
@@ -879,7 +885,17 @@ window.RAMEN_I18N = {
     "cu-chocobi-jjajang":{zh:"巧克力比 炸酱面", ja:"チョコビ ジャージャー麺", th:"โชโคบี จาจังรามยอน", vi:"Chocobi jjajang", es:"Chocobi jjajang"},
     "cu-heundungi-white-soup":{zh:"小白 白汤拉面", ja:"シロ 白湯ラーメン", th:"ชิโร ราเมนน้ำซุปขาว", vi:"Shiro ramyun nước dùng trắng", es:"Shiro ramyun caldo blanco"},
     "samlip-myeongin-udon":{zh:"三立 名人乌冬", ja:"サムリップ 名人うどん", th:"ซัมลิป อูด้งเมียงอิน", vi:"Samlip udon Myeongin", es:"Samlip udon Myeongin"},
-    "cj-gome-jungwha-jjamppong":{zh:"Gome 中华炒码面", ja:"コメ 中華チャンポン", th:"โกเมะ จัมปงจีน", vi:"Gome jjamppong Trung Hoa", es:"Gome jjamppong chino"}
+    "cj-gome-jungwha-jjamppong":{zh:"Gome 中华炒码面", ja:"コメ 中華チャンポン", th:"โกเมะ จัมปงจีน", vi:"Gome jjamppong Trung Hoa", es:"Gome jjamppong chino"},
+    "busan-dwae-guk-cup":{zh:"釜山 猪肉汤饭杯面", ja:"プサン テジクッパ カップ麺", th:"ปูซาน แตกุก คัพ", vi:"Mì cốc dwae-guk Busan", es:"Vaso dwae-guk de Busan"},
+    "gs25-yongsa-ramyeon":{zh:"GS25×冒险岛 勇者拉面", ja:"GS25×メイプルストーリー 勇者ラーメン", th:"GS25 x MapleStory ยงซาราเมน", vi:"Yongsa Ramyeon GS25 × MapleStory", es:"Yongsa Ramyeon GS25 × MapleStory"},
+    "samyang-ppp-buldak-cup":{zh:"三养 大杯 普帕蓬咖喱火鸡面", ja:"サムヤン ビッグカップ プーパッポンカレー ブルダック", th:"ซัมยาง คัพใหญ่ ปูผัดผงกะหรี่ บูลดัก", vi:"Buldak cà ri cua Thái cỡ lớn Samyang", es:"Buldak poo pad pong curry vaso grande Samyang"},
+    "ottogi-ramyeon-maptsodi":{zh:"不倒翁 拉面的Maptsodi", ja:"オットギ ラーメンのマプソディ", th:"ออตโตกิ ราเมน มับโซดี", vi:"Maptsodi Ottogi", es:"Maptsodi de Ottogi"},
+    "fromtoday-konjac-naengmyeon":{zh:"Oneulbuto 3秒 魔芋荞麦冷面", ja:"オヌルブト 3秒こんにゃくそば冷麺", th:"Oneulbuto บะหมี่เย็นบักวีตบุก 3 วินาที", vi:"Mì lạnh kiều mạch nưa 3 giây Oneulbuto", es:"Fideo frío de konjac 3 segundos Oneulbuto"},
+    "nongshim-shin-toomba-bag":{zh:"农心 辛拉面 Toomba 袋装", ja:"農心 辛ラーメントゥンバ 袋", th:"นงชิม ชินราเมยอน ทุมบา แบบซอง", vi:"Shin Ramyun Toomba gói Nongshim", es:"Shin Ramyun Toomba bolsa Nongshim"},
+    "kidari-beef-rice-noodle":{zh:"Seyimyeon 牛肉米线", ja:"セイミョン 牛肉ライスヌードル", th:"Seyimyeon บะหมี่ข้าวเนื้อวัว", vi:"Mì gạo thịt bò Seyimyeon", es:"Fideos de arroz con ternera Seyimyeon"},
+    "kidari-jungwha-jjamppong":{zh:"Seyimyeon 中华米炒码面", ja:"セイミョン 中華米チャンポン", th:"Seyimyeon บะหมี่ข้าวจัมปงจีน", vi:"Mì gạo jjamppong Trung Hoa Seyimyeon", es:"Fideos de arroz jjamppong chino Seyimyeon"},
+    "kidari-janchi-rice-noodle":{zh:"Seyimyeon 宴席米线", ja:"セイミョン ジャンチ米麺", th:"Seyimyeon บะหมี่ข้าวจันชิ", vi:"Mì gạo janchi Seyimyeon", es:"Fideos de arroz janchi Seyimyeon"},
+    "nongshim-kimchi-jjaguri":{zh:"农心 泡菜炖菜大碗面", ja:"農心 キムチチゲ風 ビッグボウル", th:"นงชิม บะหมี่กิมจิจิกึลี ชามใหญ่", vi:"Mì bát lớn kimchi jjaguri Nongshim", es:"Kimchi jjaguri tazón grande Nongshim"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -906,6 +922,9 @@ window.RAMEN_I18N = {
     "인도미": {zh:"Indomie", ja:"インドミー", th:"อินโดมี", vi:"Indomie", es:"Indomie"},
     "닛신": {zh:"日清", ja:"日清", th:"นิสชิน", vi:"Nissin", es:"Nissin"},
     "마마": {zh:"MAMA", ja:"MAMA", th:"MAMA", vi:"MAMA", es:"MAMA"},
+    "테이스티키친": {zh:"Tasty Kitchen", ja:"テイスティキッチン", th:"Tasty Kitchen", vi:"Tasty Kitchen", es:"Tasty Kitchen"},
+    "오늘부터": {zh:"Oneulbuto", ja:"オヌルブト", th:"โอนึลบูทอ", vi:"Oneulbuto", es:"Oneulbuto"},
+    "키다리식품": {zh:"Kidari Foods", ja:"キダリ食品", th:"คิดารีฟู้ดส์", vi:"Kidari Foods", es:"Kidari Foods"},
     "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"}
   }
 };

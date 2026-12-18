@@ -690,6 +690,81 @@
     need(cnt(q("#grid").innerHTML) === all, "origin reset did not restore list");
   });
 
+  step("v33Items", function () {
+    /* v33 신규 10종·로컬 포스터·영양/가격 표기 */
+    var ids = ["busan-dwae-guk-cup", "gs25-yongsa-ramyeon", "samyang-ppp-buldak-cup",
+      "ottogi-ramyeon-maptsodi", "fromtoday-konjac-naengmyeon", "nongshim-shin-toomba-bag",
+      "kidari-beef-rice-noodle", "kidari-jungwha-jjamppong", "kidari-janchi-rice-noodle",
+      "nongshim-kimchi-jjaguri"];
+    var i;
+    var sb = q("#q");
+    if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v33 item " + ids[i]);
+    document.dispatch("click", q('[data-open="busan-dwae-guk-cup"]'));
+    var h1 = String(q("#sheetInner").innerHTML);
+    need(h1.indexOf("430") >= 0, "busan kcal missing");
+    need(h1.indexOf("1,480") >= 0 || h1.indexOf("1480") >= 0, "busan sodium missing");
+    need(h1.indexOf("2,000") >= 0, "busan price missing");
+    need(h1.indexOf("images/busan-dwae-guk-cup.jpg") >= 0, "v33 poster not local");
+    need(h1.indexOf("저나트륨") >= 0, "low sodium tag missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="gs25-yongsa-ramyeon"]'));
+    var h2 = String(q("#sheetInner").innerHTML);
+    need(h2.indexOf("465") >= 0, "yongsa kcal missing");
+    need(h2.indexOf("1,890") >= 0 || h2.indexOf("1890") >= 0, "yongsa sodium missing");
+    need(h2.indexOf("23,000") >= 0 || h2.indexOf("23000") >= 0, "yongsa scoville missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="ottogi-ramyeon-maptsodi"]'));
+    var h3 = String(q("#sheetInner").innerHTML);
+    need(h3.indexOf("530") >= 0, "maptsodi kcal missing");
+    need(h3.indexOf("764") >= 0, "maptsodi price missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="fromtoday-konjac-naengmyeon"]'));
+    var h4 = String(q("#sheetInner").innerHTML);
+    need(h4.indexOf("48") >= 0, "konjac kcal missing");
+    need(h4.indexOf("1,590") >= 0 || h4.indexOf("1590") >= 0, "konjac sodium missing");
+    need(h4.indexOf("4,500") >= 0 || h4.indexOf("4500") >= 0, "konjac price missing");
+    document.dispatch("click", q(".d-close"));
+  });
+
+  step("lowNaFilter", function () {
+    /* v33: 저나트륨 필터·분포 칩·조건 뽑기 토글 */
+    function cnt(s) { return String(s).split("data-open=").length - 1; }
+    var chips = String(q("#naChips").innerHTML);
+    need(chips.indexOf('data-na="low"') >= 0, "na chip missing");
+    var m = /data-na="low"[^>]*>[^<]*<span class="chip-n">(\d+)</.exec(chips);
+    need(m, "na count missing: " + chips.slice(-200));
+    var n = Number(m[1]);
+    need(n >= 100, "low sodium count too small: " + n);
+    var all = cnt(q("#grid").innerHTML);
+    document.dispatch("click", q('[data-na="low"]'));
+    var rows = cnt(q("#grid").innerHTML);
+    need(rows === n, "na rows " + rows + " vs " + n);
+    var listed = String(q("#grid").innerHTML);
+    need(listed.indexOf('data-open="busan-dwae-guk-cup"') >= 0, "na filter lost low item");
+    need(listed.indexOf('data-open="samyang-ppp-buldak-cup"') >= 0, "na filter lost 1010mg item");
+    need(listed.indexOf('data-open="shin"') < 0, "na filter kept high sodium item");
+    need(String(q("#filterReset").innerHTML || q("#filterReset").textContent).indexOf("1") >= 0, "na filter not counted in reset");
+    var dist = String(q("#distBody").innerHTML);
+    need(dist.indexOf('data-na="low"') >= 0, "dist low-na chip missing");
+    document.dispatch("click", q("#filterReset"));
+    need(cnt(q("#grid").innerHTML) === all, "na reset did not restore list");
+    function poolTxt() {
+      var h = String(q("#picker").innerHTML);
+      var m = /class="pk-pool">([^<]*)</.exec(h);
+      return m ? m[1] : "";
+    }
+    var before = poolTxt();
+    var toggle = q('[data-pktoggle="lowNa"]');
+    need(toggle, "picker lowNa toggle missing");
+    document.dispatch("click", toggle);
+    var after = poolTxt();
+    need(after !== before && after.length > 0, "picker lowNa did not shrink pool: " + before + " -> " + after);
+    need(q('[data-pktoggle="lowNa"]').getAttribute("aria-pressed") === "true", "picker lowNa not pressed");
+    document.dispatch("click", q('[data-pktoggle="lowNa"]'));
+  });
+
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;
   globalThis.__RESULT2 = JSON.stringify(R);
