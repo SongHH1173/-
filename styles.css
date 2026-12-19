@@ -1324,3 +1324,14 @@ svg{display:block}
 .t-pick-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;padding-top:11px;border-top:1px dashed var(--line)}
 .t-pick-btn{font-size:11.5px;font-weight:900;padding:8px 14px}
 .t-pick-sub{font-size:9.5px;font-weight:700;color:var(--muted2);line-height:1.4;word-break:keep-all;flex:1 1 140px}
+
+/* v35: 기록 백업 모달 */
+.bk-card{max-width:560px}
+.bk-sub{margin:0 0 10px;font-size:13px;line-height:1.5;color:#5b616b}
+.bk-sum{margin:0 0 12px;font-size:13px;font-weight:700;color:#1f2328}
+.bk-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.bk-lbl{display:block;margin:8px 0 6px;font-size:12px;font-weight:700;color:#5b616b}
+.bk-json{width:100%;min-height:150px;box-sizing:border-box;border:1px solid #d9dde3;border-radius:10px;padding:10px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;line-height:1.45;resize:vertical;background:#fafbfc;color:#1f2328}
+.bk-msg{font-size:12px;color:#5b616b}
+.bk-msg.good{color:#1a7f37}
+.bk-msg.bad{color:#c62828}

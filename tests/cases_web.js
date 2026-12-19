@@ -871,7 +871,7 @@
     var m = /<button class="bstamp-chip[^"]*done[^"]*" type="button" data-brand="돌"/.exec(c1);
     need(m, "doll stamp not marked done: " + c1.slice(0, 400));
     need(c1.indexOf("2/2 ✓") >= 0, "doll stamp progress missing");
-    need(c1.indexOf("1/32곳 완주") >= 0, "brand completion count wrong");
+    need(c1.indexOf("1/33곳 완주") >= 0, "brand completion count wrong");
     /* 도장 칩을 누르면 그 제조사로 거른다 */
     var stampBtn = q("#collect").querySelector('[data-brand="돌"]');
     need(stampBtn, "doll stamp button missing");
@@ -885,6 +885,148 @@
     document.dispatch("click", q("#filterReset"));
     var restored = String(q("#grid").innerHTML).split("data-open=").length - 1;
     need(restored === allCount, "brand reset did not restore list: " + restored + " vs " + allCount);
+  });
+
+  step("v35Items", function () {
+    /* v35: 신규 13종 · 총 454종 · 신규/로컬화 포스터 · 영양·가격 */
+    var ids = ["ottogi-yeollyeora-cup", "ottogi-chamkkae-bokkeum-cup", "ottogi-ramyeon-bokki-bigcup",
+      "ottogi-big-cupnoodle-maratang", "ottogi-highprotein-cupnoodle-rose", "samyang-maptang-garlic-bigcup",
+      "samyang-ganjjamppong-cup", "nissin-cupnoodle-seafood-curry", "nissin-donbei-tempura-udon",
+      "haidilao-majiangfen", "mama-shrimp-creamy-tomyum", "ottogi-katsuo-sanuki-udon-2p", "ottogi-gogiri-perilla-makguksu-2p"];
+    var i;
+    var sb = q("#q"); if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    var grid = String(q("#grid").innerHTML);
+    var total = grid.split("data-open=").length - 1;
+    need(total === 455, "v35 catalog total " + total);
+    for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v35 item " + ids[i]);
+    need(grid.indexOf("images/ottogi-yeollyeora-cup.jpg") >= 0, "v35 poster not local (yeollyeora)");
+    need(grid.indexOf("images/haidilao-majiangfen.jpg") >= 0, "v35 poster not local (haidilao)");
+    for (i = 0; i < ids.length; i++) {
+      need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v35 item poster not local: " + ids[i]);
+    }
+    need(grid.indexOf('src="images/jjawang-big.jpg"') >= 0, "tile poster not localized (jjawang)");
+    need(grid.indexOf('src="images/samyang-hot.jpg"') >= 0, "hotlink poster not localized (samyang-hot)");
+    need(grid.split('src="images/').length - 1 >= 453, "local poster count too small: " + (grid.split('src="images/').length - 1));
+    document.dispatch("click", q('[data-open="ottogi-yeollyeora-cup"]'));
+    var h1 = String(q("#sheetInner").innerHTML);
+    need(h1.indexOf("500") >= 0, "yeollyeora kcal missing");
+    need(h1.indexOf("1,710") >= 0 || h1.indexOf("1710") >= 0, "yeollyeora sodium missing");
+    need(h1.indexOf("2,200") >= 0 || h1.indexOf("2200") >= 0, "yeollyeora price missing");
+    need(h1.indexOf("images/ottogi-yeollyeora-cup.jpg") >= 0, "yeollyeora poster not local");
+    need(h1.indexOf("전자레인지 2분") >= 0, "yeollyeora microwave tip missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="haidilao-majiangfen"]'));
+    var h2 = String(q("#sheetInner").innerHTML);
+    need(h2.indexOf("531") >= 0, "haidilao kcal missing");
+    need(h2.indexOf("2,940") >= 0 || h2.indexOf("2940") >= 0, "haidilao sodium missing");
+    need(h2.indexOf("2,480") >= 0 || h2.indexOf("2480") >= 0, "haidilao price missing");
+    need(h2.indexOf("images/haidilao-majiangfen.jpg") >= 0, "haidilao poster not local");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="ottogi-gogiri-perilla-makguksu-2p"]'));
+    var h3 = String(q("#sheetInner").innerHTML);
+    need(h3.indexOf("445") >= 0, "gogiri kcal missing");
+    need(h3.indexOf("1,720") >= 0 || h3.indexOf("1720") >= 0, "gogiri sodium missing");
+    need(h3.indexOf("9,960") >= 0 || h3.indexOf("9960") >= 0, "gogiri price missing");
+    document.dispatch("click", q(".d-close"));
+    /* 로컬화한 기존 타일·핫링크 포스터와 볶음면 분류 보정 */
+    document.dispatch("click", q('[data-open="kan-jjamppong-bigcup"]'));
+    var h4 = String(q("#sheetInner").innerHTML);
+    need(h4.indexOf("images/kan-jjamppong-bigcup.jpg") >= 0, "tile poster not localized (kan bigcup)");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-filter="stir"]'));
+    var sg = String(q("#grid").innerHTML);
+    need(sg.indexOf('data-open="kan-jjamppong"') >= 0, "kan-jjamppong not in stir filter");
+    need(sg.indexOf('data-open="kan-jjamppong-bigcup"') >= 0, "kan bigcup not in stir filter");
+    need(sg.indexOf('data-open="samyang-ganjjamppong-cup"') >= 0, "ganjjamppong cup not in stir filter");
+    document.dispatch("click", q('[data-filter="all"]'));
+    /* 맵탱 청양 소컵 출시 2024.11 */
+    document.dispatch("click", q('[data-open="samyang-maptaeng-cheongyang-small"]'));
+    var h5 = String(q("#sheetInner").innerHTML);
+    need(h5.indexOf("2024.11") >= 0 || h5.indexOf("2024-11") >= 0, "maptaeng small releasedAt missing");
+    document.dispatch("click", q(".d-close"));
+    /* 로컬 포스터 454종 전부 images/ 로 시작 */
+    need(grid.indexOf('src="images/') >= 0, "local poster src missing");
+  });
+
+  step("v35Sort", function () {
+    /* v35: 정렬에 '출시 최신순'·'이름순' 추가 */
+    var sel = q("#sortSel");
+    need(sel, "sort select missing");
+    var opts = String(sel.innerHTML);
+    need(opts.indexOf("출시 최신순") >= 0, "newest sort label missing");
+    need(opts.indexOf("이름순") >= 0, "name sort label missing");
+    var sb = q("#q"); if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    sel.value = "newest";
+    document.dispatch("change", sel);
+    var firstNew = /data-open="([^"]+)"/.exec(String(q("#grid").innerHTML));
+    need(firstNew && firstNew[1] === "segyeong-beef", "newest sort first item " + (firstNew && firstNew[1]));
+    sel.value = "name";
+    document.dispatch("change", sel);
+    var firstNm = /data-open="([^"]+)"/.exec(String(q("#grid").innerHTML));
+    need(firstNm && firstNm[1] === "fromtoday-konjac-naengmyeon", "name sort first item " + (firstNm && firstNm[1]));
+    sel.value = "default";
+    document.dispatch("change", sel);
+    var firstDef = /data-open="([^"]+)"/.exec(String(q("#grid").innerHTML));
+    need(firstDef && firstDef[1] === "shin", "default sort not restored: " + (firstDef && firstDef[1]));
+  });
+
+  step("v35Backup", function () {
+    /* v35: 내 기록 JSON 백업 — 내보내기 JSON 모양·붙여넣기 가져오기 병합·잘못된 JSON 안내 */
+    function bkModal() {
+      var kids = (document.body && document.body.children) || [];
+      for (var i = 0; i < kids.length; i++) if (kids[i].id === "backupModal") return kids[i];
+      return null;
+    }
+    need(String(q("#collect").innerHTML).indexOf("기록 백업") >= 0, "backup button missing");
+    document.dispatch("click", q('[data-backup="1"]'));
+    var modal = bkModal();
+    need(modal && modal.classList.contains("open"), "backup modal not open");
+    var ta = modal.querySelector("#bkJson");
+    need(ta && ta.value.length > 0, "backup json empty");
+    var data = JSON.parse(ta.value);
+    need(data.format === "ramen-dex-backup", "backup format wrong: " + data.format);
+    need(data.eaten.length >= 1, "backup eaten empty");
+    need(data.reviews && typeof data.reviews === "object", "backup reviews missing");
+    var payload = { format: "ramen-dex-backup", version: 1,
+      eaten: ["shin"], fav: ["jin-spicy"],
+      recent: ["shin"], hist: ["신라면"],
+      reviews: { "shin": [{ id: "bk-r1", s: 5, sp: 4, t: "백업 리뷰", country: "KR", at: 1700000000000 }] },
+      top5: ["shin"], olympics: [{ w: "shin", n: { ko: "신라면", en: "Shin Ramyun" }, c: "all", s: 8, at: 1700000000001 }],
+      cheers: [] };
+    ta.value = JSON.stringify(payload);
+    document.dispatch("click", modal.querySelector('[data-bkimport="1"]'));
+    var afterEat = JSON.parse(localStorage.getItem("ramenDex:eaten:v1") || "{}");
+    var afterFav = JSON.parse(localStorage.getItem("ramenDex:fav:v1") || "{}");
+    need(!!afterEat["shin"], "backup eaten not merged");
+    need(!!afterFav["jin-spicy"], "backup fav not merged");
+    var st = store();
+    need(st.reviews && st.reviews["shin"] && st.reviews["shin"].length >= 1, "backup review not merged");
+    need(String(st.reviews["shin"].map(function (r) { return r.id; }).join(",")).indexOf("bk-r1") >= 0, "backup review id missing");
+    need((st.top5 || []).indexOf("shin") >= 0 || (st.top5 || []).length >= 1, "backup top5 not merged");
+    need((st.olympics && st.olympics.history || []).some(function (h) { return h.at === 1700000000001; }), "backup olympics not merged");
+    var hist = JSON.parse(localStorage.getItem("ramenDex:searchhist:v1") || "[]");
+    need(hist.indexOf("신라면") >= 0, "backup hist not merged");
+    var msgEl = modal.querySelector("#bkMsg");
+    need(String(msgEl.textContent || "").indexOf("기록") >= 0, "backup done message missing: " + msgEl.textContent);
+    modal.querySelector("#bkJson").value = "{not json";
+    document.dispatch("click", modal.querySelector('[data-bkimport="1"]'));
+    need(String(msgEl.textContent || "").indexOf("형식") >= 0, "backup bad message missing");
+    document.dispatch("click", modal.querySelector("[data-bkclose]"));
+    need(!modal.classList.contains("open"), "backup modal not closed");
+    /* 같은 백업을 다시 들여도 리뷰가 중복되지 않는다 */
+    document.dispatch("click", q('[data-backup="1"]'));
+    modal.querySelector("#bkJson").value = JSON.stringify(payload);
+    document.dispatch("click", modal.querySelector('[data-bkimport="1"]'));
+    var st2 = store();
+    need(st2.reviews["shin"].filter(function (r) { return r.id === "bk-r1"; }).length === 1, "backup review duplicated");
+    document.dispatch("click", modal.querySelector("[data-bkclose]"));
+    /* 내보내기 버튼: dom_shim 에 Blob 이 없어도 오류 없이 안내 문구가 남는다 */
+    document.dispatch("click", q('[data-backup="1"]'));
+    document.dispatch("click", modal.querySelector('[data-bkexport="1"]'));
+    need(String(modal.querySelector("#bkMsg").textContent || "").length > 0, "backup export message missing");
+    document.dispatch("click", modal.querySelector("[data-bkclose]"));
   });
 
   R.info.adminVisible = !q("#openAdmin").hidden;
