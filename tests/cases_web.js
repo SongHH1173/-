@@ -871,7 +871,7 @@
     var m = /<button class="bstamp-chip[^"]*done[^"]*" type="button" data-brand="돌"/.exec(c1);
     need(m, "doll stamp not marked done: " + c1.slice(0, 400));
     need(c1.indexOf("2/2 ✓") >= 0, "doll stamp progress missing");
-    need(c1.indexOf("1/33곳 완주") >= 0, "brand completion count wrong");
+    need(c1.indexOf("1/44곳 완주") >= 0, "brand completion count wrong");
     /* 도장 칩을 누르면 그 제조사로 거른다 */
     var stampBtn = q("#collect").querySelector('[data-brand="돌"]');
     need(stampBtn, "doll stamp button missing");
@@ -898,7 +898,7 @@
     document.dispatch("click", q('[data-filter="all"]'));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 455, "v35 catalog total " + total);
+    need(total === 505, "v35 catalog total " + total);
     for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v35 item " + ids[i]);
     need(grid.indexOf("images/ottogi-yeollyeora-cup.jpg") >= 0, "v35 poster not local (yeollyeora)");
     need(grid.indexOf("images/haidilao-majiangfen.jpg") >= 0, "v35 poster not local (haidilao)");
@@ -1027,6 +1027,83 @@
     document.dispatch("click", modal.querySelector('[data-bkexport="1"]'));
     need(String(modal.querySelector("#bkMsg").textContent || "").length > 0, "backup export message missing");
     document.dispatch("click", modal.querySelector("[data-bkclose]"));
+  });
+
+  step("v36Items", function () {
+    /* v36: 신규 50종(국내 30 + 해외 20) · 총 504종(+승인 1=505) · 국가 코드·국기 배지·국가 필터 */
+    var ids = ["nongshim-ramyun", "nongshim-kong-ramyun", "gs25-gonggangchun", "seven-yeolpadak-bigcup",
+      "pulmuone-saengmyeon-hot", "ottogi-naengmobil", "ottogi-jin-jjolmyeon", "samyang-maptaeng-cheongyang-bigcup",
+      "tanggle-garlic-oil-bigcup", "ottogi-gul-jjamppong-bowl", "cu-jjanggu-baebulleo", "ottogi-bbaekjjajang-bag",
+      "samyang-bigcup-samgyetang", "paldo-teumsae-bbalgye-cup", "paldo-sangnamja-garlic-yuk",
+      "nissin-cupnoodle-original", "nissin-chicken-ramen", "nissin-ufo-yakisoba", "sapporo-ichiban-miso",
+      "indomie-rendang", "indomie-ayam-panggang", "mie-sedaap-goreng", "mykuali-white-curry", "mykuali-red-tomyum",
+      "prima-laksa", "prima-curry", "maggi-masala", "mama-shrimp-tomyum", "haohao-tom-chua-cay",
+      "haohao-fried-noodle", "vifon-beef-rice-noodle", "nissin-donbei-kitsune", "marutai-tonkotsu",
+      "tw-weilih-zhajiang", "masterkong-hongshao-beef"];
+    var i;
+    var sb = q("#q"); if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
+    var grid = String(q("#grid").innerHTML);
+    var total = grid.split("data-open=").length - 1;
+    need(total === 505, "v36 catalog total " + total);
+    for (i = 0; i < ids.length; i++) {
+      need(q('[data-open="' + ids[i] + '"]'), "missing v36 item " + ids[i]);
+      need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v36 poster not local: " + ids[i]);
+    }
+    need(grid.split('src="images/').length - 1 >= 503, "v36 local poster count too small");
+    need(grid.indexOf("card-country") >= 0, "country badge missing on cards");
+    need(grid.indexOf("🇰🇷 한국") >= 0, "KR flag label missing");
+    need(grid.indexOf("🇯🇵 일본") >= 0, "JP flag label missing");
+    need(String(q("#distBadge").textContent || "").indexOf("500종 돌파") >= 0, "distBadge not 500");
+    need(String(q("#footNote").textContent || "").indexOf("v36") >= 0, "footNote not v36");
+    need(String(q("#countryChips").innerHTML).indexOf('data-country="JP"') >= 0, "country JP chip missing");
+    need(String(q("#countryChips").innerHTML).indexOf('data-country="KR"') >= 0, "country KR chip missing");
+    /* 국가 필터: 일본만 보기 → JP 9종, 신라면 빠짐 */
+    document.dispatch("click", q('[data-country="JP"]'));
+    var jp = String(q("#grid").innerHTML);
+    var jpRows = jp.split("data-open=").length - 1;
+    need(jpRows === 9, "JP country filter rows " + jpRows);
+    need(jp.indexOf('data-open="nissin-ufo-yakisoba"') >= 0, "JP filter lost ufo yakisoba");
+    need(jp.indexOf('data-open="shin"') < 0, "JP filter kept shin");
+    need(q("#filterReset").hidden === false, "country filter not counted in reset");
+    document.dispatch("click", q("#filterReset"));
+    /* 원산 필터: 수입·해외 35종 */
+    document.dispatch("click", q('[data-origin="import"]'));
+    var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
+    need(impRows === 35, "import filter rows " + impRows);
+    document.dispatch("click", q("#filterReset"));
+    /* 상세 시트 국가 배지 + 새 항목 정보 */
+    document.dispatch("click", q('[data-open="nissin-ufo-yakisoba"]'));
+    var h1 = String(q("#sheetInner").innerHTML);
+    need(h1.indexOf("tag-country") >= 0 && h1.indexOf("🇯🇵 일본") >= 0, "sheet country tag missing (JP)");
+    need(h1.indexOf("555") >= 0, "ufo kcal missing");
+    need(h1.indexOf("2,120") >= 0 || h1.indexOf("2120") >= 0, "ufo sodium missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="gs25-gonggangchun"]'));
+    var h2 = String(q("#sheetInner").innerHTML);
+    need(h2.indexOf("945") >= 0 && (h2.indexOf("3,922") >= 0 || h2.indexOf("3922") >= 0), "gonggangchun nutrition missing");
+    need(h2.indexOf("12,300") >= 0 || h2.indexOf("12300") >= 0, "gonggangchun price missing");
+    need(h2.indexOf("2023.11.02") >= 0 || h2.indexOf("2023-11-02") >= 0, "gonggangchun releasedAt missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="indomie-rendang"]'));
+    var h3 = String(q("#sheetInner").innerHTML);
+    need(h3.indexOf("🇮🇩 인도네시아") >= 0, "sheet country tag missing (ID)");
+    need(h3.indexOf("420") >= 0, "rendang kcal missing");
+    document.dispatch("click", q(".d-close"));
+    document.dispatch("click", q('[data-open="pulmuone-saengmyeon-hot"]'));
+    var h4 = String(q("#sheetInner").innerHTML);
+    need((h4.indexOf("1,610") >= 0 || h4.indexOf("1610") >= 0) && h4.indexOf("340") >= 0, "saengmyeon hot nutrition missing");
+    document.dispatch("click", q(".d-close"));
+    /* 영어 모드: 국가 이름·칩이 영어 */
+    document.dispatch("click", q('[data-lang="en"]'));
+    var enChips = String(q("#countryChips").innerHTML);
+    need(enChips.indexOf("🇯🇵 Japan") >= 0, "en JP country label missing");
+    need(enChips.indexOf("🇰🇷 Korea") >= 0, "en KR country label missing");
+    var enGrid = String(q("#grid").innerHTML);
+    need(enGrid.indexOf("🇯🇵 Japan") >= 0, "en card country badge missing");
+    need(enGrid.indexOf("Indomie Mi Goreng Rendang") >= 0, "en indomie name missing");
+    document.dispatch("click", q('[data-lang="ko"]'));
   });
 
   R.info.adminVisible = !q("#openAdmin").hidden;

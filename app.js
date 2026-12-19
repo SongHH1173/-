@@ -1308,7 +1308,7 @@ const RAMEN = [
       ko:["김치 산미가 매운맛 앞에 붙는다","면이 얇아 금방 불지만 빨리 먹으면 쫄깃하다"],
       en:["Kimchi sourness hangs on the heat","Thin noodle — eat fast and it stays springy"]},
     reviews:[
-      {u:"매운맛연구소", s:4, sp:4, t:{ko:"빨계떡보다 시큼한 게 오히려 좋아요.",en:"I actually prefer the sourness over 빨계떡."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"빨계떡보다 시큼한 게 오히려 좋아요.",en:"I actually prefer the sourness over Bbalgyetteok."}},
       {u:"국물파", s:4, sp:4, t:{ko:"김치라면인데 매워요. 밥 말면 딱이에요.",en:"A kimchi ramyun that bites — perfect with rice."}}]
   },
   {
@@ -6273,7 +6273,7 @@ const RAMEN = [
     price:{"bag":null, "cup":1900},
     desc:{ko:"배홍동 비빔면의 큰사발. 홍고추·배·동치미로 만든 매콤달콤한 양념장에 김과 참깨 고명을 올려, 끓는 물 2분이면 완성된다. 116g 500kcal, 나트륨 1,190mg. CU·GS25 1,900원.",
           en:"The big-bowl version of Bae Hong Dong bibim: a sweet-hot sauce of red chili, pear and dongchimi, finished with seaweed and sesame. Two minutes with boiling water. 116 g, 500 kcal, 1,190 mg sodium. ₩1,900 at CU and GS25.",
-          zh:"裴洪洞拌面的大碗版。红辣椒、梨和冬치미（萝卜水辛奇）调成的甜辣酱，加上紫菜与芝麻配料，倒入沸水两分钟即可。116g、500kcal、钠1,190mg。CU、GS25售价1,900韩元。",
+          zh:"裴洪洞拌面的大碗版。红辣椒、梨和萝卜水辛奇调成的甜辣酱，加上紫菜与芝麻配料，倒入沸水两分钟即可。116g、500kcal、钠1,190mg。CU、GS25售价1,900韩元。",
           ja:"ペホンドン ビビン麺の大碗版。赤唐辛子・梨・トンチミで作った甘辛いタレに、海苔とごまをのせ、熱湯2分で完成。116g・500kcal・ナトリウム1,190mg。CU・GS25で1,900ウォン。",
           th:"แพฮงดง บิบิมมยอน ถ้วยใหญ่ ซอสหวานเผ็ดจากพริกแดง แพร์ และทงชีมี โรยสาหร่ายและงา ใช้น้ำเดือด 2 นาที 116 กรัม 500 กิโลแคลอรี โซเดียม 1,190 มก. CU และ GS25 1,900 วอน",
           vi:"Bae Hong Dong bibim bản tô lớn: sốt cay ngọt từ ớt đỏ, lê và dongchimi, rắc rong biển và mè, chỉ cần nước sôi 2 phút. 116 g, 500 kcal, natri 1.190 mg. CU và GS25 1.900 won.",
@@ -6296,7 +6296,7 @@ const RAMEN = [
     price:{"bag":null, "cup":1900},
     desc:{ko:"돼지고기 육수에 들깻가루를 더한 감자탕 국물에 감자·청경채 건더기를 넣은 큰사발면. 전첨·후첨 스프로 나눠 구수함을 살렸다. 92g 410kcal, 나트륨 1,500mg. 편의점 1,900원.",
           en:"A big bowl built on pork-bone gamjatang broth with perilla powder, plus potato and bok choy pieces. Split seasoning sachets keep the roasted, nutty depth. 92 g, 410 kcal, 1,500 mg sodium. ₩1,900 at convenience stores.",
-          zh:"猪骨汤底加入苏子粉的土豆排骨汤（감자탕）大碗面，放入土豆和青江菜配料。前后两包调料保留浓郁的坚果香。92g、410kcal、钠1,500mg。便利店1,900韩元。",
+          zh:"猪骨汤底加入苏子粉的土豆排骨汤（gamjatang）大碗面，放入土豆和青江菜配料。前后两包调料保留浓郁的坚果香。92g、410kcal、钠1,500mg。便利店1,900韩元。",
           ja:"豚骨スープにえごま粉を加えたカムジャタン味の大碗麺。じゃがいもと青梗菜の具入りで、前入れ・後入れスープで香ばしさを残す。92g・410kcal・ナトリウム1,500mg。コンビニで1,900ウォン。",
           th:"บะหมี่ถ้วยใหญ่รสคัมจาทัง น้ำซุปกระดูกหมูผงงาเกาหลี ใส่ผักกาดเขียวและมันฝรั่ง มีซองปรุงแยกหน้า-หลัง 92 กรัม 410 กิโลแคลอรี โซเดียม 1,500 มก. ร้านสะดวกซื้อ 1,900 วอน",
           vi:"Tô lớn vị gamjatang: nước dùng xương heo với bột tía tô, thêm khoai tây và cải thìa. Gói nêm chia trước–sau giữ vị bùi rang. 92 g, 410 kcal, natri 1.500 mg. Cửa hàng tiện lợi 1.900 won.",
@@ -6434,7 +6434,7 @@ const RAMEN = [
     price:{"bag":null, "cup":2400},
     desc:{ko:"하림 더미식 비빔면의 컵 버전. 130g 490kcal, 나트륨 1,260mg. 끓는 물로 익힌 건면에 양념장과 고명을 비벼 먹는다. 더미식 공식몰 2,400원.",
           en:"The cup version of Harim's The Mishik bibim: 130 g, 490 kcal, 1,260 mg sodium. Unfried noodles hydrated with boiling water, then tossed with the sauce and toppings. ₩2,400 at the brand store.",
-          zh:"하림 The美食拌面的杯装版。130g、490kcal、钠1,260mg。非油炸面用沸水泡开后拌入酱料与配料。品牌官方商城2,400韩元。",
+          zh:"Harim The美食拌面的杯装版。130g、490kcal、钠1,260mg。非油炸面用沸水泡开后拌入酱料与配料。品牌官方商城2,400韩元。",
           ja:"ハリム「ザ・ミシク」ビビン麺のカップ版。130g・490kcal・ナトリウム1,260mg。ノンフライ麺を熱湯で戻し、タレと具を和える。公式ストアで2,400ウォン。",
           th:"บะหมี่คลุก The Mishik ของฮาริม ฉบับถ้วย 130 กรัม 490 กิโลแคลอรี โซเดียม 1,260 มก. เส้นไม่ทอดชงน้ำเดือดแล้วคลุกซอสกับเครื่องเคียง ร้านทางการ 2,400 วอน",
           vi:"The Mishik bibim của Harim bản cốc: 130 g, 490 kcal, natri 1.260 mg. Mì không chiên chế nước sôi rồi trộn sốt và topping. Cửa hàng chính hãng 2.400 won.",
@@ -6551,7 +6551,7 @@ const RAMEN = [
     price:{"bag":1495, "cup":null},
     desc:{ko:"CJ제일제당의 매운맛 브랜드 '습'이 라면으로 나온 제품. 진짜 김치를 갈아 넣은 소스에 비비고김치의 32배에 달하는 매운맛을 냈고, 참깨·김 고명을 따로 붙였다. 제조는 나면이 맡았다. 147.2g 580kcal·나트륨 1,600mg. 이마트·SSG닷컴 단독으로 4입 5,980원(봉당 1,495원)에 판매한다.",
           en:"The instant-noodle entry from CJ CheilJedang's hot 'Seup' brand. The sauce uses ground real kimchi and hits roughly 32 times the heat of Bibigo kimchi, with sesame and seaweed toppings on the side; Namyeon manufactures it. 147.2 g, 580 kcal, 1,600 mg sodium. Emart and SSG only, ₩5,980 for four (₩1,495 each).",
-          zh:"CJ第一制糖辣味品牌“습”推出的方便面。酱汁用真泡菜磨制，辣度约为必品阁泡菜的32倍，另附芝麻与紫菜配料，由罗面代工。147.2g、580kcal、钠1,600mg。易买得与SSG独家销售，四包5,980韩元（每包1,495韩元）。",
+          zh:"CJ第一制糖辣味品牌“Seup”推出的方便面。酱汁用真泡菜磨制，辣度约为必品阁泡菜的32倍，另附芝麻与紫菜配料，由罗面代工。147.2g、580kcal、钠1,600mg。易买得与SSG独家销售，四包5,980韩元（每包1,495韩元）。",
           ja:"CJ第一製糖の辛味ブランド「スプ」の即席麺。本物のキムチをすりおろしたソースで、ビビゴキムチの約32倍の辛さ。ごまと海苔のトッピング付きで、製造はナミョン。147.2g・580kcal・ナトリウム1,600mg。イーマートとSSG限定、4袋5,980ウォン（1袋1,495ウォン）。",
           th:"บะหมี่จากแบรนด์เผ็ด 'ซือบ' ของ CJ เชอิลเจดัง ซอสใช้กิมจิจริงบด ความเผ็ดราว 32 เท่าของกิมจิ Bibigo แถมงาและสาหร่าย ผลิตโดยนา-มยอน 147.2 กรัม 580 กิโลแคลอรี โซเดียม 1,600 มก. ขายเฉพาะอีมาร์ทและ SSG 4 ห่อ 5,980 วอน",
           vi:"Mì ăn liền của thương hiệu cay 'Seup' thuộc CJ CheilJedang. Sốt dùng kimchi thật xay, độ cay gấp khoảng 32 lần kimchi Bibigo, kèm mè và rong biển; Namyeon sản xuất. 147,2 g, 580 kcal, natri 1.600 mg. Chỉ bán ở Emart và SSG, 4 gói 5.980 won.",
@@ -6575,7 +6575,7 @@ const RAMEN = [
     releasedAt:"2025-10-21",
     desc:{ko:"콕콕콕 컵라면에 청양고추와 생크림을 얹은 비국물 파스타. 청양고추추출물 0.05%와 생크림분말 10%가 들어가 알싸함과 느끼함이 같이 온다. 100g 450kcal·나트륨 1,000mg. 세븐일레븐 단독 판매로, 2026년 9월 행사 기준 2,200원이다.",
           en:"A no-broth pasta cup from the Kok Kok Kok line, with Cheongyang chili and fresh cream. It carries 0.05% Cheongyang chili extract and 10% cream powder, so a sharp sting arrives with the richness. 100 g, 450 kcal, 1,000 mg sodium. Seven-Eleven only; ₩2,200 as of the September 2026 listing.",
-          zh:"在“콕콕콕”杯面上加入青阳辣椒与鲜奶油的干拌意面。含青阳辣椒提取物0.05%、鲜奶油粉10%，辣与浓一起出现。100g、450kcal、钠1,000mg。7-Eleven独家，2026年9月标价2,200韩元。",
+          zh:"在“Kokkokkok”杯面上加入青阳辣椒与鲜奶油的干拌意面。含青阳辣椒提取物0.05%、鲜奶油粉10%，辣与浓一起出现。100g、450kcal、钠1,000mg。7-Eleven独家，2026年9月标价2,200韩元。",
           ja:"コッコッコッのカップ麺にチョンヤン唐辛子と生クリームを合わせた汁なしパスタ。チョンヤン唐辛子エキス0.05%、生クリームパウダー10%で、ピリ辛とコクが同時に来る。100g・450kcal・ナトリウム1,000mg。セブン-イレブン限定で、2026年9月時点2,200ウォン。",
           th:"พาสต้าถ้วยแบบไม่มีน้ำซุปจากไลน์คกคกคก ใส่พริกชองยางและครีมสด มีสารสกัดพริกชองยาง 0.05% และผงครีม 10% ให้ทั้งความเผ็ดและความมัน 100 กรัม 450 กิโลแคลอรี โซเดียม 1,000 มก. ขายเฉพาะเซเว่นฯ ราคา 2,200 วอน ณ ก.ย. 2026",
           vi:"Mì ý cốc không nước dùng của dòng Kok Kok Kok, thêm ớt Cheongyang và kem tươi. Có 0,05% chiết xuất ớt Cheongyang và 10% bột kem, nên vị cay và béo đến cùng lúc. 100 g, 450 kcal, natri 1.000 mg. Chỉ bán ở Seven-Eleven, 2.200 won (9/2026).",
@@ -6671,7 +6671,7 @@ const RAMEN = [
     releasedAt:"2026-05-22",
     desc:{ko:"쫄면 사리로 만든 2인분 냉면. 쫄면의 굵고 쫄깃한 면에 시원한 육수와 비빔장을 함께 담아, 물냉면과 비빔면 사이에서 고를 수 있다. 1.46kg(523g당 565kcal·나트륨 2,410mg). 2026년 5월 22일 출시, 2개 15,500원(개당 7,750원)부터.",
           en:"A two-serving naengmyeon built on jjolmyeon noodles: thick and springy, with chilled broth and bibim sauce alongside so you can go either way. 1.46 kg (565 kcal and 2,410 mg sodium per 523 g serving). Released 22 May 2026; from ₩15,500 for two (₩7,750 each).",
-          zh:"用筋道粗面（쫄면）制成的双人份冷面。粗而弹的面条配冰凉汤水与拌酱，可在水冷面与拌冷面之间选择。1.46kg（每523g 565kcal、钠2,410mg）。2026年5月22日上市，两包15,500韩元起（每包7,750韩元）。",
+          zh:"用筋道粗面（jjolmyeon）制成的双人份冷面。粗而弹的面条配冰凉汤水与拌酱，可在水冷面与拌冷面之间选择。1.46kg（每523g 565kcal、钠2,410mg）。2026年5月22日上市，两包15,500韩元起（每包7,750韩元）。",
           ja:"チョルミョン麺で作った2人分冷麺。太く弾力のある麺に冷たいスープとビビンタレを添え、水冷麺にもビビン冷麺にもできる。1.46kg（523g当たり565kcal・ナトリウム2,410mg）。2026年5月22日発売、2袋15,500ウォンから（1袋7,750ウォン）。",
           th:"แฮงมยอนสองที่ใช้เส้นจอลมยอนเส้นหนาเหนียว พร้อมน้ำซุปเย็นและซอสคลุก เลือกกินแบบน้ำหรือแบบคลุกก็ได้ 1.46 กก. (523 กรัม 565 กิโลแคลอรี โซเดียม 2,410 มก.) วางขาย 22 พ.ค. 2026 เริ่มสองห่อ 15,500 วอน",
           vi:"Naengmyeon 2 phần dùng sợi jjolmyeon dày và dai, kèm nước dùng lạnh và sốt trộn để chọn kiểu nước hay trộn. 1,46 kg (565 kcal và 2.410 mg natri mỗi 523 g). Ra mắt 22/5/2026, từ 15.500 won cho 2 gói.",
@@ -7001,8 +7001,8 @@ const RAMEN = [
     price:{"bag":null, "cup":1950},
     desc:{ko:"GS25가 먹방 크리에이터 쯔양과 손잡고 2026년 7월 내놓은 큰사발면. 북어 블록과 북어채, 북어엑기스 분말에 무·대파를 더해 시원한 국물을 내고 청양고추 플레이크로 칼칼함을 얹었다. 쯔양의 대식가 이미지를 살려 면 중량을 일반 용기면보다 약 35% 늘렸다. 132g 575kcal·나트륨 1,900mg, GS25 1,950원. 출시 두 달 만에 30만 개가 넘게 팔렸다.",
           en:"A big bowl GS25 made with the mukbang creator Tsuyang, out in July 2026. Pollack blocks, shredded pollack and pollack extract with radish and scallion give a clean broth, and cheongyang chili flakes add the sting. The noodle block runs about 35% heavier than a standard cup to match her big-appetite image. 132 g, 575 kcal, 1,900 mg sodium; ₩1,950 at GS25. More than 300,000 sold in two months.",
-          zh:"GS25与吃播创作者쯔양合作、2026年7月推出的大碗面。明太鱼块、明太鱼丝和明太鱼浓缩粉加萝卜与大葱熬出清爽汤头，再用青阳辣椒碎提辣。为呼应大胃王形象，面量比普通杯面多约35%。132g、575kcal、钠1,900mg，GS25售价1,950韩元，上市两个月售出30万个以上。",
-          ja:"GS25が大食いクリエイターの쯔양（ツヤン）と組んで2026年7月に発売した大判カップ。スケトウダラのブロック・ほぐし身・エキスに大根とネギを合わせた澄んだスープに、チョンヤン唐辛子フレークで辛みを足した。大食いのイメージに合わせて麺量は通常カップより約35%増。132g・575kcal・ナトリウム1,900mg、GS25で1,950ウォン。発売2か月で30万個以上。",
+          zh:"GS25与吃播创作者 Tzuyang 合作、2026年7月推出的大碗面。明太鱼块、明太鱼丝和明太鱼浓缩粉加萝卜与大葱熬出清爽汤头，再用青阳辣椒碎提辣。为呼应大胃王形象，面量比普通杯面多约35%。132g、575kcal、钠1,900mg，GS25售价1,950韩元，上市两个月售出30万个以上。",
+          ja:"GS25が大食いクリエイターのツヤン（Tzuyang）と組んで2026年7月に発売した大判カップ。スケトウダラのブロック・ほぐし身・エキスに大根とネギを合わせた澄んだスープに、チョンヤン唐辛子フレークで辛みを足した。大食いのイメージに合わせて麺量は通常カップより約35%増。132g・575kcal・ナトリウム1,900mg、GS25で1,950ウォン。発売2か月で30万個以上。",
           th:"ถ้วยใหญ่ที่ GS25 ร่วมกับนักกินสายมุกแป้ง ซือยาง ออกเมื่อกรกฎาคม 2026 ปลาพอลแล็คทั้งก้อน เส้น และผงสกัด ผสมหัวไชเท้ากับต้นหอมให้น้ำซุปใส เติมเกล็ดพริกชองยางให้เผ็ด เนื้อเส้นมากกว่าถ้วยปกติราว 35% 132 กรัม 575 กิโลแคลอรี โซเดียม 1,900 มก. GS25 1,950 วอน ขายได้กว่า 300,000 ชิ้นในสองเดือน",
           vi:"Cốc lớn GS25 hợp tác cùng mukbang Tsuyang ra mắt tháng 7/2026. Cá minh thái dạng khối, sợi và bột chiết cùng củ cải, hành lá cho nước dùng trong, thêm vụn ớt cheongyang. Sợi mì nhiều hơn cốc thường khoảng 35%. 132 g, 575 kcal, natri 1.900 mg, GS25 1.950 won. Bán hơn 300.000 cốc trong hai tháng.",
           es:"Vaso grande que GS25 lanzó en julio de 2026 con la creadora de mukbang Tsuyang. Bloques de abadejo, abadejo desmenuzado y extracto con rábano y cebolleta dan un caldo limpio, y los copos de chile cheongyang ponen el picante. El fideo pesa un 35% más que un vaso normal. 132 g, 575 kcal, 1.900 mg de sodio; 1.950 wones en GS25. Más de 300.000 en dos meses."},
@@ -7048,7 +7048,7 @@ const RAMEN = [
     price:{"bag":null, "cup":2000},
     desc:{ko:"부대찌개 1호점으로 알려진 의정부 오뎅식당과 CU가 손잡고 2023년 12월 내놓은 컵라면(제조 오뚜기). 오뎅식당의 부대찌개를 옮겨 햄·소시지 건더기와 진한 사골 국물을 담았다. 105g 456kcal·나트륨 1,750mg, CU 2,000원. 같은 협업으로 부대찌개 덮밥도 함께 나왔다.",
           en:"A cup CU made with Uijeongbu's Odeng Sikdang — the budae-jjigae house known as store number one — in December 2023 (produced by Ottogi). Ham and sausage pieces sit in a deep beef-bone broth. 105 g, 456 kcal, 1,750 mg sodium; ₩2,000 at CU. A budae-jjigae rice bowl came out of the same collaboration.",
-          zh:"CU与被称为部队锅一号店的议政府오뎅식당合作、2023年12月推出的杯面（不倒翁制造）。还原部队锅风味，加入火腿、香肠配料与浓厚牛骨汤。105g、456kcal、钠1,750mg，CU售价2,000韩元。同系列还推出了部队锅盖饭。",
+          zh:"CU与被称为部队锅一号店的议政府 Odeng Sikdang 合作、2023年12月推出的杯面（不倒翁制造）。还原部队锅风味，加入火腿、香肠配料与浓厚牛骨汤。105g、456kcal、钠1,750mg，CU售价2,000韩元。同系列还推出了部队锅盖饭。",
           ja:"部隊チゲ1号店として知られる議政府のオデン食堂とCUが組んで2023年12月に出したカップ麺（オットギ製造）。ハム・ソーセージ具材と濃い牛骨スープ。105g・456kcal・ナトリウム1,750mg、CUで2,000ウォン。同じ企画でプデチゲ丼も出た。",
           th:"ถ้วยที่ CU ร่วมกับร้านพูแดชิเกชื่อดังในอึยจองบู โอเด็งชิกดัง ออกเมื่อธันวาคม 2023 (ผลิตโดยออตโตกิ) แฮมและไส้กรอกในน้ำซุปกระดูกวัวเข้มข้น 105 กรัม 456 กิโลแคลอรี โซเดียม 1,750 มก. CU 2,000 วอน มีข้าวหน้าพูแดชิเกออกมาด้วย",
           vi:"Cốc CU hợp tác với Odeng Sikdang ở Uijeongbu — quán budae jjigae số 1 — ra tháng 12/2023 (Ottogi sản xuất). Thịt nguội và xúc xích trong nước dùng xương bò đậm. 105 g, 456 kcal, natri 1.750 mg, CU 2.000 won. Cùng đợt có cả cơm budae jjigae.",
@@ -7072,7 +7072,7 @@ const RAMEN = [
     price:{"bag":null, "cup":2000},
     desc:{ko:"세븐일레븐의 자체 브랜드 대파라면에 오뚜기 열라면을 접목해 2023년 9월 4일 내놓은 큰컵. 대파 건더기의 시원함에 열라면의 얼큰함을 얹었고, 스코빌은 열라면 오리지널(4,500SHU)보다 높은 5,000SHU다. 105g 475kcal·나트륨 1,700mg, 세븐일레븐 2,000원(온라인 12개 묶음 1,503원/개).",
           en:"7-Eleven grafted Ottogi's Yeol Ramyun onto its own daepa (scallion) cup, released 4 September 2023. The cool scallion garnish meets Yeol's heat, and it runs 5,000 SHU — hotter than the original Yeol Ramyun at 4,500. 105 g, 475 kcal, 1,700 mg sodium; ₩2,000 at 7-Eleven (₩1,503 each in a 12-pack online).",
-          zh:"7-ELEVEN把不倒翁열라면嫁接到自有大葱面，2023年9月4日推出的大杯。大葱配料的清爽配上열라면的辛辣，辣度5,000SHU，高于原版4,500SHU。105g、475kcal、钠1,700mg，7-ELEVEN售价2,000韩元（线上12个装每个1,503韩元）。",
+          zh:"7-ELEVEN把不倒翁 Yeol Ramyun 嫁接到自有大葱面，2023年9月4日推出的大杯。大葱配料的清爽配上 Yeol Ramyun 的辛辣，辣度5,000SHU，高于原版4,500SHU。105g、475kcal、钠1,700mg，7-ELEVEN售价2,000韩元（线上12个装每个1,503韩元）。",
           ja:"セブン-イレブンが自社ブランドのネギラーメンにオットギのヨルラーメンを掛け合わせ、2023年9月4日に発売した大カップ。ネギの清涼感にヨルの辛さ、スコヴィルは本家4,500SHUより高い5,000SHU。105g・475kcal・ナトリウム1,700mg、店頭2,000ウォン（通販12個で1個1,503ウォン）。",
           th:"ถ้วยใหญ่ที่เซเว่น-อีเลฟเว่นนำบะหมี่ต้นหอมของตัวเองมาผสมยอลรามยอนของออตโตกิ ออก 4 กันยายน 2023 ความสดชื่นของต้นหอมเจอความเผ็ดของยอลรามยอน ความเผ็ด 5,000SHU สูงกว่าต้นฉบับ 4,500SHU 105 กรัม 475 กิโลแคลอรี โซเดียม 1,700 มก. 2,000 วอน (ออนไลน์ 12 ถ้วย ตกถ้วยละ 1,503 วอน)",
           vi:"Cốc lớn 7-Eleven ghép Yeol Ramyun của Ottogi vào dòng mì hành lá của mình, ra ngày 4/9/2023. Vị hành tươi mát gặp độ cay Yeol, 5.000 SHU — cao hơn bản gốc 4.500. 105 g, 475 kcal, natri 1.700 mg, 2.000 won (mua 12 cốc online còn 1.503 won/cốc).",
@@ -7950,7 +7950,7 @@ const RAMEN = [
     price:{"bag":null, "cup":4500},
     desc:{ko:"발효 곤약메밀면 50%와 곤약냉면육수 10%로 만든 저칼로리 물냉면 간편식. 면과 육수가 함께 담겨 3초면 바로 먹을 수 있다. 320g 한 그릇에 48kcal·나트륨 1,590mg·식이섬유 10.6g. 투데이헬스케어의 '오늘부터' 브랜드로 4개 18,000원(개당 4,500원)이다.",
           en:"A low-calorie cold-noodle bowl made with 50% fermented konjac buckwheat noodles and 10% konjac cold-broth. Noodles and broth come together, ready in three seconds. One 320 g bowl has 48 kcal, 1,590 mg sodium and 10.6 g fibre. Sold under Today Healthcare's 'Oneulbuto' brand, ₩18,000 for four (₩4,500 each).",
-          zh:"由50%发酵魔芋荞麦面和10%魔芋冷面汤制成的低卡水冷面方便食品。面和汤装在一起，3秒即可食用。每碗320g含48kcal、钠1,590mg、膳食纤维10.6g。Today Healthcare旗下“오늘부터”品牌，4个18,000韩元（每个4,500韩元）。",
+          zh:"由50%发酵魔芋荞麦面和10%魔芋冷面汤制成的低卡水冷面方便食品。面和汤装在一起，3秒即可食用。每碗320g含48kcal、钠1,590mg、膳食纤维10.6g。Today Healthcare旗下“Oneulbuto”品牌，4个18,000韩元（每个4,500韩元）。",
           ja:"発酵こんにゃくそば麺50%とこんにゃく冷麺スープ10%で作った低カロリーの水冷麺。麺とスープが一緒に入り、3秒ですぐ食べられる。320gで48kcal・ナトリウム1,590mg・食物繊維10.6g。トゥデイヘルスケアの「オヌルブト」ブランド、4食18,000ウォン（1食4,500ウォン）。",
           th:"บะหมี่เย็นน้ำซุปแคลอรีต่ำ ทำจากเส้นบักวีตบุกหมัก 50% และน้ำซุปบุก 10% มีทั้งเส้นและน้ำซุปในถ้วยเดียว พร้อมกินใน 3 วินาที 320 กรัม 48 กิโลแคลอรี โซเดียม 1,590 มก. ใยอาหาร 10.6 กรัม แบรนด์ Oneulbuto ของ Today Healthcare 4 ถ้วย 18,000 วอน (ถ้วยละ 4,500 วอน)",
           vi:"Mì lạnh nước dùng ít calo làm từ 50% mì bột kiều mạch nưa lên men và 10% nước dùng nưa. Mì và nước dùng đi kèm, ăn ngay sau 3 giây. Mỗi bát 320 g có 48 kcal, natri 1.590 mg, chất xơ 10,6 g. Thương hiệu Oneulbuto của Today Healthcare, 18.000 won/4 bát (4.500 won/bát).",
@@ -7999,7 +7999,7 @@ const RAMEN = [
           en:"Kidari Foods' Seyimyeon beef rice-noodle bowl. Rice noodles come with a clean, deep beef broth and beef-and-scallion flakes. Just add hot water and wait three minutes. One 175 g bowl has 282 kcal, 1,710 mg sodium and 8 g protein. ₩2,600 at CU and GS25.",
           zh:"Kidari Foods的“Seyimyeon”牛肉米线大杯。米线配清淡浓郁的牛肉汤和牛肉、大葱碎。注入热水3分钟即可，每杯175g含282kcal、钠1,710mg、蛋白质8g。CU·GS25 2,600韩元。",
           ja:"キダリ食品のセイミョン牛肉ライスヌードル大カップ。米麺に淡泊でコクのある牛肉スープ、牛肉とねぎのフレークを合わせた。熱湯を注いで3分。175gで282kcal・ナトリウム1,710mg・たんぱく質8g。CU・GS25 2,600ウォン。",
-          th:"ถ้วยใหญ่บะหมี่ข้าวรสเนื้อวัวของ 키다리식품 Seyimyeon เส้นข้าวพร้อมน้ำซุปเนื้อวัวกลมกล่อม และเนื้อวัวกับต้นหอมแห้ง ใส่น้ำร้อนรอ 3 นาที 175 กรัม 282 กิโลแคลอรี โซเดียม 1,710 มก. โปรตีน 8 กรัม CU·GS25 2,600 วอน",
+          th:"ถ้วยใหญ่บะหมี่ข้าวรสเนื้อวัวของ Kidari Foods Seyimyeon เส้นข้าวพร้อมน้ำซุปเนื้อวัวกลมกล่อม และเนื้อวัวกับต้นหอมแห้ง ใส่น้ำร้อนรอ 3 นาที 175 กรัม 282 กิโลแคลอรี โซเดียม 1,710 มก. โปรตีน 8 กรัม CU·GS25 2,600 วอน",
           vi:"Bát lớn mì gạo thịt bò Seyimyeon của Kidari Foods. Sợi mì gạo cùng nước dùng thịt bò trong, đậm và vụn thịt bò, hành lá. Chỉ cần rót nước sôi chờ 3 phút. Mỗi bát 175 g có 282 kcal, natri 1.710 mg, protein 8 g. 2.600 won tại CU và GS25.",
           es:"Vaso grande de fideos de arroz con ternera de Seyimyeon, de Kidari Foods. Fideos de arroz con un caldo de ternera limpio y profundo y trozos de ternera y cebolleta. Solo añadir agua caliente y esperar tres minutos. Un vaso de 175 g tiene 282 kcal, 1.710 mg de sodio y 8 g de proteína. 2.600 wones en CU y GS25."},
     points:{
@@ -8043,9 +8043,9 @@ const RAMEN = [
     price:{"bag":null, "cup":2600},
     desc:{ko:"세이면 쌀국수의 잔치 쌀국수. 진하고 깔끔한 멸치육수에 쫄깃한 쌀면을 담았다. 176g 한 그릇에 280kcal·나트륨 1,650mg·단백질 8g이다. CU·GS25 2,600원.",
           en:"The janchi-guksu of the Seyimyeon rice-noodle line. Chewy rice noodles in a deep, clean anchovy broth. One 176 g bowl has 280 kcal, 1,650 mg sodium and 8 g protein. ₩2,600 at CU and GS25.",
-          zh:"“Seyimyeon”米线的宴席面（잔치국수）。筋道米线配浓郁清爽的鳀鱼汤。每杯176g含280kcal、钠1,650mg、蛋白质8g。CU·GS25 2,600韩元。",
+          zh:"“Seyimyeon”米线的宴席面（janchi guksu）。筋道米线配浓郁清爽的鳀鱼汤。每杯176g含280kcal、钠1,650mg、蛋白质8g。CU·GS25 2,600韩元。",
           ja:"セイミョン米麺のジャンチククス。コクがありすっきりした煮干しスープに、もちもちの米麺を合わせた。176gで280kcal・ナトリウム1,650mg・たんぱく質8g。CU・GS25 2,600ウォン。",
-          th:"บะหมี่ข้าว형 잔치국수 ของ Seyimyeon เส้นข้าวเหนียวนุ่มในน้ำซุปปลาไส้ตันเข้มข้นกลมกล่อม 176 กรัม 280 กิโลแคลอรี โซเดียม 1,650 มก. โปรตีน 8 กรัม CU·GS25 2,600 วอน",
+          th:"บะหมี่ข้าวแบบจันชีกุกซู ของ Seyimyeon เส้นข้าวเหนียวนุ่มในน้ำซุปปลาไส้ตันเข้มข้นกลมกล่อม 176 กรัม 280 กิโลแคลอรี โซเดียม 1,650 มก. โปรตีน 8 กรัม CU·GS25 2,600 วอน",
           vi:"Món janchi-guksu trong dòng mì gạo Seyimyeon. Sợi mì gạo dai trong nước dùng cá cơm đậm mà thanh. Mỗi bát 176 g có 280 kcal, natri 1.650 mg, protein 8 g. 2.600 won tại CU và GS25.",
           es:"El janchi-guksu de la línea Seyimyeon. Fideos de arroz masticables en un caldo de anchoa profundo y limpio. Un vaso de 176 g tiene 280 kcal, 1.650 mg de sodio y 8 g de proteína. 2.600 wones en CU y GS25."},
     points:{
@@ -8067,9 +8067,9 @@ const RAMEN = [
     price:{"bag":null, "cup":2000},
     desc:{ko:"농심 너구리 시리즈의 국물자작 라면. 사골·멸치 육수에 건조김치 14%와 청경채, 너구리 캐릭터 어묵을 넣어 김치짜글이 맛을 냈다. 물 220ml를 넣고 전자레인지 3분 조리 후 분말스프와 조미유를 비빈다. 107g 480kcal·나트륨 1,100mg. 2,000원.",
           en:"A semi-soupy noodle from Nongshim's Neoguri series. Beef-bone and anchovy broth with 14% dried kimchi, bok choy and Neoguri-shaped fish cakes gives a kimchi-jjaguri taste. Add 220 ml of water, microwave for three minutes, then stir in the powder and seasoned oil. 107 g, 480 kcal, 1,100 mg sodium. ₩2,000.",
-          zh:"农心浣熊系列的半汤面。牛骨与鳀鱼汤底加入14%干泡菜、青江菜和浣熊造型鱼糕，做出泡菜炖菜（짜글이）风味。加220ml水微波炉加热3分钟后，拌入粉包和调味油。107g、480kcal、钠1,100mg。2,000韩元。",
+          zh:"农心浣熊系列的半汤面。牛骨与鳀鱼汤底加入14%干泡菜、青江菜和浣熊造型鱼糕，做出泡菜炖菜（jjaguri）风味。加220ml水微波炉加热3分钟后，拌入粉包和调味油。107g、480kcal、钠1,100mg。2,000韩元。",
           ja:"農心ヌグリシリーズの汁気のあるラーメン。牛骨・煮干しスープに乾燥キムチ14%、チンゲン菜、ヌグリのキャラクターかまぼこを入れ、キムチチゲ風の味にした。水220mlを入れてレンジ3分、粉末スープと香味油を絡める。107g・480kcal・ナトリウム1,100mg。2,000ウォン。",
-          th:"บะหมี่น้ำข้นกึ่งแห้งในซีรีส์ Neoguri ของ농심 น้ำซุปกระดูกวัวและปลาไส้ตันใส่กิมจิแห้ง 14% ผักกวางตุ้ง และลูกชิ้นปลารูปตัว Neoguri ให้รสกิมจิจิกึลี ใส่น้ำ 220 มล. ไมโครเวฟ 3 นาที แล้วคลุกผงปรุงและน้ำมันปรุงรส 107 กรัม 480 กิโลแคลอรี โซเดียม 1,100 มก. 2,000 วอน",
+          th:"บะหมี่น้ำข้นกึ่งแห้งในซีรีส์ Neoguri ของนงชิม น้ำซุปกระดูกวัวและปลาไส้ตันใส่กิมจิแห้ง 14% ผักกวางตุ้ง และลูกชิ้นปลารูปตัว Neoguri ให้รสกิมจิจิกึลี ใส่น้ำ 220 มล. ไมโครเวฟ 3 นาที แล้วคลุกผงปรุงและน้ำมันปรุงรส 107 กรัม 480 กิโลแคลอรี โซเดียม 1,100 มก. 2,000 วอน",
           vi:"Mì nước sền sệt trong dòng Neoguri của Nongshim. Nước dùng xương bò và cá cơm với 14% kimchi khô, cải thìa và chả cá hình Neoguri cho vị kimchi-jjaguri. Cho 220 ml nước, quay lò 3 phút rồi trộn bột nêm và dầu gia vị. 107 g, 480 kcal, natri 1.100 mg. 2.000 won.",
           es:"Fideo semicaldoso de la serie Neoguri de Nongshim. Caldo de hueso de res y anchoa con 14 % de kimchi seco, bok choy y palitos de pescado con forma de Neoguri para un sabor kimchi-jjaguri. Añadir 220 ml de agua, tres minutos de microondas y mezclar el polvo y el aceite sazonado. 107 g, 480 kcal, 1.100 mg de sodio. 2.000 wones."},
     points:{
@@ -8093,7 +8093,7 @@ const RAMEN = [
           en:"One of three Shin Ramyun cups that Nongshim turned into real products from the Netflix animation KPop Demon Hunters — the Zoey version. A limited run from 10 December 2025. Cheddar, tomato, fried onion, paprika and chipotle with smoked beef-patty flavour give it a sweet-spicy ramen-meets-hamburger taste. 65 g, 285 kcal, 1,240 mg sodium. ₩1,300 at convenience stores, ₩1,430 at Nongshim Mall.",
           zh:"农心把奈飞动画《K-Pop：猎魔女团》中出现的拉面变成现实的辛拉面杯3种之一，Zoey（乔伊）版。2025年12月10日限定上市。车达芝士、番茄、炒洋葱、彩椒和奇波雷辣椒加上烟熏牛肉饼风味，做出辛辣微甜的拉面汉堡味。65g、285kcal、钠1,240mg。便利店1,300韩元，农心商城1,430韩元。",
           ja:"農心がNetflixアニメ『K-POP：デーモンハンターズ』に出てくるラーメンを現実にした辛ラーメンカップ3種のひとつ、ジョイ版。2025年12月10日に限定発売された。チェダーチーズ、トマト、炒め玉ねぎ、パプリカ、チポトレに燻製ビーフパティの風味を加え、ラーメンとハンバーガーを合わせた甘辛い味に仕上げた。65g・285kcal・ナトリウム1,240mg。コンビニ1,300ウォン、農心モール1,430ウォン。",
-          th:"หนึ่งในสามถ้วยชินรามยอนที่ 농심ทำออกมาจริงจากอนิเมชัน KPop Demon Hunters บน Netflix — เวอร์ชัน Zoey เปิดตัวแบบจำกัดวันที่ 10 ธันวาคม 2025 ชีสเชดดาร์ มะเขือเทศ หัวหอมผัด พริกหวาน และชิพพ็อตเล่ ผสมกลิ่นเนื้อเบอร์เกอร์รมควัน ให้รสเผ็ดหวานแบบบะหมี่ผสมแฮมเบอร์เกอร์ 65 กรัม 285 กิโลแคลอรี โซเดียม 1,240 มก. ร้านสะดวกซื้อ 1,300 วอน หนองชิมมอลล์ 1,430 วอน",
+          th:"หนึ่งในสามถ้วยชินรามยอนที่นงชิมทำออกมาจริงจากอนิเมชัน KPop Demon Hunters บน Netflix — เวอร์ชัน Zoey เปิดตัวแบบจำกัดวันที่ 10 ธันวาคม 2025 ชีสเชดดาร์ มะเขือเทศ หัวหอมผัด พริกหวาน และชิพพ็อตเล่ ผสมกลิ่นเนื้อเบอร์เกอร์รมควัน ให้รสเผ็ดหวานแบบบะหมี่ผสมแฮมเบอร์เกอร์ 65 กรัม 285 กิโลแคลอรี โซเดียม 1,240 มก. ร้านสะดวกซื้อ 1,300 วอน หนองชิมมอลล์ 1,430 วอน",
           vi:"Một trong ba cốc Shin Ramyun mà Nongshim biến thành sản phẩm thật từ phim hoạt hình KPop Demon Hunters trên Netflix — phiên bản Zoey. Ra mắt giới hạn ngày 10/12/2025. Phô mai cheddar, cà chua, hành phi, ớt chuông và chipotle cùng hương thịt bò hun khói tạo vị cay ngọt của mì kết hợp hamburger. 65 g, 285 kcal, natri 1.240 mg. Cửa hàng tiện lợi 1.300 won, Nongshim Mall 1.430 won.",
           es:"Uno de los tres vasos Shin Ramyun que Nongshim convirtió en producto real a partir de la animación KPop Demon Hunters de Netflix: la versión de Zoey. Edición limitada lanzada el 10 de diciembre de 2025. Queso cheddar, tomate, cebolla frita, pimentón y chipotle con sabor a filete de res ahumado logran un gusto dulce y picante de fideos con hamburguesa. 65 g, 285 kcal, 1.240 mg de sodio. 1.300 wones en tiendas de conveniencia, 1.430 en Nongshim Mall."},
     points:{
@@ -8117,7 +8117,7 @@ const RAMEN = [
           en:"The Mira version of Nongshim's three KPop Demon Hunters Shin Ramyun cups, a limited run from 10 December 2025. Cheoncho, cheongyang chili and other peppers double the heat of the original Shin Ramyun cup. 65 g, 280 kcal, 1,390 mg sodium. ₩1,300 at convenience stores, ₩1,430 at Nongshim Mall.",
           zh:"《K-Pop：猎魔女团》辛拉面杯3种中的Mira（米拉）版。2025年12月10日限定上市。加入朝天椒、青阳辣椒等多种辣椒，辣度是原版辛拉面杯的2倍。65g、280kcal、钠1,390mg。便利店1,300韩元，农心商城1,430韩元。",
           ja:"『K-POP：デーモンハンターズ』辛ラーメンカップ3種のうちミラ版。2025年12月10日に限定発売された。チョンチョ（空の青唐辛子）やチョンヤン唐辛子など複数の唐辛子風味を加え、通常の辛ラーメンカップの2倍の辛さにした。65g・280kcal・ナトリウム1,390mg。コンビニ1,300ウォン、農心モール1,430ウォン。",
-          th:"เวอร์ชัน Mira ของชินรามยอนคัพ 3 รสจาก KPop Demon Hunters ของ 농심 เปิดตัวแบบจำกัด 10 ธันวาคม 2025 พริก천초와 청양พริกหลากชนิดเพิ่มความเผ็ดเป็นสองเท่าของชินรามยอนคัพปกติ 65 กรัม 280 กิโลแคลอรี โซเดียม 1,390 มก. ร้านสะดวกซื้อ 1,300 วอน หนองชิมมอลล์ 1,430 วอน",
+          th:"เวอร์ชัน Mira ของชินรามยอนคัพ 3 รสจาก KPop Demon Hunters ของนงชิม เปิดตัวแบบจำกัด 10 ธันวาคม 2025 พริกชอนโชกับพริกเชียงยางหลายชนิดเพิ่มความเผ็ดเป็นสองเท่าของชินรามยอนคัพปกติ 65 กรัม 280 กิโลแคลอรี โซเดียม 1,390 มก. ร้านสะดวกซื้อ 1,300 วอน หนองชิมมอลล์ 1,430 วอน",
           vi:"Phiên bản Mira trong ba cốc Shin Ramyun KPop Demon Hunters của Nongshim, ra mắt giới hạn ngày 10/12/2025. Ớt thiên thảo, ớt cheongyang và nhiều loại ớt khác nhân đôi độ cay so với Shin Ramyun cup gốc. 65 g, 280 kcal, natri 1.390 mg. Cửa hàng tiện lợi 1.300 won, Nongshim Mall 1.430 won.",
           es:"La versión de Mira de los tres vasos Shin Ramyun de KPop Demon Hunters de Nongshim, edición limitada del 10 de diciembre de 2025. Chiles cheoncho, cheongyang y otros duplican el picante del Shin Ramyun cup original. 65 g, 280 kcal, 1.390 mg de sodio. 1.300 wones en tiendas de conveniencia, 1.430 en Nongshim Mall."},
     points:{
@@ -8141,7 +8141,7 @@ const RAMEN = [
           en:"Maeptaeng's cheongyang chili and scallion soup noodle in a 65 g small cup: the chili heat meets scallion aroma in a clear broth. 65 g, 275 kcal, 1,190 mg sodium. ₩1,300 at convenience stores and Kurly. It first reached convenience stores in late November 2024 (Newsis).",
           zh:"把青阳辣椒大葱拉面装进65g小杯的版本。青阳辣椒的辣味与大葱香气融合的汤面。65g、275kcal、钠1,190mg。便利店1,300韩元，Kurly 1,300韩元。",
           ja:"メプテン青陽唐辛子ネギラーメンを65gの小カップにした商品。青陽唐辛子の辛さとネギの香りが合わさったスープ麺。65g・275kcal・ナトリウム1,190mg。コンビニ1,300ウォン、Kurly 1,300ウォン。",
-          th:"เมพแทงบะหมี่รสพริก청양ต้นหอมในถ้วยเล็ก 65 กรัม ความเผ็ดของพริก청양ผสานกับกลิ่นต้นหอมในน้ำซุป 65 กรัม 275 กิโลแคลอรี โซเดียม 1,190 มก. ร้านสะดวกซื้อ 1,300 วอน และ Kurly 1,300 วอน",
+          th:"เมพแทงบะหมี่รสพริกเชียงยางต้นหอมในถ้วยเล็ก 65 กรัม ความเผ็ดของพริกเชียงยางผสานกับกลิ่นต้นหอมในน้ำซุป 65 กรัม 275 กิโลแคลอรี โซเดียม 1,190 มก. ร้านสะดวกซื้อ 1,300 วอน และ Kurly 1,300 วอน",
           vi:"Maeptaeng vị ớt cheongyang hành lá trong cốc nhỏ 65 g: vị cay của ớt cheongyang hòa cùng hương hành lá trong nước dùng. 65 g, 275 kcal, natri 1.190 mg. Cửa hàng tiện lợi 1.300 won, Kurly 1.300 won.",
           es:"El fideo de caldo de Maeptaeng con chile cheongyang y cebolleta en un vaso pequeño de 65 g: el picante del chile y el aroma de cebolleta en un caldo claro. 65 g, 275 kcal, 1.190 mg de sodio. 1.300 wones en tiendas de conveniencia y Kurly."},
     points:{
@@ -8165,7 +8165,7 @@ const RAMEN = [
           en:"A 7-Eleven exclusive released on 28 May 2025, made with Eastar Jet and Harim: Japanese Tokushima ramen rebuilt as a Korean cup noodle. Soy-based shoyu ramen meets pork-bone broth, with an egg block and a separate sudachi (green citrus) sachet — a Tokushima speciality — to lift the umami. 111 g, 475 kcal, 1,710 mg sodium. ₩2,200.",
           zh:"7-ELEVEN与易斯达航空、Harim合作，把日本德岛拉面重新做成韩式杯面，于2025年5月28日推出，为7-ELEVEN独家商品。酱油底汤加猪骨浓汤，放入蛋粒，并另附德岛特产青橘酱提鲜。111g、475kcal、钠1,710mg。2,200韩元。",
           ja:"セブンイレブンがイースター航空・ハリムと手を組み、日本の徳島ラーメンを韓国式カップ麺に仕立てて2025年5月28日に出したセブンイレブン限定商品。醤油ベースの豚骨スープに卵ブロックを入れ、徳島名物のすだちソースを別添して旨みを添える。111g・475kcal・ナトリウム1,710mg。2,200ウォン。",
-          th:"สินค้าเฉพาะเซเว่นอีเลฟเว่น เปิดตัว 28 พฤษภาคม 2025 ร่วมกับ Eastar Jet และ Harim นำราเมนโทกูชิมะของญี่ปุ่นมาทำเป็นบะหมี่ถ้วยเกาหลี น้ำซุปโชยุผสมน้ำซุปกระดูกหมู ใส่ก้อนไข่ และซองน้ำส้มซูดาจิ (청귤) พร้อมแยกต่างหากซึ่งเป็นของขึ้นชื่อโทกูชิมะ 111 กรัม 475 กิโลแคลอรี โซเดียม 1,710 มก. 2,200 วอน",
+          th:"สินค้าเฉพาะเซเว่นอีเลฟเว่น เปิดตัว 28 พฤษภาคม 2025 ร่วมกับ Eastar Jet และ Harim นำราเมนโทกูชิมะของญี่ปุ่นมาทำเป็นบะหมี่ถ้วยเกาหลี น้ำซุปโชยุผสมน้ำซุปกระดูกหมู ใส่ก้อนไข่ และซองน้ำส้มซูดาจิ (ส้มเชจู) พร้อมแยกต่างหากซึ่งเป็นของขึ้นชื่อโทกูชิมะ 111 กรัม 475 กิโลแคลอรี โซเดียม 1,710 มก. 2,200 วอน",
           vi:"Sản phẩm độc quyền của 7-Eleven ra ngày 28/5/2025, hợp tác với Eastar Jet và Harim: ramen Tokushima của Nhật được làm lại thành mì cốc kiểu Hàn. Nước dùng shoyu gốc đậu nành kết hợp nước xương heo, có khối trứng và gói nước tắc xanh (sudachi) riêng — đặc sản Tokushima — để tăng vị umami. 111 g, 475 kcal, natri 1.710 mg. 2.200 won.",
           es:"Exclusivo de 7-Eleven lanzado el 28 de mayo de 2025 con Eastar Jet y Harim: el ramen de Tokushima (Japón) rehecho como vaso coreano. Caldo shoyu de soja con caldo de hueso de cerdo, bloque de huevo y un sobre aparte de sudachi (cítrico verde), especialidad de Tokushima, que realza el umami. 111 g, 475 kcal, 1.710 mg de sodio. 2.200 wones."},
     points:{
@@ -8211,7 +8211,7 @@ const RAMEN = [
     price:{"bag":null, "cup":2500},
     desc:{ko:"세븐일레븐이 홍콩 컵라면 1위 브랜드 '돌(DOLL)'의 볶음면 '초면왕'을 2026년 5월 국내에 처음 단독 출시한 수입 컵라면. 칠리소스맛은 매콤한 칠리 소스에 볶음면을 비벼 먹는 제품이다. 120g 485kcal. 세븐일레븐 2,500원.",
           en:"An imported cup noodle: 7-Eleven brought Hong Kong's top cup-noodle brand DOLL and its stir-fried Chomyeonwang to Korea for the first time in May 2026. The chili-sauce version tosses fried noodles in a hot chili sauce. 120 g, 485 kcal. ₩2,500 at 7-Eleven.",
-          zh:"7-ELEVEN于2026年5月首次在韩国独家引进香港杯面第一品牌“DOLL（돌）”的炒面“炒面王”。辣椒酱味是拌着香辣辣椒酱吃的炒面。120g、485kcal。7-ELEVEN 2,500韩元。",
+          zh:"7-ELEVEN于2026年5月首次在韩国独家引进香港杯面第一品牌“DOLL”的炒面“炒面王”。辣椒酱味是拌着香辣辣椒酱吃的炒面。120g、485kcal。7-ELEVEN 2,500韩元。",
           ja:"セブンイレブンが香港のカップ麺1位ブランド「DOLL（ドル）」の炒め麺「炒面王」を2026年5月に韓国へ初上陸させた輸入カップ麺。チリソース味は辛いチリソースで炒め麺を和えて食べる。120g・485kcal。セブンイレブン2,500ウォン。",
           th:"บะหมี่ถ้วยนำเข้า: เซเว่นอีเลฟเว่นนำแบรนด์บะหมี่ถ้วยอันดับหนึ่งของฮ่องกง DOLL และบะหมี่ผัด Chomyeonwang เข้ามาเกาหลีครั้งแรกเมื่อพฤษภาคม 2026 รสซอสชิลีคลุกบะหมี่ผัดกับซอสชิลีเผ็ด 120 กรัม 485 กิโลแคลอรี เซเว่นอีเลฟเว่น 2,500 วอน",
           vi:"Mì cốc nhập khẩu: tháng 5/2026, 7-Eleven lần đầu đưa thương hiệu mì cốc số 1 Hồng Kông DOLL và món mì xào Chomyeonwang về Hàn Quốc. Vị sốt ớt trộn mì xào với sốt ớt cay. 120 g, 485 kcal. 7-Eleven 2.500 won.",
@@ -8235,7 +8235,7 @@ const RAMEN = [
     price:{"bag":null, "cup":2500},
     desc:{ko:"홍콩 '돌(DOLL)' 초면왕 2종 가운데 해산물 굴소스맛. 2026년 5월 세븐일레븐에서 단독으로 처음 선보인 볶음면 컵라면이다. 120g 505kcal. 세븐일레븐 2,500원.",
           en:"The seafood oyster-sauce version of Hong Kong DOLL's Chomyeonwang, one of two flavours that 7-Eleven brought in exclusively in May 2026. A stir-fried cup noodle. 120 g, 505 kcal. ₩2,500 at 7-Eleven.",
-          zh:"香港“DOLL（돌）”炒面王2种中的海鲜蚝油味。2026年5月由7-ELEVEN独家首次推出的炒面杯面。120g、505kcal。7-ELEVEN 2,500韩元。",
+          zh:"香港“DOLL”炒面王2种中的海鲜蚝油味。2026年5月由7-ELEVEN独家首次推出的炒面杯面。120g、505kcal。7-ELEVEN 2,500韩元。",
           ja:"香港「DOLL（ドル）」炒面王2種のうち海鮮オイスターソース味。2026年5月にセブンイレブンで独占初登場した炒め麺カップ麺。120g・505kcal。セブンイレブン2,500ウォン。",
           th:"รสซีฟู้ดน้ำมันหอยของ Chomyeonwang แบรนด์ DOLL ฮ่องกง หนึ่งในสองรสที่เซเว่นอีเลฟเว่นนำเข้ามาแบบเอ็กซ์คลูซีฟครั้งแรกพฤษภาคม 2026 เป็นบะหมี่ถ้วยแบบผัด 120 กรัม 505 กิโลแคลอรี เซเว่นอีเลฟเว่น 2,500 วอน",
           vi:"Vị hải sản sốt dầu hào của Chomyeonwang thuộc thương hiệu DOLL Hồng Kông, một trong hai vị 7-Eleven nhập độc quyền lần đầu tháng 5/2026. Mì cốc xào. 120 g, 505 kcal. 7-Eleven 2.500 won.",
@@ -8259,7 +8259,7 @@ const RAMEN = [
     price:{"bag":null, "cup":4900},
     desc:{ko:"CU가 미정당과 함께 2026년 10월 선보인 냉장 베트남 쌀국수. 고기와 대파 토핑, 소스를 함께 담았고 쌀국수 92%의 쌀국수면을 썼다. 231g 355kcal·단백질 13g. CU 4,900원.",
           en:"A chilled Vietnamese rice-noodle bowl that CU launched with Mijungdang in October 2026. Meat and scallion toppings and sauce come with rice noodles made of 92% rice. 231 g, 355 kcal, 13 g protein. ₩4,900 at CU.",
-          zh:"CU与미정당于2026年10月推出的冷藏越南米线。内含肉片、大葱配料和酱汁，米线面含92%大米。231g、355kcal、蛋白质13g。CU 4,900韩元。",
+          zh:"CU与 Mijungdang 于2026年10月推出的冷藏越南米线。内含肉片、大葱配料和酱汁，米线面含92%大米。231g、355kcal、蛋白质13g。CU 4,900韩元。",
           ja:"CUがミジョンダンと2026年10月に発売した冷蔵ベトナムライスヌードル。肉とネギのトッピング、ソースが付き、ライスヌードル92%の麺を使う。231g・355kcal・たんぱく質13g。CU 4,900ウォン。",
           th:"ก๋วยเตี๋ยวข้าวเวียดนามแช่เย็นที่ CU เปิดตัวกับ Mijungdang ตุลาคม 2026 มาพร้อมเนื้อวัวและต้นหอม และเส้นข้าว 92% 231 กรัม 355 กิโลแคลอรี โปรตีน 13 กรัม CU 4,900 วอน",
           vi:"Bún gạo Việt Nam bảo quản lạnh do CU ra mắt cùng Mijungdang tháng 10/2026. Kèm thịt, hành lá và nước sốt, sợi bún làm từ 92% gạo. 231 g, 355 kcal, protein 13 g. CU 4.900 won.",
@@ -8307,7 +8307,7 @@ const RAMEN = [
     price:{"bag":null, "cup":5000},
     desc:{ko:"중식 프랜차이즈 보배반점이 CU와 협업해 2026년 3월 6일 선보인 짬뽕어묵탕. 깊고 진한 짬뽕 국물에 큼직한 어묵을 담았고, 전자레인지로만 조리한다. 329g. CU 5,000원.",
           en:"Jjamppong fishcake soup made by Chinese restaurant chain Bobae Banjeom with CU, launched on 6 March 2026. A deep, rich jjamppong broth with big pieces of fishcake, cooked only in the microwave. 329 g. ₩5,000 at CU.",
-          zh:"中餐连锁“보배반점”与CU合作于2026年3月6日推出的炒码面鱼糕汤。浓郁深厚的炒码面汤配大块鱼糕，只能用微波炉加热。329g。CU 5,000韩元。",
+          zh:"中餐连锁“Bobae Banjeom”与CU合作于2026年3月6日推出的炒码面鱼糕汤。浓郁深厚的炒码面汤配大块鱼糕，只能用微波炉加热。329g。CU 5,000韩元。",
           ja:"中華料理チェーンのボベバンジョムがCUと組んで2026年3月6日に出したチャンポンおでん。深いチャンポンスープに大きなかまぼこを入れ、電子レンジだけで調理する。329g。CU 5,000ウォン。",
           th:"ซุปจัมปงลูกชิ้นปลาของเครือร้านจีน Bobae Banjeom ร่วมกับ CU เปิดตัว 6 มีนาคม 2026 น้ำซุปจัมปงเข้มข้นพร้อมลูกชิ้นปลาชิ้นใหญ่ ปรุงด้วยไมโครเวฟเท่านั้น 329 กรัม CU 5,000 วอน",
           vi:"Súp jjamppong chả cá của chuỗi nhà hàng Trung Hoa Bobae Banjeom hợp tác với CU, ra mắt 6/3/2026. Nước dùng jjamppong đậm đà với chả cá miếng lớn, chỉ nấu bằng lò vi sóng. 329 g. CU 5.000 won.",
@@ -8543,7 +8543,7 @@ const RAMEN = [
           en:"Cup majiangfen (130 g) from Chinese hotpot chain Haidilao. Glass noodles tossed with a sesame majiang sauce and a chili sauce. 130 g, 531 kcal, 2,940 mg sodium, 9 g protein. ₩2,480 at Lotte Mart, ₩3,200 at Kurly and CU.",
           zh:"中国火锅品牌海底捞推出的杯装麻酱粉（130g）。粉丝拌芝麻麻酱和辣酱。130g、531kcal、钠2,940mg、蛋白质9g。乐天玛特2,480韩元，Kurly、CU 3,200韩元。",
           ja:"中国火鍋ブランド海底撈（ハイディラオ）のカップ麻醤粉（130g）。春雨にごまだれの麻醤ソースと辛いソースをあえて食べる。130g・531kcal・ナトリウム2,940mg・たんぱく質9g。ロッテマート2,480ウォン、Kurly・CU 3,200ウォン。",
-          th:"ม่าจาง펀แบบถ้วย 130 กรัม จากแบรนด์หม้อไฟจีน ไห่ตี่เลา เส้นแก้วคลุกซอสงาม่าจางกับซอสเผ็ด 130 กรัม 531 กิโลแคลอรี โซเดียม 2,940 มก. โปรตีน 9 กรัม โลตัสมาร์ท 2,480 วอน Kurly และ CU 3,200 วอน",
+          th:"หม่าจางเฟินแบบถ้วย 130 กรัม จากแบรนด์หม้อไฟจีน ไห่ตี่เลา เส้นแก้วคลุกซอสม่าจางกับซอสเผ็ด 130 กรัม 531 กิโลแคลอรี โซเดียม 2,940 มก. โปรตีน 9 กรัม โลตัสมาร์ท 2,480 วอน Kurly และ CU 3,200 วอน",
           vi:"Majiangfen dạng cốc (130 g) của chuỗi lẩu Trung Quốc Haidilao. Miến trộn sốt vừng majiang và sốt cay. 130 g, 531 kcal, natri 2.940 mg, đạm 9 g. Lotte Mart 2.480 won, Kurly và CU 3.200 won.",
           es:"Majiangfen en vaso (130 g) de la cadena china de hotpot Haidilao. Fideos de vidrio mezclados con salsa majiang de sésamo y salsa picante. 130 g, 531 kcal, 2.940 mg de sodio, 9 g de proteína. 2.480 wones en Lotte Mart, 3.200 en Kurly y CU."},
     points:{
@@ -8622,6 +8622,1160 @@ const RAMEN = [
       {u:"고소한게좋아", s:5, sp:1, t:{ko:"들기름 향이 진해요. 육수를 부으면 시원하게 먹을 수 있어요.",en:"Rich perilla oil aroma; add the broth for a cool bowl."}},
       {u:"여름라면", s:4, sp:1, t:{ko:"메밀면이 쫄깃해요. 2인분이라 가족이 먹기 좋아요.",en:"Springy buckwheat noodles; good for two."}},
       {u:"가성비헌터", s:4, sp:1, t:{ko:"온라인 9,960원이면 1인분 5,000원이에요. 쿠팡이 가장 싸요.",en:"₩9,960 online is about ₩5,000 a serving; Coupang is cheapest."}}]
+  },
+  {
+    id:"nongshim-ramyun", name:{ko:"농심라면",en:"Nongshim Ramyun"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/nongshim-ramyun.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C8202E",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"농심의 원조 국물라면. 1965년 출시 이후 쇠고기·사골 베이스의 담백하고 구수한 국물과 얇고 부드러운 면으로 꾸준히 팔린다. 124g 534kcal·나트륨 1,791mg. 약 4분 30초 끓인다.",
+          en:"Nongshim's original broth ramyun, on shelves since 1965: a clean, savoury beef-and-bone broth with thin, soft noodles. 124 g, 534 kcal, 1,791 mg sodium. Boil for about 4 min 30 s.",
+          zh:"农心的元祖汤面，1965年上市。牛骨牛肉汤底清淡醇香，面条细软。124g、534kcal、钠1,791mg，煮约4分30秒。",
+          ja:"農心の元祖スープラーメン。1965年発売。牛骨・牛肉ベースのあっさり香ばしいスープと細くやわらかい麺。124g・534kcal・ナトリウム1,791mg。約4分30秒煮る。",
+          th:"บะหมี่น้ำรุ่นดั้งเดิมของนงชิม วางขายตั้งแต่ปี 1965 น้ำซุปเนื้อและกระดูกวัวกลมกล่อม เส้นบางนุ่ม 124 กรัม 534 กิโลแคลอรี โซเดียม 1,791 มก. ต้มประมาณ 4 นาที 30 วินาที",
+          vi:"Mì nước nguyên bản của Nongshim, có mặt từ năm 1965. Nước dùng xương và thịt bò thanh ngọt, sợi mì mảnh mềm. 124 g, 534 kcal, natri 1.791 mg. Nấu khoảng 4 phút 30 giây.",
+          es:"El ramen de caldo original de Nongshim, en el mercado desde 1965. Caldo limpio y sabroso de res y hueso con fideos finos y suaves. 124 g, 534 kcal, 1.791 mg de sodio. Hervir unos 4 min 30 s."},
+    points:{
+      ko:["1965년부터 이어온 농심의 원조 국물라면", "쇠고기·사골 베이스의 담백 구수한 국물", "124g 534kcal·나트륨 1,791mg"],
+      en:["Nongshim's original broth ramyun since 1965", "Clean, savoury beef-and-bone broth", "124 g, 534 kcal, 1,791 mg sodium"]},
+    reviews:[
+      {u:"국물파", s:5, sp:2, t:{ko:"첫 숟갈부터 구수한 쇠고기 맛이에요. 옛날 그대로예요.",en:"Savoury beef from the first spoon — just like it used to be."}},
+      {u:"라면수집가", s:4, sp:2, t:{ko:"맵지 않아서 밥 말아 먹기 좋아요. 계란 넣으면 더 구수해요.",en:"Not spicy, great with rice; an egg makes it richer."}},
+      {u:"야식탐험가", s:4, sp:2, t:{ko:"담백한 국물이 매운 라면 사이에서 쉬어 가기 좋아요.",en:"A light broth that gives your palate a break from spicy ones."}}]
+  },
+  {
+    id:"nongshim-ramyun-big", name:{ko:"농심라면 큰사발면",en:"Nongshim Ramyun Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/nongshim-ramyun-big.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#B81C28",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:2},
+    price:{"bag":null, "cup":1800},
+    desc:{ko:"농심라면의 담백한 쇠고기 국물을 큰사발면으로 담았다. 95g 430kcal·나트륨 1,590mg. CU 1,800원.",
+          en:"The clean beef broth of Nongshim Ramyun in a big bowl. 95 g, 430 kcal, 1,590 mg sodium. ₩1,800 at CU.",
+          zh:"把农心拉面的清淡牛肉汤装进大碗面。95g、430kcal、钠1,590mg。CU 1,800韩元。",
+          ja:"農心ラーメンのあっさり牛肉スープを大碗カップに。95g・430kcal・ナトリウム1,590mg。CU 1,800ウォン。",
+          th:"บะหมี่น้ำเนื้อของนงชิมในถ้วยใหญ่ 95 กรัม 430 กิโลแคลอรี โซเดียม 1,590 มก. CU 1,800 วอน",
+          vi:"Nước dùng thịt bò thanh vị của Nongshim Ramyun trong tô lớn. 95 g, 430 kcal, natri 1.590 mg. CU 1.800 won.",
+          es:"El caldo limpio de res de Nongshim Ramyun en vaso grande. 95 g, 430 kcal, 1.590 mg de sodio. 1.800 wones en CU."},
+    points:{
+      ko:["농심라면의 담백한 쇠고기 국물 그대로", "95g 430kcal·나트륨 1,590mg", "CU 1,800원"],
+      en:["The same clean beef broth as Nongshim Ramyun", "95 g, 430 kcal, 1,590 mg sodium", "₩1,800 at CU"]},
+    reviews:[
+      {u:"국물파", s:4, sp:2, t:{ko:"큰사발이라 양이 넉넉해요. 국물이 구수해요.",en:"Plenty in a big bowl; the broth is savoury."}},
+      {u:"편의점탐험", s:4, sp:2, t:{ko:"매운 게 당길 때 말고 담백하게 먹고 싶을 때 좋아요.",en:"Good when you want something mild instead of spicy."}},
+      {u:"라면수집가", s:4, sp:2, t:{ko:"농심라면 맛 그대로라 익숙해요.",en:"Tastes just like Nongshim Ramyun — familiar comfort."}}]
+  },
+  {
+    id:"nongshim-kong-ramyun", name:{ko:"콩라면",en:"Kong Ramyun (Soybean Ramyun)"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/nongshim-kong-ramyun.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#D9A43C",
+    taste:{heat:2, salt:4, savor:4, nutty:4, sweet:2, body:4, noodle:3, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"1990년대 단종됐던 농심 콩라면이 2025년 다시 나왔다. 사골·된장 베이스 국물에 콩가루 별첨이 들어가 고소함을 더한다. 126g 559kcal·나트륨 1,790mg.",
+          en:"Nongshim's discontinued Kong Ramyun returned in 2025: a beef-bone and doenjang broth with a separate soybean powder sachet for a nutty finish. 126 g, 559 kcal, 1,790 mg sodium.",
+          zh:"1990年代停产的农心黄豆拉面于2025年复活。牛骨与大酱汤底配上单独附送的黄豆粉，更加香浓。126g、559kcal、钠1,790mg。",
+          ja:"1990年代に販売終了した農心のコングラーメンが2025年に復活。牛骨・テンジャンベースのスープに別添のきな粉風味が加わる。126g・559kcal・ナトリウム1,790mg。",
+          th:"คองราเมยอนของนงชิมที่เคยเลิกผลิตในทศวรรษ 1990 กลับมาในปี 2025 น้ำซุปกระดูกวัวและเต้าเจี้ยว พร้อมซองผงถั่วเหลืองแยกให้ความมันหอม 126 กรัม 559 กิโลแคลอรี โซเดียม 1,790 มก.",
+          vi:"Kong Ramyun của Nongshim từng ngừng sản xuất đã trở lại năm 2025. Nước dùng xương bò và tương đậu, kèm gói bột đậu nành riêng cho vị bùi. 126 g, 559 kcal, natri 1.790 mg.",
+          es:"Kong Ramyun de Nongshim, descontinuado en los 90, regresó en 2025: caldo de hueso de res y doenjang con un sobre aparte de harina de soja para un toque tostado. 126 g, 559 kcal, 1.790 mg de sodio."},
+    points:{
+      ko:["1990년대 단종 후 2025년 부활", "사골·된장 국물에 별첨 콩가루", "126g 559kcal·나트륨 1,790mg"],
+      en:["Back in 2025 after being discontinued in the 90s", "Beef-bone and doenjang broth with soybean powder", "126 g, 559 kcal, 1,790 mg sodium"]},
+    reviews:[
+      {u:"향수러", s:5, sp:2, t:{ko:"그 콩라면이 맞아요. 콩가루 넣으면 고소함이 확 살아나요.",en:"It really is that Kong Ramyun; the soybean powder brings the aroma back."}},
+      {u:"고소한게좋아", s:4, sp:2, t:{ko:"맵지 않고 구수해요. 아이랑 나눠 먹기 좋아요.",en:"Not spicy at all, nutty and mild — good for sharing with kids."}},
+      {u:"라면수집가", s:4, sp:2, t:{ko:"국물이 좀 짜서 물을 조금 더 넣었어요.",en:"The broth is a bit salty, so I added extra water."}}]
+  },
+  {
+    id:"gs25-gonggangchun", name:{ko:"공간춘 쟁반짬짜면",en:"Gongganchun Jjam-Jja Myeon"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"stir", formats:["cup"], country:"KR",
+    posterUrl:"images/gs25-gonggangchun.jpg",
+    posterFrom:"GS25 제공 제품컷",
+    releasedAt:"2023-11-02",
+    tone:"#2B2B2B",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":12300},
+    desc:{ko:"GS25가 2023년 11월 2일 내놓은 점보라면 2탄. 군대 PX의 공화춘짜장과 간짬뽕 조합에서 착안해 일반 라면 8개 분량을 한 용기에 담았다. 945g 3,922kcal·나트륨 11,189mg. GS25 12,300원.",
+          en:"GS25's second jumbo ramyun, launched 2 November 2023: the army-PX pairing of Gonghwachun jjajang and Kan Jjamppong in one container worth eight regular packs. 945 g, 3,922 kcal, 11,189 mg sodium. ₩12,300 at GS25.",
+          zh:"GS25于2023年11月2日推出的巨型拉面第二弹。灵感来自军队PX把共和春炸酱面和辣海鲜面混着吃的组合，一盒相当于8包普通拉面。945g、3,922kcal、钠11,189mg。GS25 12,300韩元。",
+          ja:"GS25が2023年11月2日に出したジャンボラーメン第2弾。軍隊PXの共和春ジャジャン麺とカンジャンプン混ぜから着想し、通常8袋分を1容器に。945g・3,922kcal・ナトリウム11,189mg。GS25 12,300ウォン。",
+          th:"บะหมี่จัมโบ้รุ่นที่ 2 ของ GS25 เปิดตัว 2 พ.ย. 2023 แนวคิดจากสูตรผสมจาจังของกงฮวาชุนกับคันจัมปงในโรงอาหารทหาร บรรจุเทียบเท่าบะหมี่ 8 ซอง 945 กรัม 3,922 กิโลแคลอรี โซเดียม 11,189 มก. GS25 12,300 วอน",
+          vi:"Mì khổng lồ thứ hai của GS25, ra mắt 2/11/2023: sự kết hợp mì tương đen Gonghwachun và mì cay Kan Jjamppong kiểu căng tin quân đội, bằng 8 gói thường. 945 g, 3,922 kcal, natri 11.189 mg. GS25 12.300 won.",
+          es:"El segundo ramen gigante de GS25, lanzado el 2 de noviembre de 2023: la mezcla de jjajang Gonghwachun y Kan Jjamppong típica de los comedores militares, equivalente a ocho paquetes. 945 g, 3,922 kcal, 11.189 mg de sodio. 12.300 wones en GS25."},
+    points:{
+      ko:["일반 라면 8개 분량, 945g", "공화춘 짜장+간짬뽕 짬짜면", "GS25 12,300원, 2023-11-02 출시"],
+      en:["Eight packs' worth in one 945 g tub", "Gonghwachun jjajang plus Kan Jjamppong", "₩12,300 at GS25; out 2 Nov 2023"]},
+    reviews:[
+      {u:"먹방구독자", s:4, sp:3, t:{ko:"친구 셋이서 먹어도 배불러요. 짜장이 살짝 더 진해요.",en:"Three of us couldn't finish it; the jjajang comes through a bit stronger."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"한 번은 재미로 먹어볼 만해요. 물 2.2L를 넣어요.",en:"Worth trying once for fun — it takes 2.2 L of water."}},
+      {u:"캠핑요리사", s:4, sp:3, t:{ko:"캠핑에서 나눠 먹기 좋아요. 양이 어마어마해요.",en:"Great to share on a camping trip; the quantity is huge."}}]
+  },
+  {
+    id:"seven-yeolpadak-bigcup", name:{ko:"열파닭볶음면 큰컵",en:"Yeolpa Chicken Stir-Fried Noodles Big Cup"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"stir", formats:["cup"], country:"KR",
+    posterUrl:"images/seven-yeolpadak-bigcup.jpg",
+    posterFrom:"판매처 제품컷",
+    releasedAt:"2024-06",
+    tone:"#D64022",
+    taste:{heat:4, salt:3, savor:4, nutty:2, sweet:3, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":2300},
+    desc:{ko:"세븐일레븐이 오뚜기와 함께 만든 단독 큰컵 볶음면. 열라면의 얼큰함에 닭고기와 대파 풍미를 더해 물을 버리고 비벼 먹는다. 110g 440kcal·나트륨 1,060mg. 2024년 6월 출시, 스코빌 6,000SHU, 세븐일레븐 2,300원.",
+          en:"A 7-Eleven exclusive big-cup stir-fried noodle made with Ottogi: Yeol Ramen's heat with chicken and scallion, drained and tossed. 110 g, 440 kcal, 1,060 mg sodium. Launched June 2024 at 6,000 SHU; ₩2,300 at 7-Eleven.",
+          zh:"7-Eleven与不倒翁合作推出的独家大杯炒面。在火辣面的辛辣上加入鸡肉和葱香，倒水后拌匀食用。110g、440kcal、钠1,060mg。",
+          ja:"セブン-イレブンがオットギと作った独占大カップの炒め麺。ヨルラーメンの辛さに鶏肉とネギの風味を加え、湯切りして和えて食べる。110g・440kcal・ナトリウム1,060mg。",
+          th:"บะหมี่ผัดถ้วยใหญ่ของเซเว่นอีเลฟเว่นที่ทำร่วมกับอตโตกิ ความเผ็ดของยอลราเมยอนผสมรสไก่และต้นหอม ต้องเทน้ำทิ้งแล้วคลุก 110 กรัม 440 กิโลแคลอรี โซเดียม 1,060 มก.",
+          vi:"Mì trộn cốc lớn độc quyền của 7-Eleven làm cùng Ottogi: vị cay của Yeol Ramen kết hợp thịt gà và hành lá, chắt nước rồi trộn. 110 g, 440 kcal, natri 1.060 mg.",
+          es:"Fideos salteados en vaso grande exclusivos de 7-Eleven, hechos con Ottogi: el picante de Yeol Ramen con pollo y cebolleta, se escurre y se mezcla. 110 g, 440 kcal, 1.060 mg de sodio."},
+    points:{
+      ko:["세븐일레븐 단독, 오뚜기 제조", "열라면 얼큰함+닭고기·대파 풍미", "110g 440kcal·나트륨 1,060mg"],
+      en:["7-Eleven exclusive, made by Ottogi", "Yeol heat with chicken and scallion", "110 g, 440 kcal, 1,060 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"열라면 맛에 닭 향이 은근해요. 꽤 매워요.",en:"Yeol Ramen taste with a savoury chicken note; properly spicy."}},
+      {u:"편의점탐험", s:4, sp:4, t:{ko:"국물이 없어서 깔끔해요. 양도 괜찮아요.",en:"No broth, so it is tidy to eat; a decent portion."}},
+      {u:"자취요리사", s:3, sp:4, t:{ko:"대파 향이 더 진했으면 좋겠어요.",en:"I wish the scallion aroma were stronger."}}]
+  },
+  {
+    id:"lottemart-yorihada-sogogi", name:{ko:"요리하다 소고기라면",en:"Yorihada Beef Ramyun"}, brand:{ko:"롯데마트",en:"Lotte Mart"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/lottemart-yorihada-sogogi.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#B23A2A",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"롯데마트 PB '요리하다'와 팔도가 함께 만든 소고기 국물라면. 진한 소고기 육수에 매끈한 면을 맞췄다. 114g 470kcal·나트륨 1,689mg.",
+          en:"Lotte Mart's private brand Yorihada beef-broth ramyun, made with Paldo. Rich beef broth with smooth noodles. 114 g, 470 kcal, 1,689 mg sodium.",
+          zh:"乐天玛特自有品牌“料理吧”与八道合作的牛肉汤面。浓郁牛肉汤配顺滑面条。114g、470kcal、钠1,689mg。",
+          ja:"ロッテマートPB「ヨリハダ」とパルドが作った牛肉スープ麺。濃厚な牛肉だしにのどごしのいい麺。114g・470kcal・ナトリウム1,689mg。",
+          th:"บะหมี่น้ำเนื้อของแบรนด์ Yorihada จากโลตัสมาร์ท ร่วมกับพัลโด น้ำซุปเนื้อเข้มข้น เส้นนุ่มลื่น 114 กรัม 470 กิโลแคลอรี โซเดียม 1,689 มก.",
+          vi:"Mì nước thịt bò nhãn riêng Yorihada của Lotte Mart, làm cùng Paldo. Nước dùng thịt bò đậm đà, sợi mì trơn mềm. 114 g, 470 kcal, natri 1.689 mg.",
+          es:"Ramen de caldo de res de la marca propia Yorihada de Lotte Mart, hecho con Paldo. Caldo intenso con fideos suaves. 114 g, 470 kcal, 1.689 mg de sodio."},
+    points:{
+      ko:["롯데마트 PB 요리하다·팔도 제조", "진한 소고기 국물", "114g 470kcal·나트륨 1,689mg"],
+      en:["Lotte Mart private brand, made by Paldo", "Rich beef broth", "114 g, 470 kcal, 1,689 mg sodium"]},
+    reviews:[
+      {u:"국물파", s:4, sp:2, t:{ko:"국물이 진해요. 값도 착해서 자주 사요.",en:"Deep broth and a fair price — I buy it often."}},
+      {u:"가성비헌터", s:4, sp:2, t:{ko:"마트 PB치고 국물 완성도가 높아요.",en:"Better broth than most store brands."}},
+      {u:"라면수집가", s:3, sp:2, t:{ko:"면이 조금 불어요. 3분 30초만 끓이세요.",en:"The noodles soften fast; boil just 3 min 30 s."}}]
+  },
+  {
+    id:"lottemart-yorihada-bulmat-jjajang", name:{ko:"요리하다 불맛짜장라면",en:"Yorihada Wok-Fired Jjajang Ramyun"}, brand:{ko:"롯데마트",en:"Lotte Mart"},
+    cat:"jjajang", formats:["bag"], country:"KR",
+    posterUrl:"images/lottemart-yorihada-bulmat-jjajang.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#4A2B1A",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:3, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"롯데마트 PB '요리하다'의 불맛 짜장라면. 직화 볶음 향을 살린 달짝지근한 짜장 소스가 특징이다. 110g 460kcal·나트륨 1,180mg.",
+          en:"Lotte Mart's Yorihada jjajang ramyun with a wok-fired aroma. A sweet-savoury black-bean sauce. 110 g, 460 kcal, 1,180 mg sodium.",
+          zh:"乐天玛特自有品牌“料理吧”的火香炸酱面。酱汁带直火炒香，甜中带咸。110g、460kcal、钠1,180mg。",
+          ja:"ロッテマートPB「ヨリハダ」の火香ジャジャン麺。直火炒めの香りを生かした甘めのジャジャンソース。110g・460kcal・ナトリウム1,180mg。",
+          th:"บะหมี่จาจังกลิ่นไฟของ Yorihada จากโลตัสมาร์ท ซอสจาจังหวานเค็มหอมกลิ่นผัดไฟแรง 110 กรัม 460 กิโลแคลอรี โซเดียม 1,180 มก.",
+          vi:"Mì tương đen Yorihada của Lotte Mart với hương rang lửa. Sốt tương đen ngọt mặn, thơm mùi xào chảo. 110 g, 460 kcal, natri 1.180 mg.",
+          es:"Ramen jjajang Yorihada de Lotte Mart con aroma de sartén: salsa de frijol negro dulce y sabrosa. 110 g, 460 kcal, 1.180 mg de sodio."},
+    points:{
+      ko:["직화 볶음 향이 도는 짜장 소스", "롯데마트 PB 요리하다", "110g 460kcal·나트륨 1,180mg"],
+      en:["Wok-fired jjajang sauce", "Lotte Mart private brand", "110 g, 460 kcal, 1,180 mg sodium"]},
+    reviews:[
+      {u:"짬짜면러버", s:4, sp:2, t:{ko:"불맛이 꽤 살아 있어요. 맵지는 않아요.",en:"The wok-fired note is definitely there; not spicy."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"계란 프라이 올리면 맛있어요.",en:"Top it with a fried egg and it shines."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"맛은 무난해요. 물 조금 남기고 비비세요.",en:"Solid if plain; leave a little water before mixing."}}]
+  },
+  {
+    id:"pulmuone-saengmyeon-hot", name:{ko:"생면식감 매운맛",en:"Saengmyeon Sikgam Spicy"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/pulmuone-saengmyeon-hot.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C1272D",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"풀무원의 생면 라인 '생면식감' 매운맛. 쫄깃한 생면에 얼큰한 국물을 맞춘 4입 묶음(383.6g)으로 파는 봉지다. 95.9g 340kcal·나트륨 1,610mg.",
+          en:"The spicy version of Pulmuone's fresh-noodle line Saengmyeon Sikgam: springy fresh noodles in a hot broth, sold in four-packs. 95.9 g, 340 kcal, 1,610 mg sodium.",
+          zh:"圃美多生面系列“生面食感”辣味。筋道生面配香辣汤，4连包装。95.9g、340kcal、钠1,610mg。",
+          ja:"プルムウォンの生麺ライン「センメンシッカム」辛口。もちもちの生麺にピリ辛スープを合わせた4個入り。95.9g・340kcal・ナトリウム1,610mg。",
+          th:"เวอร์ชันเผ็ดของ línea เส้นสด Saengmyeon Sikgam จาก Pulmuone เส้นสดเหนียวนุ่มในน้ำซุปเผ็ดร้อน แพ็ก 4 ที่ 95.9 กรัม 340 กิโลแคลอรี โซเดียม 1,610 มก.",
+          vi:"Phiên bản cay của dòng mì tươi Saengmyeon Sikgam của Pulmuone: mì tươi dai trong nước dùng cay, lốc 4 gói. 95,9 g, 340 kcal, natri 1.610 mg.",
+          es:"La versión picante de la línea de fideos frescos Saengmyeon Sikgam de Pulmuone: fideos frescos elásticos en caldo picante, paquete de cuatro. 95,9 g, 340 kcal, 1.610 mg de sodio."},
+    points:{
+      ko:["풀무원 생면식감 매운맛", "쫄깃한 생면에 얼큰한 국물", "1봉 95.9g 340kcal·나트륨 1,610mg"],
+      en:["Pulmuone's fresh-noodle line, spicy", "Springy fresh noodles in a hot broth", "1 pack: 95.9 g, 340 kcal, 1,610 mg sodium"]},
+    reviews:[
+      {u:"생면파", s:5, sp:4, t:{ko:"면이 진짜 쫄깃해요. 냉장 생면이라 다르네요.",en:"The noodles really are springy — fresh noodles make the difference."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"국물이 칼칼해요. 채소를 넣으면 더 좋아요.",en:"The broth has real bite; add vegetables for a better bowl."}},
+      {u:"자취요리사", s:4, sp:4, t:{ko:"2인분이라 둘이 먹기 딱 좋아요.",en:"Two servings — perfect for a pair."}}]
+  },
+  {
+    id:"pulmuone-saengmyeon-mild", name:{ko:"생면식감 순한맛",en:"Saengmyeon Sikgam Mild"}, brand:{ko:"풀무원",en:"Pulmuone"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/pulmuone-saengmyeon-mild.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#E0A030",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:4, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"풀무원 생면식감의 순한맛. 부드러운 생면과 담백한 국물로 매운맛을 줄인 4입 묶음(383.6g)으로 파는 봉지다. 97.4g 350kcal·나트륨 1,780mg.",
+          en:"The mild version of Pulmuone's Saengmyeon Sikgam: soft fresh noodles in a gentle broth, sold in four-packs. 97.4 g, 350 kcal, 1,780 mg sodium.",
+          zh:"圃美多生面食感的温和口味。柔软生面配清淡汤，降低辣度的4连包装。97.4g、350kcal、钠1,780mg。",
+          ja:"プルムウォン生麺ライン「センメンシッカム」のマイルド味。やわらかい生麺とあっさりスープの4個入り。97.4g・350kcal・ナトリウム1,780mg。",
+          th:"เวอร์ชันอ่อนของ Saengmyeon Sikgam จาก Pulmuone เส้นสดนุ่มในน้ำซุปรสอ่อน แพ็ก 4 ที่ 97.4 กรัม 350 กิโลแคลอรี โซเดียม 1,780 มก.",
+          vi:"Phiên bản nhẹ của Saengmyeon Sikgam của Pulmuone: mì tươi mềm trong nước dùng thanh, lốc 4 gói. 97,4 g, 350 kcal, natri 1.780 mg.",
+          es:"La versión suave de Saengmyeon Sikgam de Pulmuone: fideos frescos tiernos en caldo delicado, paquete de cuatro. 97,4 g, 350 kcal, 1.780 mg de sodio."},
+    points:{
+      ko:["풀무원 생면식감 순한맛", "부드러운 생면과 담백한 국물", "1봉 97.4g 350kcal·나트륨 1,780mg"],
+      en:["Pulmuone's fresh-noodle line, mild", "Soft fresh noodles in a light broth", "1 pack: 97.4 g, 350 kcal, 1,780 mg sodium"]},
+    reviews:[
+      {u:"생면파", s:4, sp:2, t:{ko:"국물이 담백해요. 아이도 잘 먹어요.",en:"Gentle broth — kids eat it happily."}},
+      {u:"국물파", s:4, sp:2, t:{ko:"매운 게 부담스러울 때 좋아요.",en:"Good when spicy is too much."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"생면이라 면발이 살아 있어요.",en:"The fresh noodles have a lovely texture."}}]
+  },
+  {
+    id:"ottogi-naengmobil", name:{ko:"냉모밀",en:"Cold Soba (Naengmyeon-style)"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/ottogi-naengmobil.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#4B7A4A",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:2, body:3, noodle:4, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"오뚜기의 여름철 냉모밀. 메밀 향이 도는 면을 시원한 가쓰오 국물에 말아 먹는다. 127g 490kcal·나트륨 1,120mg.",
+          en:"Ottogi's cold soba for summer: buckwheat-scented noodles in a chilled bonito broth. 127 g, 490 kcal, 1,120 mg sodium.",
+          zh:"不倒翁的夏日冷荞麦面。荞麦香气的面条泡在冰凉鲣鱼汤里吃。127g、490kcal、钠1,120mg。",
+          ja:"オットギの夏向け冷やしそば。そばの香りがする麺を冷たいかつおだしでいただく。127g・490kcal・ナトリウム1,120mg。",
+          th:"โซบะเย็นสำหรับหน้าร้อนของอตโตกิ เส้นหอมบักวีตในน้ำซุปปลาโอ chilled 127 กรัม 490 กิโลแคลอรี โซเดียม 1,120 มก.",
+          vi:"Soba lạnh mùa hè của Ottogi: sợi mì thơm kiều mạch trong nước dùng cá bào ướp lạnh. 127 g, 490 kcal, natri 1.120 mg.",
+          es:"Soba frío de verano de Ottogi: fideos con aroma a trigo sarraceno en caldo frío de bonito. 127 g, 490 kcal, 1.120 mg de sodio."},
+    points:{
+      ko:["여름철 냉모밀, 오뚜기", "메밀 향 도는 면과 시원한 가쓰오 국물", "127g 490kcal·나트륨 1,120mg"],
+      en:["Ottogi's summer cold soba", "Buckwheat-scented noodles, chilled bonito broth", "127 g, 490 kcal, 1,120 mg sodium"]},
+    reviews:[
+      {u:"여름이좋아", s:4, sp:1, t:{ko:"국물이 시원해요. 얼음 넣으면 더 좋아요.",en:"Refreshing broth; ice cubes make it even better."}},
+      {u:"냉면러버", s:4, sp:1, t:{ko:"면이 쫄깃해요. 겨자 조금 넣으면 향이 좋아요.",en:"Chewy noodles; a dab of mustard lifts it."}},
+      {u:"라면수집가", s:3, sp:1, t:{ko:"국물 양이 좀 적어요.",en:"I wish there were a bit more broth."}}]
+  },
+  {
+    id:"ottogi-pat-kalguksu", name:{ko:"팥칼국수",en:"Red Bean Kalguksu"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/ottogi-pat-kalguksu.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#8B3A3A",
+    taste:{heat:1, salt:3, savor:4, nutty:4, sweet:3, body:4, noodle:3, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"오뚜기의 겨울 별미 팥칼국수. 달큰한 단팥 육수에 칼국수 면을 넣어 끓이는 봉지 라면이다. 120g 485kcal·나트륨 1,310mg.",
+          en:"Ottogi's winter treat: kalguksu noodles simmered in a sweet red-bean broth. 120 g, 485 kcal, 1,310 mg sodium.",
+          zh:"不倒翁的冬日美味红豆刀削面。在微甜的红豆汤里煮刀削面。120g、485kcal、钠1,310mg。",
+          ja:"オットギの冬の味わい小豆カルグクス。甘めの小豆スープにカルグクス麺を煮込む。120g・485kcal・ナトリウム1,310mg。",
+          th:"คัลกุกซูถั่วแดงสำหรับหน้าหนาวของอตโตกิ เส้นคัลกุกซูต้มในน้ำซุปถั่วแดงหวานมัน 120 กรัม 485 กิโลแคลอรี โซเดียม 1,310 มก.",
+          vi:"Kalguksu đậu đỏ mùa đông của Ottogi: sợi mì kalguksu nấu trong nước dùng đậu đỏ ngọt bùi. 120 g, 485 kcal, natri 1.310 mg.",
+          es:"El plato invernal de Ottogi: fideos kalguksu cocidos en caldo dulce de frijol rojo. 120 g, 485 kcal, 1.310 mg de sodio."},
+    points:{
+      ko:["달큰한 단팥 육수에 칼국수 면", "오뚜기의 겨울 별미", "120g 485kcal·나트륨 1,310mg"],
+      en:["Kalguksu noodles in sweet red-bean broth", "Ottogi's winter special", "120 g, 485 kcal, 1,310 mg sodium"]},
+    reviews:[
+      {u:"겨울간식", s:4, sp:1, t:{ko:"단팥 죽 같은데 면이 들어가 있어요. 신기하고 맛있어요.",en:"Like sweet red-bean porridge with noodles — unusual and tasty."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"따뜻하게 먹으면 속이 편해요.",en:"Warm and soothing."}},
+      {u:"라면수집가", s:3, sp:1, t:{ko:"호불호 갈릴 맛이에요. 저는 좋아요.",en:"A love-it-or-not taste; I like it."}}]
+  },
+  {
+    id:"ottogi-yeol-tempura-udon", name:{ko:"열튀김우동",en:"Yeol Tempura Udon"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/ottogi-yeol-tempura-udon.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#D1522B",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"오뚜기 튀김우동에 열라면의 얼큰함을 더한 '열튀김우동'. 바삭한 튀김 건더기와 칼칼한 우동 국물이 어울리고, 전자레인지 3분 조리를 권장한다. 100g 440kcal·나트륨 1,660mg.",
+          en:"Ottogi's tempura udon with Yeol Ramen heat: crisp tempura flakes in a punchy udon broth; three minutes in the microwave is recommended. 100 g, 440 kcal, 1,660 mg sodium.",
+          zh:"在油炸天妇罗乌冬中加入火辣面的辛辣，就是“火辣天妇罗乌冬”。酥脆天妇罗配微辣乌冬汤。100g、440kcal、钠1,660mg。",
+          ja:"オットギの天ぷらうどんにヨルラーメンの辛さを加えた「ヨル天ぷらうどん」。サクサクの天ぷらとかすかな辛さのうどんスープ。100g・440kcal・ナトリウム1,660mg。",
+          th:"อุด้งเทมปุระของอตโตกิผสมความเผ็ดของยอลราเมยอน เทมปุระกรอบในน้ำซุปอุด้งเผ็ดเล็กน้อย 100 กรัม 440 กิโลแคลอรี โซเดียม 1,660 มก.",
+          vi:"Udon tempura của Ottogi thêm vị cay Yeol Ramen: tempura giòn trong nước dùng udon hơi cay. 100 g, 440 kcal, natri 1.660 mg.",
+          es:"Udon tempura de Ottogi con el picante de Yeol Ramen: tempura crujiente en caldo de udon con carácter. 100 g, 440 kcal, 1.660 mg de sodio."},
+    points:{
+      ko:["튀김우동+열라면의 얼큰함", "바삭한 튀김 건더기", "100g 440kcal·나트륨 1,660mg"],
+      en:["Tempura udon plus Yeol Ramen heat", "Crisp tempura flakes", "100 g, 440 kcal, 1,660 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"은근히 매워요. 우동 국물이라 부담이 덜해요.",en:"Surprisingly spicy, but softer than a ramyun broth."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"튀김 건더기가 씹히는 맛이 좋아요.",en:"The tempura bits are a nice chew."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"대파 넣으면 딱 좋아요.",en:"Add scallion and it is just right."}}]
+  },
+  {
+    id:"ottogi-jin-jjolmyeon", name:{ko:"진쫄면",en:"Jin Jjolmyeon"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"mix", formats:["bag"], country:"KR",
+    posterUrl:"images/ottogi-jin-jjolmyeon.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C33B2A",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:3, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"오뚜기의 쫄면류 라면 '진쫄면'. 쫄깃하고 굵은 면에 매콤새콤한 양념을 비벼 먹는다. 150g 575kcal·나트륨 1,290mg.",
+          en:"Ottogi's chewy jjolmyeon-style noodle: thick springy noodles tossed in a sweet, sour and spicy sauce. 150 g, 575 kcal, 1,290 mg sodium.",
+          zh:"不倒翁的劲道拌面“真拌面”。粗而弹的面条拌上酸辣甜酱料。150g、575kcal、钠1,290mg。",
+          ja:"オットギのチョルミョン風ラーメン「ジンチョルミョン」。太く弾力のある麺に甘酸っぱ辛いタレを和える。150g・575kcal・ナトリウム1,290mg。",
+          th:"บะหมี่จอลมยอนของอตโตกิ เส้นหนาเหนียวคลุกซอสหวานเปรี้ยวเผ็ด 150 กรัม 575 กิโลแคลอรี โซเดียม 1,290 มก.",
+          vi:"Mì jjolmyeon của Ottogi: sợi mì dày dai trộn sốt chua cay ngọt. 150 g, 575 kcal, natri 1.290 mg.",
+          es:"Fideos estilo jjolmyeon de Ottogi: fideos gruesos y elásticos con salsa dulce, ácida y picante. 150 g, 575 kcal, 1.290 mg de sodio."},
+    points:{
+      ko:["굵고 쫄깃한 쫄면 면발", "매콤새콤 달콤한 양념", "150g 575kcal·나트륨 1,290mg"],
+      en:["Thick, chewy jjolmyeon noodles", "Sweet, sour, spicy sauce", "150 g, 575 kcal, 1,290 mg sodium"]},
+    reviews:[
+      {u:"쫄깃러버", s:4, sp:3, t:{ko:"면이 진짜 쫄깃해요. 양념이 새콤해요.",en:"The noodles are properly chewy; the sauce is tangy."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"매운맛은 중간 정도예요.",en:"Heat sits around the middle."}},
+      {u:"자취요리사", s:4, sp:3, t:{ko:"김가루 얹으면 더 맛있어요.",en:"A sprinkle of seaweed makes it better."}}]
+  },
+  {
+    id:"cupnoodle-kimchi-rice", name:{ko:"컵누들 김치쌀국수",en:"Cup Noodle Kimchi Rice Noodle"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/cupnoodle-kimchi-rice.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#D14B3B",
+    taste:{heat:2, salt:4, savor:4, nutty:1, sweet:2, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"오뚜기 컵누들의 쌀국수 라인 김치맛. 당면으로 만든 가벼운 국물에 김치의 칼칼함을 더했다. 34.8g 120kcal·나트륨 920mg.",
+          en:"The kimchi flavour of Ottogi's Cup Noodle rice-noodle line: a light glass-noodle soup with a kimchi kick. 34.8 g, 120 kcal, 920 mg sodium.",
+          zh:"不倒翁杯面米线系列的泡菜味。粉丝做成的清淡汤底加入泡菜的酸辣。34.8g、120kcal、钠920mg。",
+          ja:"オットギのカップヌードル米麺ラインのキムチ味。春雨で作った軽いスープにキムチの辛みを添えた。34.8g・120kcal・ナトリウム920mg。",
+          th:"เวอร์ชันกิมจิของ линииก๋วยเตี๋ยวข้าวคัพนูดเดิลอตโตกิ ซุปรสเบาเส้นแก้วพร้อมรสกิมจิ 34.8 กรัม 120 กิโลแคลอรี โซเดียม 920 มก.",
+          vi:"Vị kimchi của dòng mì gạo Cup Noodle Ottogi: nước dùng nhẹ với miến và vị kim chi. 34,8 g, 120 kcal, natri 920 mg.",
+          es:"Sabor kimchi de la línea de fideos de arroz Cup Noodle de Ottogi: caldo ligero con fideos de vidrio y toque de kimchi. 34,8 g, 120 kcal, 920 mg de sodio."},
+    points:{
+      ko:["오뚜기 컵누들 쌀국수 김치맛", "당면이라 가볍다, 120kcal", "34.8g 나트륨 920mg"],
+      en:["Cup Noodle rice-noodle line, kimchi flavour", "Light at 120 kcal with glass noodles", "34.8 g, 920 mg sodium"]},
+    reviews:[
+      {u:"다이어트중", s:4, sp:2, t:{ko:"120kcal라 밤에도 부담 없어요.",en:"Only 120 kcal — fine for a late-night bite."}},
+      {u:"국물파", s:4, sp:2, t:{ko:"국물이 칼칼해요. 김치 향도 나요.",en:"Tangy broth with a clear kimchi note."}},
+      {u:"라면수집가", s:3, sp:2, t:{ko:"양이 적어요. 간식으로는 좋아요.",en:"Small portion; good as a snack."}}]
+  },
+  {
+    id:"cupnoodle-eolkeun-rice", name:{ko:"컵누들 얼큰쌀국수",en:"Cup Noodle Spicy Rice Noodle"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/cupnoodle-eolkeun-rice.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C93A2D",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:2, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"오뚜기 컵누들 쌀국수의 얼큰한 버전. 매콤한 국물과 쫄깃한 당면이 특징이다. 37.8g 130kcal·나트륨 1,160mg.",
+          en:"The spicy version of Ottogi's Cup Noodle rice noodle: a hot, tangy broth with springy glass noodles. 37.8 g, 130 kcal, 1,160 mg sodium.",
+          zh:"不倒翁杯面米线的香辣版。汤头辛辣，粉丝弹滑。37.8g、130kcal、钠1,160mg。",
+          ja:"オットギのカップヌードル米麺の辛口版。ピリ辛のスープともちもちの春雨。37.8g・130kcal・ナトリウム1,160mg。",
+          th:"เวอร์ชันเผ็ดของก๋วยเตี๋ยวข้าวคัพนูดเดิลอตโตกิ น้ำซุปเผ็ดร้อนกับเส้นแก้วหนึบ 37.8 กรัม 130 กิโลแคลอรี โซเดียม 1,160 มก.",
+          vi:"Phiên bản cay của mì gạo Cup Noodle Ottogi: nước dùng cay với miến dai. 37,8 g, 130 kcal, natri 1.160 mg.",
+          es:"La versión picante de los fideos de arroz Cup Noodle de Ottogi: caldo caliente y ácido con fideos de vidrio elásticos. 37,8 g, 130 kcal, 1.160 mg de sodio."},
+    points:{
+      ko:["오뚜기 컵누들 얼큰쌀국수", "매콤한 국물과 쫄깃한 당면", "37.8g 130kcal·나트륨 1,160mg"],
+      en:["Cup Noodle rice-noodle line, spicy", "Hot broth with springy glass noodles", "37.8 g, 130 kcal, 1,160 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"당면이라 씹는 맛이 좋아요.",en:"The glass noodles have a nice chew."}},
+      {u:"다이어트중", s:4, sp:3, t:{ko:"130kcal인데 매운맛이 확 살아 있어요.",en:"Only 130 kcal yet the heat is real."}},
+      {u:"국물파", s:3, sp:3, t:{ko:"국물이 조금 짜요. 물을 더 넣어요.",en:"A touch salty; I add extra water."}}]
+  },
+  {
+    id:"samyang-maptaeng-cheongyang-bigcup", name:{ko:"맵탱 큰컵 청양고추대파라면",en:"Maeptaeng Cheongyang Chili & Scallion Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-maptaeng-cheongyang-bigcup.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#B21E28",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":1800},
+    desc:{ko:"삼양 맵탱 청양고추대파라면의 큰컵. 청양고추의 화끈한 매운맛과 대파의 향긋함이 국물에 배어 있다. 110g 465kcal·나트륨 1,780mg. CU·GS25·이마트24 1,800원.",
+          en:"The big cup of Samyang's Maeptaeng cheongyang chili and scallion ramyun: cheongyang chili heat with a fresh scallion aroma in the broth. 110 g, 465 kcal, 1,780 mg sodium. ₩1,800 at CU, GS25 and Emart24.",
+          zh:"三养辣汤青阳辣椒大葱面的超大杯。青阳辣椒的猛烈辣味与大葱清香渗入汤中。110g、465kcal、钠1,780mg。CU、GS25、易买得24 1,800韩元。",
+          ja:"サムヤン「メプテン青陽唐辛子ネギラーメン」の大カップ。青唐辛子の激しい辛さとネギの香りがスープに広がる。110g・465kcal・ナトリウム1,780mg。CU・GS25・イーマート24 1,800ウォン。",
+          th:"ถ้วยใหญ่ของแมพแทงพริกเชียงยางต้นหอมของซัมยาง ความเผ็ดแรงของพริกเชียงยางกับกลิ่นต้นหอมหอมสดชื่น 110 กรัม 465 กิโลแคลอรี โซเดียม 1,780 มก. CU, GS25 และอีมาร์ท24 1,800 วอน",
+          vi:"Cốc lớn của Maeptaeng ớt cheongyang hành lá Samyang: vị cay mạnh của ớt cheongyang với hương hành lá tươi trong nước dùng. 110 g, 465 kcal, natri 1.780 mg. CU, GS25 và Emart24 1.800 won.",
+          es:"El vaso grande del Maeptaeng Samyang con chile cheongyang y cebolleta: picante intenso con aroma fresco de cebolleta. 110 g, 465 kcal, 1.780 mg de sodio. 1.800 wones en CU, GS25 y Emart24."},
+    points:{
+      ko:["맵탱 청양고추대파라면 큰컵", "청양고추 화끈한 매운맛+대파 향", "110g 465kcal·나트륨 1,780mg, 1,800원"],
+      en:["Big cup of the Maeptaeng chili-scallion line", "Hot cheongyang chili with scallion aroma", "110 g, 465 kcal, 1,780 mg sodium; ₩1,800"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"청양고추 매운맛이 시원하게 올라와요.",en:"The cheongyang heat lifts cleanly."}},
+      {u:"편의점탐험", s:4, sp:4, t:{ko:"대파 향이 진해서 좋아요.",en:"Strong scallion aroma — I like it."}},
+      {u:"자취요리사", s:4, sp:4, t:{ko:"국물이 깔끔하게 매워요.",en:"A clean, sharp heat."}}]
+  },
+  {
+    id:"tanggle-garlic-oil-bigcup", name:{ko:"큰컵 탱글 갈릭오일 파스타",en:"Tanggle Garlic Oil Pasta Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"], country:"KR",
+    posterUrl:"images/tanggle-garlic-oil-bigcup.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C9A227",
+    taste:{heat:2, salt:3, savor:4, nutty:4, sweet:2, body:3, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양 탱글 프로틴 파스타의 큰컵 갈릭오일. 파스타 면을 물을 버리고 마늘오일 소스에 비벼 먹는다. 100g 379kcal·나트륨 959mg.",
+          en:"The big cup of Samyang Tanggle protein pasta in garlic oil: pasta-style noodles drained and tossed in garlicky oil. 100 g, 379 kcal, 959 mg sodium.",
+          zh:"三养弹力蛋白意面的超大杯蒜香橄榄油味。倒掉水后把意面拌上蒜油酱。100g、379kcal、钠959mg。",
+          ja:"サムヤン「タングル プロテインパスタ」大カップのガーリックオイル。湯切りしたパスタ麺にガーリックオイルソースを和える。100g・379kcal・ナトリウム959mg。",
+          th:"ถ้วยใหญ่ของ Tanggle โปรตีนพาสต้า รสน้ำมันกระเทียมของซัมยาง เส้นพาสต้าเทน้ำทิ้งแล้วคลุกซอสน้ำมันกระเทียม 100 กรัม 379 กิโลแคลอรี โซเดียม 959 มก.",
+          vi:"Cốc lớn của mì protein Tanggle Samyang vị dầu tỏi: mì kiểu pasta chắt nước rồi trộn sốt dầu tỏi. 100 g, 379 kcal, natri 959 mg.",
+          es:"El vaso grande de la pasta proteica Tanggle de Samyang al aceite de ajo: fideos tipo pasta escurridos y mezclados con aceite de ajo. 100 g, 379 kcal, 959 mg de sodio."},
+    points:{
+      ko:["탱글 프로틴 파스타 큰컵 갈릭오일", "고소한 마늘오일 소스", "100g 379kcal·나트륨 959mg"],
+      en:["Tanggle protein pasta big cup, garlic oil", "Savoury garlic-oil sauce", "100 g, 379 kcal, 959 mg sodium"]},
+    reviews:[
+      {u:"마늘러버", s:4, sp:2, t:{ko:"마늘 향이 진해요. 면이 쫄깃해요.",en:"Strong garlic aroma; the noodles are chewy."}},
+      {u:"다이어트중", s:4, sp:2, t:{ko:"379kcal라 부담이 적어요.",en:"At 379 kcal it feels light."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"물 조금 남기고 비비면 소스가 잘 묻어요.",en:"Leave a splash of water before mixing for better coating."}}]
+  },
+  {
+    id:"tanggle-mushroom-cream-bigcup", name:{ko:"큰컵 탱글 머쉬룸크림 파스타",en:"Tanggle Mushroom Cream Pasta Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["cup"], country:"KR",
+    posterUrl:"images/tanggle-mushroom-cream-bigcup.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#8C7A5B",
+    taste:{heat:1, salt:3, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양 탱글 프로틴 파스타의 큰컵 머쉬룸크림. 버섯 향이 도는 부드러운 크림 소스에 파스타 면을 비벼 먹는다. 105g 370kcal·나트륨 861mg.",
+          en:"The big cup of Samyang Tanggle protein pasta in mushroom cream: soft mushroom-scented cream sauce over pasta-style noodles. 105 g, 370 kcal, 861 mg sodium.",
+          zh:"三养弹力蛋白意面的超大杯蘑菇奶油味。浓郁蘑菇香气的柔滑奶油酱拌意面。105g、370kcal、钠861mg。",
+          ja:"サムヤン「タングル プロテインパスタ」大カップのマッシュルームクリーム。きのこの香るまろやかクリームソースをパスタ麺に和える。105g・370kcal・ナトリウム861mg。",
+          th:"ถ้วยใหญ่ของ Tanggle โปรตีนพาสต้า รสครีมเห็ดของซัมยาง ซอสครีมเห็ดนุ่มละมุนคลุกเส้นพาสต้า 105 กรัม 370 กิโลแคลอรี โซเดียม 861 มก.",
+          vi:"Cốc lớn của mì protein Tanggle Samyang vị kem nấm: sốt kem mềm thơm nấm trộn mì kiểu pasta. 105 g, 370 kcal, natri 861 mg.",
+          es:"El vaso grande de la pasta proteica Tanggle de Samyang a la crema de champiñones: salsa cremosa con aroma a setas sobre fideos tipo pasta. 105 g, 370 kcal, 861 mg de sodio."},
+    points:{
+      ko:["탱글 프로틴 파스타 큰컵 머쉬룸크림", "버섯 향 도는 부드러운 크림 소스", "105g 370kcal·나트륨 861mg"],
+      en:["Tanggle protein pasta big cup, mushroom cream", "Soft cream sauce with mushroom aroma", "105 g, 370 kcal, 861 mg sodium"]},
+    reviews:[
+      {u:"크림파스타", s:4, sp:2, t:{ko:"크림이 꽤 진해요. 버섯 향도 나요.",en:"The cream is rich and the mushroom comes through."}},
+      {u:"다이어트중", s:4, sp:2, t:{ko:"370kcal인데 만족스러워요.",en:"Satisfying for 370 kcal."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"매운 게 싫을 때 좋아요.",en:"Good when you do not want spice."}}]
+  },
+  {
+    id:"ottogi-gul-jin-jjamppong-bowl", name:{ko:"굴진짬뽕 용기",en:"Gul Jin Jjamppong Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/ottogi-gul-jin-jjamppong-bowl.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C0392B",
+    taste:{heat:4, salt:4, savor:5, nutty:1, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"오뚜기 굴진짬뽕의 용기면. 굴의 감칠맛과 얼큰한 짬뽕 국물을 담았다. 110g 455kcal·나트륨 1,340mg.",
+          en:"The cup version of Ottogi's Gul Jin Jjamppong: oyster savour in a hot jjamppong broth. 110 g, 455 kcal, 1,340 mg sodium.",
+          zh:"不倒翁牡蛎真海鲜面的杯装。带着牡蛎鲜味的香辣海鲜汤。110g、455kcal、钠1,340mg。",
+          ja:"オットギ「クルジンジャンプン」のカップ版。カキのうま味とピリ辛のチャンポンスープ。110g・455kcal・ナトリウム1,340mg。",
+          th:"เวอร์ชันถ้วยของ Gul Jin Jjamppong อตโตกิ รสอูมามิหอยนางรมในน้ำซุปจัมปงเผ็ดร้อน 110 กรัม 455 กิโลแคลอรี โซเดียม 1,340 มก.",
+          vi:"Phiên bản cốc của Gul Jin Jjamppong Ottogi: vị umami hàu trong nước dùng jjamppong cay. 110 g, 455 kcal, natri 1.340 mg.",
+          es:"La versión en vaso del Gul Jin Jjamppong de Ottogi: sabor umami de ostra en un caldo jjamppong picante. 110 g, 455 kcal, 1.340 mg de sodio."},
+    points:{
+      ko:["굴진짬뽕 용기면", "굴 감칠맛+얼큰한 짬뽕 국물", "110g 455kcal·나트륨 1,340mg"],
+      en:["Cup version of Gul Jin Jjamppong", "Oyster savour in hot jjamppong broth", "110 g, 455 kcal, 1,340 mg sodium"]},
+    reviews:[
+      {u:"짬뽕파", s:4, sp:4, t:{ko:"굴 맛이 은근히 살아 있어요. 국물이 진해요.",en:"The oyster note is subtle but there; deep broth."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"매운맛이 딱 짬뽕다워요.",en:"The heat is just right for jjamppong."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"면이 괜찮아요. 국물까지 먹었어요.",en:"Good noodles — I finished the broth."}}]
+  },
+  {
+    id:"ottogi-gul-jjamppong-bowl", name:{ko:"굴짬뽕 용기",en:"Gul Jjamppong Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/ottogi-gul-jjamppong-bowl.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#B03A2E",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"오뚜기와 홍콩 이금기가 함께 만든 굴짬뽕의 용기면. 진한 굴소스 감칠맛이 도는 얼큰한 짬뽕 국물이며 전자레인지 2분 조리도 된다. 105g 445kcal·나트륨 1,480mg.",
+          en:"Ottogi's Gul Jjamppong cup, made with Hong Kong's Lee Kum Kee: a hot jjamppong broth with deep oyster-sauce savour (two minutes in the microwave works too). 105 g, 445 kcal, 1,480 mg sodium.",
+          zh:"不倒翁牡蛎海鲜面的杯装。突出牡蛎鲜味的香辣海鲜汤。105g、445kcal、钠1,481mg。",
+          ja:"オットギ「クルジャンプン」のカップ版。カキのうま味を生かしたピリ辛チャンポンスープ。105g・445kcal・ナトリウム1,481mg。",
+          th:"เวอร์ชันถ้วยของ Gul Jjamppong อตโตกิ น้ำซุปจัมปงเผ็ดร้อนที่เน้นอูมามิหอยนางรม 105 กรัม 445 กิโลแคลอรี โซเดียม 1,481 มก.",
+          vi:"Phiên bản cốc của Gul Jjamppong Ottogi: nước dùng jjamppong cay đậm vị hàu. 105 g, 445 kcal, natri 1.481 mg.",
+          es:"La versión en vaso del Gul Jjamppong de Ottogi: caldo jjamppong picante con protagonismo del sabor a ostra. 105 g, 445 kcal, 1.481 mg de sodio."},
+    points:{
+      ko:["굴짬뽕 용기면", "굴 감칠맛 살린 얼큰한 국물", "105g 445kcal·나트륨 1,480mg"],
+      en:["Cup version of Gul Jjamppong", "Hot broth built on oyster savour", "105 g, 445 kcal, 1,480 mg sodium"]},
+    reviews:[
+      {u:"짬뽕파", s:4, sp:4, t:{ko:"국물이 시원하고 얼큰해요.",en:"The broth is clean and hot."}},
+      {u:"편의점탐험", s:4, sp:4, t:{ko:"해장용으로 좋아요.",en:"Good as a hangover fix."}},
+      {u:"라면수집가", s:3, sp:4, t:{ko:"진짬뽕보다 굴 향이 살짝 더 나요.",en:"A touch more oyster aroma than Jin Jjamppong."}}]
+  },
+  {
+    id:"cu-jjanggu-baebulleo", name:{ko:"짱구는 배불러 라면",en:"Jjanggu Baebulleo Ramyun"}, brand:{ko:"CU",en:"CU"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/cu-jjanggu-baebulleo.jpg",
+    posterFrom:"CU 제품컷",
+    tone:"#F2B233",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:2},
+    price:{"bag":null, "cup":1800},
+    desc:{ko:"CU가 짱구는 못말려와 함께 선보이고 팔도가 만든 용기면. 짱구 모양 어묵이 들어가고 신라면 정도의 매운맛이다. 110g 490kcal·나트륨 1,790mg. CU 1,800원.",
+          en:"A CU cup noodle made by Paldo in collaboration with Crayon Shin-chan: a Shin-chan-shaped fishcake and about Shin Ramyun-level heat. 110 g, 490 kcal, 1,790 mg sodium. ₩1,800 at CU.",
+          zh:"CU与《蜡笔小新》合作、由八道制造的杯面。包装印有小新角色，汤头浓郁。110g、490kcal、钠1,790mg。",
+          ja:"CUがクレヨンしんちゃんとコラボしたパルド製カップ麺。しんちゃんキャラクターのパッケージと濃厚なスープが特徴。110g・490kcal・ナトリウム1,790mg。",
+          th:"บะหมี่ถ้วย CU ทำโดยพัลโด ร่วมกับเครยอนชินจัง แพ็กเกจตัวละครชินจังและน้ำซุปเข้มข้น 110 กรัม 490 กิโลแคลอรี โซเดียม 1,790 มก.",
+          vi:"Mì cốc CU do Paldo sản xuất hợp tác với Shin-chan: bao bì nhân vật Shin-chan và nước dùng đậm. 110 g, 490 kcal, natri 1.790 mg.",
+          es:"Vaso de fideos CU hecho por Paldo en colaboración con Shin-chan: envase con el personaje y caldo intenso. 110 g, 490 kcal, 1.790 mg de sodio."},
+    points:{
+      ko:["CU 단독, 팔도 제조", "짱구는 못말려 캐릭터 협업", "110g 490kcal·나트륨 1,790mg"],
+      en:["CU exclusive, made by Paldo", "Crayon Shin-chan collaboration", "110 g, 490 kcal, 1,790 mg sodium"]},
+    reviews:[
+      {u:"짱구팬", s:5, sp:2, t:{ko:"짱구 포장이 귀여워서 소장했어요. 맛도 무난해요.",en:"The Shin-chan cup is adorable — keeping it; the taste is solid too."}},
+      {u:"편의점탐험", s:4, sp:2, t:{ko:"국물이 진해요. 매운맛은 약해요.",en:"Deep broth; the heat is mild."}},
+      {u:"라면수집가", s:3, sp:2, t:{ko:"캐릭터값이 조금 붙은 느낌이에요.",en:"You pay a little for the character."}}]
+  },
+  {
+    id:"ottogi-bbaekjjajang-bag", name:{ko:"백종원의 빽쿡 빽짜장 (봉지)",en:"Paik Jong-won's Bback Cook Bback Jjajang (Bag)"}, brand:{ko:"더본코리아",en:"TheBorn Korea"},
+    cat:"jjajang", formats:["bag"], country:"KR",
+    posterUrl:"images/ottogi-bbaekjjajang-bag.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#3B2A1A",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:3, body:4, noodle:3, arom:3},
+    price:{"bag":1400, "cup":null},
+    desc:{ko:"백종원의 빽쿡 빽짜장 봉지면. 진한 짜장과 넉넉한 건더기가 특징이다. 140g 570kcal·나트륨 1,200mg. CU 1,400원.",
+          en:"The bag version of Paik Jong-won's Bback Jjajang: deep black-bean sauce and generous flakes. 140 g, 570 kcal, 1,200 mg sodium. ₩1,400 at CU.",
+          zh:"把白种元的“白炸酱”杯面做成袋装。浓郁炸酱配丰富配料。140g、570kcal、钠1,200mg。",
+          ja:"ペク・ジョンウォンの「ペクジャジャン」カップ麺の袋版。濃厚なジャジャンと具だくさん。140g・570kcal・ナトリウム1,200mg。",
+          th:"เวอร์ชันซองของบักจาจังPaik Jong-won ที่เคยเป็นถ้วย ซอสจาจังเข้มข้นเครื่องเยอะ 140 กรัม 570 กิโลแคลอรี โซเดียม 1,200 มก.",
+          vi:"Phiên bản gói của Bback Jjajang Paik Jong-won (trước là cốc): sốt tương đen đậm và nhiều topping. 140 g, 570 kcal, natri 1.200 mg.",
+          es:"La versión en bolsa del Bback Jjajang de Paik Jong-won (antes en vaso): salsa de frijol negro intensa y abundantes tropezones. 140 g, 570 kcal, 1.200 mg de sodio."},
+    points:{
+      ko:["백종원의 빽짜장 봉지면", "진한 짜장과 넉넉한 건더기", "140g 570kcal·나트륨 1,200mg"],
+      en:["Bag version of Bback Jjajang", "Deep jjajang with generous flakes", "140 g, 570 kcal, 1,200 mg sodium"]},
+    reviews:[
+      {u:"짜장러버", s:4, sp:2, t:{ko:"건더기가 많아서 씹는 맛이 있어요.",en:"Lots of flakes — plenty to chew."}},
+      {u:"자취요리사", s:4, sp:2, t:{ko:"짜장이 진해요. 밥 말아 먹기 좋아요.",en:"Rich sauce; great with rice."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"컵보다 양이 많아요.",en:"Bigger portion than the cup."}}]
+  },
+  {
+    id:"samyang-beef-bigcup", name:{ko:"큰컵 쇠고기면",en:"Beef Noodle Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-beef-bigcup.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C0392B",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양 쇠고기면의 큰컵. 맑고 담백한 쇠고기 국물에 얇은 면을 썼다. 80g 345kcal·나트륨 1,460mg.",
+          en:"The big cup of Samyang Beef Noodle: a clear, mild beef broth with thin noodles. 80 g, 345 kcal, 1,460 mg sodium.",
+          zh:"三养牛肉面的超大杯。清亮清淡的牛肉汤配细面。80g、345kcal、钠1,460mg。",
+          ja:"サムヤン「牛肉麺」の大カップ。澄んであっさりした牛肉スープに細い麺。80g・345kcal・ナトリウム1,460mg。",
+          th:"ถ้วยใหญ่ของบะหมี่เนื้อของซัมยาง น้ำซุปเนื้อใสอ่อน เส้นบาง 80 กรัม 345 กิโลแคลอรี โซเดียม 1,460 มก.",
+          vi:"Cốc lớn của mì thịt bò Samyang: nước dùng thịt bò trong, thanh với sợi mì mảnh. 80 g, 345 kcal, natri 1.460 mg.",
+          es:"El vaso grande del Beef Noodle de Samyang: caldo de res claro y suave con fideos finos. 80 g, 345 kcal, 1.460 mg de sodio."},
+    points:{
+      ko:["삼양 쇠고기면 큰컵", "맑고 담백한 쇠고기 국물", "80g 345kcal·나트륨 1,460mg"],
+      en:["Big cup of Samyang Beef Noodle", "Clear, gentle beef broth", "80 g, 345 kcal, 1,460 mg sodium"]},
+    reviews:[
+      {u:"국물파", s:4, sp:1, t:{ko:"맑은 국물이 편해요. 아침에도 좋아요.",en:"A clear broth that sits easy — even for breakfast."}},
+      {u:"라면수집가", s:4, sp:1, t:{ko:"옛날 쇠고기면 맛이에요.",en:"Tastes like classic beef noodle."}},
+      {u:"자취요리사", s:3, sp:1, t:{ko:"양이 조금 적어요.",en:"Portion is on the small side."}}]
+  },
+  {
+    id:"samyang-bigcup-original", name:{ko:"큰컵 삼양라면",en:"Samyang Ramyun Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-bigcup-original.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#D03A28",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양라면 오리지널의 큰컵. 완두콩 건더기와 구수한 국물이 그대로 담겼다. 110g 470kcal·나트륨 1,750mg.",
+          en:"The big cup of the original Samyang Ramyun, with its familiar dried peas and savoury broth. 110 g, 470 kcal, 1,750 mg sodium.",
+          zh:"三养拉面原味的超大杯。保留了熟悉的豌豆粒和醇香汤头。110g、470kcal、钠1,750mg。",
+          ja:"サムヤンラーメン（オリジナル）の大カップ。いつものえんどう豆具材と香ばしいスープ。110g・470kcal・ナトリウム1,750mg。",
+          th:"ถ้วยใหญ่ของซัมยางราเมยอนออริจินัล ถั่วลันเตาแห้งและน้ำซุปรสกลมกล่อมเหมือนเดิม 110 กรัม 470 กิโลแคลอรี โซเดียม 1,750 มก.",
+          vi:"Cốc lớn của Samyang Ramyun nguyên bản, vẫn hạt đậu và nước dùng thơm như quen. 110 g, 470 kcal, natri 1.750 mg.",
+          es:"El vaso grande del Samyang Ramyun original, con sus guisantes secos y su caldo sabroso de siempre. 110 g, 470 kcal, 1.750 mg de sodio."},
+    points:{
+      ko:["삼양라면 오리지널 큰컵", "완두콩 건더기와 구수한 국물", "110g 470kcal·나트륨 1,750mg"],
+      en:["Big cup of original Samyang Ramyun", "Dried peas and savoury broth", "110 g, 470 kcal, 1,750 mg sodium"]},
+    reviews:[
+      {u:"국물파", s:4, sp:2, t:{ko:"삼양라면 그 맛이에요. 큰컵이라 좋아요.",en:"That Samyang taste — nice in a big cup."}},
+      {u:"편의점탐험", s:4, sp:2, t:{ko:"담백한데 맛있어요.",en:"Mild but tasty."}},
+      {u:"라면수집가", s:4, sp:2, t:{ko:"완두콩이 씹히는 게 좋아요.",en:"Love the peas in the bite."}}]
+  },
+  {
+    id:"samyang-matitneun-bigcup", name:{ko:"큰컵 맛있는라면",en:"Matitneun Ramyun Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-matitneun-bigcup.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#D6552F",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양 맛있는라면의 큰컵. 청양고추와 버섯 건더기로 얼큰하고 시원한 국물을 냈다. 112g 470kcal·나트륨 1,850mg.",
+          en:"The big cup of Samyang Matitneun Ramyun: a clean, mildly spicy broth with cheongyang chili and mushroom flakes. 112 g, 470 kcal, 1,850 mg sodium.",
+          zh:"三养美味拉面的超大杯。用青阳辣椒和蘑菇配料做出微辣爽口的汤。112g、470kcal、钠1,850mg。",
+          ja:"サムヤン「おいしいラーメン」の大カップ。青唐辛子ときのこ具材でピリ辛さっぱりスープ。112g・470kcal・ナトリウム1,850mg。",
+          th:"ถ้วยใหญ่ของซัมยาง รสมะติทนึนราเมยอน น้ำซุปเผ็ดเล็กน้อยสดชื่นด้วยพริกเชียงยางและเห็ด 112 กรัม 470 กิโลแคลอรี โซเดียม 1,850 มก.",
+          vi:"Cốc lớn của Samyang Matitneun Ramyun: nước dùng cay nhẹ, thanh mát với ớt cheongyang và nấm. 112 g, 470 kcal, natri 1.850 mg.",
+          es:"El vaso grande del Matitneun Ramyun de Samyang: caldo limpio y algo picante con chile cheongyang y setas. 112 g, 470 kcal, 1.850 mg de sodio."},
+    points:{
+      ko:["삼양 맛있는라면 큰컵", "청양고추·버섯 건더기의 얼큰한 국물", "112g 470kcal·나트륨 1,850mg"],
+      en:["Big cup of Samyang Matitneun Ramyun", "Hot, clean broth with chili and mushrooms", "112 g, 470 kcal, 1,850 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"칼칼한 게 딱 좋아요.",en:"A nice, lightly sharp heat."}},
+      {u:"국물파", s:4, sp:3, t:{ko:"국물이 시원해요.",en:"Clean, refreshing broth."}},
+      {u:"편의점탐험", s:4, sp:3, t:{ko:"큰컵이라 양이 좋아요.",en:"Big cup, generous portion."}}]
+  },
+  {
+    id:"paldo-teumsae-bbalgye-cup", name:{ko:"틈새라면 빨계떡컵",en:"Teumsae Ramyun Bbalgyetteok Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/paldo-teumsae-bbalgye-cup.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C62828",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"팔도 틈새라면 빨계떡의 컵버전. 얼큰한 고추 양념과 계란 풍미를 살린 매운 컵라면이다. 65g 280kcal·나트륨 1,420mg.",
+          en:"The cup version of Paldo Teumsae Ramyun Bbalgyetteok: a hot cup with chili seasoning and egg flavour. 65 g, 280 kcal, 1,420 mg sodium.",
+          zh:"八道缝隙拉面“红鸡蛋糕”的杯装。辛辣辣椒调味配鸡蛋风味。65g、280kcal、钠1,420mg。",
+          ja:"パルド「トゥムセラーメン パルゲットク」のカップ版。辛い唐辛子味付けと卵の風味。65g・280kcal・ナトリウム1,420mg。",
+          th:"เวอร์ชันถ้วยของ Teumsae Ramyun Bbalgyetteok พัลโด เครื่องปรุงพริกเผ็ดกับกลิ่นไข่ 65 กรัม 280 กิโลแคลอรี โซเดียม 1,420 มก.",
+          vi:"Phiên bản cốc của Teumsae Ramyun Bbalgyetteok Paldo: gia vị ớt cay với hương trứng. 65 g, 280 kcal, natri 1.420 mg.",
+          es:"La versión en vaso del Teumsae Ramyun Bbalgyetteok de Paldo: condimento de chile picante con sabor a huevo. 65 g, 280 kcal, 1.420 mg de sodio."},
+    points:{
+      ko:["틈새라면 빨계떡 컵버전", "얼큰한 고추 양념과 계란 풍미", "65g 280kcal·나트륨 1,420mg"],
+      en:["Cup version of Teumsae Bbalgyetteok", "Hot chili seasoning with egg flavour", "65 g, 280 kcal, 1,420 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"틈새라면 매운맛이 그대로예요.",en:"That Teumsae heat is all there."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"국물이 얼큰하고 계란 향이 나요.",en:"Hot broth with an egg note."}},
+      {u:"라면수집가", s:3, sp:4, t:{ko:"양이 적어요. 간식용이에요.",en:"Small cup; more of a snack."}}]
+  },
+  {
+    id:"paldo-sangnamja-garlic-yuk", name:{ko:"상남자라면 마늘 육개장",en:"Sangnamja Ramyun Garlic Yukgaejang"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/paldo-sangnamja-garlic-yuk.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#B71C1C",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"상남자라면의 마늘 육개장 버전. 마늘 향을 더해 육개장 국물을 진하고 얼큰하게 냈다. 131g 555kcal·나트륨 1,761mg.",
+          en:"A garlic yukgaejang version of Sangnamja Ramyun: garlic deepens the hot, rich yukgaejang broth. 131 g, 555 kcal, 1,761 mg sodium.",
+          zh:"壮汉拉面的蒜香辣牛肉汤版。加入蒜香，让辣牛肉汤更浓郁辛辣。131g、555kcal、钠1,761mg。",
+          ja:"サンナムジャラーメンのニンニク入りユッケジャン版。ニンニクの香りで熱く濃厚なユッケジャンスープに。131g・555kcal・ナトリウム1,761mg。",
+          th:"เวอร์ชันยุกแกจังกระเทียมของซังนัมจาราเมยอน กลิ่นกระเทียมทำให้ซุปยุกแกจังเข้มข้นเผ็ดร้อน 131 กรัม 555 กิโลแคลอรี โซเดียม 1,761 มก.",
+          vi:"Phiên bản yukgaejang tỏi của Sangnamja Ramyun: tỏi làm nước dùng yukgaejang thêm đậm và cay. 131 g, 555 kcal, natri 1.761 mg.",
+          es:"Versión yukgaejang con ajo del Sangnamja Ramyun: el ajo profundiza el caldo yukgaejang, intenso y picante. 131 g, 555 kcal, 1.761 mg de sodio."},
+    points:{
+      ko:["상남자라면 마늘 육개장", "마늘 향 가득한 얼큰한 육개장 국물", "131g 555kcal·나트륨 1,761mg"],
+      en:["Sangnamja Ramyun, garlic yukgaejang", "Hot, rich yukgaejang broth with garlic", "131 g, 555 kcal, 1,761 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"마늘 향이 강해서 좋아요. 꽤 매워요.",en:"Bold garlic aroma and properly spicy."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"육개장 국물이 진해요. 밥 말아 먹었어요.",en:"Deep yukgaejang broth — I added rice."}},
+      {u:"라면수집가", s:4, sp:4, t:{ko:"대파 넣으면 더 맛있어요.",en:"Better with fresh scallion."}}]
+  },
+  {
+    id:"samyang-bigcup-samgyetang", name:{ko:"큰컵 삼계탕면",en:"Samgyetang Noodle Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-bigcup-samgyetang.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C8A24A",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양의 삼계탕 국물을 큰컵에 담았다. 진한 닭 육수에 인삼 향을 더해 맵지 않고 담백하다. 100g 430kcal·나트륨 1,580mg.",
+          en:"Samyang's samgyetang broth in a big cup: a deep chicken broth with ginseng aroma, mild and clean. 100 g, 430 kcal, 1,580 mg sodium.",
+          zh:"把三养的参鸡汤汤底装进超大杯。浓郁鸡汤加入人参香，不辣而清淡。100g、430kcal、钠1,580mg。",
+          ja:"サムヤンのサムゲタンだしを大カップに。濃厚な鶏スープに高麗人参の香りを添えた、辛くないあっさり味。100g・430kcal・ナトリウム1,580mg。",
+          th:"น้ำซุปซัมเกทังของซัมยางในถ้วยใหญ่ น้ำซุปไก่เข้มข้นพร้อมกลิ่นโสม รสอ่อนไม่เผ็ด 100 กรัม 430 กิโลแคลอรี โซเดียม 1,580 มก.",
+          vi:"Nước dùng samgyetang của Samyang trong cốc lớn: nước dùng gà đậm với hương sâm, không cay, thanh vị. 100 g, 430 kcal, natri 1.580 mg.",
+          es:"El caldo samgyetang de Samyang en vaso grande: caldo de pollo intenso con aroma de ginseng, suave y sin picante. 100 g, 430 kcal, 1.580 mg de sodio."},
+    points:{
+      ko:["삼양 삼계탕면 큰컵", "진한 닭 육수와 인삼 향", "100g 430kcal·나트륨 1,580mg"],
+      en:["Samgyetang noodle big cup", "Deep chicken broth with ginseng aroma", "100 g, 430 kcal, 1,580 mg sodium"]},
+    reviews:[
+      {u:"국물파", s:4, sp:1, t:{ko:"닭 육수가 진해요. 몸에 좋은 느낌이에요.",en:"Deep chicken broth — feels nourishing."}},
+      {u:"라면수집가", s:4, sp:1, t:{ko:"인삼 향이 은근해요. 맵지 않아 좋아요.",en:"Subtle ginseng aroma; nice to have it mild."}},
+      {u:"야식탐험가", s:3, sp:1, t:{ko:"개인적으로는 조금 밍밍해요.",en:"A little plain for my taste."}}]
+  },
+  {
+    id:"samyang-bigcup-maratang", name:{ko:"큰컵 마라탕면",en:"Malatang Noodle Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-bigcup-maratang.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#A1261E",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양의 마라탕 국물을 큰컵에 담았다. 얼얼한 마라 향과 깊은 국물이 어우러진 컵라면이다. 115g 450kcal·나트륨 1,720mg.",
+          en:"Samyang's malatang broth in a big cup: numbing mala aroma in a deep, spicy soup. 115 g, 450 kcal, 1,720 mg sodium.",
+          zh:"把三养的麻辣烫汤底装进超大杯。麻辣香气与浓郁汤头融合。115g、450kcal、钠1,720mg。",
+          ja:"サムヤンのマーラータンスープを大カップに。しびれる麻辣の香りと深いスープ。115g・450kcal・ナトリウム1,720mg。",
+          th:"น้ำซุปหมาล่าถังของซัมยางในถ้วยใหญ่ กลิ่นหมาล่าชาและน้ำซุปเข้มข้น 115 กรัม 450 กิโลแคลอรี โซเดียม 1,720 มก.",
+          vi:"Nước dùng mala thang của Samyang trong cốc lớn: hương mala tê cay trong nước dùng đậm đà. 115 g, 450 kcal, natri 1.720 mg.",
+          es:"El caldo malatang de Samyang en vaso grande: aroma mala que adormece la lengua en un caldo intenso y picante. 115 g, 450 kcal, 1.720 mg de sodio."},
+    points:{
+      ko:["삼양 마라탕면 큰컵", "얼얼한 마라 향과 깊은 국물", "115g 450kcal·나트륨 1,720mg"],
+      en:["Malatang noodle big cup", "Numbing mala aroma, deep broth", "115 g, 450 kcal, 1,720 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"마라 향이 진해요. 얼얼함도 있어요.",en:"Strong mala aroma with a proper tingle."}},
+      {u:"국물파", s:4, sp:4, t:{ko:"국물이 깊어요.",en:"Deep, savoury broth."}},
+      {u:"자취요리사", s:3, sp:4, t:{ko:"분말이 잘 안 풀려요. 잘 저어야 해요.",en:"The powder needs a good stir to dissolve."}}]
+  },
+  {
+    id:"samyang-kimchi-jjigae-myeon", name:{ko:"김치찌개면",en:"Kimchi Jjigae Noodle"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/samyang-kimchi-jjigae-myeon.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#B5342A",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양이 내놓은 김치찌개 국물 라면. 잘 익은 김치의 칼칼함으로 진한 국물을 냈다. 115g 475kcal·나트륨 1,780mg.",
+          en:"Samyang's kimchi-jjigae broth ramyun: the mellow tang of well-fermented kimchi in a deep soup. 115 g, 475 kcal, 1,780 mg sodium.",
+          zh:"三养推出的泡菜汤面。用熟透泡菜的酸辣做出浓郁汤头。115g、475kcal、钠1,780mg。",
+          ja:"サムヤンのキムチチゲスープラーメン。よく熟したキムチの酸味と辛みで濃厚なスープ。115g・475kcal・ナトリウム1,780mg。",
+          th:"บะหมี่น้ำซุปคิมชีจีกาแจของซัมยาง ความเปรี้ยวเผ็ดของกิมจิหมักได้ที่ให้ซุปเข้มข้น 115 กรัม 475 กิโลแคลอรี โซเดียม 1,780 มก.",
+          vi:"Mì nước vị canh kim chi của Samyang: vị chua cay của kim chi chín kỹ trong nước dùng đậm. 115 g, 475 kcal, natri 1.780 mg.",
+          es:"Ramen de caldo kimchi jjigae de Samyang: el punto ácido y picante del kimchi bien fermentado en un caldo intenso. 115 g, 475 kcal, 1.780 mg de sodio."},
+    points:{
+      ko:["삼양 김치찌개 국물 라면", "잘 익은 김치의 칼칼한 국물", "115g 475kcal·나트륨 1,780mg"],
+      en:["Samyang kimchi-jjigae broth ramyun", "Tangy, spicy soup from ripe kimchi", "115 g, 475 kcal, 1,780 mg sodium"]},
+    reviews:[
+      {u:"국물파", s:4, sp:3, t:{ko:"김치 맛이 진해요. 밥 말아 먹기 좋아요.",en:"Real kimchi flavour — great with rice."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"칼칼해서 좋아요.",en:"Nicely tangy and hot."}},
+      {u:"라면수집가", s:3, sp:3, t:{ko:"두부 건더기가 있었으면 좋겠어요.",en:"I wish there were tofu pieces."}}]
+  },
+  {
+    id:"nissin-cupnoodle-original", name:{ko:"닛신 컵누들 오리지널",en:"Nissin Cup Noodles Original"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-original.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#D32F2F",
+    taste:{heat:1, salt:5, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"1971년 일본에서 태어난 컵라면의 원조, 닛신 컵누들 오리지널. 간장·후추 베이스 국물에 새우·돼지고기·계란·파 건더기가 들어간다. 78g 351kcal·나트륨 2,044mg.",
+          en:"Nissin Cup Noodles Original, the cup that started it all in Japan in 1971: a pepper-soy broth with shrimp, pork, egg and scallion. 78 g, 351 kcal, 2,044 mg sodium.",
+          zh:"1971年诞生于日本的杯面鼻祖——日清杯面原味。酱油胡椒汤底里有虾、猪肉、鸡蛋和葱。78g、351kcal、钠2,044mg。",
+          ja:"1971年に日本で生まれたカップ麺の元祖、日清カップヌードルオリジナル。しょうゆ・コショウ味のスープにエビ・豚肉・卵・ネギ。78g・351kcal・ナトリウム2,044mg。",
+          th:"นิสชินคัพนูดเดิลออริจินัล ต้นตำรับคัพนูดเดิลปี 1971 น้ำซุปโชยุพริกไทยกับกุ้ง หมู ไข่ และต้นหอม 78 กรัม 351 กิโลแคลอรี โซเดียม 2,044 มก.",
+          vi:"Nissin Cup Noodles Original, tổ tiên của mì cốc ra đời tại Nhật năm 1971: nước dùng xì dầu tiêu với tôm, thịt heo, trứng và hành. 78 g, 351 kcal, natri 2.044 mg.",
+          es:"Nissin Cup Noodles Original, el vaso que lo empezó todo en Japón en 1971: caldo de soja y pimienta con camarones, cerdo, huevo y cebolleta. 78 g, 351 kcal, 2.044 mg de sodio."},
+    points:{
+      ko:["1971년 일본에서 시작된 컵라면의 원조", "새우·돼지고기·계란·파 건더기", "78g 351kcal·나트륨 2,044mg"],
+      en:["The original cup noodle from 1971", "Shrimp, pork, egg and scallion", "78 g, 351 kcal, 2,044 mg sodium"]},
+    reviews:[
+      {u:"컵라면덕후", s:5, sp:1, t:{ko:"원조는 원조예요. 국물이 은근 중독돼요.",en:"The original is the original — the broth is quietly addictive."}},
+      {u:"세계라면투어", s:4, sp:1, t:{ko:"조금 짜요. 국물은 남기고 드세요.",en:"A touch salty; leave some of the broth."}},
+      {u:"라면수집가", s:4, sp:1, t:{ko:"건더기가 은근히 실해요.",en:"The toppings are surprisingly generous."}}]
+  },
+  {
+    id:"nissin-chicken-ramen", name:{ko:"닛신 치킨라멘",en:"Nissin Chicken Ramen"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["bag"], country:"JP",
+    posterUrl:"images/nissin-chicken-ramen.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    releasedAt:"1958-08",
+    tone:"#F2B705",
+    taste:{heat:1, salt:5, savor:5, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"1958년 세계 최초의 인스턴트 라면으로 나온 닛신 치킨라멘. 닭고기 국물에 계란 포켓이 들어가고 끓는 물 3분 또는 1분 조리로 완성된다. 85g 387kcal·나트륨 2,040mg. 일본 희망소매가 146엔.",
+          en:"Nissin Chicken Ramen, the world's first instant noodle (1958): chicken broth with egg pockets, ready in three minutes with boiling water or one minute simmered. 85 g, 387 kcal, 2,040 mg sodium. ¥146 in Japan.",
+          zh:"1958年作为世界首款方便面问世的日清鸡汤拉面。鸡汤里带鸡蛋孔块，注水3分钟或煮1分钟即可。85g、387kcal、钠2,040mg。日本建议零售价146日元。",
+          ja:"1958年に世界初のインスタントラーメンとして誕生した日清チキンラーメン。鶏ガラスープに卵ポケット、お湯かけ3分または煮て1分。85g・387kcal・ナトリウム2,040mg。希望小売価格146円。",
+          th:"นิสชินชิคเก้นราเมน บะหมี่กึ่งสำเร็จรูปแรกของโลกปี 1958 น้ำซุปไก่มีร่องไข่ ปรุงด้วยน้ำร้อน 3 นาทีหรือต้ม 1 นาที 85 กรัม 387 กิโลแคลอรี โซเดียม 2,040 มก. ราคาแนะนำ 146 เยน",
+          vi:"Nissin Chicken Ramen, mì ăn liền đầu tiên trên thế giới (1958): nước dùng gà với túi trứng, pha nước sôi 3 phút hoặc nấu 1 phút. 85 g, 387 kcal, natri 2.040 mg. Giá đề xuất 146 yên.",
+          es:"Nissin Chicken Ramen, el primer fideo instantáneo del mundo (1958): caldo de pollo con bolsillos de huevo, listo en tres minutos con agua caliente o uno al fuego. 85 g, 387 kcal, 2.040 mg de sodio. 146 yenes en Japón."},
+    points:{
+      ko:["1958년 세계 최초 인스턴트 라면", "닭고기 국물과 계란 포켓", "85g 387kcal·나트륨 2,040mg"],
+      en:["The world's first instant noodle (1958)", "Chicken broth with egg pockets", "85 g, 387 kcal, 2,040 mg sodium"]},
+    reviews:[
+      {u:"컵라면덕후", s:5, sp:1, t:{ko:"역사가 느껴지는 국물이에요. 짠데 중독돼요.",en:"You can taste history — salty but addictive."}},
+      {u:"세계라면투어", s:4, sp:1, t:{ko:"계란 포켓이 귀여워요. 그냥 먹으면 짜요.",en:"The egg pockets are charming; a bit salty on its own."}},
+      {u:"라면수집가", s:4, sp:1, t:{ko:"우유를 조금 넣으면 부드러워져요.",en:"A splash of milk softens it."}}]
+  },
+  {
+    id:"nissin-ufo-yakisoba", name:{ko:"닛신 야키소바 U.F.O.",en:"Nissin Yakisoba U.F.O."}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"stir", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-ufo-yakisoba.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#E8A000",
+    taste:{heat:1, salt:5, savor:5, nutty:2, sweet:3, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"닛신의 대표 볶음면 컵 '야키소바 U.F.O.'. 진한 소스에 양배추·돼지고기 건더기, 별첨 청홍어(아오노리·베니쇼가)가 들어간다. 128g 555kcal·나트륨 2,120mg. 일본 희망소매가 248엔.",
+          en:"Nissin's flagship stir-fried noodle cup U.F.O.: thick sauce, cabbage and pork flakes, with a separate nori and pickled ginger packet. 128 g, 555 kcal, 2,120 mg sodium. ¥248 in Japan.",
+          zh:"日清的代表炒面杯“炒面 U.F.O.”。浓厚酱汁加卷心菜、猪肉粒，另附青海苔和红姜。128g、555kcal、钠2,120mg。日本建议零售价248日元。",
+          ja:"日清の看板焼きそばカップ「焼そばU.F.O.」。濃厚ソースにキャベツ・豚肉具材、別添の青のり・紅生姜付き。128g・555kcal・ナトリウム2,120mg。希望小売価格248円。",
+          th:"คัพยากิโซบะเรือธงของนิสชิน U.F.O. ซอสเข้มข้น กะหล่ำปลีและหมู พร้อมซองสาหร่ายและขิงดองแยก 128 กรัม 555 กิโลแคลอรี โซเดียม 2,120 มก. ราคาแนะนำ 248 เยน",
+          vi:"Cốc mì xào chủ lực của Nissin, U.F.O.: sốt đậm, bắp cải và thịt heo, kèm gói rong biển và gừng ngâm riêng. 128 g, 555 kcal, natri 2.120 mg. Giá đề xuất 248 yên.",
+          es:"El vaso de yakisoba insignia de Nissin, U.F.O.: salsa espesa, col y cerdo, con sobre aparte de alga y jengibre encurtido. 128 g, 555 kcal, 2.120 mg de sodio. 248 yenes en Japón."},
+    points:{
+      ko:["일본 대표 볶음면 컵 U.F.O.", "진한 소스와 양배추·돼지고기", "128g 555kcal·나트륨 2,120mg"],
+      en:["Japan's classic stir-fried noodle cup", "Thick sauce with cabbage and pork", "128 g, 555 kcal, 2,120 mg sodium"]},
+    reviews:[
+      {u:"컵라면덕후", s:5, sp:1, t:{ko:"소스가 진하고 면이 쫄깃해요.",en:"Deep sauce, chewy noodles."}},
+      {u:"세계라면투어", s:4, sp:1, t:{ko:"청홍어 뿌리면 향이 확 좋아져요.",en:"The nori-ginger packet lifts the aroma instantly."}},
+      {u:"라면수집가", s:4, sp:1, t:{ko:"물 버리고 비비는 게 처음엔 낯설어요.",en:"Draining and mixing takes getting used to."}}]
+  },
+  {
+    id:"sapporo-ichiban-miso", name:{ko:"삿포로이치방 미소라멘",en:"Sapporo Ichiban Miso Ramen"}, brand:{ko:"산요식품",en:"Sanyo Foods"},
+    cat:"soup", formats:["bag"], country:"JP",
+    posterUrl:"images/sapporo-ichiban-miso.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    releasedAt:"1968-09",
+    tone:"#B98B2E",
+    taste:{heat:2, salt:5, savor:5, nutty:3, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"산요식품이 1968년 9월 출시한 삿포로이치방 미소라멘. 진한 미소 된장 국물에 생강 향이 살아 있다. 100g 448kcal·나트륨 2,280mg. 일본 희망소매가 136엔.",
+          en:"Sanyo Foods' Sapporo Ichiban Miso Ramen, launched September 1968: a rich miso broth with a ginger lift. 100 g, 448 kcal, 2,280 mg sodium. ¥136 in Japan.",
+          zh:"三养食品1968年9月推出的札幌一番味噌拉面。浓郁味噌汤头带着生姜香。100g、448kcal、钠2,280mg。日本建议零售价136日元。",
+          ja:"サンヨー食品が1968年9月に発売したサッポロ一番みそラーメン。濃厚なみそスープに生姜の香り。100g・448kcal・ナトリウム2,280mg。希望小売価格136円。",
+          th:"ซัปโปโรอิจิบันมิโซราเมนของซันโยฟู้ดส์ เปิดตัวกันยายน 1968 น้ำซุปมิโซะเข้มข้นมีกลิ่นขิง 100 กรัม 448 กิโลแคลอรี โซเดียม 2,280 มก. ราคาแนะนำ 136 เยน",
+          vi:"Sapporo Ichiban Miso Ramen của Sanyo Foods, ra mắt tháng 9/1968: nước dùng miso đậm với hương gừng. 100 g, 448 kcal, natri 2,280 mg. Giá đề xuất 136 yên.",
+          es:"Sapporo Ichiban Miso Ramen de Sanyo Foods, lanzado en septiembre de 1968: caldo miso intenso con un toque de jengibre. 100 g, 448 kcal, 2,280 mg de sodio. 136 yenes en Japón."},
+    points:{
+      ko:["1968년 출시, 일본 미소라멘의 스테디셀러", "진한 미소 국물과 생강 향", "100g 448kcal·나트륨 2,280mg"],
+      en:["A miso ramen staple since 1968", "Rich miso broth with ginger", "100 g, 448 kcal, 2,280 mg sodium"]},
+    reviews:[
+      {u:"컵라면덕후", s:5, sp:2, t:{ko:"미소 국물이 진해요. 채소 넣으면 딱 좋아요.",en:"Rich miso broth — great with added vegetables."}},
+      {u:"세계라면투어", s:4, sp:2, t:{ko:"생강 향이 은근히 살아 있어요.",en:"The ginger note is clearly there."}},
+      {u:"라면수집가", s:4, sp:2, t:{ko:"일본 라멘집 미소라멘 맛이 나요.",en:"Tastes like miso ramen at a Japanese shop."}}]
+  },
+  {
+    id:"indomie-rendang", name:{ko:"인도미 미고렝 렌당",en:"Indomie Mi Goreng Rendang"}, brand:{ko:"인도미",en:"Indomie"},
+    cat:"stir", formats:["bag"], country:"ID",
+    posterUrl:"images/indomie-rendang.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#7B3F2A",
+    taste:{heat:3, salt:4, savor:5, nutty:3, sweet:3, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"인도네시아 인도미의 렌당 볶음면. 코코넛과 향신료가 어우러진 렌당 소스에 달콤간장·고추 소스를 비벼 먹는다. 91g 420kcal·나트륨 1,180mg.",
+          en:"Indomie's rendang stir noodles: coconut-and-spice rendang sauce tossed with sweet soy and chili sachets. 91 g, 420 kcal, 1,180 mg sodium.",
+          zh:"印尼营多捞面的仁当味。椰奶香料仁当酱配上甜酱油和辣椒酱拌匀。91g、420kcal、钠1,180mg。",
+          ja:"インドミーのレンダン味焼きそば。ココナッツとスパイスのレンダンソースに甘い醤油とチリソースを和える。91g・420kcal・ナトリウム1,180mg。",
+          th:"อินโดมี กอเรง รสเรนดัง ซอสเรนดังมะพร้าวเครื่องเทศคลุกซีอิ๊วหวานและซอสพริก 91 กรัม 420 กิโลแคลอรี โซเดียม 1,180 มก.",
+          vi:"Mì trộn Indomie vị rendang: sốt rendang dừa và gia vị trộn với xì dầu ngọt và sốt ớt. 91 g, 420 kcal, natri 1.180 mg.",
+          es:"Fideos salteados Indomie al rendang: salsa de coco y especias con sobres de soja dulce y chile. 91 g, 420 kcal, 1.180 mg de sodio."},
+    points:{
+      ko:["인도네시아 인도미 렌당 볶음면", "코코넛 향신료 렌당 소스", "91g 420kcal·나트륨 1,180mg"],
+      en:["Indomie's rendang stir noodles", "Coconut-spice rendang sauce", "91 g, 420 kcal, 1,180 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:5, sp:3, t:{ko:"렌당 향이 확 나요. 미고랭보다 진해요.",en:"Bold rendang aroma — richer than plain Mi Goreng."}},
+      {u:"컵라면덕후", s:4, sp:3, t:{ko:"코코넛 향이 달콤해요.",en:"The coconut sweetness is lovely."}},
+      {u:"라면수집가", s:4, sp:3, t:{ko:"매운맛은 은근한 정도예요.",en:"The heat is gentle."}}]
+  },
+  {
+    id:"indomie-ayam-panggang", name:{ko:"인도미 미고렝 아얌 팡강",en:"Indomie Mi Goreng Ayam Panggang"}, brand:{ko:"인도미",en:"Indomie"},
+    cat:"stir", formats:["bag"], country:"ID",
+    posterUrl:"images/indomie-ayam-panggang.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#9B4F1E",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:3, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"인도미 미고렝의 숯불 치킨(아얌 팡강) 맛. 달큰한 숯불 치킨 소스를 면에 비벼 먹는다. 82g 388kcal·나트륨 840mg.",
+          en:"The barbecue-chicken (ayam panggang) flavour of Indomie Mi Goreng: sweet, smoky chicken sauce tossed through the noodles. 82 g, 388 kcal, 840 mg sodium.",
+          zh:"营多捞面的炭烤鸡（Ayam Panggang）味。甜香炭烤鸡酱拌面。82g、388kcal、钠840mg。",
+          ja:"インドミー ミーゴレンの炭火焼きチキン（アヤムパンガン）味。甘香ばしい焼き鳥ソースを和える。82g・388kcal・ナトリウム840mg。",
+          th:"อินโดมี กอเรง รสไก่ย่าง (อายัมปังกัง) ซอสไก่ย่างหวานหอมคลุกเส้น 82 กรัม 388 กิโลแคลอรี โซเดียม 840 มก.",
+          vi:"Mì trộn Indomie vị gà nướng (ayam panggang): sốt gà nướng ngọt thơm trộn đều. 82 g, 388 kcal, natri 840 mg.",
+          es:"Sabor pollo a la parrilla (ayam panggang) de Indomie Mi Goreng: salsa dulce y ahumada mezclada con los fideos. 82 g, 388 kcal, 840 mg de sodio."},
+    points:{
+      ko:["인도미 미고렝 아얌 팡강(숯불 치킨)", "달큰한 숯불 치킨 소스", "82g 388kcal·나트륨 840mg"],
+      en:["Indomie Mi Goreng ayam panggang", "Sweet smoky chicken sauce", "82 g, 388 kcal, 840 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:4, sp:2, t:{ko:"달콤한 치킨 소스가 아이도 좋아해요.",en:"The sweet chicken sauce is a hit with kids."}},
+      {u:"컵라면덕후", s:4, sp:2, t:{ko:"향이 구수해요.",en:"Savoury aroma."}},
+      {u:"라면수집가", s:3, sp:2, t:{ko:"렌당보다는 밍밍해요.",en:"Less punchy than rendang."}}]
+  },
+  {
+    id:"mie-sedaap-goreng", name:{ko:"미 세답 고렝",en:"Mie Sedaap Goreng"}, brand:{ko:"윙스푸드",en:"Wings Food"},
+    cat:"stir", formats:["bag"], country:"ID",
+    posterUrl:"images/mie-sedaap-goreng.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#C0392B",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:3, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"인도네시아 윙스푸드의 볶음면 '미 세답 고렝'. 단맛·짠맛·매운맛의 볶음 소스에 튀긴 샬롯과 양념이 들어간다. 90g 430kcal·나트륨 1,170mg.",
+          en:"Indonesia's Mie Sedaap Goreng by Wings Food: a sweet, savoury and spicy stir-fry sauce with fried shallots. 90 g, 430 kcal, 1,170 mg sodium.",
+          zh:"印尼Wings Food的捞面“Mie Sedaap Goreng”。甜咸辣的拌酱配炸红葱和调料。90g、430kcal、钠1,170mg。",
+          ja:"インドネシアのウィングスフード「ミーセダップ ゴレン」。甘辛い焼きそばソースに揚げエシャロット。90g・430kcal・ナトリウム1,170mg。",
+          th:"มี เซอด้า กอเรง ของวิงส์ฟู้ด อินโดนีเซีย ซอสคลุกหวานเค็มเผ็ดพร้อมหัวหอมเจียว 90 กรัม 430 กิโลแคลอรี โซเดียม 1,170 มก.",
+          vi:"Mie Sedaap Goreng của Wings Food (Indonesia): sốt trộn ngọt, mặn, cay với hành phi. 90 g, 430 kcal, natri 1.170 mg.",
+          es:"Mie Sedaap Goreng de Wings Food (Indonesia): salsa salteada dulce, salada y picante con chalota frita. 90 g, 430 kcal, 1.170 mg de sodio."},
+    points:{
+      ko:["인도네시아 미 세답 고렝", "단·짠·매 볶음 소스와 튀긴 샬롯", "90g 430kcal·나트륨 1,170mg"],
+      en:["Mie Sedaap Goreng from Indonesia", "Sweet, savoury, spicy sauce with fried shallots", "90 g, 430 kcal, 1,170 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:4, sp:2, t:{ko:"인도미랑 비슷한데 면이 조금 더 부드러워요.",en:"Like Indomie, but the noodles are a touch softer."}},
+      {u:"컵라면덕후", s:4, sp:2, t:{ko:"튀긴 샬롯 향이 좋아요.",en:"Love the fried-shallot aroma."}},
+      {u:"라면수집가", s:4, sp:2, t:{ko:"값이 저렴해서 자주 사요.",en:"Cheap enough to buy often."}}]
+  },
+  {
+    id:"mykuali-white-curry", name:{ko:"마이쿠알리 페낭 화이트 커리 누들",en:"MyKuali Penang White Curry Noodle"}, brand:{ko:"마이쿠알리",en:"MyKuali"},
+    cat:"soup", formats:["bag"], country:"MY",
+    posterUrl:"images/mykuali-white-curry.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#E8D9B0",
+    taste:{heat:3, salt:5, savor:5, nutty:3, sweet:2, body:4, noodle:4, arom:5},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"말레이시아 페낭 명물 화이트 커리의 프리미엄 봉지면. 코코넛 밀크와 향신료가 들어간 진하고 고소한 커리 국물이 특징이다. 110g 474kcal·나트륨 1,533mg.",
+          en:"A premium packet noodle based on Penang's famous white curry: a creamy, fragrant, gently spicy coconut-and-spice broth. 110 g, 474 kcal, 1,533 mg sodium.",
+          zh:"以马来西亚槟城名物白咖喱为基础的高级袋装面。椰奶与香料熬成的浓郁香滑咖喱汤。110g、474kcal、钠1,533mg。",
+          ja:"マレーシア・ペナン名物のホワイトカレーを袋麺にしたプレミアム品。ココナッツミルクとスパイスの濃厚で香り高いカレースープ。110g・474kcal・ナトリウム1,533mg。",
+          th:"บะหมี่ซองพรีเมียมจากแกงกะหรี่ขาวชื่อดังของปีนัง มาเลเซีย น้ำซุปกะทิและเครื่องเทศเข้มข้นหอม 110 กรัม 474 กิโลแคลอรี โซเดียม 1,533 มก.",
+          vi:"Mì gói cao cấp dựa trên món cà ri trắng nổi tiếng Penang: nước dùng cà ri cốt dừa và gia vị đậm đà, thơm. 110 g, 474 kcal, natri 1.533 mg.",
+          es:"Fideos en bolsa premium basados en el famoso curry blanco de Penang: caldo de coco y especias cremoso, aromático y algo picante. 110 g, 474 kcal, 1.533 mg de sodio."},
+    points:{
+      ko:["페낭 화이트 커리 베이스 프리미엄 봉지면", "코코넛 밀크 향신료 국물", "110g 474kcal·나트륨 1,533mg"],
+      en:["Premium noodle based on Penang white curry", "Coconut-milk spice broth", "110 g, 474 kcal, 1,533 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:5, sp:3, t:{ko:"커리 향이 엄청 진해요. 국물이 꾸덕해요.",en:"The curry aroma is intense and the broth is thick."}},
+      {u:"컵라면덕후", s:5, sp:3, t:{ko:"페낭에서 먹던 그 맛이에요.",en:"Tastes just like what I had in Penang."}},
+      {u:"라면수집가", s:4, sp:3, t:{ko:"값이 좀 있지만 그만한 값어치는 해요.",en:"Pricier, but worth it."}}]
+  },
+  {
+    id:"mykuali-red-tomyum", name:{ko:"마이쿠알리 페낭 레드 똠얌꿍",en:"MyKuali Penang Red Tom Yum Goong Noodle"}, brand:{ko:"마이쿠알리",en:"MyKuali"},
+    cat:"soup", formats:["bag"], country:"MY",
+    posterUrl:"images/mykuali-red-tomyum.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#B02A1E",
+    taste:{heat:4, salt:4, savor:5, nutty:1, sweet:2, body:3, noodle:4, arom:5},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"말레이시아 마이쿠알리의 페낭 레드 똠얌꿍 라면. 새우·레몬그라스·갈랑갈 향이 살아 있는 똠얌 국물이 특징이다. 105g 432kcal·나트륨 2,147mg.",
+          en:"MyKuali's Penang Red Tom Yum Goong noodle: a fragrant tom yum broth with lemongrass, galangal and shrimp. 105 g, 432 kcal, 2,147 mg sodium.",
+          zh:"马来西亚MyKuali的槟城红冬阴功面。香茅、南姜与虾味浓郁的冬阴功汤。105g、432kcal、钠2,147mg。",
+          ja:"マレーシア・マイクアリのペナン・レッドトムヤムクン麺。レモングラス・ガランガル・エビの香りが立つトムヤムスープ。105g・432kcal・ナトリウム2,147mg。",
+          th:"บะหมี่ต้มยำ merah ปีนังของ MyKuali มาเลเซีย น้ำซุปต้มยำหอมตะไคร้ ข่า และกุ้ง 105 กรัม 432 กิโลแคลอรี โซเดียม 2,147 มก.",
+          vi:"Mì Tom Yum đỏ Penang của MyKuali (Malaysia): nước dùng tom yum thơm sả, riềng và tôm. 105 g, 432 kcal, natri 2.147 mg.",
+          es:"Fideos Penang Red Tom Yum Goong de MyKuali (Malasia): caldo tom yum aromático con hierba limón, galanga y camarón. 105 g, 432 kcal, 2.147 mg de sodio."},
+    points:{
+      ko:["페낭 레드 똠얌꿍 프리미엄 봉지면", "레몬그라스·갈랑갈·새우 향", "105g 432kcal·나트륨 2,147mg"],
+      en:["Premium Penang red tom yum goong", "Lemongrass, galangal and shrimp aroma", "105 g, 432 kcal, 2,147 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:5, sp:4, t:{ko:"똠얌 향이 진짜 진해요. 매콤새콤해요.",en:"The tom yum aroma is powerful — hot and sour."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"매운맛이 또렷해요.",en:"Clear, sharp heat."}},
+      {u:"라면수집가", s:4, sp:4, t:{ko:"향신료 향이 강해서 호불호 갈릴 수 있어요.",en:"Herbal aroma is strong — some will love it, some won't."}}]
+  },
+  {
+    id:"prima-laksa", name:{ko:"프리마테이스트 싱가포르 락사 라미엔",en:"Prima Taste Singapore Laksa La Mian"}, brand:{ko:"프리마테이스트",en:"Prima Taste"},
+    cat:"soup", formats:["bag"], country:"SG",
+    posterUrl:"images/prima-laksa.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#C8641E",
+    taste:{heat:3, salt:5, savor:5, nutty:3, sweet:2, body:5, noodle:5, arom:5},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"싱가포르 프리마테이스트의 프리미엄 락사 라미엔. 비유탕 생면에 코코넛 밀크와 새우 페이스트로 만든 진한 락사 국물이 들어간다. 185g 694kcal·나트륨 2,178mg.",
+          en:"Prima Taste's premium Singapore Laksa La Mian: air-dried noodles in a rich laksa broth of coconut milk and shrimp paste. 185 g, 694 kcal, 2,178 mg sodium.",
+          zh:"新加坡百胜厨的高级叻沙拉面。非油炸生面配椰奶与虾酱熬成的浓郁叻沙汤。185g、694kcal、钠2,178mg。",
+          ja:"シンガポール・プリマテイストのプレミアム・ラクサ・ラミエン。非油揚げ麺にココナッツミルクとシュリンプペーストの濃厚ラクサスープ。185g・694kcal・ナトリウム2,178mg。",
+          th:"ลักซา ลาเมียน พรีเมียมของ Prima Taste สิงคโปร์ เส้นไม่อัดทอดในน้ำซุปลักซากะทิและกะปิกุ้งเข้มข้น 185 กรัม 694 กิโลแคลอรี โซเดียม 2,178 มก.",
+          vi:"Laksa La Mian cao cấp của Prima Taste (Singapore): mì sấy khô trong nước laksa đậm vị nước cốt dừa và mắm tôm. 185 g, 694 kcal, natri 2.178 mg.",
+          es:"Laksa La Mian premium de Prima Taste (Singapur): fideos secados al aire en un caldo laksa intenso de leche de coco y pasta de camarón. 185 g, 694 kcal, 2.178 mg de sodio."},
+    points:{
+      ko:["싱가포르 프리미엄 락사 라미엔", "비유탕 생면과 코코넛 락사 국물", "185g 694kcal·나트륨 2,178mg"],
+      en:["Premium Singapore laksa la mian", "Air-dried noodles, coconut laksa broth", "185 g, 694 kcal, 2,178 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:5, sp:3, t:{ko:"국물이 진짜 레스토랑 수준이에요.",en:"The broth really is restaurant-level."}},
+      {u:"컵라면덕후", s:5, sp:3, t:{ko:"면이 쫄깃하고 국물이 꾸덕해요.",en:"Chewy noodles and a thick, rich broth."}},
+      {u:"라면수집가", s:4, sp:3, t:{ko:"값이 비싼 게 흠이에요.",en:"The high price is the only drawback."}}]
+  },
+  {
+    id:"prima-curry", name:{ko:"프리마테이스트 싱가포르 커리 라미엔",en:"Prima Taste Singapore Curry La Mian"}, brand:{ko:"프리마테이스트",en:"Prima Taste"},
+    cat:"soup", formats:["bag"], country:"SG",
+    posterUrl:"images/prima-curry.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#D9A12B",
+    taste:{heat:3, salt:5, savor:5, nutty:3, sweet:2, body:5, noodle:5, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"싱가포르 프리마테이스트의 커리 라미엔. 비유탕 생면에 향신료 가득한 커리 국물을 더했다. 178g 710kcal·나트륨 1,900mg.",
+          en:"Prima Taste's Singapore Curry La Mian: air-dried noodles with a fragrant, spice-laden curry broth. 178 g, 710 kcal, 1,900 mg sodium.",
+          zh:"新加坡百胜厨的咖喱拉面。非油炸生面配香料浓郁的咖喱汤。178g、710kcal、钠1,900mg。",
+          ja:"シンガポール・プリマテイストのカレー・ラミエン。非油揚げ麺にスパイス香る濃厚カレースープ。178g・710kcal・ナトリウム1,900mg。",
+          th:"แกงกะหรี่ ลาเมียน ของ Prima Taste สิงคโปร์ เส้นไม่อัดทอดในน้ำซุปแกงกะหรี่หอมเครื่องเทศ 178 กรัม 710 กิโลแคลอรี โซเดียม 1,900 มก.",
+          vi:"Curry La Mian của Prima Taste (Singapore): mì sấy khô với nước cà ri thơm đậm gia vị. 178 g, 710 kcal, natri 1.900 mg.",
+          es:"Curry La Mian de Prima Taste (Singapur): fideos secados al aire con un caldo de curry aromático y especiado. 178 g, 710 kcal, 1.900 mg de sodio."},
+    points:{
+      ko:["싱가포르 프리미엄 커리 라미엔", "향신료 가득한 커리 국물", "178g 710kcal·나트륨 1,900mg"],
+      en:["Premium Singapore curry la mian", "Fragrant, spice-rich curry broth", "178 g, 710 kcal, 1,900 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:5, sp:3, t:{ko:"커리 향이 정말 진해요. 국물이 깊어요.",en:"Deep curry aroma and a rich broth."}},
+      {u:"컵라면덕후", s:4, sp:3, t:{ko:"면이 쫄깃해요.",en:"Chewy noodles."}},
+      {u:"라면수집가", s:4, sp:3, t:{ko:"라사보다는 매운맛이 덜해요.",en:"Less spicy than the laksa."}}]
+  },
+  {
+    id:"maggi-masala", name:{ko:"매기 2분 마살라 누들",en:"Maggi 2-Minute Masala Noodles"}, brand:{ko:"네슬레(매기)",en:"Maggi"},
+    cat:"soup", formats:["bag"], country:"IN",
+    posterUrl:"images/maggi-masala.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#F4B400",
+    taste:{heat:3, salt:4, savor:4, nutty:1, sweet:1, body:3, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"인도에서 국민 간식으로 불리는 네슬레 매기 2분 마살라 누들. 인도 향신료 마살라가 들어간 국물에 부드러운 면을 넣었다. 1인분 75g 288kcal·나트륨 750mg.",
+          en:"Nestlé's Maggi 2-Minute Masala Noodles, a household snack in India: soft noodles in a broth spiced with Indian masala. One 75 g serving: 288 kcal, 750 mg sodium.",
+          zh:"在印度被称为国民零食的雀巢美极2分钟马萨拉面。印度香料马萨拉汤底配软面。1人份75g、288kcal、钠750mg。",
+          ja:"インドの国民的おやつ、ネスレ・マギー2分マサラヌードル。インド香辛料マサラのスープにやわらかい麺。1食75g・288kcal・ナトリウム750mg。",
+          th:"แม็กกี้ 2 นาที มัสซาลา นูดเดิลของเนสท์เล่ ขนาด 75 กรัม 288 กิโลแคลอรี โซเดียม 750 มก.",
+          vi:"Maggi 2-Minute Masala Noodles của Nestlé, món ăn vặt quốc dân ở Ấn Độ: mì mềm trong nước dùng gia vị masala. 75 g, 288 kcal, natri 750 mg.",
+          es:"Maggi 2-Minute Masala Noodles de Nestlé, un clásico casero en India: fideos blandos en caldo con especias masala. 75 g, 288 kcal, 750 mg de sodio."},
+    points:{
+      ko:["인도 국민 간식 매기 2분 마살라", "인도 향신료 마살라 국물", "1인분 75g 288kcal·나트륨 750mg"],
+      en:["India's household snack", "Broth spiced with Indian masala", "75 g serving: 288 kcal, 750 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:4, sp:3, t:{ko:"마살라 향이 은근히 매워요. 라면과는 다른 맛이에요.",en:"The masala has a warm kick — a different experience from ramyun."}},
+      {u:"매운맛연구소", s:3, sp:3, t:{ko:"매운맛은 약한 편이에요.",en:"The heat is on the mild side."}},
+      {u:"라면수집가", s:4, sp:3, t:{ko:"잘게 부숴서 스프와 볶아 먹으면 더 맛있어요.",en:"Crushed and dry-fried with the seasoning, it is even better."}}]
+  },
+  {
+    id:"mama-shrimp-tomyum", name:{ko:"마마 쉬림프 똠얌",en:"MAMA Instant Noodles Shrimp Tom Yum"}, brand:{ko:"마마",en:"MAMA"},
+    cat:"soup", formats:["bag"], country:"TH",
+    posterUrl:"images/mama-shrimp-tomyum.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#D84315",
+    taste:{heat:4, salt:5, savor:5, nutty:1, sweet:2, body:3, noodle:3, arom:5},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"태국 타이프레지던트푸드의 대표 똠얌 봉지면. 레몬그라스·카피르라임 향과 새우 풍미가 진한 매콤새콤 국물이 특징이다. 55g 250kcal·나트륨 1,480mg.",
+          en:"The classic Thai tom yum packet from Thai President Foods: lemongrass, kaffir lime and shrimp in a hot-and-sour broth. 55 g, 250 kcal, 1,480 mg sodium.",
+          zh:"泰国Thai President Foods的代表冬阴功袋面。香茅、青柠叶香与虾味浓郁的酸辣汤。55g、250kcal、钠1,480mg。",
+          ja:"タイのタイ・プレジデント・フーズを代表するトムヤム袋麺。レモングラス・カフィアライムの香りとエビのうま味が効いた辛酸っぱいスープ。55g・250kcal・ナトリウム1,480mg。",
+          th:"บะหมี่ซองต้มยำกุ้งคลาสสิกของไทยเพรซิเดนท์ฟู้ดส์ หอมตะไคร้ ใบมะกรูด และกลิ่นกุ้งในน้ำซุปเปรี้ยวเผ็ด 55 กรัม 250 กิโลแคลอรี โซเดียม 1,480 มก.",
+          vi:"Gói mì Tom Yum tôm kinh điển của Thái Lan (Thai President Foods): sả, lá chanh và tôm trong nước dùng chua cay. 55 g, 250 kcal, natri 1.480 mg.",
+          es:"El clásico sobre tailandés de tom yum de Thai President Foods: hierba limón, hoja de lima kaffir y camarón en un caldo ácido y picante. 55 g, 250 kcal, 1.480 mg de sodio."},
+    points:{
+      ko:["태국 대표 똠얌 봉지면", "레몬그라스·카피르라임·새우 향", "55g 250kcal·나트륨 1,480mg"],
+      en:["Thailand's classic tom yum packet", "Lemongrass, kaffir lime and shrimp", "55 g, 250 kcal, 1,480 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:5, sp:4, t:{ko:"똠얌 향이 확 나요. 정말 매콤새콤해요.",en:"The tom yum aroma pops; properly hot and sour."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"새콤한 맛이 좋아요.",en:"Love the sour edge."}},
+      {u:"라면수집가", s:4, sp:4, t:{ko:"국물이 좀 짜서 물을 더 넣어요.",en:"A bit salty, so I add more water."}}]
+  },
+  {
+    id:"haohao-tom-chua-cay", name:{ko:"하오하오 똠 쭈어 까이",en:"Hao Hao Shrimp Sour & Spicy Noodle"}, brand:{ko:"하오하오",en:"Hao Hao"},
+    cat:"soup", formats:["cup"], country:"VN",
+    posterUrl:"images/haohao-tom-chua-cay.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#E5532A",
+    taste:{heat:4, salt:5, savor:4, nutty:1, sweet:2, body:3, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"베트남 에이스콕의 하오하오 똠 쭈어 까이. 새우의 감칠맛과 매콤새콤한 국물이 어우러진 베트남 스타일 컵라면이다. 68g 310kcal·나트륨 1,710mg.",
+          en:"Acecook Vietnam's Hao Hao shrimp sour-and-spicy noodle: shrimp savour in a tangy, hot broth. 68 g, 310 kcal, 1,710 mg sodium.",
+          zh:"越南Acecook的Hao Hao酸辣虾面。虾的鲜味与酸辣汤头相融的越南风味袋面。68g、310kcal、钠1,710mg。",
+          ja:"ベトナム・エースコックのハオハオ・トムチュアカイ。エビのうま味と辛酸っぱいスープのベトナム風袋麺。68g・310kcal・ナトリウム1,710mg。",
+          th:"ห่าวห่าว ต้มชัว่ไก่ ของเอซคุ๊กเวียดนาม รสกุ้งในน้ำซุปเปรี้ยวเผ็ดสไตล์เวียดนาม 68 กรัม 310 กิโลแคลอรี โซเดียม 1,710 มก.",
+          vi:"Hao Hao Tom Chua Cay của Acecook Việt Nam: vị tôm trong nước dùng chua cay kiểu Việt. 68 g, 310 kcal, natri 1.710 mg.",
+          es:"Hao Hao Tom Chua Cay de Acecook Vietnam: sabor a camarón en un caldo ácido y picante al estilo vietnamita. 68 g, 310 kcal, 1.710 mg de sodio."},
+    points:{
+      ko:["베트남 에이스콕 하오하오", "새우 감칠맛과 매콤새콤 국물", "68g 310kcal·나트륨 1,710mg"],
+      en:["Acecook Vietnam's Hao Hao", "Shrimp savour in a hot-and-sour broth", "68 g, 310 kcal, 1,710 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:4, sp:4, t:{ko:"새콤매콤한 국물이 중독돼요.",en:"The hot-and-sour broth is addictive."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"새우 향이 진해요.",en:"Strong shrimp aroma."}},
+      {u:"라면수집가", s:4, sp:4, t:{ko:"쌀국수보다 쫄깃한 면이에요.",en:"The noodles are chewier than rice noodles."}}]
+  },
+  {
+    id:"haohao-fried-noodle", name:{ko:"하오하오 볶음면",en:"Hao Hao Fried Noodle"}, brand:{ko:"하오하오",en:"Hao Hao"},
+    cat:"stir", formats:["cup"], country:"VN",
+    posterUrl:"images/haohao-fried-noodle.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#C0392B",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:3, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"베트남 하오하오의 볶음면 컵. 쫄깃한 면에 달콤짭짤한 간장 소스를 비벼 먹는 스타일이다. 92g 450kcal·나트륨 1,660mg.",
+          en:"Hao Hao's fried-noodle cup from Vietnam: chewy noodles tossed in a sweet-savoury soy sauce. 92 g, 450 kcal, 1,660 mg sodium.",
+          zh:"越南Hao Hao的炒面。筋道面条拌上甜咸酱油酱。92g、450kcal、钠1,660mg。",
+          ja:"ベトナム・ハオハオの炒め麺。もちもち麺に甘辛い醤油ダレを和える。92g・450kcal・ナトリウム1,660mg。",
+          th:"บะหมี่ผัดห่าวห่าวของเวียดนาม เส้นหนึบคลุกซอสซีอิ๊วหวานเค็ม 92 กรัม 450 กิโลแคลอรี โซเดียม 1,660 มก.",
+          vi:"Mì xào Hao Hao của Việt Nam: sợi mì dai trộn sốt xì dầu ngọt mặn. 92 g, 450 kcal, natri 1.660 mg.",
+          es:"Fideos salteados Hao Hao de Vietnam: fideos elásticos mezclados con salsa de soja dulce y sabrosa. 92 g, 450 kcal, 1.660 mg de sodio."},
+    points:{
+      ko:["베트남 하오하오 볶음면", "달콤짭짤한 간장 소스", "92g 450kcal·나트륨 1,660mg"],
+      en:["Hao Hao fried noodle from Vietnam", "Sweet-savoury soy sauce", "92 g, 450 kcal, 1,660 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:4, sp:2, t:{ko:"달콤한 간장 맛이 편해요.",en:"A comfortable sweet-soy flavour."}},
+      {u:"컵라면덕후", s:4, sp:2, t:{ko:"면이 쫄깃해요.",en:"Chewy noodles."}},
+      {u:"라면수집가", s:3, sp:2, t:{ko:"매운맛은 거의 없어요.",en:"Hardly any heat."}}]
+  },
+  {
+    id:"vifon-beef-rice-noodle", name:{ko:"비폰 쇠고기 쌀국수",en:"Vifon Beef Rice Noodle Soup"}, brand:{ko:"비폰",en:"Vifon"},
+    cat:"soup", formats:["cup"], country:"VN",
+    posterUrl:"images/vifon-beef-rice-noodle.jpg",
+    posterFrom:"판매처 제품컷",
+    tone:"#A0522D",
+    taste:{heat:1, salt:5, savor:4, nutty:1, sweet:2, body:3, noodle:4, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"베트남 비폰의 쇠고기 쌀국수(퍼보) 컵. 쌀국수 면에 소고기 육수와 스타아니스·계피 향이 어우러진다. 120g 275kcal·나트륨 2,360mg.",
+          en:"Vifon's beef rice noodle soup (pho bo) from Vietnam: rice noodles in a beef broth scented with star anise and cinnamon. 120 g, 275 kcal, 2,360 mg sodium.",
+          zh:"越南Vifon的牛肉河粉（Pho Bo）。米线配八角、肉桂香的牛肉汤。120g、275kcal、钠2,360mg。",
+          ja:"ベトナム・ビフォンの牛肉フォー（フォーボー）。米粉麺にスターアニス・シナモン香る牛肉スープ。120g・275kcal・ナトリウム2,360mg。",
+          th:"ก๋วยเตี๋ยวเนื้อวัว Vifon เวียดนาม เส้นข้าวในน้ำซุปเนื้อหอมโป๊ยกั๊กและอบเชย 120 กรัม 275 กิโลแคลอรี โซเดียม 2,360 มก.",
+          vi:"Phở bò Vifon của Việt Nam: sợi bún gạo trong nước dùng thịt bò thơm hoa hồi và quế. 120 g, 275 kcal, natri 2.360 mg.",
+          es:"Sopa de fideos de arroz con res (pho bo) de Vifon (Vietnam): fideos de arroz en caldo de res con anís estrellado y canela. 120 g, 275 kcal, 2.360 mg de sodio."},
+    points:{
+      ko:["베트남 비폰 퍼보(쇠고기 쌀국수)", "스타아니스·계피 향의 소고기 육수", "120g 275kcal·나트륨 2,360mg"],
+      en:["Vifon pho bo from Vietnam", "Beef broth scented with star anise and cinnamon", "120 g, 275 kcal, 2,360 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:4, sp:1, t:{ko:"향이 베트남 현지와 비슷해요.",en:"The aroma is close to what you get in Vietnam."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"국물이 깊어요. 숙주를 넣으면 좋아요.",en:"Deep broth — add bean sprouts."}},
+      {u:"라면수집가", s:3, sp:1, t:{ko:"국물이 조금 짜요.",en:"The broth is a bit salty."}}]
+  },
+  {
+    id:"nissin-donbei-kitsune", name:{ko:"닛신 돈베이 키츠네 유부 우동",en:"Nissin Donbei Kitsune Udon"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-donbei-kitsune.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#C79A3B",
+    taste:{heat:1, salt:5, savor:5, nutty:3, sweet:3, body:4, noodle:4, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"닛신 돈베이 시리즈의 키츠네 유부 우동. 간장 기반의 맑은 국물에 달콤하게 조린 유부가 통째로 들어간다. 82g 335kcal·나트륨 2,060mg.",
+          en:"Nissin Donbei Kitsune Udon: a clear soy-based broth with a whole piece of sweet simmered tofu. 82 g, 335 kcal, 2,060 mg sodium.",
+          zh:"日清咚兵卫系列的狐狸油豆腐乌冬。清亮酱油汤里放着一整片甜煮油豆腐。82g、335kcal、钠2,060mg。",
+          ja:"日清どん兵衛シリーズのきつねうどん。しょうゆ味の澄んだスープに甘く煮た大きな油揚げ。82g・335kcal・ナトリウム2,060mg。",
+          th:"อุด้งคิสึเนะของนิสชินโดนเบย์ น้ำซุปโชยุใสพร้อมเต้าหู้ทอดหวานทั้งชิ้น 82 กรัม 335 กิโลแคลอรี โซเดียม 2,060 มก.",
+          vi:"Udon kitsune của Nissin Donbei: nước dùng xì dầu trong với một miếng đậu phụ chiên ngọt. 82 g, 335 kcal, natri 2.060 mg.",
+          es:"Donbei Kitsune Udon de Nissin: caldo claro de soja con una pieza entera de tofu frito dulce. 82 g, 335 kcal, 2.060 mg de sodio."},
+    points:{
+      ko:["닛신 돈베이 키츠네 유부 우동", "간장 베이스 맑은 국물", "82g 335kcal·나트륨 2,060mg"],
+      en:["Nissin Donbei kitsune udon", "Clear soy-based broth", "82 g, 335 kcal, 2,060 mg sodium"]},
+    reviews:[
+      {u:"컵라면덕후", s:5, sp:1, t:{ko:"유부가 크고 달콤해서 좋아요.",en:"The tofu is big and sweet."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"국물이 깔끔해요. 해장에 좋아요.",en:"Clean broth — great as a hangover bite."}},
+      {u:"세계라면투어", s:4, sp:1, t:{ko:"일본에서 먹던 맛 그대로예요.",en:"Tastes just like in Japan."}}]
+  },
+  {
+    id:"marutai-tonkotsu", name:{ko:"마루타이 잇코샤 돈코츠 라멘",en:"Marutai Ikkousha Tonkotsu Ramen"}, brand:{ko:"마루타이",en:"Marutai"},
+    cat:"soup", formats:["bag"], country:"JP",
+    posterUrl:"images/marutai-tonkotsu.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#8E5B3A",
+    taste:{heat:1, salt:5, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"후쿠오카 라멘집 '하카타 잇코샤'의 감수를 받은 마루타이의 비유탕 돈코츠 라멘. 진한 돈코츠 국물에 매끈한 비유탕 면이 어울린다. 91g 352kcal·나트륨 1,808mg.",
+          en:"Marutai's non-fried tonkotsu ramen, supervised by Fukuoka's Hakata Ikkousha: a rich pork-bone broth with smooth non-fried noodles. One 91 g serving: 352 kcal, 1,808 mg sodium.",
+          zh:"丸泰的博多一幸舍监修豚骨拉面（非油炸面）。浓郁猪骨汤配顺滑非油炸面。1人份91g、352kcal、钠1,808mg。",
+          ja:"福岡の有名店「博多一幸舎」監修のマルタイ豚骨ラーメン（ノンフライ麺）。濃厚豚骨スープにのどごしのよい麺。1食91g・352kcal・ナトリウム1,808mg。",
+          th:"ราเมนทงคตสึของมารูไท ภายใต้การดูแลของร้านฮากาตะอิคโคชา ฟุกุโอกะ เส้นไม่อัดทอดในน้ำซุปกระดูกหมูเข้มข้น 1 ที่ 91 กรัม 352 กิโลแคลอรี โซเดียม 1,808 มก.",
+          vi:"Ramen tonkotsu không chiên của Marutai do quán Hakata Ikkousha (Fukuoka) giám sát: nước dùng xương heo đậm với mì không chiên mềm. Một phần 91 g: 352 kcal, natri 1.808 mg.",
+          es:"Ramen tonkotsu sin freír de Marutai, supervisado por Hakata Ikkousha (Fukuoka): caldo intenso de hueso de cerdo con fideos sin freír. Una porción de 91 g: 352 kcal, 1.808 mg de sodio."},
+    points:{
+      ko:["하카타 잇코샤 감수, 마루타이 돈코츠", "진한 돼지뼈 국물과 비유탕 면", "1인분 91g 352kcal·나트륨 1,808mg"],
+      en:["Fukuoka's Hakata Ikkousha-supervised tonkotsu", "Rich pork-bone broth, non-fried noodles", "91 g serving: 352 kcal, 1,808 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:5, sp:1, t:{ko:"국물이 진짜 진해요. 돈코츠 좋아하면 추천해요.",en:"The broth is seriously rich — a must if you love tonkotsu."}},
+      {u:"컵라면덕후", s:4, sp:1, t:{ko:"면이 가늘어서 좋아요.",en:"Love the thin noodles."}},
+      {u:"라면수집가", s:4, sp:1, t:{ko:"양은 적은데 국물이 강해요.",en:"Small portion, powerful broth."}}]
+  },
+  {
+    id:"tw-weilih-zhajiang", name:{ko:"웨이리 짜장몐",en:"Wei Lih Zhajiang Men"}, brand:{ko:"웨이리",en:"Wei Lih"},
+    cat:"jjajang", formats:["bag"], country:"TW",
+    posterUrl:"images/tw-weilih-zhajiang.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#6D4C41",
+    taste:{heat:1, salt:4, savor:5, nutty:3, sweet:3, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"대만 웨이리의 대표 짜장면 '웨이리 짜장몐'. 고소한 비법짜장 소스를 면에 비벼 먹는다. 90g 418kcal·나트륨 1,845mg.",
+          en:"Taiwan's Wei Lih Zhajiang Men: chewy noodles tossed with a savoury fermented bean sauce. 90 g, 418 kcal, 1,845 mg sodium.",
+          zh:"台湾维力的代表炸酱面“维力炸酱面”。把香浓秘制炸酱拌在面上吃。90g、418kcal、钠1,845mg。",
+          ja:"台湾・維力の代表ジャジャン麺「維力炸醤麺」。香ばしい秘伝ジャジャンソースを和えて食べる。90g・418kcal・ナトリウム1,845mg。",
+          th:"จาจังเมี่ยนของเวยลี่ ไต้หวัน เส้นเหนียวคลุกซอสเต้าเจี้ยวหอมเข้มข้น 90 กรัม 418 กิโลแคลอรี โซเดียม 1,845 มก.",
+          vi:"Zhajiang Men của Wei Lih (Đài Loan): mì dai trộn sốt tương đậu lên men đậm đà. 90 g, 418 kcal, natri 1.845 mg.",
+          es:"Zhajiang Men de Wei Lih (Taiwán): fideos elásticos con salsa sabrosa de frijol fermentado. 90 g, 418 kcal, 1.845 mg de sodio."},
+    points:{
+      ko:["대만 대표 짜장면 웨이리 짜장몐", "고소한 비법짜장 소스", "90g 418kcal·나트륨 1,845mg"],
+      en:["Taiwan's classic Wei Lih Zhajiang Men", "Savoury fermented bean sauce", "90 g, 418 kcal, 1,845 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:5, sp:1, t:{ko:"대만 여행에서 먹던 그 맛이에요.",en:"Tastes just like what I had on my Taiwan trip."}},
+      {u:"짜장러버", s:4, sp:1, t:{ko:"짜장이 고소해요. 한국 짜장과는 다른 느낌이에요.",en:"The sauce is savoury — different from Korean jjajang."}},
+      {u:"라면수집가", s:4, sp:1, t:{ko:"물 버리고 비벼야 해요.",en:"You have to drain and toss."}}]
+  },
+  {
+    id:"masterkong-hongshao-beef", name:{ko:"캉스푸 홍샤오 뉴러우몐",en:"Kangshifu Braised Beef Noodles"}, brand:{ko:"캉스푸",en:"Kangshifu"},
+    cat:"soup", formats:["bag"], country:"CN",
+    posterUrl:"images/masterkong-hongshao-beef.jpg",
+    posterFrom:"제조사 공식 제품컷",
+    tone:"#B71C1C",
+    taste:{heat:1, salt:5, savor:5, nutty:2, sweet:2, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"중국에서 가장 많이 팔리는 라면으로 알려진 캉스푸 홍샤오 뉴러우몐(홍소우육면). 진한 간장·우육 국물이 특징이다. 105g 511kcal·나트륨 2,090mg.",
+          en:"Kangshifu's braised-beef noodles, among the best-selling instant noodles in China: a deep soy-and-beef broth. 105 g, 511 kcal, 2,090 mg sodium.",
+          zh:"被誉为中国销量最高的方便面康师傅红烧牛肉面。浓郁酱油牛肉汤。105g、511kcal、钠2,090mg。",
+          ja:"中国で最も売れるインスタントラーメンとして知られる康師傅（カンスフ）紅焼牛肉麺。濃厚な醤油と牛肉のスープ。105g・511kcal・ナトリウム2,090mg。",
+          th:"คังซือฟู่ หงซาว หนิวโหรวเมี่ยน บะหมี่เนื้อตุ๋นที่ขึ้นชื่อว่าขายดีที่สุดในจีน น้ำซุปซีอิ๊วและเนื้อเข้มข้น 105 กรัม 511 กิโลแคลอรี โซเดียม 2,090 มก.",
+          vi:"Mì bò kho Kangshifu, một trong những mì ăn liền bán chạy nhất Trung Quốc: nước dùng xì dầu và thịt bò đậm đà. 105 g, 511 kcal, natri 2.090 mg.",
+          es:"Fideos de res estofada de Kangshifu, entre los fideos instantáneos más vendidos de China: caldo intenso de soja y res. 105 g, 511 kcal, 2.090 mg de sodio."},
+    points:{
+      ko:["중국 대표 라면 캉스푸 홍소우육면", "진한 간장·우육 국물", "105g 511kcal·나트륨 2,090mg"],
+      en:["China's Kangshifu braised-beef noodles", "Deep soy-and-beef broth", "105 g, 511 kcal, 2,090 mg sodium"]},
+    reviews:[
+      {u:"세계라면투어", s:4, sp:1, t:{ko:"중국에서 먹던 그 맛이에요. 국물이 진해요.",en:"Just like the one I had in China; deep broth."}},
+      {u:"국물파", s:4, sp:1, t:{ko:"국물이 좀 짜요.",en:"A bit salty."}},
+      {u:"라면수집가", s:4, sp:1, t:{ko:"건더기가 넉넉해요.",en:"Generous toppings."}}]
   },
 ];
 /* =========================================================
@@ -8951,7 +10105,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v35","Ramen Dex · v35"],
+  foot:["Ramen Dex · v36","Ramen Dex · v36"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -9193,6 +10347,8 @@ Object.assign(S, {
   originLbl:["원산","Origin"],
   originDomestic:["국내 제조","Made in Korea"],
   originImport:["수입·해외","Imported"],
+  countryLbl:["국가","Country"],
+  countryAllNote:["국가별로 라면 보기","See ramen by country"],
   naLbl:["나트륨","Sodium"],
   naLow:["1,500mg 이하","≤ 1,500 mg"],
   lowNaTag:["저나트륨","Low sodium"],
@@ -9204,7 +10360,7 @@ Object.assign(S, {
   dailyNa:["나트륨 {n}%","{n}% of sodium"],
   dailyNote:["1일 기준 2,000kcal·나트륨 2,000mg과 비교한 비율이에요.","Share of a 2,000 kcal / 2,000 mg daily reference."],
   distTitle:["도감 분포","What's inside"],
-  distBadge:["450종 돌파","Past 450"],
+  distBadge:["500종 돌파","Past 500"],
   distLine:["도감 {n}종 · 봉지 {b} · 컵 {c}","{n} ramyun · {b} bag · {c} cup"],
   distBrands:["제조사 {n}곳 · 많이 담긴 셋","{n} makers · top three"],
   distImportNote:["해외 브랜드·수입 제품만 따로 보기","See only imported and overseas brands"],
@@ -9687,7 +10843,7 @@ const store = {lang:"ko", country:"KR", countryPicked:false, reviews:{}, top5:[]
   /* v11: 관리자가 고친 라면 정보(item id -> patch), 개발자에게 온 한마디 */
   itemEdits:{}, feedback:[]};
 const ui = {
-  q:"", filter:"all", brand:"all", fmt:"all", priceBand:"all", heat:"all", fresh:"all", origin:"all", sodium:"all", sort:"default", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
+  q:"", filter:"all", brand:"all", fmt:"all", priceBand:"all", heat:"all", fresh:"all", origin:"all", country:"all", sodium:"all", sort:"default", heroId:null, tab:"dex", rankPeriod:"day", rankCat:"all", rankCountry:"ALL",
   priceFmt:"bag", t5q:"", langOpen:false,
   petMemo:null, petDraft:"",
   compareId:"", form:{stars:0, spice:1, taste:null, base:null, touched:false},
@@ -11908,6 +13064,7 @@ function cache() {
   el.heatChips = $("#heatChips"); el.heatLbl = $("#heatLbl");
   el.freshChips = $("#freshChips"); el.freshLbl = $("#freshLbl");
   el.originChips = $("#originChips"); el.originLbl = $("#originLbl");
+  el.countryChips = $("#countryChips"); el.countryLbl = $("#countryLbl");
   el.naChips = $("#naChips"); el.naLbl = $("#naLbl");
   el.distCard = $("#distCard"); el.distBadge = $("#distBadge"); el.distTitle = $("#distTitle"); el.distBody = $("#distBody");
   el.recent = $("#recent"); el.recentRow = $("#recentRow"); el.recentLbl = $("#recentLbl"); el.recentClear = $("#recentClear");
@@ -12061,6 +13218,7 @@ function renderChips() {
   renderHeatChips();
   renderFreshChips();
   renderOriginChips();
+  renderCountryChips();
   renderNaChips();
   renderDist();
 }
@@ -12076,6 +13234,7 @@ function activeFilterCount() {
   if (ui.heat !== "all") n++;
   if (ui.fresh !== "all") n++;
   if (ui.origin !== "all") n++;
+  if (ui.country !== "all") n++;
   if (ui.sodium !== "all") n++;
   if (ui.sort !== "default") n++;
   return n;
@@ -12088,7 +13247,7 @@ function renderResetBtn() {
   el.filterReset.setAttribute("aria-label", t("filterReset") + (n ? " (" + n + ")" : ""));
 }
 function resetFilters() {
-  ui.q = ""; ui.filter = "all"; ui.brand = "all"; ui.fmt = "all"; ui.priceBand = "all"; ui.heat = "all"; ui.fresh = "all"; ui.origin = "all"; ui.sodium = "all"; ui.sort = "default";
+  ui.q = ""; ui.filter = "all"; ui.brand = "all"; ui.fmt = "all"; ui.priceBand = "all"; ui.heat = "all"; ui.fresh = "all"; ui.origin = "all"; ui.country = "all"; ui.sodium = "all"; ui.sort = "default";
   if (el.q) el.q.value = "";
   if (el.qClear) el.qClear.hidden = true;
   hideSugg();
@@ -12153,18 +13312,80 @@ function renderFreshChips() {
   if (el.freshLbl) el.freshLbl.textContent = t("freshLbl");
   if (el.freshChips.setAttribute) el.freshChips.setAttribute("aria-label", t("freshLbl"));
 }
-/* ---------- 원산 필터 (v32) ----------
+/* ---------- 원산 필터 (v32) · 국가 코드 (v36) ----------
    국내 제조와 수입·해외 제품을 갈라 본다. 수입 목록은 제조사를 확인해
-   고정한 id 묶음만 쓰고, 나머지는 모두 국내 제조로 본다. */
-const IMPORT_IDS = new Set([
-  "yaeju-omachi-beef-cup", "yaeju-omachi-pork-cup",
-  "tanghwakungfu-mala-ramen", "tanghwakungfu-mala-bokkeum",
-  "isdg-junghwabang-malat",
-  "indomie-migoreng", "nissin-cupnoodle-seafood", "mama-cup-shrimp-tomyum",
-  "maruchan-mochi-udon", "doll-chomyeonwang-chili", "doll-chomyeonwang-oyster",
-  "nissin-cupnoodle-seafood-curry", "nissin-donbei-tempura-udon",
-  "haidilao-majiangfen", "mama-shrimp-creamy-tomyum"
-]);
+   고정한 id 묶음만 쓰고, 나머지는 모두 국내 제조로 본다.
+   v36부터는 각 수입 항목에 국가 코드(NATION_IDS)를 붙여 국기·국가 이름·
+   국가별 필터를 보여 준다. 새 항목은 데이터의 country 필드를 우선한다. */
+const NATION_IDS = {
+  "yaeju-omachi-beef-cup": "VN",
+  "yaeju-omachi-pork-cup": "VN",
+  "tanghwakungfu-mala-ramen": "CN",
+  "tanghwakungfu-mala-bokkeum": "CN",
+  "isdg-junghwabang-malat": "JP",
+  "indomie-migoreng": "ID",
+  "nissin-cupnoodle-seafood": "TH",
+  "mama-cup-shrimp-tomyum": "TH",
+  "maruchan-mochi-udon": "JP",
+  "doll-chomyeonwang-chili": "HK",
+  "doll-chomyeonwang-oyster": "HK",
+  "nissin-cupnoodle-seafood-curry": "TH",
+  "nissin-donbei-tempura-udon": "JP",
+  "haidilao-majiangfen": "CN",
+  "mama-shrimp-creamy-tomyum": "TH",
+  "nissin-cupnoodle-original": "JP",
+  "nissin-chicken-ramen": "JP",
+  "nissin-ufo-yakisoba": "JP",
+  "sapporo-ichiban-miso": "JP",
+  "nissin-donbei-kitsune": "JP",
+  "marutai-tonkotsu": "JP",
+  "indomie-rendang": "ID",
+  "indomie-ayam-panggang": "ID",
+  "mie-sedaap-goreng": "ID",
+  "mykuali-white-curry": "MY",
+  "mykuali-red-tomyum": "MY",
+  "prima-laksa": "SG",
+  "prima-curry": "SG",
+  "maggi-masala": "IN",
+  "mama-shrimp-tomyum": "TH",
+  "haohao-tom-chua-cay": "VN",
+  "haohao-fried-noodle": "VN",
+  "vifon-beef-rice-noodle": "VN",
+  "tw-weilih-zhajiang": "TW",
+  "masterkong-hongshao-beef": "CN"
+};
+const IMPORT_IDS = new Set(Object.keys(NATION_IDS));
+const NATIONS = [
+  {code:"KR", flag:"\ud83c\uddf0\ud83c\uddf7"}, {code:"JP", flag:"\ud83c\uddef\ud83c\uddf5"}, {code:"TH", flag:"\ud83c\uddf9\ud83c\udded"}, {code:"ID", flag:"\ud83c\uddee\ud83c\udde9"}, {code:"VN", flag:"\ud83c\uddfb\ud83c\uddf3"}, {code:"MY", flag:"\ud83c\uddf2\ud83c\uddfe"}, {code:"SG", flag:"\ud83c\uddf8\ud83c\uddec"}, {code:"TW", flag:"\ud83c\uddf9\ud83c\uddfc"}, {code:"CN", flag:"\ud83c\udde8\ud83c\uddf3"}, {code:"HK", flag:"\ud83c\udded\ud83c\uddf0"}, {code:"IN", flag:"\ud83c\uddee\ud83c\uddf3"}
+];
+const NATION_NAMES = {
+  KR:{ko:"한국",en:"Korea"}, JP:{ko:"일본",en:"Japan"}, CN:{ko:"중국",en:"China"}, HK:{ko:"홍콩",en:"Hong Kong"},
+  TW:{ko:"대만",en:"Taiwan"}, TH:{ko:"태국",en:"Thailand"}, ID:{ko:"인도네시아",en:"Indonesia"}, VN:{ko:"베트남",en:"Vietnam"},
+  MY:{ko:"말레이시아",en:"Malaysia"}, SG:{ko:"싱가포르",en:"Singapore"}, IN:{ko:"인도",en:"India"}
+};
+function nationOf(item) {
+  if (!item) return "KR";
+  if (item.country) return item.country;
+  return NATION_IDS[item.id] || "KR";
+}
+function nationFlag(code) {
+  const c = NATIONS.filter(x => x.code === code)[0];
+  return c ? c.flag : "🏳️";
+}
+function nationName(code) {
+  const c = (I18N && I18N.countries) ? I18N.countries[code] : null;
+  if (c) {
+    const v = c[store.lang];
+    if (typeof v === "string" && v) return v;
+    if (typeof c.en === "string" && c.en) return c.en;
+  }
+  const f = NATION_NAMES[code];
+  if (f) return store.lang === "ko" ? f.ko : f.en;
+  return code;
+}
+function nationLabel(code) {
+  return nationFlag(code) + " " + nationName(code);
+}
 function isImport(item) {
   return !!(item && IMPORT_IDS.has(item.id));
 }
@@ -12183,6 +13404,27 @@ function renderOriginChips() {
   ).join("");
   if (el.originLbl) el.originLbl.textContent = t("originLbl");
   if (el.originChips.setAttribute) el.originChips.setAttribute("aria-label", t("originLbl"));
+}
+/* ---------- 국가 필터 (v36) ----------
+   라면이 속한 나라(브랜드·제조국)로 묶어 본다. 칩에는 국기와
+   그 나라 이름(7개국어)을 붙이고, 도감에 있는 나라만 보여 준다. */
+function nationCounts() {
+  const m = {};
+  RAMEN.forEach(r => { const c = nationOf(r); m[c] = (m[c] || 0) + 1; });
+  return m;
+}
+function renderCountryChips() {
+  if (!el.countryChips) return;
+  const counts = nationCounts();
+  const items = [{code:"all", key:"all", n:RAMEN.length}].concat(
+    NATIONS.filter(c => counts[c.code]).map(c => ({code:c.code, n:counts[c.code]})));
+  el.countryChips.innerHTML = items.map(f =>
+    '<button class="chip brand-chip country-chip' + (ui.country === f.code ? " on" : "") + '" type="button" data-country="' + f.code +
+    '" aria-pressed="' + (ui.country === f.code) + '">' + esc(f.code === "all" ? t("all") : nationLabel(f.code)) +
+    '<span class="chip-n">' + f.n + '</span></button>'
+  ).join("");
+  if (el.countryLbl) el.countryLbl.textContent = t("countryLbl");
+  if (el.countryChips.setAttribute) el.countryChips.setAttribute("aria-label", t("countryLbl"));
 }
 /* ---------- 저나트륨 필터 (v33) ----------
    영양 정보가 확인된 라면 중 나트륨 1,500mg 이하만 골라 본다.
@@ -12654,11 +13896,12 @@ function visibleList() {
     && (ui.heat === "all" || (r.taste && r.taste.heat === Number(ui.heat)))
     && (ui.fresh === "all" || isFresh2026(r))
     && (ui.origin === "all" || (ui.origin === "import" ? isImport(r) : !isImport(r)))
+    && (ui.country === "all" || nationOf(r) === ui.country)
     && (ui.sodium === "all" || isLowNa(r)));
   if (q) {
     list = list.filter(r => {
       const hay = [r.name.ko, r.name.en, r.name[store.lang] || "", r.brand.ko, r.brand.en, r.brand[store.lang] || "",
-        r.desc.ko, r.desc.en, r.desc[store.lang] || ""]
+        r.desc.ko, r.desc.en, r.desc[store.lang] || "", nationName(nationOf(r)), nationFlag(nationOf(r))]
         .concat(r.points.ko, r.points.en, r.points[store.lang] || []).join(" ").toLowerCase();
       return hay.indexOf(q) !== -1;
     });
@@ -12689,7 +13932,8 @@ function renderList() {
         '</span>' +
         '<span class="card-body">' +
           '<span class="card-top"><span class="card-name">' + esc(nm(item.name)) + '</span>' +
-            '<span class="card-brand">' + esc(nm(item.brand)) + '</span></span>' +
+            '<span class="card-brand">' + esc(nm(item.brand)) + '</span>' +
+            '<span class="card-country">' + esc(nationLabel(nationOf(item))) + '</span></span>' +
           '<span class="card-sub"><span class="rate"><span class="st">★</span>' + fm(avgOf(item)) + '</span>' +
             '<span class="cnt">' + rs.length + t("reviewUnit") + '</span><span style="color:#D5D8DE">·</span>' +
             '<span>' + esc(t(CAT[item.cat])) + '</span>' +
@@ -13384,6 +14628,7 @@ function renderSheet(keepDraft) {
         '<div class="d-badges">' +
           (isNewItem(item) ? '<span class="tag tag-new">' + esc(t("badgeNew")) + '</span>' : '') +
           (item.releasedAt ? '<span class="tag tag-date">' + esc(t("releasedOn").replace("{d}", fmtReleased(item.releasedAt))) + '</span>' : '') +
+          '<span class="tag tag-country">' + esc(nationLabel(nationOf(item))) + '</span>' +
           (item.user ? '<span class="tag tag-user">' + esc(t("userTag")) + '</span>' : '') +
           cookTipHTML(item) +
           (isLowNa(item) ? '<span class="tag tag-low-na">' + esc(t("lowNaTag")) + '</span>' : '') +
@@ -14394,6 +15639,14 @@ function wire() {
     if (freshChip) {
       ui.fresh = freshChip.dataset.fresh;
       renderFreshChips();
+      renderList();
+      return;
+    }
+
+    const countryChip = e.target.closest("[data-country]");
+    if (countryChip) {
+      ui.country = countryChip.dataset.country;
+      renderCountryChips();
       renderList();
       return;
     }

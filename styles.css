@@ -1335,3 +1335,8 @@ svg{display:block}
 .bk-msg{font-size:12px;color:#5b616b}
 .bk-msg.good{color:#1a7f37}
 .bk-msg.bad{color:#c62828}
+
+/* v36: 국가 배지·국가 필터 */
+.card-country{flex:none;padding:1px 6px;border-radius:999px;background:#eef3ff;color:#1d3f8f;font-size:10px;font-weight:700;line-height:1.5;white-space:nowrap}
+.tag-country{background:#eef3ff;color:#1d3f8f;font-weight:700}
+.country-chip .chip-n{opacity:.7}

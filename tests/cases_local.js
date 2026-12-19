@@ -35,6 +35,8 @@
     html.grid = String(html.grid || "").replace(/<button class="card-fav"[\s\S]*?<\/button>/g, "");
     /* v22의 2종 비교 버튼도 ramen-web에만 있는 UI라 같은 이유로 걷어낸다. */
     html.grid = String(html.grid).replace(/<button class="card-cmp[\s\S]*?<\/button>/g, "");
+    /* v36: 카드 위 국가 배지(국기+국가 이름)도 ramen-web에만 있는 UI라 걷어낸다. */
+    html.grid = String(html.grid).replace(/<span class="card-country">[\s\S]*?<\/span>/g, "");
     R.hashes[tag] = {};
     Object.keys(html).forEach(function (k) { R.hashes[tag][k] = hash(html[k]); });
     R.counts[tag] = {
