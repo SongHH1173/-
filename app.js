@@ -1560,10 +1560,10 @@ const RAMEN = [
     posterFrom:"농심몰", tone:"#5C7A55",
     taste:{heat:2, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:2},
     price:{bag:1325},
-    desc:{ko:"고기·해물·유제품을 넣지 않고 만든 비건 라면. 야채 육수의 담백한 국물이 중심이고, 미국·유럽 비건 채널에서 먼저 알려진 뒤 국내에도 들어왔다. 열풍건조 건면으로 100g 370kcal·나트륨 1,790mg. 4입 5,300원(봉당 1,325원).",
-          en:"A vegan ramyun with no meat, seafood or dairy: a vegetable broth at the centre, known first through vegan shelves in the US and Europe before reaching Korea. Hot-air-dried noodle, 100 g, 370 kcal, 1,790 mg sodium. ₩5,300 for four packs (₩1,325 each)."},
+    desc:{ko:"고기·해물·유제품을 넣지 않고 만든 비건 라면. 야채 육수의 담백한 국물이 중심이고, 미국·유럽 비건 채널에서 먼저 알려진 뒤 국내에도 들어왔다. 열풍건조 건면으로 100g 370kcal·나트륨 1,790mg. 4입 5,300원(봉당 1,325원). 2026년 12월 19일 기준 CU 매장 판매가 1,600원.",
+          en:"A vegan ramyun with no meat, seafood or dairy: a vegetable broth at the centre, known first through vegan shelves in the US and Europe before reaching Korea. Hot-air-dried noodle, 100 g, 370 kcal, 1,790 mg sodium. ₩5,300 for four packs (₩1,325 each); ₩1,600 at CU as of 19 December 2026."},
     points:{
-      ko:["동물성 원료 없이 만든 비건 라면","야채 육수라 국물이 담백하고 맵기가 낮다","고기 국물을 기대하면 심심하게 느껴진다"],
+      ko:["동물성 원료 없이 만든 비건 라면","야채 육수라 국물이 담백하고 맵기가 낮다","고기 국물을 기대하면 심심하게 느껴진다","CU 1,600원(2026-12-19 기준)"],
       en:["Vegan, with no animal ingredients","Light vegetable broth and low heat","Expect beef broth and it will feel thin"]},
     reviews:[
       {u:"해외친구", s:4, sp:2, t:{ko:"비건인 친구가 한국 라면 중 이걸 제일 좋아해요.",en:"My vegan friend rates this above every other Korean ramyun."}},
@@ -2033,12 +2033,13 @@ const RAMEN = [
     posterUrl:"images/mishi-eolkeun-cup.jpg",
     posterFrom:"더미식 공식몰", tone:"#B03A2A",
     taste:{heat:4, salt:4, savor:5, nutty:2, sweet:1, body:4, noodle:4, arom:3},
-    price:{cup:1700},
-    desc:{ko:"더미식 장인라면 얼큰한맛을 소컵으로 옮긴 제품. 봉지의 닭 육수와 고추 국물을 그대로 담고 양만 줄여, 프리미엄 라면을 한 끼 가볍게 먹을 수 있게 했다.",
-          en:"The spicy Jangin Ramyun in a small cup: same chicken-and-chili broth as the bag, just a smaller portion."},
+    price:{cup:2400},
+    releasedAt:"2026-11",
+    desc:{ko:"더미식 장인라면 얼큰한맛을 71g 소컵으로 옮긴 제품. 기존 106g 큰컵의 20시간 닭 육수와 고추 국물을 그대로 담고 양만 줄였다. 2026년 11월 초 출시, 71g 240kcal. CU 2,400원(2+1 행사 시 개당 약 1,600원). 나트륨은 확인되지 않았다.",
+          en:"The spicy Jangin Ramyun in a 71 g small cup: the same 20-hour chicken broth and chili heat as the 106 g cup, in a smaller portion. Launched in early November 2026. 71 g, 240 kcal; sodium not confirmed. ₩2,400 at CU (about ₩1,600 each on a 2+1 deal)."},
     points:{
-      ko:["닭 육수 국물이 소컵에서도 진하다","양이 적어 가볍게 먹기 좋다","값은 일반 컵라면보다 높다"],
-      en:["The chicken broth stays deep in the small cup","A light portion","Pricier than a standard cup"]},
+      ko:["기존 106g보다 33% 줄인 71g 소컵","진한 닭 육수와 고추 국물, 71g 240kcal","CU 2,400원, 2026년 11월 초 출시"],
+      en:["71 g small cup — 33% lighter than the 106 g cup","Deep chicken-and-chili broth; 71 g, 240 kcal","₩2,400 at CU; out early November 2026"]},
     reviews:[
       {u:"국물파", s:5, sp:4, t:{ko:"소컵인데 국물이 봉지랑 같아요.",en:"Small cup, but the broth is the bag's."}},
       {u:"컵라면러", s:4, sp:4, t:{ko:"점심에 딱 좋은 양이에요.",en:"Just the right amount for lunch."}}]
@@ -2049,12 +2050,13 @@ const RAMEN = [
     posterUrl:"images/mishi-dambak-cup.jpg",
     posterFrom:"더미식 공식몰", tone:"#C8B48C",
     taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:3, noodle:4, arom:2},
-    price:{cup:1700},
-    desc:{ko:"장인라면 담백한맛의 소컵. 고추를 빼고 맑은 닭 육수만 남긴 구성이라, 매운맛 없이 프리미엄 라면을 먹고 싶을 때 쓴다.",
-          en:"The light Jangin Ramyun in a small cup: no chili, just clear chicken broth — a premium bowl with zero heat."},
+    price:{cup:2400},
+    releasedAt:"2026-11",
+    desc:{ko:"장인라면 담백한맛을 71g 소컵으로 줄인 제품. 고추를 빼고 20시간 우려낸 맑은 닭 육수와 바람에 말린 면발을 그대로 담았다. 2026년 11월 초 출시, 71g 235kcal. CU 2,400원(2+1 행사 시 개당 약 1,600원). 나트륨은 확인되지 않았다.",
+          en:"The light Jangin Ramyun cut down to a 71 g small cup: no chili, the same clear 20-hour chicken broth and air-dried noodles. Launched in early November 2026. 71 g, 235 kcal; sodium not confirmed. ₩2,400 at CU (about ₩1,600 each on a 2+1 deal)."},
     points:{
-      ko:["매운맛이 전혀 없다","닭 육수라 국물이 맑고 깔끔하다","심심하다고 느낄 수 있다"],
-      en:["No heat whatsoever","Clear, clean chicken broth","May read as plain"]},
+      ko:["기존 106g보다 33% 줄인 71g 소컵","20시간 우린 맑은 닭 육수, 71g 235kcal","CU 2,400원, 2026년 11월 초 출시"],
+      en:["71 g small cup — 33% lighter than the 106 g cup","Clear 20-hour chicken broth; 71 g, 235 kcal","₩2,400 at CU; out early November 2026"]},
     reviews:[
       {u:"아이엄마", s:5, sp:1, t:{ko:"아이도 먹을 수 있어서 좋아요.",en:"My kid can eat it, which is the point."}},
       {u:"위가약한사람", s:5, sp:1, t:{ko:"속이 편하고 맛은 진해요.",en:"Easy on the stomach, still deep."}}]
@@ -2770,8 +2772,8 @@ const RAMEN = [
     posterFrom:"농심 제품컷(이데일리)", tone:"#E08A1E",
     taste:{heat:1, salt:3, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:2},
     price:{bag:1600, cup:null},
-    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 2026년 12월 15일 기준 CU 편의점 판매가 1,600원이며, 봉지 1입은 121g(4입 484g)으로 확인됐지만 2026년 12월 20일까지 열량·나트륨은 공개되지 않았다(수출용 사발면의 영양정보는 봉지면과 달라 옮겨 적지 않았다). 농심몰 판매는 2027년 초 계획이다.",
-          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. It sells for ₩1,600 at CU as of 15 December 2026. The bag is 121 g (484 g for four); calories and sodium were still unpublished as of 20 December 2026. The export cup's nutrition is not transferred here. Nongshim Mall follows in early 2027."},
+    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 2026년 12월 15일 기준 CU 편의점 판매가 1,600원이며, 봉지 1입은 121g(4입 484g)으로 확인됐지만 2026년 12월 21일까지 열량·나트륨은 공개되지 않았다(수출용 사발면의 영양정보는 봉지면과 달라 옮겨 적지 않았다). 농심몰 판매는 2027년 초 계획이다.",
+          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. It sells for ₩1,600 at CU as of 15 December 2026. The bag is 121 g (484 g for four); calories and sodium were still unpublished as of 21 December 2026. The export cup's nutrition is not transferred here. Nongshim Mall follows in early 2027."},
     points:{
       ko:["닭 육수에 인삼 향을 더한 삼계탕 국물", "쌀을 넣어 쫄깃하게 만든 면발", "마늘·파·청경채 큼직한 건더기", "CU 1,600원(2026-12-15 기준), 봉지 영양정보 미공개"],
       en:["Chicken broth with ginseng aroma", "Rice added to the dough for a chewier noodle", "Big garlic, scallion and bok choy pieces", "₩1,600 at CU (15 Dec 2026); bag nutrition unpublished"]},
@@ -10081,6 +10083,390 @@ const RAMEN = [
       {u:"면치기장인", s:4, sp:1, t:{ko:"가는 면이 소스를 잘 머금어요.",en:"Thin noodles that soak up the sauce nicely."}},
       {u:"매운맛연구소", s:2, sp:1, t:{ko:"맵지는 않아요. 매운맛 기대하면 안 돼요.",en:"Not spicy at all — do not expect heat."}}]
   },
+  {
+    id:"paldofood-ari-truffle-cup", name:{ko:"아리 모던누들 트러플불고기 컵",en:"ARIH Modern Noodle Truffle Bulgogi Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["cup"], country:"KR",
+    posterUrl:"images/paldofood-ari-truffle-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지",
+    releasedAt:"2026-06-01",
+    tone:"#D27B4A",
+    taste:{heat:1, salt:3, savor:4, nutty:3, sweet:4, body:4, noodle:4, arom:5},
+    price:{"bag":null, "cup":2200},
+    desc:{ko:"팔도와 hy가 방탄소년단과 함께 기획한 브랜드 '아리'의 컵 볶음면. 간장 베이스에 불고기 단맛과 은은한 트러플 향을 얹었고, 넓은 면에 소스가 잘 배도록 만들었다. 125g 500kcal·나트륨 1,340mg. 2026년 6월 1일 국내 출시. 이마트24 2,200원, 롯데마트 1,780원.",
+          en:"The cup version of ARIH Modern Noodle, the Paldo-hy brand planned with BTS. A soy-based bulgogi sauce with a gentle truffle aroma, on wide noodles that hold the sauce well. 125 g, 500 kcal, 1,340 mg sodium. Launched in Korea on 1 June 2026; ₩2,200 at Emart24 and ₩1,780 at Lotte Mart.",
+          zh:"Paldo与hy携手防弹少年团企划的品牌ARIH杯装拌面。酱油底配烤肉甜味与淡淡松露香，宽面能均匀挂酱。125g、500kcal、钠1,340mg。2026年6月1日在韩国上市，易买得24售价2,200韩元，乐天玛特1,780韩元。",
+          ja:"PaldoとhyがBTSと共同で企画したブランドARIHのカップ焼き麺。醤油ベースにプルコギの甘みとほのかなトリュフの香りを重ね、幅広麺にソースが絡みやすい。125g・500kcal・ナトリウム1,340mg。2026年6月1日に韓国で発売。イーマート24で2,200ウォン、ロッテマートで1,780ウォン。",
+          th:"บะหมี่คลุกแบบถ้วยแบรนด์ ARIH ของ Paldo ร่วมกับ hy และ BTS ซอสซีอิ๊วกลมกล่อมรสเนื้อผัดหวานมันหอมทรัฟเฟิล เส้นกว้างเกาะซอสดี 125 กรัม 500 กิโลแคลอรี โซเดียม 1,340 มก. วางขายในเกาหลี 1 มิ.ย. 2026 ราคา 2,200 วอนที่ Emart24 และ 1,780 วอนที่ Lotte Mart",
+          vi:"Mì trộn dạng ly thuộc thương hiệu ARIH do Paldo và hy hợp tác cùng BTS. Sốt nền xì dầu hòa quyện vị thịt nướng ngọt ngào và hương nấm truffle nhẹ nhàng, sợi mì bản rộng bám sốt tốt. 125 g, 500 kcal, natri 1.340 mg. Ra mắt tại Hàn Quốc ngày 1/6/2026; giá 2.200 won tại Emart24, 1.780 won tại Lotte Mart.",
+          es:"Vaso de fideos salteados de ARIH Modern Noodle, la marca de Paldo e hy creada con BTS. Salsa de soja con dulzor de bulgogi y un suave aroma a trufa sobre fideos anchos que retienen bien la salsa. 125 g, 500 kcal, 1.340 mg de sodio. Lanzado en Corea el 1 de junio de 2026; 2.200 wones en Emart24 y 1.780 en Lotte Mart."},
+    points:{
+      ko:["BTS 협업 '아리' 브랜드 컵면", "간장 불고기 + 은은한 트러플 향", "125g 500kcal·나트륨 1,340mg, 이마트24 2,200원"],
+      en:["ARIH cup from the BTS collaboration brand", "Soy-bulgogi base with a gentle truffle aroma", "125 g, 500 kcal, 1,340 mg sodium; ₩2,200 at Emart24"]},
+    reviews:[
+      {u:"면치기장인", s:4, sp:2, t:{ko:"불고기 간장 맛이 진하고 트러플 향은 은은해요.",en:"Deep bulgogi-soy flavour with a gentle truffle note."}},
+      {u:"특이맛탐험", s:4, sp:2, t:{ko:"컵치고 소스가 넉넉해요. 면이 넓어 파스타 같아요.",en:"Generous sauce for a cup — the wide noodles feel like pasta."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"2,200원이면 한 끼 치고는 조금 부담스러워요.",en:"At ₩2,200 it is a bit pricey for one cup."}}]
+  },
+  {
+    id:"paldofood-ari-gochujang-butter-cup", name:{ko:"아리 모던누들 고추장버터 컵",en:"ARIH Modern Noodle Gochujang Butter Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["cup"], country:"KR",
+    posterUrl:"images/paldofood-ari-gochujang-butter-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지",
+    releasedAt:"2026-06-01",
+    tone:"#B5522C",
+    taste:{heat:3, salt:3, savor:4, nutty:2, sweet:3, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":2200},
+    desc:{ko:"팔도·hy·BTS의 브랜드 '아리' 모던누들 컵. 고추장의 매콤함에 토마토와 크림, 버터의 부드러운 풍미를 더한 크리미 볶음면이다. 125g 545kcal·나트륨 1,280mg. 2026년 6월 1일 국내 출시. 이마트24 2,200원, 롯데마트 1,780원.",
+          en:"ARIH Modern Noodle cup from Paldo, hy and BTS: a creamy stir-fried noodle with gochujang heat plus tomato, cream and butter. 125 g, 545 kcal, 1,280 mg sodium. Launched in Korea on 1 June 2026; ₩2,200 at Emart24, ₩1,780 at Lotte Mart.",
+          zh:"Paldo、hy与防弹少年团合作的品牌ARIH摩登面杯。辣椒酱的香辣加上番茄、奶油与黄油，口感顺滑的奶油拌面。125g、545kcal、钠1,280mg。2026年6月1日在韩国上市，易买得24售价2,200韩元，乐天玛特1,780韩元。",
+          ja:"Paldo・hy・BTSのブランドARIHのモダンヌードルカップ。コチュジャンの辛さにトマト、クリーム、バターのまろやかさを重ねたクリーミー焼き麺。125g・545kcal・ナトリウム1,280mg。2026年6月1日に韓国で発売。イーマート24で2,200ウォン、ロッテマートで1,780ウォン。",
+          th:"บะหมี่คลุกซอสครีมมี่แบรนด์ ARIH ของ Paldo, hy และ BTS รสโกชูจังเผ็ดกำลังดีผสมมะเขือเทศ ครีม และเนย 125 กรัม 545 กิโลแคลอรี โซเดียม 1,280 มก. วางขายในเกาหลี 1 มิ.ย. 2026 Emart24 2,200 วอน Lotte Mart 1,780 วอน",
+          vi:"Cốc mì trộn kem ARIH Modern Noodle của Paldo, hy và BTS: vị cay của tương ớt hòa cùng cà chua, kem và bơ béo ngậy. 125 g, 545 kcal, natri 1.280 mg. Ra mắt tại Hàn Quốc ngày 1/6/2026; 2.200 won tại Emart24, 1.780 won tại Lotte Mart.",
+          es:"Vaso ARIH Modern Noodle de Paldo, hy y BTS: fideos salteados cremosos con el picante del gochujang y toque de tomate, nata y mantequilla. 125 g, 545 kcal, 1.280 mg de sodio. Lanzado en Corea el 1 de junio de 2026; 2.200 wones en Emart24 y 1.780 en Lotte Mart."},
+    points:{
+      ko:["고추장 매콤함 + 버터 크림의 부드러움", "125g 545kcal·나트륨 1,280mg", "2026-06-01 출시, 이마트24 2,200원"],
+      en:["Gochujang heat with butter-cream richness", "125 g, 545 kcal, 1,280 mg sodium", "Out 1 June 2026; ₩2,200 at Emart24"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"고추장 맛이 먼저 오고 버터가 매운맛을 감싸요.",en:"Gochujang comes first, then butter softens the heat."}},
+      {u:"파스타러버", s:4, sp:2, t:{ko:"크림 같은데 느끼하지 않아요.",en:"Creamy but not heavy."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"맛은 좋은데 양 대비 가격이 조금 세요.",en:"Good, though a little pricey for the portion."}}]
+  },
+  {
+    id:"paldofood-ari-huchu-rabokki-cup", name:{ko:"아리 모던누들 후추라볶이 컵",en:"ARIH Modern Noodle Pepper Rabokki Cup"}, brand:{ko:"팔도",en:"Paldo"},
+    cat:"stir", formats:["cup"], country:"KR",
+    posterUrl:"images/paldofood-ari-huchu-rabokki-cup.jpg",
+    posterFrom:"팔도 공식 홈페이지",
+    releasedAt:"2026-06-01",
+    tone:"#5C3A2E",
+    taste:{heat:3, salt:4, savor:3, nutty:1, sweet:4, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":2200},
+    desc:{ko:"아리 모던누들의 후추라볶이 컵. 떡볶이 양념의 단맛에 굵은 후추의 알싸한 매운맛을 올렸고, 떡 없이 넓은 면으로 만든 라볶이다. 130g 535kcal·나트륨 1,410mg. 2026년 6월 1일 국내 출시. 이마트24 2,200원, 롯데마트 1,780원.",
+          en:"ARIH Modern Noodle Pepper Rabokki cup: tteokbokki-style sweet sauce with a sharp black pepper bite, made as rabokki with wide noodles and no rice cakes. 130 g, 535 kcal, 1,410 mg sodium. Launched in Korea on 1 June 2026; ₩2,200 at Emart24, ₩1,780 at Lotte Mart.",
+          zh:"ARIH摩登面黑椒拉炒年糕杯。炒年糕酱的甜味加上粗胡椒的辛辣，没有年糕、用宽面做成的拉炒年糕。130g、535kcal、钠1,410mg。2026年6月1日在韩国上市，易买得24售价2,200韩元，乐天玛特1,780韩元。",
+          ja:"ARIHモダンヌードルのペッパーラボッキカップ。トッポッキ風ソースの甘みに粗びき胡椒の辛さを重ね、餅なしの幅広麺で作ったラボッキ。130g・535kcal・ナトリウム1,410mg。2026年6月1日に韓国で発売。イーマート24で2,200ウォン、ロッテマートで1,780ウォン。",
+          th:"บะหมี่คลุกซอสราโบกกีแบรนด์ ARIH ถ้วย รสหวานของซอสต๊อกบกกีผสมพริกไทยเม็ดใหญ่เผ็ดร้อน ไม่มีต๊อก เส้นกว้าง 130 กรัม 535 กิโลแคลอรี โซเดียม 1,410 มก. วางขายในเกาหลี 1 มิ.ย. 2026 Emart24 2,200 วอน Lotte Mart 1,780 วอน",
+          vi:"Cốc mì ARIH Modern Noodle vị Rabokki tiêu: vị ngọt của sốt tteokbokki hòa cùng tiêu đen cay nồng, dùng sợi mì to bản không bánh gạo. 130 g, 535 kcal, natri 1.410 mg. Ra mắt tại Hàn Quốc ngày 1/6/2026; 2.200 won tại Emart24, 1.780 won tại Lotte Mart.",
+          es:"Vaso ARIH Modern Noodle Rabokki con pimienta: salsa dulce al estilo tteokbokki con un golpe de pimienta negra, fideos anchos sin pastelitos de arroz. 130 g, 535 kcal, 1.410 mg de sodio. Lanzado en Corea el 1 de junio de 2026; 2.200 wones en Emart24 y 1.780 en Lotte Mart."},
+    points:{
+      ko:["떡볶이 양념의 단맛 + 굵은 후추의 알싸함", "떡 없이 넓은 면으로 만든 라볶이", "130g 535kcal·나트륨 1,410mg, 이마트24 2,200원"],
+      en:["Sweet tteokbokki sauce with coarse black pepper", "Rabokki made with wide noodles, no rice cakes", "130 g, 535 kcal, 1,410 mg sodium; ₩2,200 at Emart24"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"후추 향이 확실히 강해요. 달콤함보다 알싸함이 먼저예요.",en:"The pepper aroma is bold — sharpness before sweetness."}},
+      {u:"분식러버", s:3, sp:3, t:{ko:"떡이 없어서 아쉽지만 면 식감은 좋아요.",en:"Missing the rice cakes, but the noodle texture is good."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"2,200원이면 무난해요.",en:"Fair at ₩2,200."}}]
+  },
+  {
+    id:"cu-deulkkae-nurungji-sujebi", name:{ko:"CU 푸드 들깨누룽지수제비",en:"CU Perilla Nurungji Sujebi"}, brand:{ko:"CU",en:"CU"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/cu-deulkkae-nurungji-sujebi.jpg",
+    posterFrom:"CU 제품컷",
+    releasedAt:"2026-10-29",
+    tone:"#C8A66A",
+    taste:{heat:1, salt:3, savor:4, nutty:5, sweet:1, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":5900},
+    desc:{ko:"CU가 2026년 10월 말 내놓은 겨울 국물면. 담백하고 진한 들깨 국물에 고소한 누룽지와 쫄깃한 수제비를 넣었고, 전자레인지·가스레인지·인덕션 모두 쓸 수 있는 I2R 용기에 담았다. 177.7g 523kcal, 나트륨은 확인되지 않았다. CU 5,900원.",
+          en:"A winter soup noodle from CU, launched in late October 2026. Savoury perilla-seed broth with crispy nurungji and chewy sujebi dumplings, in an I2R bowl usable on microwave, gas or induction. 177.7 g, 523 kcal; sodium not confirmed. ₩5,900 at CU.",
+          zh:"CU于2026年10月底推出的冬季汤面。清香浓郁的紫苏籽汤底加入锅巴和软糯面疙瘩，装在可用微波炉、燃气灶和电磁炉的I2R容器中。177.7g、523kcal，钠含量未确认。CU 5,900韩元。",
+          ja:"CUが2026年10月末に発売した冬のスープ麺。香ばしく濃厚なエゴマのスープに、おこげともちもちのすいとんを入れ、電子レンジ・ガス・IHに対応するI2R容器に入っている。177.7g・523kcal、ナトリウムは未確認。CUで5,900ウォン。",
+          th:"บะหมี่น้ำร้อนของ CU ออกขายปลายตุลาคม 2026 น้ำซุปงาขาวหอมเข้มข้นใส่ข้าวตังและแป้งซูเจบีเหนียวนุ่ม ภาชนะ I2R ใช้ได้ทั้งไมโครเวฟ เตาแก๊ส และเตาเหนี่ยวนำ 177.7 กรัม 523 กิโลแคลอรี โซเดียมยังไม่ยืนยัน ราคา 5,900 วอนที่ CU",
+          vi:"Món mì nước mùa đông của CU ra mắt cuối tháng 10/2026. Nước dùng hạt vừng trắng đậm đà, cơm cháy giòn và bánh bột sujebi dai, đựng trong hộp I2R dùng được lò vi sóng, bếp gas hay bếp từ. 177,7 g, 523 kcal; natri chưa xác nhận. Giá 5.900 won tại CU.",
+          es:"Sopa de fideos de invierno de CU, lanzada a finales de octubre de 2026. Caldo de semillas de sésamo perilla con nurungji crujiente y sujebi tierno, en recipiente I2R apto para microondas, gas o inducción. 177,7 g, 523 kcal; sodio sin confirmar. 5.900 wones en CU."},
+    points:{
+      ko:["담백하고 진한 들깨 국물 + 누룽지·수제비", "전자레인지·가스·인덕션 겸용 I2R 용기", "177.7g 523kcal, CU 5,900원"],
+      en:["Savoury perilla broth with nurungji and sujebi", "I2R bowl for microwave, gas or induction", "177.7 g, 523 kcal; ₩5,900 at CU"]},
+    reviews:[
+      {u:"들깨덕후", s:5, sp:1, t:{ko:"들깨 국물이 진하고 누룽지가 고소해요.",en:"Deep perilla broth with toasty nurungji."}},
+      {u:"겨울캠퍼", s:4, sp:1, t:{ko:"캠핑에서 데워 먹기 좋은 용기예요.",en:"A handy bowl to heat up while camping."}},
+      {u:"가성비헌터", s:3, sp:1, t:{ko:"5,900원이라 가볍게 사기는 어려워요.",en:"At ₩5,900 it is hard to buy on a whim."}}]
+  },
+  {
+    id:"cu-fried-kimchi-nabe-udon", name:{ko:"CU 푸드 튀김김치나베우동",en:"CU Fried Topping Kimchi Nabe Udon"}, brand:{ko:"CU",en:"CU"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/cu-fried-kimchi-nabe-udon.jpg",
+    posterFrom:"CU 제품컷",
+    releasedAt:"2026-10-29",
+    tone:"#A72F25",
+    taste:{heat:3, salt:5, savor:4, nutty:2, sweet:1, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":5900},
+    desc:{ko:"CU가 2026년 10월 말 내놓은 우동 용기. 매콤한 김치 나베 국물에 고소한 원형 튀김 토핑을 올렸고, 전자레인지·가스레인지·인덕션 모두 쓸 수 있는 I2R 용기에 담았다. 348g 533kcal·나트륨 2,730mg. CU 5,900원.",
+          en:"A cup udon from CU, launched in late October 2026: spicy kimchi nabe broth topped with a round fried topping, in an I2R bowl for microwave, gas or induction. 348 g, 533 kcal, 2,730 mg sodium. ₩5,900 at CU.",
+          zh:"CU于2026年10月底推出的乌冬杯。香辣泡菜锅汤底上放一块酥脆的圆形炸物，装在可用微波炉、燃气灶和电磁炉的I2R容器中。348g、533kcal、钠2,730mg。CU 5,900韩元。",
+          ja:"CUが2026年10月末に発売したうどんカップ。ピリ辛キムチ鍋スープに香ばしい丸い揚げ物をのせ、電子レンジ・ガス・IHに対応するI2R容器に入っている。348g・533kcal・ナトリウム2,730mg。CUで5,900ウォン。",
+          th:"อุด้งถ้วยของ CU ออกขายปลายตุลาคม 2026 น้ำซุปหม้อกิมจิเผ็ด ใส่ท็อปปิ้งทอดทรงกลมกรอบ ในภาชนะ I2R ใช้ได้ทั้งไมโครเวฟ เตาแก๊ส และเตาเหนี่ยวนำ 348 กรัม 533 กิโลแคลอรี โซเดียม 2,730 มก. 5,900 วอนที่ CU",
+          vi:"Cốc udon của CU ra mắt cuối tháng 10/2026: nước lẩu kim chi cay, phủ miếng chiên tròn giòn, trong hộp I2R dùng được lò vi sóng, bếp gas hay bếp từ. 348 g, 533 kcal, natri 2.730 mg. Giá 5.900 won tại CU.",
+          es:"Vaso de udon de CU, lanzado a finales de octubre de 2026: caldo picante de kimchi nabe con un crujiente topping frito redondo, en recipiente I2R apto para microondas, gas o inducción. 348 g, 533 kcal, 2.730 mg de sodio. 5.900 wones en CU."},
+    points:{
+      ko:["매콤한 김치나베 국물 + 원형 튀김 토핑", "전자레인지·가스·인덕션 겸용 I2R 용기", "348g 533kcal·나트륨 2,730mg, CU 5,900원"],
+      en:["Spicy kimchi nabe broth with a round fried topping", "I2R bowl for microwave, gas or induction", "348 g, 533 kcal, 2,730 mg sodium; ₩5,900 at CU"]},
+    reviews:[
+      {u:"해장러", s:4, sp:3, t:{ko:"국물이 얼큰하고 튀김 토핑이 국물을 먹어요.",en:"Spicy broth, and the fried topping soaks it up nicely."}},
+      {u:"우동러버", s:4, sp:3, t:{ko:"우동 면이 굵고 쫄깃해요.",en:"Thick, chewy udon noodles."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"5,900원이면 한 끼로 괜찮아요.",en:"A fair meal for ₩5,900."}}]
+  },
+  {
+    id:"shin-heritage", name:{ko:"신라면 문화유산 한정판",en:"Shin Ramyun Heritage Limited Edition"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag", "cup"], country:"KR",
+    posterUrl:"images/shin-heritage.jpg",
+    posterFrom:"농심 보도자료 제품컷",
+    releasedAt:"2026-11-10",
+    tone:"#C8102F",
+    taste:{heat:4, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"신라면 출시 40주년 기념 한정판. 포장 오른쪽 위 '매울 신(辛)' 자리에 경복궁·숭례문·수원화성, 금동미륵보살반가사유상·백제금동대향로, 하회탈·나전칠기 등 한국 문화유산 40개의 이미지를 각각 넣었다. 봉지 11종·큰사발 13종·컵 16종 총 40종으로, 2026년 11월 10일부터 12월까지 약 두 달간 한정 판매한다. 맛은 기존 신라면과 같고 가격은 따로 공개되지 않았다.",
+          en:"A limited Shin Ramyun 40th-anniversary edition. The 辛 character at the top right is replaced by one of 40 Korean heritage images — Gyeongbokgung, Sungnyemun, Suwon Hwaseong, the Gilt-bronze Pensive Bodhisattva, the Baekje Incense Burner, Hahoe masks and more. There are 11 bag, 13 big-bowl and 16 cup designs — 40 in all — sold from 10 November through December 2026. Same taste as regular Shin; no separate price was announced.",
+          zh:"辛拉面上市40周年纪念限量版。包装右上角的辛字换成了景福宫、崇礼门、水原华城、金铜弥勒菩萨半跏思惟像、百济金铜大香炉、河回面具、螺钿漆器等40种韩国文化遗产图案。共40款：袋装11种、大碗13种、杯装16种，2026年11月10日至12月限量销售约两个月。味道与普通辛拉面相同，价格未单独公布。",
+          ja:"辛ラーメン発売40周年記念の限定版。パッケージ右上の辛の一文字の位置に、景福宮・崇礼門・水原華城、金銅弥勒菩薩半跏思惟像・百済金銅大香炉、河回仮面・螺鈿漆器など韓国の文化遺産40点の絵柄をそれぞれあしらった。袋11種・大カップ13種・カップ16種の計40種で、2026年11月10日から12月まで約2か月限定販売。味は通常の辛ラーメンと同じで、価格は別途公開されていない。",
+          th:"ชินรามยอนฉบับลิมิเต็ดครบรอบ 40 ปี ตัวอักษร 辛 มุมขวาบนเปลี่ยนเป็นภาพมรดกวัฒนธรรมเกาหลี 40 แบบ เช่น พระราชวังคยองบกกุง ซุงเนมุน ป้อมซูวอนฮวาซอง พระโพธิสัตว์สำริดแคว้นแพ็กเจ หน้ากากฮาฮเว และเครื่องมุกนาจอน รวม 40 แบบ ซอง 11 แบบ ถ้วยใหญ่ 13 แบบ ถ้วยเล็ก 16 แบบ ขายตั้งแต่วันที่ 10 พ.ย. ถึง ธ.ค. 2026 ประมาณสองเดือน รสชาติเหมือนชินรามยอนทั่วไป ไม่เปิดราคาแยก",
+          vi:"Shin Ramyun phiên bản giới hạn kỷ niệm 40 năm. Chữ 辛 ở góc trên bên phải được thay bằng 40 hình ảnh di sản Hàn Quốc: Gyeongbokgung, Sungnyemun, Suwon Hwaseong, tượng Bồ tát bằng đồng mạ vàng, lư hương Baekje, mặt nạ Hahoe... Gồm 40 mẫu: 11 gói, 13 tô lớn, 16 ly, bán giới hạn từ 10/11 đến hết tháng 12/2026. Hương vị như Shin Ramyun thường, giá không công bố riêng.",
+          es:"Edición limitada de Shin Ramyun por su 40º aniversario. El carácter 辛 de la esquina superior derecha se sustituye por 40 imágenes del patrimonio coreano: Gyeongbokgung, Sungnyemun, Suwon Hwaseong, el Bodhisattva de bronce dorado, el incensario de Baekje, máscaras Hahoe... Son 40 diseños: 11 en bolsa, 13 en tazón grande y 16 en vaso, a la venta del 10 de noviembre a diciembre de 2026. Sabe igual que el Shin normal; no se anunció un precio aparte."},
+    points:{
+      ko:["신라면 40주년 문화유산 한정판 40종", "봉지 11 · 큰사발 13 · 컵 16 디자인", "2026-11-10~12 한정 판매, 가격 미공개"],
+      en:["40 Korean heritage designs for Shin's 40th anniversary", "11 bag · 13 big bowl · 16 cup designs", "Sold Nov–Dec 2026 only; price not announced"]},
+    reviews:[
+      {u:"패키지수집가", s:5, sp:4, t:{ko:"경복궁 디자인이 예뻐서 뜯기 아까워요.",en:"The Gyeongbokgung design is too pretty to open."}},
+      {u:"신라면덕후", s:5, sp:4, t:{ko:"맛은 원래 신라면 그대로예요. 선물용으로 좋아요.",en:"Tastes exactly like regular Shin — great as a gift."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"가격이 공개 안 돼서 아쉽지만 패키지값은 해요.",en:"A shame the price is not listed, but the pack is worth it."}}]
+  },
+  {
+    id:"nissin-cupnoodle-domino-chili-tomato", name:{ko:"닛신 컵누들 도미노피자 칠리토마토",en:"Nissin Cup Noodles Domino's Pizza Chili Tomato"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-domino-chili-tomato.jpg",
+    posterFrom:"닛신 공식 제품컷",
+    releasedAt:"2026-12-14",
+    tone:"#E0B21A",
+    taste:{heat:2, salt:5, savor:4, nutty:2, sweet:3, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"도미노피자의 간판 메뉴 '도미노 디럭스'를 컵누들 칠리토마토로 재현한 콜라보. 토마토 단맛·산미와 칠리페퍼 향, 구운 치즈 파우더를 넣은 국물에 이탈리안 소시지맛 '수수께끼 고기'와 치즈 큐브·토마토·그린빈을 담았다. 81g 390kcal·나트륨 1,808mg. 일본 희망소매가 248엔(세전), 2026년 12월 14일 발매.",
+          en:"A Domino's Pizza collaboration recreating the chain's Domino Deluxe as Cup Noodle Chili Tomato. Tomato sweet-and-sour broth with chili pepper and roasted cheese powder, Italian-sausage-style 'mystery meat', cheese cubes, tomato and green beans. 81 g, 390 kcal, 1,808 mg sodium. ¥248 list (excl. tax); out 14 December 2026 in Japan.",
+          zh:"与达美乐比萨联名，用日清杯面辣椒番茄重现招牌“达美乐豪华披萨”。番茄酸甜汤底带辣椒香和烤芝士粉，配意式香肠风味谜肉、芝士块、番茄和四季豆。81g、390kcal、钠1,808mg。日本建议零售价248日元（不含税），2026年12月14日发售。",
+          ja:"ドミノ・ピザの看板メニュー「ドミノ・デラックス」をカップヌードル チリトマトで再現したコラボ。トマトの甘みと酸味、チリペッパー、焙煎チーズパウダーを効かせたスープに、イタリアンソーセージ風の謎肉、チーズ風キューブ、トマト、インゲンを入れた。81g・390kcal・ナトリウム1,808mg。希望小売価格248円（税別）、2026年12月14日発売。",
+          th:"คอลแลบกับ Domino's Pizza สร้างเมนู Domino Deluxe เป็นคัพนูดเดิลชิลีโทมาโต น้ำซุปมะเขือเทศหวานเปรี้ยวหอมพริกชิลีและผงชีสย่าง ใส่เนื้อเทียมรสไส้กรอกอิตาเลียน ก้อนชีส มะเขือเทศ และถั่วแขก 81 กรัม 390 กิโลแคลอรี โซเดียม 1,808 มก. ราคาแนะนำ 248 เยน ไม่รวมภาษี ออกขาย 14 ธ.ค. 2026",
+          vi:"Hợp tác với Domino's Pizza, tái hiện món Domino Deluxe bằng Cup Noodles Chili Tomato. Nước dùng cà chua chua ngọt, hương ớt và bột phô mai nướng, kèm thịt viên vị xúc xích Ý, phô mai viên, cà chua và đậu tây. 81 g, 390 kcal, natri 1.808 mg. Giá niêm yết 248 yên (chưa thuế), ra mắt 14/12/2026.",
+          es:"Colaboración con Domino's Pizza que recrea su Domino Deluxe en Cup Noodles Chili Tomato. Caldo agridulce de tomate con chile y queso asado en polvo, carne misteriosa sabor salchicha italiana, cubos de queso, tomate y judías verdes. 81 g, 390 kcal, 1.808 mg de sodio. Precio recomendado 248 yenes sin impuestos; a la venta el 14 de diciembre de 2026."},
+    points:{
+      ko:["도미노피자 '도미노 디럭스' 콜라보", "이탈리안 소시지맛 수수께끼 고기 + 치즈 큐브", "81g 390kcal·나트륨 1,808mg, 248엔"],
+      en:["Domino's Pizza Domino Deluxe collaboration", "Italian-sausage 'mystery meat' and cheese cubes", "81 g, 390 kcal, 1,808 mg sodium; ¥248"]},
+    reviews:[
+      {u:"피자러버", s:4, sp:1, t:{ko:"피자 향이 진하게 나요. 매운맛은 거의 없어요.",en:"Very pizza-like aroma; barely any heat."}},
+      {u:"컵누들마니아", s:4, sp:2, t:{ko:"치즈 맛이 더해져 부드러워요.",en:"The cheese makes it mellow."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"248엔이면 한정판치고 무난해요.",en:"At ¥248 it is fair for a limited item."}}]
+  },
+  {
+    id:"nissin-cupnoodle-gindaco", name:{ko:"닛신 컵누들 긴다코",en:"Nissin Cup Noodles Gindaco"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-gindaco.jpg",
+    posterFrom:"닛신 공식 제품컷",
+    releasedAt:"2026-11-09",
+    tone:"#D8A21A",
+    taste:{heat:1, salt:4, savor:5, nutty:2, sweet:3, body:4, noodle:3, arom:5},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"컵누들 55주년 '이세카이 갓타이' 시리즈. 컵누들과 타코야키 체인 츠키지 긴다코의 타코야키가 합체했다. 다시마 감칠맛과 아오사·붉은 생강·소스 풍미에 타코볼 건더기, 타코야키 반죽을 기름에 구운 듯한 향의 별첨 오일이 들어간다. 76g 353kcal·나트륨 1,690mg. 일본 259엔(세전), 2026년 11월 9일 발매.",
+          en:"From Cup Noodle's 55th-anniversary 'Isekai Gattai' series: Cup Noodle fused with takoyaki from Tsukiji Gindaco. Dashi, aosa, red pickled ginger and sauce notes with octopus-ball pieces and a separate oil meant to recall griddled batter. 76 g, 353 kcal, 1,690 mg sodium. ¥259 list; out 9 November 2026.",
+          zh:"日清杯面55周年“异世界合体”系列。杯面与章鱼烧连锁筑地银章鱼烧合体。汤底有鲣鱼鲜味、青海苔、红姜和酱汁香，配章鱼丸子，另附一款模拟油煎面糊香气的特制油。76g、353kcal、钠1,690mg。日本259日元（不含税），2026年11月9日发售。",
+          ja:"カップヌードル55周年「異世界合体」シリーズ。カップヌードルとたこ焼きチェーン築地銀だこのたこ焼が合体。だしの旨み、青さ、紅しょうが、ソースの風味にタコ風ボールを入れ、焼いた生地のような香ばしさの別添オイル付き。76g・353kcal・ナトリウム1,690mg。259円（税別）、2026年11月9日発売。",
+          th:"ซีรีส์ Isekai Gattai ครบรอบ 55 ปีของคัพนูดเดิล นำคัพนูดเดิลมารวมกับทาโกยากิของ Tsukiji Gindaco น้ำซุปดาชิ หอมสาหร่ายอาโอสะ ขิงดองแดง ซอส ใส่ลูกทาโกะ และน้ำมันหอมคล้ายแป้งทาโกยากิย่าง 76 กรัม 353 กิโลแคลอรี โซเดียม 1,690 มก. 259 เยน ไม่รวมภาษี ออกขาย 9 พ.ย. 2026",
+          vi:"Thuộc dòng Isekai Gattai kỷ niệm 55 năm của Cup Noodles: Cup Noodles kết hợp với takoyaki của chuỗi Tsukiji Gindaco. Nước dùng dashi, rong aosa, gừng đỏ muối và sốt, kèm viên bạch tuộc cùng gói dầu thơm như bánh chiên. 76 g, 353 kcal, natri 1.690 mg. Giá niêm yết 259 yên; ra mắt 9/11/2026.",
+          es:"De la serie Isekai Gattai por el 55º aniversario: Cup Noodles fusionado con el takoyaki de Tsukiji Gindaco. Caldo dashi con aosa, jengibre rojo encurtido y salsa, bolas de pulpo y un aceite aparte que recuerda a la masa a la plancha. 76 g, 353 kcal, 1.690 mg de sodio. Precio 259 yenes; a la venta el 9 de noviembre de 2026."},
+    points:{
+      ko:["컵누들 55주년 '이세카이 갓타이' 시리즈", "츠키지 긴다코 타코야키와 합체", "76g 353kcal·나트륨 1,690mg, 259엔"],
+      en:["Cup Noodle 55th 'Isekai Gattai' series", "Fused with Tsukiji Gindaco takoyaki", "76 g, 353 kcal, 1,690 mg sodium; ¥259"]},
+    reviews:[
+      {u:"타코야키덕후", s:4, sp:1, t:{ko:"타코야키 향이 꽤 진해요. 국물에 소스 향이 퍼져요.",en:"Strong takoyaki aroma; sauce notes spread through the broth."}},
+      {u:"컵누들마니아", s:4, sp:2, t:{ko:"별첨 오일 넣으면 고소함이 확 올라요.",en:"The separate oil gives it a big toasted lift."}},
+      {u:"가성비헌터", s:3, sp:1, t:{ko:"재미있는 조합이에요.",en:"A fun combination."}}]
+  },
+  {
+    id:"nissin-cupnoodle-karamucho", name:{ko:"닛신 컵누들 카레×카라무초",en:"Nissin Cup Noodles Curry × Karamucho"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-karamucho.jpg",
+    posterFrom:"닛신 공식 제품컷",
+    releasedAt:"2026-11-09",
+    tone:"#D9771B",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"컵누들 55주년 '이세카이 갓타이' 시리즈. 컵누들 카레와 코이케야의 매운 과자 '카라무초'가 합체했다. 카레 국물에 고추 매운맛과 갈릭·야채 감칠맛을 더했고, 핫칠리맛 감자 건더기와 별첨 핫칠리 파우더가 들어간다. 80g 384kcal·나트륨 1,729mg. 일본 259엔(세전), 2026년 11월 9일 발매.",
+          en:"Cup Noodle's 55th-anniversary 'Isekai Gattai' series: Cup Noodle Curry fused with Koikeya's spicy snack Karamucho. Curry broth with chili heat, garlic and vegetable savour, hot-chili potato bits and a separate hot-chili powder. 80 g, 384 kcal, 1,729 mg sodium. ¥259 list; out 9 November 2026.",
+          zh:"日清杯面55周年“异世界合体”系列。杯面咖喱与湖池屋辣味零食“Karramucho”合体。咖喱汤底加入辣椒辛香和蒜香蔬菜鲜味，配辣味土豆丁，另附辣味粉。80g、384kcal、钠1,729mg。日本259日元（不含税），2026年11月9日发售。",
+          ja:"カップヌードル55周年「異世界合体」シリーズ。カップヌードル カレーと湖池屋の辛旨スナック「カラムーチョ」が合体。カレースープに唐辛子の辛みとガーリック・野菜の旨みを効かせ、ホットチリ味付ポテトと別添ホットチリパウダー入り。80g・384kcal・ナトリウム1,729mg。259円（税別）、2026年11月9日発売。",
+          th:"ซีรีส์ Isekai Gattai ครบรอบ 55 ปี นำคัพนูดเดิลแกงกะหรี่ผสมขนมเผ็ด Karamucho ของ Koikeya น้ำซุปแกงหอมกระเทียมผักและพริก ใส่มันฝรั่งรสพริก และผงพริกแยก 80 กรัม 384 กิโลแคลอรี โซเดียม 1,729 มก. 259 เยน ไม่รวมภาษี ออกขาย 9 พ.ย. 2026",
+          vi:"Dòng Isekai Gattai kỷ niệm 55 năm: Cup Noodles Cà ri kết hợp với snack cay Karamucho của Koikeya. Nước cà ri thêm vị cay, tỏi và rau, khoai tây tẩm ớt và gói bột ớt riêng. 80 g, 384 kcal, natri 1.729 mg. Giá niêm yết 259 yên; ra mắt 9/11/2026.",
+          es:"De la serie Isekai Gattai por el 55º aniversario: Cup Noodles Curry fusionado con el snack picante Karamucho de Koikeya. Caldo de curry con picante, ajo y verduras, trozos de patata al chile y un sobre de polvo de chile. 80 g, 384 kcal, 1.729 mg de sodio. Precio 259 yenes; a la venta el 9 de noviembre de 2026."},
+    points:{
+      ko:["컵누들 카레 × 카라무초 합체", "홋칠리 감자 건더기 + 별첨 핫칠리 파우더", "80g 384kcal·나트륨 1,729mg, 259엔"],
+      en:["Cup Noodle Curry meets Karamucho", "Hot-chili potato bits plus a hot-chili powder sachet", "80 g, 384 kcal, 1,729 mg sodium; ¥259"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"카레 향에 고추 매운맛이 확실히 얹혀 있어요.",en:"Curry aroma with a clear chili kick."}},
+      {u:"과자덕후", s:4, sp:3, t:{ko:"카라무초 맛이 나요. 별첨 파우더가 강해요.",en:"Tastes like Karamucho; the extra powder is strong."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"재미있는 맛이에요.",en:"A fun flavour."}}]
+  },
+  {
+    id:"nissin-cupnoodle-gohandesuyo", name:{ko:"닛신 컵누들 씨푸드×고한데스요",en:"Nissin Cup Noodles Seafood × Gohandesuyo"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-gohandesuyo.jpg",
+    posterFrom:"닛신 공식 제품컷",
+    releasedAt:"2026-11-09",
+    tone:"#2F6FB8",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"컵누들 55주년 '이세카이 갓타이' 시리즈. 컵누들 씨푸드와 모모야 '고한데스요!'가 합체했다. 해물 국물에 김 풍미를 더했고, 오징어·게맛살·양배추·계란·파 건더기와 김 들어간 별첨 페이스트가 들어간다. 74g 327kcal·나트륨 1,690mg. 일본 259엔(세전), 2026년 11월 9일 발매.",
+          en:"Cup Noodle's 55th-anniversary 'Isekai Gattai' series: Cup Noodle Seafood fused with Momoya's Gohandesuyo! seaweed spread. Seafood broth with nori, squid, crab stick, cabbage, egg and scallion, plus a separate nori paste. 74 g, 327 kcal, 1,690 mg sodium. ¥259 list; out 9 November 2026.",
+          zh:"日清杯面55周年“异世界合体”系列。杯面海鲜与桃屋“Gohandesuyo!”海苔酱合体。海鲜汤底加入紫菜香，配鱿鱼、蟹味棒、卷心菜、鸡蛋和葱，另附含紫菜的酱料。74g、327kcal、钠1,690mg。日本259日元（不含税），2026年11月9日发售。",
+          ja:"カップヌードル55周年「異世界合体」シリーズ。カップヌードル シーフードヌードルと桃屋の「ごはんですよ!」が合体。シーフードスープに海苔の風味を加え、イカ・カニカマ・キャベツ・たまご・ネギと、ごはんですよ!入り別添ペースト付き。74g・327kcal・ナトリウム1,690mg。259円（税別）、2026年11月9日発売。",
+          th:"ซีรีส์ Isekai Gattai ครบรอบ 55 ปี นำคัพนูดเดิลซีฟู้ดผสมซอสสาหร่าย Gohandesuyo! ของ Momoya น้ำซุปซีฟู้ดหอมสาหร่าย ใส่ปลาหมึก ปูอัด กะหล่ำปลี ไข่ ต้นหอม และซอสสาหร่ายแยก 74 กรัม 327 กิโลแคลอรี โซเดียม 1,690 มก. 259 เยน ไม่รวมภาษี ออกขาย 9 พ.ย. 2026",
+          vi:"Dòng Isekai Gattai kỷ niệm 55 năm: Cup Noodles Hải sản kết hợp với sốt rong biển Gohandesuyo! của Momoya. Nước hải sản thơm rong biển, mực, thanh cua, bắp cải, trứng, hành lá và gói sốt rong biển riêng. 74 g, 327 kcal, natri 1.690 mg. Giá niêm yết 259 yên; ra mắt 9/11/2026.",
+          es:"De la serie Isekai Gattai por el 55º aniversario: Cup Noodles Marisco fusionado con la pasta de algas Gohandesuyo! de Momoya. Caldo de marisco con alga nori, calamar, palito de cangrejo, repollo, huevo y cebolleta, más una pasta de nori aparte. 74 g, 327 kcal, 1.690 mg de sodio. Precio 259 yenes; a la venta el 9 de noviembre de 2026."},
+    points:{
+      ko:["컵누들 씨푸드 × 고한데스요! 합체", "김 풍미 + 별첨 김 페이스트", "74g 327kcal·나트륨 1,690mg, 259엔"],
+      en:["Cup Noodle Seafood meets Momoya's Gohandesuyo!", "Nori aroma plus a separate nori paste", "74 g, 327 kcal, 1,690 mg sodium; ¥259"]},
+    reviews:[
+      {u:"김러버", s:4, sp:1, t:{ko:"김 향이 진하게 나요. 밥에 얹어 먹고 싶어요.",en:"Strong nori aroma — I want to eat it over rice."}},
+      {u:"컵누들마니아", s:4, sp:1, t:{ko:"씨푸드 국물에 김 페이스트가 잘 어울려요.",en:"The nori paste suits the seafood broth well."}},
+      {u:"가성비헌터", s:3, sp:1, t:{ko:"무난한 맛이에요.",en:"A safe flavour."}}]
+  },
+  {
+    id:"nissin-cupnoodle-black-pepper-crab", name:{ko:"닛신 컵누들 블랙페퍼크랩",en:"Nissin Cup Noodles Black Pepper Crab"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-black-pepper-crab.jpg",
+    posterFrom:"닛신 공식 제품컷",
+    releasedAt:"2026-10-26",
+    tone:"#3A2C25",
+    taste:{heat:2, salt:5, savor:5, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"싱가포르 명물 '블랙페퍼크랩'을 컵누들로 만든 시리즈. 게 감칠맛 국물에 흑후추의 자극을 더했고, 게맛살·계란·파 건더기와 별첨 버터 풍미 오일이 들어간다. 2018년 출시작을 업그레이드해 재출시했다. 78g 370kcal·나트륨 1,808mg. 일본 248엔(세전), 2026년 10월 26일 발매.",
+          en:"Cup Noodle's take on Singapore's black pepper crab: crab-forward broth with a black pepper kick, crab stick, egg and scallion, plus a separate butter-flavoured oil. A 2018 release brought back improved. 78 g, 370 kcal, 1,808 mg sodium. ¥248 list; out 26 October 2026.",
+          zh:"把新加坡名菜“黑胡椒蟹”做成杯面的系列。蟹鲜汤底加黑胡椒刺激，配蟹味棒、鸡蛋、葱，另附黄油香油。2018年发售款升级后再推出。78g、370kcal、钠1,808mg。日本248日元（不含税），2026年10月26日发售。",
+          ja:"シンガポール名物「ブラックペッパークラブ」をカップヌードルにしたシリーズ。カニの旨みのスープに黒胡椒の刺激をきかせ、カニカマ・たまご・ネギと別添バターフレーバードオイル入り。2018年発売品を改良して再登場。78g・370kcal・ナトリウム1,808mg。248円（税別）、2026年10月26日発売。",
+          th:"เมนูขึ้นชื่อสิงคโปร์ Black Pepper Crab ในเวอร์ชันคัพนูดเดิล น้ำซุปปูหอมพริกไทยดำ ใส่ปูอัด ไข่ ต้นหอม พร้อมน้ำมันกลิ่นเนยแยก 78 กรัม 370 กิโลแคลอรี โซเดียม 1,808 มก. ราคา 248 เยน ไม่รวมภาษี ออกขาย 26 ต.ค. 2026",
+          vi:"Cup Noodles phiên bản cua tiêu đen nổi tiếng của Singapore: nước dùng đậm vị cua với tiêu đen, thanh cua, trứng, hành lá và gói dầu bơ riêng. Bản phát hành năm 2018 được nâng cấp trở lại. 78 g, 370 kcal, natri 1.808 mg. Giá 248 yên; ra mắt 26/10/2026.",
+          es:"Versión de Cup Noodles del cangrejo a la pimienta negra de Singapur: caldo con sabor a cangrejo y golpe de pimienta negra, palito de cangrejo, huevo, cebolleta y aceite con sabor a mantequilla aparte. Vuelve mejorado un lanzamiento de 2018. 78 g, 370 kcal, 1.808 mg de sodio. Precio 248 yenes; a la venta el 26 de octubre de 2026."},
+    points:{
+      ko:["싱가포르 블랙페퍼크랩을 컵누들로", "게맛살·계란·파 + 별첨 버터 오일", "78g 370kcal·나트륨 1,808mg, 248엔"],
+      en:["Singapore black pepper crab as a Cup Noodle", "Crab stick, egg, scallion and butter oil", "78 g, 370 kcal, 1,808 mg sodium; ¥248"]},
+    reviews:[
+      {u:"해물덕후", s:4, sp:2, t:{ko:"흑후추 향이 진하고 게 맛이 꽤 나요.",en:"Bold black pepper with real crab flavour."}},
+      {u:"컵누들마니아", s:4, sp:2, t:{ko:"버터 오일 넣으면 맛이 풍부해져요.",en:"The butter oil makes it richer."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"248엔이면 괜찮아요.",en:"Fair at ¥248."}}]
+  },
+  {
+    id:"nissin-cupnoodle-mentaiko-creamy-seafood-big", name:{ko:"닛신 컵누들 명란 크리미 씨푸드 빅",en:"Nissin Cup Noodles Mentaiko Creamy Seafood Big"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-mentaiko-creamy-seafood-big.jpg",
+    posterFrom:"닛신 공식 제품컷",
+    releasedAt:"2026-12-07",
+    tone:"#E48A8E",
+    taste:{heat:2, salt:5, savor:5, nutty:2, sweet:2, body:5, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"컵누들 씨푸드의 국물에 명란의 짭짤한 매운맛을 더해 크리미하게 만든 빅 사이즈. 오징어·양배추·계란·파 건더기가 들어간다. 2025년에 팔린 제품이 다시 나왔다. 100g 471kcal·나트륨 2,279mg. 일본 298엔(세전), 2026년 12월 7일 발매.",
+          en:"A big-size Cup Noodle Seafood enriched with spicy-savoury mentaiko for a creamy broth, with squid, cabbage, egg and scallion. A 2025 favourite brought back. 100 g, 471 kcal, 2,279 mg sodium. ¥298 list; out 7 December 2026.",
+          zh:"在日清海鲜杯面汤底中加入明太子的咸辣，做成浓郁奶油味的加大杯。配鱿鱼、卷心菜、鸡蛋和葱。2025年的人气款再上市。100g、471kcal、钠2,279mg。日本298日元（不含税），2026年12月7日发售。",
+          ja:"カップヌードル シーフードのスープにピリ辛の明太子を加え、クリーミーに仕上げたビッグサイズ。イカ・キャベツ・たまご・ネギ入り。2025年に好評だった商品が再登場。100g・471kcal・ナトリウム2,279mg。298円（税別）、2026年12月7日発売。",
+          th:"ซัพซีฟู้ดคัพนูดเดิลขนาดบิ๊ก เพิ่มเมนไทโกะเค็มเผ็ดให้ครีมมี่ ใส่ปลาหมึก กะหล่ำปลี ไข่ ต้นหอม 100 กรัม 471 กิโลแคลอรี โซเดียม 2,279 มก. ราคา 298 เยน ไม่รวมภาษี ออกขาย 7 ธ.ค. 2026",
+          vi:"Bản Big của Cup Noodles hải sản thêm mentaiko mặn cay, nước dùng kem mịn, có mực, bắp cải, trứng và hành lá. Sản phẩm từng bán năm 2025 nay trở lại. 100 g, 471 kcal, natri 2.279 mg. Giá 298 yên; ra mắt 7/12/2026.",
+          es:"Tamaño big de Cup Noodles Marisco enriquecido con mentaiko salado y picante en un caldo cremoso, con calamar, col, huevo y cebolleta. Vuelve un éxito de 2025. 100 g, 471 kcal, 2.279 mg de sodio. Precio 298 yenes; a la venta el 7 de diciembre de 2026."},
+    points:{
+      ko:["명란 크리미 씨푸드 국물", "빅 사이즈 100g 471kcal", "나트륨 2,279mg, 2026-12-07 발매 298엔"],
+      en:["Creamy seafood broth with mentaiko", "Big size: 100 g, 471 kcal", "2,279 mg sodium; out 7 Dec 2026, ¥298"]},
+    reviews:[
+      {u:"명란러버", s:4, sp:2, t:{ko:"명란 향이 은근히 나고 크리미해요.",en:"Mentaiko comes through gently in a creamy broth."}},
+      {u:"컵누들마니아", s:4, sp:2, t:{ko:"양이 많아 한 끼로 좋아요.",en:"Big portion, good as a meal."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"298엔치고 만족해요.",en:"Satisfying for ¥298."}}]
+  },
+  {
+    id:"samyang-buldak-swicy", name:{ko:"삼양 불닭 스와이시",en:"Samyang Buldak Swicy"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"stir", formats:["bag"], country:"KR",
+    posterUrl:"images/samyang-buldak-swicy.jpg",
+    posterFrom:"Samyang 공식 제품컷(Buldak.com)",
+    releasedAt:"2025-12",
+    tone:"#B75AA6",
+    taste:{heat:2, salt:3, savor:3, nutty:1, sweet:5, body:3, noodle:4, arom:2},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삼양이 해외 시장을 겨냥해 내놓은 불닭 볶음면. '스위트(Sweet)+스파이시(Spicy)'를 합친 이름처럼 캐러멜 같은 단맛 뒤에 불닭의 매운맛이 온다. 별사탕 모양 설탕 스프링클이 들어 있고, 삼양 자체 5단계 매운맛 중 가장 낮은 1단계(약 1,920SHU)다. 2025년 12월 미국에서 처음 나와 2026년 말레이시아·일본 등으로 넓혔다. 한국에서는 팔지 않는다. 미국 포장 기준 130g 500kcal·나트륨 1,230mg.",
+          en:"Samyang's overseas-only Buldak stir-fried noodle. As the name Sweet + Spicy suggests, caramel-like sweetness comes first, then Buldak heat. It includes star-candy sugar sprinkles and ranks level 1 of Samyang's five heat levels (about 1,920 SHU). First launched in the US in December 2025 and rolled out in 2026 to Malaysia and Japan; not sold in Korea. US pack: 130 g, 500 kcal, 1,230 mg sodium.",
+          zh:"三养面向海外市场推出的火鸡面。正如Sweet+Spicy之名，焦糖般的甜味之后是火鸡面的辣。内有星形砂糖粒，辣度为三养五级中最轻的1级（约1,920SHU）。2025年12月在美国首发，2026年扩大到马来西亚、日本等地，不在韩国销售。美国包装：130g、500kcal、钠1,230mg。",
+          ja:"サンヤンが海外向けに開発したブルダック焼き麺。Sweet＋Spicyの名の通り、キャラメルのような甘みのあとにブルダックの辛さが来る。星型の砂糖スプリンクル入りで、同社5段階の辛さで最も低いレベル1（約1,920SHU）。2025年12月に米国で発売され、2026年にマレーシア・日本などへ拡大。韓国では販売しない。米国表示で130g・500kcal・ナトリウム1,230mg。",
+          th:"บะหมี่คลุกพุลดักที่ซัมยังทำเพื่อตลาดต่างประเทศเท่านั้น ตามชื่อ Sweet + Spicy หวานคล้ายคาราเมลก่อน แล้วตามด้วยความเผ็ดระดับ 1 จาก 5 (ประมาณ 1,920 SHU) มีน้ำตาลเกล็ดรูปดาวอยู่ในซอง ออกครั้งแรกที่สหรัฐ ธ.ค. 2025 แล้วขยายไปมาเลเซียและญี่ปุ่นในปี 2026 ไม่ขายในเกาหลี ซองสหรัฐ 130 กรัม 500 กิโลแคลอรี โซเดียม 1,230 มก.",
+          vi:"Mì trộn Buldak do Samyang phát triển riêng cho thị trường nước ngoài. Như tên Sweet + Spicy, vị ngọt như caramel đến trước rồi mới cay kiểu Buldak. Có hạt đường hình ngôi sao, độ cay cấp 1/5 thấp nhất của hãng (khoảng 1.920 SHU). Ra mắt tại Mỹ tháng 12/2025 và mở rộng sang Malaysia, Nhật năm 2026; không bán tại Hàn Quốc. Gói Mỹ: 130 g, 500 kcal, natri 1.230 mg.",
+          es:"Fideos salteados Buldak de Samyang solo para el extranjero. Como su nombre Sweet + Spicy indica, primero llega el dulzor a caramelo y luego el picante Buldak. Incluye granillos de azúcar en forma de estrella y es el nivel 1 de los cinco de Samyang (unos 1.920 SHU). Se lanzó en EE. UU. en diciembre de 2025 y en 2026 pasó a Malasia y Japón; no se vende en Corea. Bolsa de EE. UU.: 130 g, 500 kcal, 1.230 mg de sodio."},
+    points:{
+      ko:["해외 전용 불닭, 달콤함 + 불닭 매운맛", "5단계 중 가장 낮은 1단계(약 1,920SHU)", "130g 500kcal·나트륨 1,230mg, 한국 미판매"],
+      en:["Overseas-only Buldak: sweet first, then heat", "Lowest of Samyang's five heat levels (about 1,920 SHU)", "130 g, 500 kcal, 1,230 mg sodium; not sold in Korea"]},
+    reviews:[
+      {u:"불닭원조팬", s:4, sp:2, t:{ko:"불닭 맛인데 순해요. 단맛이 꽤 강해요.",en:"Buldak flavour but mild; the sweetness is strong."}},
+      {u:"해외라면러", s:4, sp:2, t:{ko:"별사탕이 씹히는 게 재미있어요.",en:"The star candy bits are a fun touch."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"매운 것 못 먹는 친구에게 추천해요.",en:"Good for friends who cannot handle heat."}}]
+  },
+  {
+    id:"indomie-korean-k-rose", name:{ko:"인도미 K-로제",en:"Indomie Korean K-Rose"}, brand:{ko:"인도미",en:"Indomie"},
+    cat:"stir", formats:["bag"], country:"ID",
+    posterUrl:"images/indomie-korean-k-rose.jpg",
+    posterFrom:"Indomie 제품컷(Sedap Food Group)",
+    releasedAt:"2024-10",
+    tone:"#E8608C",
+    taste:{heat:2, salt:3, savor:4, nutty:1, sweet:4, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"인도미 프리미엄 컬렉션의 '한국 라면' 시리즈. 포장에 한글 '한국 라면'을 크게 넣었고, 로제 소스에 한국식 어묵 토핑을 더한 볶음면이다. 인도네시아 표기 기준 85g 390kcal·나트륨 1,000mg. 2024년 10월 시리즈로 출시됐다.",
+          en:"From Indomie Premium Collection's Korean Ramyeon series, with the Korean words for Korean ramyeon printed large on the pack: a rosé-sauce fried noodle with Korean-style fishcake topping. Indonesian label: 85 g, 390 kcal, 1,000 mg sodium. The series launched in October 2024.",
+          zh:"营多高级系列“韩国拉面”之一。包装上印有大字韩文“韩国拉面”，玫瑰酱拌面加韩式鱼饼配料。印尼标签：85g、390kcal、钠1,000mg。该系列于2024年10月上市。",
+          ja:"インドミー プレミアムコレクションの韓国ラーメンシリーズ。パッケージに「韓国ラーメン」と大きく印刷し、ロゼソースに韓国風練り物トッピングを加えた焼き麺。インドネシア表示で85g・390kcal・ナトリウム1,000mg。2024年10月にシリーズ発売。",
+          th:"อินโดมิ พรีเมียมคอลเลกชัน ซีรีส์ราเมียนเกาหลี พิมพ์ตัวอักษรเกาหลีใหญ่บนซอง บะหมี่คลุกซอสโรเซ่ใส่ท็อปปิ้งลูกชิ้นปลาแบบเกาหลี ฉลากอินโดนีเซีย 85 กรัม 390 กิโลแคลอรี โซเดียม 1,000 มก. เปิดตัวซีรีส์ตุลาคม 2024",
+          vi:"Thuộc dòng Ramyeon Hàn Quốc của Indomie Premium Collection, trên bao có dòng chữ Hàn lớn: mì trộn sốt rosé kèm topping chả cá kiểu Hàn. Nhãn Indonesia: 85 g, 390 kcal, natri 1.000 mg. Dòng sản phẩm ra mắt tháng 10/2024.",
+          es:"De la serie Ramyeon Coreano de Indomie Premium Collection, con palabras coreanas impresas en grande: fideos salteados con salsa rosé y topping de pastel de pescado coreano. Etiqueta de Indonesia: 85 g, 390 kcal, 1.000 mg de sodio. La serie se lanzó en octubre de 2024."},
+    points:{
+      ko:["인도미 '한국 라면' 시리즈 K-로제", "로제 소스 + 한국식 어묵 토핑", "85g 390kcal·나트륨 1,000mg"],
+      en:["Indomie Korean Ramyeon series: K-Rose", "Rosé sauce with Korean-style fishcake topping", "85 g, 390 kcal, 1,000 mg sodium"]},
+    reviews:[
+      {u:"로제팬", s:4, sp:2, t:{ko:"로제 맛이 은은하고 어묵 토핑이 재미있어요.",en:"Light rosé flavour with a fun fishcake topping."}},
+      {u:"인도네시아친구", s:4, sp:2, t:{ko:"한국 라면 느낌이 나요. 면이 쫄깃해요.",en:"Feels Korean — the noodles are springy."}},
+      {u:"가성비헌터", s:4, sp:2, t:{ko:"현지 가격이면 가성비 좋아요.",en:"Great value at local prices."}}]
+  },
+  {
+    id:"indomie-korean-spicy-ramyeon", name:{ko:"인도미 스파이시 라면",en:"Indomie Korean Spicy Ramyeon"}, brand:{ko:"인도미",en:"Indomie"},
+    cat:"soup", formats:["bag"], country:"ID",
+    posterUrl:"images/indomie-korean-spicy-ramyeon.jpg",
+    posterFrom:"Indomie 제품컷(Sedap Food Group)",
+    releasedAt:"2024-10",
+    tone:"#2A5FA8",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"인도미 '한국 라면' 시리즈의 국물 라면. 한국식 매운 버섯 국물에 당근·파 건더기를 넣었다. 인도네시아 표기 기준 83g 350kcal·나트륨 1,210mg. 2024년 10월 시리즈로 출시됐다.",
+          en:"The soup noodle of Indomie's Korean Ramyeon series: spicy Korean-style mushroom broth with carrot and scallion. Indonesian label: 83 g, 350 kcal, 1,210 mg sodium. Launched with the series in October 2024.",
+          zh:"营多“韩国拉面”系列的汤面。韩式香辣蘑菇汤底，加入胡萝卜和葱。印尼标签：83g、350kcal、钠1,210mg。2024年10月随系列上市。",
+          ja:"インドミー韓国ラーメンシリーズのスープ麺。韓国風の辛いきのこスープににんじん・ねぎを入れた。インドネシア表示で83g・350kcal・ナトリウム1,210mg。2024年10月にシリーズ発売。",
+          th:"บะหมี่น้ำในซีรีส์ราเมียนเกาหลี ของอินโดมิ น้ำซุปเห็ดเผ็ดสไตล์เกาหลีใส่แครอทและต้นหอม ฉลากอินโดนีเซีย 83 กรัม 350 กิโลแคลอรี โซเดียม 1,210 มก. เปิดตัวพร้อมซีรีส์ตุลาคม 2024",
+          vi:"Mì nước thuộc dòng Ramyeon Hàn Quốc của Indomie: nước dùng nấm cay kiểu Hàn với cà rốt và hành lá. Nhãn Indonesia: 83 g, 350 kcal, natri 1.210 mg. Ra mắt cùng dòng sản phẩm tháng 10/2024.",
+          es:"El fideo con caldo de la serie Ramyeon Coreano de Indomie: caldo picante de setas al estilo coreano con zanahoria y cebolleta. Etiqueta de Indonesia: 83 g, 350 kcal, 1.210 mg de sodio. Lanzado con la serie en octubre de 2024."},
+    points:{
+      ko:["인도미 '한국 라면' 시리즈 국물 라면", "매운 버섯 국물 + 당근·파 건더기", "83g 350kcal·나트륨 1,210mg"],
+      en:["Soup noodle from Indomie's Korean Ramyeon series", "Spicy mushroom broth with carrot and scallion", "83 g, 350 kcal, 1,210 mg sodium"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"생각보다 매워요. 버섯 향이 나요.",en:"Hotter than expected, with mushroom aroma."}},
+      {u:"인도네시아친구", s:4, sp:3, t:{ko:"국물이 깔끔하고 좋아요.",en:"A clean, pleasant broth."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"현지 가격 대비 괜찮아요.",en:"Good for the local price."}}]
+  },
+  {
+    id:"indomie-korean-fiery-chikin", name:{ko:"인도미 파이어리 치킨",en:"Indomie Korean Fiery Chikin"}, brand:{ko:"인도미",en:"Indomie"},
+    cat:"stir", formats:["bag"], country:"ID",
+    posterUrl:"images/indomie-korean-fiery-chikin.jpg",
+    posterFrom:"Indomie 제품컷(Sedap Food Group)",
+    releasedAt:"2024-10",
+    tone:"#D9482A",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:4, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"인도미 '한국 라면' 시리즈의 매운 치킨 볶음면. 한국식 양념치킨 향과 매콤달콤한 맛에 참깨를 뿌려 먹는다. 인도네시아 포장 기준 94g 430kcal·나트륨 1,200mg(중동 수출용 표기는 412kcal·1,064mg). 2024년 10월 시리즈로 출시됐다.",
+          en:"The spicy chicken fried noodle of Indomie's Korean Ramyeon series: Korean fried-chicken aroma, sweet-hot sauce and sesame seeds. Indonesian pack: 94 g, 430 kcal, 1,200 mg sodium (a Middle East export label reads 412 kcal and 1,064 mg). Launched with the series in October 2024.",
+          zh:"营多“韩国拉面”系列的香辣鸡拌面。韩式炸鸡香气配甜辣酱，撒芝麻食用。印尼包装：94g、430kcal、钠1,200mg（中东出口标示为412kcal、1,064mg）。2024年10月随系列上市。",
+          ja:"インドミー韓国ラーメンシリーズの辛口チキン焼き麺。韓国風フライドチキンの香りと甘辛ソースにごまをふって食べる。インドネシア表示で94g・430kcal・ナトリウム1,200mg（中東輸出表示は412kcal・1,064mg）。2024年10月にシリーズ発売。",
+          th:"บะหมี่คลุกไก่เผ็ดในซีรีส์ราเมียนเกาหลี ของอินโดมิ หอมไก่ทอดเกาหลี ซอสหวานเผ็ด โรยงา ฉลากอินโดนีเซีย 94 กรัม 430 กิโลแคลอรี โซเดียม 1,200 มก. (ฉลากส่งออกตะวันออกกลางระบุ 412 กิโลแคลอรี 1,064 มก.) เปิดตัวพร้อมซีรีส์ตุลาคม 2024",
+          vi:"Mì trộn gà cay thuộc dòng Ramyeon Hàn Quốc của Indomie: hương gà rán kiểu Hàn, sốt cay ngọt và vừng rang. Nhãn Indonesia: 94 g, 430 kcal, natri 1.200 mg (nhãn xuất khẩu Trung Đông ghi 412 kcal, 1.064 mg). Ra mắt cùng dòng sản phẩm tháng 10/2024.",
+          es:"Fideos salteados de pollo picante de la serie Ramyeon Coreano de Indomie: aroma a pollo frito coreano, salsa agridulce y picante y semillas de sésamo. Bolsa de Indonesia: 94 g, 430 kcal, 1.200 mg de sodio (una etiqueta de exportación a Oriente Medio indica 412 kcal y 1.064 mg). Lanzado con la serie en octubre de 2024."},
+    points:{
+      ko:["인도미 '한국 라면' 시리즈 치킨 볶음면", "한국식 양념치킨 향 + 참깨", "94g 430kcal·나트륨 1,200mg"],
+      en:["Chicken fried noodle from Indomie's Korean Ramyeon series", "Korean fried-chicken aroma with sesame", "94 g, 430 kcal, 1,200 mg sodium"]},
+    reviews:[
+      {u:"치킨덕후", s:4, sp:4, t:{ko:"양념치킨 향이 나요. 매콤달콤해요.",en:"Smells like Korean fried chicken — sweet and spicy."}},
+      {u:"인도네시아친구", s:4, sp:3, t:{ko:"면이 쫄깃하고 참깨 향이 좋아요.",en:"Springy noodles with nice sesame aroma."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"매운 편이니 물을 준비하세요.",en:"On the hot side — keep water handy."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -10409,7 +10795,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v38","Ramen Dex · v38"],
+  foot:["Ramen Dex · v39","Ramen Dex · v39"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -10699,7 +11085,19 @@ Object.assign(S, {
   t5ShareHead:["나만의 라면 TOP 5","My ramen TOP 5"],
   nutriLine:["{kcal}kcal · 나트륨 {na}mg","{kcal} kcal · {na} mg sodium"],
   nutriKcal:["{kcal}kcal","{kcal} kcal"],
-  suggHead:["추천 검색어","Suggestions"]
+  suggHead:["추천 검색어","Suggestions"],
+  /* v39: 주요 판매처 배지 · 근처 판매처 지도 */
+  sellerTitle:["주요 판매처","Where to buy"],
+  sellerNote:["주요 판매처 기준 지도 검색이에요. 실시간 재고와 다를 수 있어요.","Map search based on main retailers — live stock may differ."],
+  sellerMap:["근처 판매처 지도 보기","Open nearby stores map"],
+  sellerCu:["CU","CU"],
+  sellerGs25:["GS25","GS25"],
+  sellerSeven:["세븐일레븐","7-Eleven"],
+  sellerEmart24:["이마트24","Emart24"],
+  sellerEmart:["이마트","E-Mart"],
+  sellerLotte:["롯데마트","Lotte Mart"],
+  sellerHomeplus:["홈플러스","Homeplus"],
+  sellerMart:["대형마트·온라인","Hypermarkets & online"]
 });
 
 /* ---------- v11 간편 제보 · 관리자 편집 · 개발자 피드백 문구 ---------- */
@@ -13713,7 +14111,7 @@ function nationLabel(code) {
   return nationFlag(code) + " " + nationName(code);
 }
 function isImport(item) {
-  return !!(item && IMPORT_IDS.has(item.id));
+  return !!(item && nationOf(item) !== "KR");
 }
 function importCount() {
   return RAMEN.filter(isImport).length;
@@ -15047,6 +15445,54 @@ function sibHTML(item) {
       '<span class="sib-f">' + esc(t(formLabelKey(x))) + '</span>' +
       '<span class="sib-n">' + esc(nm(x.name)) + '</span></button>').join("") + '</div>';
 }
+/* ---------- v39: 주요 판매처 배지 · 근처 판매처 지도 연결 ----------
+   설명·포인트·제조사·포스터 출처에서 확인되는 판매처를 배지로 보여 주고,
+   대표 판매처 기준으로 근처 매장 지도를 연다(한국어 = 네이버지도, 그 외 = Google Maps).
+   실시간 재고 API가 아니라 주요 판매처 기준 검색임을 안내 문구로 밝힌다. */
+const SELLER_DEFS = [
+  {id:"cu", key:"sellerCu", re:/(^|[^A-Za-z])CU([^A-Za-z]|$)|씨유|HEYROO|헤이루/},
+  {id:"gs25", key:"sellerGs25", re:/GS25|유어스|오모리|공간춘|공화춘/},
+  {id:"seven", key:"sellerSeven", re:/세븐일레븐|세븐셀렉트|시경\s*픽|시경픽|7-Select|7-Eleven/i},
+  {id:"emart24", key:"sellerEmart24", re:/이마트24|아임e|Emart24/i},
+  {id:"emart", key:"sellerEmart", re:/이마트(?!24)|노브랜드|에브리데이/},
+  {id:"lotte", key:"sellerLotte", re:/롯데마트|요리하다/},
+  {id:"homeplus", key:"sellerHomeplus", re:/홈플러스|심플러스/}
+];
+const SELLER_MAP = {
+  cu:{ko:"CU 편의점", en:"CU convenience store"},
+  gs25:{ko:"GS25 편의점", en:"GS25 convenience store"},
+  seven:{ko:"세븐일레븐 편의점", en:"7-Eleven convenience store"},
+  emart24:{ko:"이마트24", en:"Emart24 convenience store"},
+  emart:{ko:"이마트", en:"E-Mart supermarket"},
+  lotte:{ko:"롯데마트", en:"Lotte Mart supermarket"},
+  homeplus:{ko:"홈플러스", en:"Homeplus supermarket"},
+  mart:{ko:"대형마트", en:"supermarket"}
+};
+function sellerList(item) {
+  if (!item) return [];
+  const hay = [item.brand && item.brand.ko, item.brand && item.brand.en, item.name && item.name.ko,
+    item.desc && item.desc.ko, (item.points && item.points.ko || []).join(" "), item.posterFrom || ""].join(" ");
+  const out = [];
+  SELLER_DEFS.forEach(s => { if (s.re.test(hay)) out.push(s); });
+  if (!out.length) out.push({id:"mart", key:"sellerMart"});
+  return out;
+}
+function sellerMapURL(id) {
+  const m = SELLER_MAP[id] || SELLER_MAP.mart;
+  const qs = isKO() ? m.ko : (m.en + " near me");
+  return isKO() ? ("https://map.naver.com/p/search/" + encodeURIComponent(qs))
+    : ("https://www.google.com/maps/search/" + encodeURIComponent(qs));
+}
+function sellerHTML(item) {
+  const list = sellerList(item);
+  if (!list.length) return "";
+  const primary = list.slice().sort((a, b) => (a.id === "mart" ? 1 : 0) - (b.id === "mart" ? 1 : 0))[0];
+  const MAPICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11.2A7 7 0 0 0 5 9.8C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.5"/></svg>';
+  return '<div class="seller-wrap" data-seller-box data-seller-primary="' + esc(primary.id) + '">' +
+    '<div class="seller-badges">' + list.map(s => '<span class="seller-badge" data-seller="' + esc(s.id) + '">' + esc(t(s.key)) + '</span>').join("") + '</div>' +
+    '<a class="seller-map" href="' + esc(sellerMapURL(primary.id)) + '" target="_blank" rel="noopener noreferrer" data-seller-map="' + esc(primary.id) + '">' + MAPICON + '<span>' + esc(t("sellerMap")) + '</span><span class="seller-arrow" aria-hidden="true">↗</span></a>' +
+    '<p class="seller-note">' + esc(t("sellerNote")) + '</p></div>';
+}
 function renderSheet(keepDraft) {
   const item = find(openId);
   if (!item) return;
@@ -15100,6 +15546,8 @@ function renderSheet(keepDraft) {
       '<h3 class="sec-t">' + t("price") + '</h3>' +
       '<div id="priceWrap">' + priceBlockHTML(item) + '</div>' +
       dailyRefHTML(item) +
+      '<h3 class="sec-t">' + t("sellerTitle") + '</h3>' +
+      sellerHTML(item) +
       simHTML(item) +
       lighterHTML(item) +
       '<h3 class="sec-t">' + t("reviews") + ' <span class="num">' + rs.length + '</span></h3>' +
