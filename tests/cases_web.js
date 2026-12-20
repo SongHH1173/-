@@ -871,7 +871,7 @@
     var m = /<button class="bstamp-chip[^"]*done[^"]*" type="button" data-brand="돌"/.exec(c1);
     need(m, "doll stamp not marked done: " + c1.slice(0, 400));
     need(c1.indexOf("2/2 ✓") >= 0, "doll stamp progress missing");
-    need(c1.indexOf("1/44곳 완주") >= 0, "brand completion count wrong");
+    need(c1.indexOf("1/50곳 완주") >= 0, "brand completion count wrong");
     /* 도장 칩을 누르면 그 제조사로 거른다 */
     var stampBtn = q("#collect").querySelector('[data-brand="돌"]');
     need(stampBtn, "doll stamp button missing");
@@ -898,7 +898,7 @@
     document.dispatch("click", q('[data-filter="all"]'));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 505, "v35 catalog total " + total);
+    need(total === 518, "v35 catalog total " + total);
     for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v35 item " + ids[i]);
     need(grid.indexOf("images/ottogi-yeollyeora-cup.jpg") >= 0, "v35 poster not local (yeollyeora)");
     need(grid.indexOf("images/haidilao-majiangfen.jpg") >= 0, "v35 poster not local (haidilao)");
@@ -1046,24 +1046,24 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 505, "v36 catalog total " + total);
+    need(total === 518, "v36 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v36 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v36 poster not local: " + ids[i]);
     }
-    need(grid.split('src="images/').length - 1 >= 503, "v36 local poster count too small");
+    need(grid.split('src="images/').length - 1 >= 516, "v36 local poster count too small");
     need(grid.indexOf("card-country") >= 0, "country badge missing on cards");
     need(grid.indexOf("🇰🇷 한국") >= 0, "KR flag label missing");
     need(grid.indexOf("🇯🇵 일본") >= 0, "JP flag label missing");
     need(String(q("#distBadge").textContent || "").indexOf("500종 돌파") >= 0, "distBadge not 500");
-    need(String(q("#footNote").textContent || "").indexOf("v36") >= 0, "footNote not v36");
+    need(String(q("#footNote").textContent || "").indexOf("v37") >= 0, "footNote not v37");
     need(String(q("#countryChips").innerHTML).indexOf('data-country="JP"') >= 0, "country JP chip missing");
     need(String(q("#countryChips").innerHTML).indexOf('data-country="KR"') >= 0, "country KR chip missing");
     /* 국가 필터: 일본만 보기 → JP 9종, 신라면 빠짐 */
     document.dispatch("click", q('[data-country="JP"]'));
     var jp = String(q("#grid").innerHTML);
     var jpRows = jp.split("data-open=").length - 1;
-    need(jpRows === 9, "JP country filter rows " + jpRows);
+    need(jpRows === 13, "JP country filter rows " + jpRows);
     need(jp.indexOf('data-open="nissin-ufo-yakisoba"') >= 0, "JP filter lost ufo yakisoba");
     need(jp.indexOf('data-open="shin"') < 0, "JP filter kept shin");
     need(q("#filterReset").hidden === false, "country filter not counted in reset");
@@ -1071,7 +1071,7 @@
     /* 원산 필터: 수입·해외 35종 */
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 35, "import filter rows " + impRows);
+    need(impRows === 42, "import filter rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* 상세 시트 국가 배지 + 새 항목 정보 */
     document.dispatch("click", q('[data-open="nissin-ufo-yakisoba"]'));
@@ -1105,6 +1105,92 @@
     need(enGrid.indexOf("Indomie Mi Goreng Rendang") >= 0, "en indomie name missing");
     document.dispatch("click", q('[data-lang="ko"]'));
   });
+
+
+  step("v37Items", function () {
+    /* v37: 신규 13종(국내 6 + 해외 7) · 총 517종(+승인 1=518) · 필리핀(PH) 국가 추가 · 상세 시트 이전/다음 이동 · 최근 본 맛 맞춤 추천 */
+    var ids = ["chilgab-buldak-jjolmyeon-cup", "hanil-katsu-cold-soba-cup", "hanil-kimchi-bokkeum-udon-cup",
+      "yeokjeon-kimchi-udon-cup", "emart24-golbaengi-bibimyeon", "emart24-gochujang-jeyuk-bokkeum-myeon",
+      "nissin-raoh-shoyu", "sapporo-ichiban-shio", "nissin-cupnoodle-curry", "peyoung-sauce-yakisoba",
+      "masterkong-laotan-beef", "unipresident-rouzao-bowl", "luckyme-pancit-canton"];
+    var i;
+    var sb = q("#q"); if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
+    var grid = String(q("#grid").innerHTML);
+    var total = grid.split("data-open=").length - 1;
+    need(total === 518, "v37 catalog total " + total);
+    for (i = 0; i < ids.length; i++) {
+      need(q('[data-open="' + ids[i] + '"]'), "missing v37 item " + ids[i]);
+      need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v37 poster not local: " + ids[i]);
+    }
+    need(grid.split('src="images/').length - 1 >= 516, "v37 local poster count too small: " + (grid.split('src="images/').length - 1));
+    need(grid.indexOf("🇵🇭 필리핀") >= 0, "PH flag label missing on cards");
+    var cchips = String(q("#countryChips").innerHTML);
+    need(cchips.indexOf('data-country="PH"') >= 0, "country PH chip missing");
+    need(String(q("#countryChips").innerHTML).indexOf("🇵🇭 필리핀") >= 0, "PH chip label missing");
+    /* 필리핀 필터: 1종 */
+    document.dispatch("click", q('[data-country="PH"]'));
+    var phRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
+    need(phRows === 1, "PH country filter rows " + phRows);
+    need(String(q("#grid").innerHTML).indexOf('data-open="luckyme-pancit-canton"') >= 0, "PH filter lost lucky me");
+    document.dispatch("click", q("#filterReset"));
+    /* 일본 13종·수입 42종 */
+    document.dispatch("click", q('[data-country="JP"]'));
+    var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
+    need(jpRows === 13, "v37 JP rows " + jpRows);
+    document.dispatch("click", q("#filterReset"));
+    document.dispatch("click", q('[data-origin="import"]'));
+    var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
+    need(impRows === 42, "v37 import rows " + impRows);
+    document.dispatch("click", q("#filterReset"));
+    /* 신규 항목 상세: 영양·국가 배지 */
+    document.dispatch("click", q('[data-open="nissin-raoh-shoyu"]'));
+    var h1 = String(q("#sheetInner").innerHTML);
+    need(h1.indexOf("🇯🇵 일본") >= 0, "raoh country tag missing");
+    need(h1.indexOf("430") >= 0 && (h1.indexOf("2,320") >= 0 || h1.indexOf("2320") >= 0), "raoh nutrition missing");
+    /* 상세 시트 이전/다음 이동 버튼 + 위치 표시 */
+    need(h1.indexOf("d-nav") >= 0 && h1.indexOf("d-navbtn") >= 0, "sheet nav missing");
+    need(h1.indexOf(" / 518") >= 0, "sheet nav position missing");
+    var pos1 = h1.match(/d-navpos">([^<]+)/);
+    var t1 = (h1.match(/id="dTitle">([^<]*)</) || [])[1] || "";
+    document.dispatch("click", q("#sheetInner").querySelector('[data-nav="1"]'));
+    var h2b = String(q("#sheetInner").innerHTML);
+    var pos2 = h2b.match(/d-navpos">([^<]+)/);
+    var t2 = (h2b.match(/id="dTitle">([^<]*)</) || [])[1] || "";
+    need(pos1 && pos2 && pos1[1] !== pos2[1], "nav did not move position " + (pos1 && pos1[1]) + " -> " + (pos2 && pos2[1]));
+    need(t1 && t2 && t1 !== t2, "nav did not change detail title: " + t1 + " -> " + t2);
+    document.dispatchKey("ArrowLeft", q("#sheet"));
+    var h2c = String(q("#sheetInner").innerHTML);
+    var t3 = (h2c.match(/id="dTitle">([^<]*)</) || [])[1] || "";
+    need(t3 === t1, "ArrowLeft did not return to previous ramen: " + t3 + " vs " + t1);
+    var si = q("#sheetInner");
+    var hasDc = String(si.innerHTML).indexOf("d-close") >= 0;
+    var dcEl = document.querySelector(".d-close");
+    need(hasDc && dcEl, "d-close missing html=" + hasDc + " el=" + !!dcEl);
+    document.dispatch("click", dcEl);
+    /* 기존 항목 보강: 시경픽 육개장칼면 영양정보 */
+    document.dispatch("click", q('[data-open="segyeong-beef"]'));
+    var h3 = String(q("#sheetInner").innerHTML);
+    need(h3.indexOf("545") >= 0 && (h3.indexOf("1,840") >= 0 || h3.indexOf("1840") >= 0), "segyeong nutrition missing");
+    document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
+    /* 최근 본 맛 기반 맞춤 추천: 최근 본 2종 → 추천 줄 표시 */
+    document.dispatch("click", q('[data-open="shin"]')); document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
+    document.dispatch("click", q('[data-open="buldak"]')); document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
+    var recRow = String(q("#recRow").innerHTML);
+    var recN = recRow.split("rec-item").length - 1;
+    need(recN === 4, "recent rec count " + recN);
+    need(q("#recWrap").hidden === false, "recWrap hidden with recs");
+    need(recRow.indexOf('data-recent="shin"') < 0 && recRow.indexOf('data-recent="buldak"') < 0, "recs include recent items");
+    need(String(q("#recLbl").textContent || "").indexOf("최근 본 맛") >= 0, "recLbl text missing");
+    /* 영어·일본어·태국어·베트남어·스페인어·중국어: 신규 이름·국가·UI 문구 */
+    document.dispatch("click", q('[data-lang="en"]'));
+    need(String(q("#countryChips").innerHTML).indexOf("🇵🇭 Philippines") >= 0, "en PH chip missing");
+    need(String(q("#grid").innerHTML).indexOf("Lucky Me! Pancit Canton Original") >= 0, "en new name missing");
+    need(String(q("#recLbl").textContent || "").indexOf("More like what you viewed") >= 0, "en recLbl missing");
+    document.dispatch("click", q('[data-lang="ko"]'));
+    document.dispatch("click", q("#recentClear"));
+ });
 
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;

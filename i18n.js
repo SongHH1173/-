@@ -563,6 +563,9 @@ window.RAMEN_I18N = {
     t5ShareHead:{zh:"我的拉面TOP5", ja:"私のラーメンTOP5", th:"ราเมน TOP 5 ของฉัน", vi:"TOP 5 mì của tôi", es:"Mi TOP 5 de ramen"},
     countryLbl: {zh:"国家", ja:"国・地域", th:"ประเทศ", vi:"Quốc gia", es:"País"},
     countryAllNote: {zh:"按国家查看拉面", ja:"国ごとにラーメンを見る", th:"ดูบะหมี่ตามประเทศ", vi:"Xem mì theo quốc gia", es:"Ver ramen por país"},
+    navPrev: {zh:"上一个拉面", ja:"前のラーメン", th:"บะหมี่ก่อนหน้า", vi:"Mì trước", es:"Ramen anterior"},
+    navNext: {zh:"下一个拉面", ja:"次のラーメン", th:"บะหมี่ถัดไป", vi:"Mì tiếp theo", es:"Ramen siguiente"},
+    recLbl: {zh:"看过口味中的相似拉面", ja:"最近見た味に似たラーメン", th:"บะหมี่คล้ายรสที่เพิ่งดู", vi:"Mì giống hương vị vừa xem", es:"Ramen parecidos a lo que viste"},
     // __MORE_UI__
   },
     names: {
@@ -1069,7 +1072,20 @@ window.RAMEN_I18N = {
     "mishi-ojingeo-cup":{zh:"The Mishi 鱿鱼拉面 杯", ja:"ザ・ミシク イカラーメン カップ", th:"The Mishi บะหมี่ปลาหมึก ถ้วย", vi:"The Mishi mì mực cốc", es:"The Mishi ramen de calamar vaso"},
     "ottogi-cupnoodle-spicy":{zh:"杯面 香辣味", ja:"カップヌードル ピリ辛味", th:"คัพนูดเดิล รสเผ็ด", vi:"Cup Noodle vị cay", es:"Cup Noodle sabor picante"},
     "ottogi-cupnoodle-udon":{zh:"杯面 乌冬味", ja:"カップヌードル うどん味", th:"คัพนูดเดิล รสอุด้ง", vi:"Cup Noodle vị udon", es:"Cup Noodle sabor udon"},
-    "ottogi-cupnoodle-rose":{zh:"杯面 玫瑰奶油味", ja:"カップヌードル ロゼ味", th:"คัพนูดเดิล รสโรเซ่", vi:"Cup Noodle vị rosé", es:"Cup Noodle sabor rosé"}
+    "ottogi-cupnoodle-rose":{zh:"杯面 玫瑰奶油味", ja:"カップヌードル ロゼ味", th:"คัพนูดเดิล รสโรเซ่", vi:"Cup Noodle vị rosé", es:"Cup Noodle sabor rosé"},
+    "chilgab-buldak-jjolmyeon-cup":{zh:"七甲 火鸡辣味筋面 杯", ja:"チルガプ プルダクチョルミョン カップ", th:"ชิลกับ บุลดัคจอลมยอน ถ้วย", vi:"Chilgab Buldak Jjolmyeon Cốc", es:"Chilgab Buldak Jjolmyeon Vaso"},
+    "hanil-katsu-cold-soba-cup":{zh:"韩一 鲣鱼冷荞麦面 杯", ja:"ハニル かつお冷やしそば カップ", th:"ฮานิล คัตสึโอะ โซบะเย็น ถ้วย", vi:"Hanil Soba Lạnh Katsuobushi Cốc", es:"Hanil Soba Frío Katsuobushi Vaso"},
+    "hanil-kimchi-bokkeum-udon-cup":{zh:"韩一 泡菜炒乌冬 杯", ja:"ハニル キムチ炒めうどん カップ", th:"ฮานิล คิมจิมยอนอุด้งผัด ถ้วย", vi:"Hanil Udon Xào Kim Chi Cốc", es:"Hanil Udon Salteado con Kimchi Vaso"},
+    "yeokjeon-kimchi-udon-cup":{zh:"驿前乌冬 泡菜乌冬 杯", ja:"駅前うどん キムチうどん カップ", th:"ยอคจอนอุดง อุด้งกิมจิ ถ้วย", vi:"Yeokjeon Udon Udon Kim Chi Cốc", es:"Yeokjeon Udon Udon con Kimchi Vaso"},
+    "emart24-golbaengi-bibimyeon":{zh:"田螺拌面", ja:"つぶ貝ビビン麺", th:"บะหมี่เย็นคลุกหอยหวาน", vi:"Mì Trộn Ốc Biển", es:"Fideos Bibim con Bígaros"},
+    "emart24-gochujang-jeyuk-bokkeum-myeon":{zh:"辣椒酱炒猪肉拌面", ja:"コチュジャン豚肉炒め混ぜ麺", th:"บะหมี่คลุกหมูผัดโกชูจัง", vi:"Mì Trộn Thịt Heo Xào Tương Ớt", es:"Fideos con Cerdo Salteado a la Gochujang"},
+    "nissin-raoh-shoyu":{zh:"日清拉王 背脂酱油", ja:"日清ラ王 背脂醤油", th:"นิสชิน ราอัวะ ซีอิ๊วมันหมู", vi:"Nissin Raoh Vị Xì Dầu Mỡ Heo", es:"Nissin Raoh Salsa de Soja con Grasa de Cerdo"},
+    "sapporo-ichiban-shio":{zh:"札幌一番 盐味拉面", ja:"サッポロ一番 塩らーめん", th:"ซัปโปโรอิชิบัง ราเมงรสเค็ม", vi:"Sapporo Ichiban Mì Vị Muối", es:"Sapporo Ichiban Ramen de Sal"},
+    "nissin-cupnoodle-curry":{zh:"日清杯面 咖喱味", ja:"日清カップヌードル カレー", th:"นิสชิน คัพนูดเดิล รสกะหรี่", vi:"Nissin Cup Noodle Vị Cà Ri", es:"Nissin Cup Noodle Sabor Curry"},
+    "peyoung-sauce-yakisoba":{zh:"Peyoung 酱汁炒面", ja:"ペヤング ソースやきそば", th:"เปยัง ยาเกิ้ลโซบะซอส", vi:"Peyoung Yakisoba Sốt", es:"Peyoung Yakisoba con Salsa"},
+    "masterkong-laotan-beef":{zh:"康师傅 老坛酸菜牛肉面", ja:"康師傅 老壇酸菜牛肉麺", th:"คังซือฟู่ บะหมี่เนื้อผักดองเหลากถาน", vi:"Kangshifu Mì Bò Cải Chua Ủ Hũ", es:"Kangshifu Fideos de Res con Verduras Encurtidas"},
+    "unipresident-rouzao-bowl":{zh:"统一面 肉燥风味 碗面", ja:"統一麵 肉燥風味 どんぶり", th:"ยูนิเพรสซิเดนท์ บะหมี่ถ้วยรสหมูสับ", vi:"Uni-President Mì Tô Vị Thịt Băm", es:"Uni-President Vaso de Fideos Sabor Carne de Cerdo Picada"},
+    "luckyme-pancit-canton":{zh:"Lucky Me 原味炒面", ja:"ラッキーミー パンシット・カントン オリジナル", th:"ลักกี้มี แพนซิต คันตัน ออริจินัล", vi:"Lucky Me! Pancit Canton Nguyên Bản", es:"Lucky Me! Pancit Canton Original"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1115,6 +1131,12 @@ window.RAMEN_I18N = {
     "웨이리": {zh:"维力", ja:"維力", th:"เวยลี่", vi:"Wei Lih", es:"Wei Lih"},
     "캉스푸": {zh:"康师傅", ja:"康師傅", th:"คังซือฟู่", vi:"Kangshifu", es:"Kangshifu"},
     "네슬레(매기)": {zh:"雀巢美极", ja:"ネスレ マギー", th:"เนสท์เล่ แม็กกี้", vi:"Nestlé Maggi", es:"Nestlé Maggi"},
+    "칠갑농산": {zh:"七甲农产", ja:"チルガプ農産", th:"ชิลกับนงซาน", vi:"Chilgab Nongsan", es:"Chilgab Nongsan"},
+    "한일식품": {zh:"韩一食品", ja:"ハニル食品", th:"ฮานิลฟู้ดส์", vi:"Hanil Foods", es:"Hanil Foods"},
+    "역전우동": {zh:"驿前乌冬", ja:"駅前うどん", th:"ยอคจอนอุดง", vi:"Yeokjeon Udon", es:"Yeokjeon Udon"},
+    "마루카식품": {zh:"Maruka食品", ja:"まるか食品", th:"มารุกะฟู้ดส์", vi:"Maruka Foods", es:"Maruka Foods"},
+    "통이면": {zh:"统一面", ja:"統一麵", th:"ยูนิเพรสซิเดนท์", vi:"Uni-President", es:"Uni-President"},
+    "럭키미": {zh:"Lucky Me!", ja:"ラッキーミー", th:"ลักกี้มี", vi:"Lucky Me!", es:"Lucky Me!"},
     "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"}
   }
   ,countries: {
@@ -1128,6 +1150,7 @@ window.RAMEN_I18N = {
     TW: {ko:"대만", en:"Taiwan", zh:"台湾", ja:"台湾", th:"ไต้หวัน", vi:"Đài Loan", es:"Taiwán"},
     CN: {ko:"중국", en:"China", zh:"中国", ja:"中国", th:"จีน", vi:"Trung Quốc", es:"China"},
     HK: {ko:"홍콩", en:"Hong Kong", zh:"香港", ja:"香港", th:"ฮ่องกง", vi:"Hồng Kông", es:"Hong Kong"},
-    IN: {ko:"인도", en:"India", zh:"印度", ja:"インド", th:"อินเดีย", vi:"Ấn Độ", es:"India"}
+    IN: {ko:"인도", en:"India", zh:"印度", ja:"インド", th:"อินเดีย", vi:"Ấn Độ", es:"India"},
+    PH: {ko:"필리핀", en:"Philippines", zh:"菲律宾", ja:"フィリピン", th:"ฟิลิปปินส์", vi:"Philippines", es:"Filipinas"}
   }
 };

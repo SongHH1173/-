@@ -1340,3 +1340,12 @@ svg{display:block}
 .card-country{flex:none;padding:1px 6px;border-radius:999px;background:#eef3ff;color:#1d3f8f;font-size:10px;font-weight:700;line-height:1.5;white-space:nowrap}
 .tag-country{background:#eef3ff;color:#1d3f8f;font-weight:700}
 .country-chip .chip-n{opacity:.7}
+
+/* v37: 상세 시트 이웃 이동 · 최근 본 맛 맞춤 추천 */
+.d-nav{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 8px}
+.d-navbtn{width:30px;height:30px;border-radius:50%;border:1px solid var(--line,#E6E8EC);background:#fff;color:var(--ink2,#4A4F57);font-size:18px;line-height:1;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0 0 2px}
+.d-navbtn:hover,.d-navbtn:focus-visible{border-color:var(--ink,#1F2328);color:var(--ink,#1F2328);outline:none}
+.d-navpos{font-size:11px;font-weight:700;color:var(--muted,#8A8F98);letter-spacing:-.2px;min-width:54px;text-align:center}
+.rec-wrap{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line,#E6E8EC)}
+.rec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 6px}
+.rec-lbl{font-size:11.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink2,#4A4F57)}
