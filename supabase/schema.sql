@@ -544,10 +544,15 @@ create table if not exists public.olympics_history (
   winner_name_ko  text not null default '',
   winner_name_en  text not null default '',
   runner_id       text references public.ramen_items(id) on delete set null,
-  cat             text not null default 'all' check (cat in ('all','soup','stir')),
+  cat             text not null default 'all' check (cat in ('all','soup','stir','bag','cup','named')),
   size            int  not null check (size in (2,4,8,16,32)),
   created_at      timestamptz not null default now()
 );
+
+-- v38: 봉지(bag)·컵(cup)·네임드(named) 종목 추가 — 이미 만들어진 표에도 적용되게 제약을 다시 건다
+alter table public.olympics_history drop constraint if exists olympics_history_cat_check;
+alter table public.olympics_history add constraint olympics_history_cat_check
+  check (cat in ('all','soup','stir','bag','cup','named'));
 
 create index if not exists olympics_history_user_idx on public.olympics_history (user_id, created_at desc);
 

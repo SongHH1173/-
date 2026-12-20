@@ -1056,7 +1056,7 @@
     need(grid.indexOf("🇰🇷 한국") >= 0, "KR flag label missing");
     need(grid.indexOf("🇯🇵 일본") >= 0, "JP flag label missing");
     need(String(q("#distBadge").textContent || "").indexOf("500종 돌파") >= 0, "distBadge not 500");
-    need(String(q("#footNote").textContent || "").indexOf("v37") >= 0, "footNote not v37");
+    need(String(q("#footNote").textContent || "").indexOf("v38") >= 0, "footNote not v38");
     need(String(q("#countryChips").innerHTML).indexOf('data-country="JP"') >= 0, "country JP chip missing");
     need(String(q("#countryChips").innerHTML).indexOf('data-country="KR"') >= 0, "country KR chip missing");
     /* 국가 필터: 일본만 보기 → JP 9종, 신라면 빠짐 */
@@ -1191,6 +1191,89 @@
     document.dispatch("click", q('[data-lang="ko"]'));
     document.dispatch("click", q("#recentClear"));
  });
+
+  step("v38Olympics", function () {
+    /* v38: 올림픽 종목 확장 — 봉지라면(246)·컵라면(311)·네임드(한국 대표 베스트 32) 고정 명단 */
+    var seeds = ["shin", "shin-black", "jin-spicy", "jin-mild", "ansung", "neoguri", "jjapagetti", "samyang",
+      "buldak", "carbonara", "bibim", "yeol", "chamkkae", "yukgaejang", "wangttukkeong", "teumsae",
+      "jin-jjamppong", "samyang-buldak-bigcup", "ojingeo", "sarigomtang", "twigim-udon", "gimchi-sabal",
+      "ottogi-ramyeon-bokki", "ottogi-cupnoodle-spicy", "snackmyeon", "mukpama", "jjawang", "baehongdong",
+      "paldo-dosirak", "kokomen", "kan-jjamppong", "nagasaki"];
+    document.dispatch("click", all('[data-tab="olympics"]')[0]);
+    var cats = all("[data-olycat]", q("#olyCats"));
+    need(cats.length === 6, "oly cat count " + cats.length);
+    var catHtml = String(q("#olyCats").innerHTML);
+    need(catHtml.indexOf('data-olycat="bag"') >= 0 && catHtml.indexOf('data-olycat="cup"') >= 0 && catHtml.indexOf('data-olycat="named"') >= 0, "new oly cats missing");
+    need(catHtml.indexOf("봉지라면") >= 0 && catHtml.indexOf("247") >= 0, "bag cat label/count missing: " + catHtml.slice(0, 280));
+    need(catHtml.indexOf("컵라면") >= 0 && catHtml.indexOf("312") >= 0, "cup cat label/count missing");
+    need(catHtml.indexOf("네임드 올림픽") >= 0 && catHtml.indexOf("32") >= 0, "named cat label/count missing");
+    function catBtn(id) { return all('[data-olycat="' + id + '"]', q("#olyCats"))[0]; }
+    function sizeBtn(n) { return all('[data-olysize="' + n + '"]', q("#olySizes"))[0]; }
+    need(q("#olyModes").hidden === true, "olyModes should be hidden on all cat");
+    /* 봉지라면: 247종(승인 1종 포함) → 32·16·8강 전부 열림 */
+    document.dispatch("click", catBtn("bag"));
+    need(sizeBtn(32).getAttribute("disabled") === null, "bag 32 size disabled");
+    need(String(q("#olyHint").textContent || "").indexOf("247") >= 0, "bag hint missing 247");
+    document.dispatch("click", q("#olyStart"));
+    var play = String(q("#olyPlay").innerHTML);
+    need(play.indexOf('class="oly-round">32강<') >= 0, "bag 32 round missing");
+    need(all("[data-oly]", q("#olyPlay")).length === 2, "bag match cards missing");
+    document.dispatch("click", all("[data-olyquit]", q("#olyPlay"))[0]);
+    /* 컵라면: 312종(승인 1종 포함) → 32강 열림 */
+    document.dispatch("click", catBtn("cup"));
+    need(sizeBtn(32).getAttribute("disabled") === null, "cup 32 size disabled");
+    need(String(q("#olyHint").textContent || "").indexOf("312") >= 0, "cup hint missing 312");
+    document.dispatch("click", q("#olyStart"));
+    need(String(q("#olyPlay").innerHTML).indexOf('class="oly-round">32강<') >= 0, "cup 32 round missing");
+    document.dispatch("click", all("[data-olyquit]", q("#olyPlay"))[0]);
+    /* 네임드: 한국 대표 베스트 32 고정 명단 + 잠긴 인기 32 모드 */
+    document.dispatch("click", catBtn("named"));
+    need(q("#olyModes").hidden === false, "olyModes hidden on named");
+    var modesHtml = String(q("#olyModes").innerHTML);
+    need(modesHtml.indexOf("한국에서 가장 대중적인 대표 라면 32종") >= 0, "named desc missing");
+    need(modesHtml.indexOf("베스트 32") >= 0 && modesHtml.indexOf("인기 32") >= 0, "named mode buttons missing");
+    var popBtn = all('[data-olymode="popular"]', q("#olyModes"))[0];
+    need(popBtn && popBtn.getAttribute("aria-disabled") === "true" && popBtn.getAttribute("disabled") !== null, "popular should be locked");
+    need(modesHtml.indexOf("/32") >= 0, "popular lock progress missing");
+    document.dispatch("click", popBtn);
+    need(all('[data-olymode="best"]', q("#olyModes"))[0].getAttribute("aria-pressed") === "true", "locked popular toggled");
+    need(String(q("#olyHint").textContent || "").indexOf("32") >= 0, "named hint missing 32");
+    document.dispatch("click", q("#olyStart"));
+    need(String(q("#olyPlay").innerHTML).indexOf('class="oly-round">32강<') >= 0, "named 32 round missing");
+    var cards = all("[data-oly]", q("#olyPlay"));
+    need(cards.length === 2, "named match cards missing");
+    for (var ci = 0; ci < cards.length; ci++) need(seeds.indexOf(cards[ci].dataset.oly) >= 0, "named card not in seeds: " + cards[ci].dataset.oly);
+    for (var g = 0; g < 40; g++) {
+      var cs = all("[data-oly]", q("#olyPlay"));
+      if (!cs.length) break;
+      document.dispatch("click", cs[0]);
+    }
+    var winHtml = String(q("#olyWin").innerHTML);
+    need(winHtml.indexOf("네임드 올림픽") >= 0 && winHtml.indexOf("32강 우승") >= 0, "named win meta missing");
+    document.dispatch("click", all("[data-olyother]", q("#olyWin"))[0]);
+    need(q("#olyHome").hidden === false, "olyHome not back after other");
+    need(String(q("#olyHist").innerHTML).indexOf("네임드") >= 0, "named history row missing");
+    /* 7개국어: 새 종목·모드 라벨 + 비한국어 화면 한글 누출 0 */
+    var langMap = {
+      en: ["Bag ramen", "Cup ramen", "Named · Best 32", "Best 32", "Popular 32"],
+      zh: ["袋装拉面", "杯装拉面", "名人堂 · 韩国最佳32", "最佳32", "人气32"],
+      ja: ["袋麺", "カップ麺", "ネームド・韓国ベスト32", "ベスト32", "人気32"],
+      th: ["บะหมี่ซอง", "บะหมี่ถ้วย", "เนมด์ · 32 ตำนานเกาหลี", "32 ที่สุด", "ยอดนิยม 32"],
+      vi: ["Mì gói", "Mì ly", "Huyền thoại · Top 32 Hàn Quốc", "Top 32", "Phổ biến 32"],
+      es: ["Ramen en bolsa", "Ramen en vaso", "Named · Top 32 de Corea", "Mejores 32", "Populares 32"]
+    };
+    for (var code in langMap) {
+      if (!langMap.hasOwnProperty(code)) continue;
+      document.dispatch("click", q('[data-lang="' + code + '"]'));
+      var ch = String(q("#olyCats").innerHTML), mh = String(q("#olyModes").innerHTML);
+      var ex = langMap[code];
+      need(ch.indexOf(ex[0]) >= 0 && ch.indexOf(ex[1]) >= 0 && ch.indexOf(ex[2]) >= 0, code + " oly cats not translated");
+      need(mh.indexOf(ex[3]) >= 0 && mh.indexOf(ex[4]) >= 0, code + " named modes not translated");
+      var blob = ch + mh + String(q("#olyHint").textContent || "") + String(q("#olyNote").textContent || "") + String(q("#olyHist").innerHTML);
+      need(!/[\uac00-\ud7a3]/.test(blob), code + " olympics Korean leak: " + (blob.match(/[\uac00-\ud7a3]+/) || [""])[0]);
+    }
+    document.dispatch("click", q('[data-lang="ko"]'));
+  });
 
   R.info.adminVisible = !q("#openAdmin").hidden;
   R.info.pending = (store().pending || []).length;

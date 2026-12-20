@@ -10409,7 +10409,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v37","Ramen Dex · v37"],
+  foot:["Ramen Dex · v38","Ramen Dex · v38"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -10498,9 +10498,20 @@ const S = {
   olyAll:["전체 라면","All ramen"],
   olySoup:["국물라면","Soup ramen"],
   olyStir:["볶음·비빔면","Stir-fry · Bibim"],
+  olyBag:["봉지라면","Bag ramen"],
+  olyCup:["컵라면","Cup ramen"],
+  olyNamed:["네임드 올림픽","Named · Best 32"],
   olyAllShort:["전체","All"],
   olySoupShort:["국물","Soup"],
   olyStirShort:["볶음·비빔","Stir"],
+  olyBagShort:["봉지","Bag"],
+  olyCupShort:["컵","Cup"],
+  olyNamedShort:["네임드","Named"],
+  olyNamedSub:["한국에서 가장 대중적인 대표 라면 32종을 고정 명단으로 올렸어요. 우승·평가 기록이 32종 이상 쌓이면 인기 32강도 열려요.","Korea's 32 most iconic noodles, fixed as the lineup. Once wins and reviews cover 32 bowls, a Popular 32 bracket unlocks too."],
+  olyNamedBest:["베스트 32","Best 32"],
+  olyNamedPopular:["인기 32","Popular 32"],
+  olyNamedLock:["인기 32강은 우승·평가 기록이 {n}종 이상 모이면 열려요 (지금 {c}/{n})","Popular 32 unlocks when wins and reviews cover {n} bowls (now {c}/{n})."],
+  olyNamedHint:["고정 명단 32종으로 {s} 토너먼트를 열어요.","A {s} bracket drawn from the fixed 32."],
   olyCnt:["{n}종","{n} bowls"],
   olyHintFull:["{n}종 중 {s} 대진을 뽑아요. 한 경기씩 눌러 결승까지 가면 우승 라면이 정해져요.","{s} bowls are drawn from {n} — tap through every match to the final."],
   olyHintStir:["볶음·비빔면은 {n}종이라 가장 큰 대진이 {s}예요. 32강은 잠겨 있어요.","Only {n} brothless noodles, so the biggest bracket is {s} — Top 32 stays locked."],
@@ -11591,7 +11602,7 @@ function applyOlympics(rows) {
     list.push({
       w: String(r.winner_id),
       n: {ko: String(r.winner_name_ko || ""), en: String(r.winner_name_en || r.winner_name_ko || "")},
-      c: ["all", "soup", "stir"].indexOf(r.cat) >= 0 ? r.cat : "all",
+      c: ["all", "soup", "stir", "bag", "cup", "named"].indexOf(r.cat) >= 0 ? r.cat : "all",
       s: Number(r.size) || 8,
       at: Date.parse(r.created_at) || Date.now()
     });
@@ -12105,7 +12116,7 @@ function loadStore() {
   }
   if (p.olympics && Array.isArray(p.olympics.history)) {
     store.olympics.history = p.olympics.history.filter(h => h && typeof h.w === "string" &&
-      ["all", "soup", "stir"].indexOf(h.c) >= 0 && OLY_SIZES.indexOf(h.s) >= 0)
+      ["all", "soup", "stir", "bag", "cup", "named"].indexOf(h.c) >= 0 && OLY_SIZES.indexOf(h.s) >= 0)
       .map(h => ({
         w: h.w,
         n: {ko: String((h.n && h.n.ko) || "").slice(0, 40), en: String((h.n && h.n.en) || "").slice(0, 60)},
@@ -13396,7 +13407,7 @@ function cache() {
   el.olyTitle = $("#olyTitle"); el.olySub = $("#olySub"); el.olyNote = $("#olyNote");
   el.olyCatLbl = $("#olyCatLbl"); el.olySizeLbl = $("#olySizeLbl");
   el.olyHome = $("#olyHome"); el.olyPlay = $("#olyPlay"); el.olyWin = $("#olyWin");
-  el.olyCats = $("#olyCats"); el.olySizes = $("#olySizes"); el.olyHint = $("#olyHint");
+  el.olyCats = $("#olyCats"); el.olySizes = $("#olySizes"); el.olyModes = $("#olyModes"); el.olyHint = $("#olyHint");
   el.olyStart = $("#olyStart"); el.olyHist = $("#olyHist");
   el.petTitle = $("#petTitle"); el.petSub = $("#petSub"); el.petList = $("#petList"); el.revArch = $("#revArch"); el.t5ShareRow = $("#t5ShareRow");
   el.petSum = $("#petSum"); el.petBack = $("#petBack"); el.petNote = $("#petNote");
@@ -14580,16 +14591,61 @@ function renderPrice() {
 /* ---------- render: ramen olympics (이상형 월드컵) ---------- */
 const OLY_SIZES = [32, 16, 8];
 const OLY_CATS = [
-  {id:"all",  key:"olyAll",  short:"olyAllShort"},
-  {id:"soup", key:"olySoup", short:"olySoupShort"},
-  {id:"stir", key:"olyStir", short:"olyStirShort"}
+  {id:"all",   key:"olyAll",   short:"olyAllShort",   ico:"🏁"},
+  {id:"soup",  key:"olySoup",  short:"olySoupShort",  ico:"🍜"},
+  {id:"stir",  key:"olyStir",  short:"olyStirShort",  ico:"🥢"},
+  {id:"bag",   key:"olyBag",   short:"olyBagShort",   ico:"🛍️"},
+  {id:"cup",   key:"olyCup",   short:"olyCupShort",   ico:"🥡"},
+  {id:"named", key:"olyNamed", short:"olyNamedShort", ico:"⭐"}
+];
+/* 네임드 올림픽 — 한국 대표 베스트 32 고정 명단(v38).
+   로스터는 이 배열 하나로 관리하고, 우승·평가 기록이 32종 이상 쌓이면
+   같은 named 종목 안에서 인기 32강 모드(olyPopularPool)로 바로 바꿔 열 수 있다. */
+const OLY_NAMED_SEEDS = [
+  "shin", "shin-black", "jin-spicy", "jin-mild", "ansung", "neoguri", "jjapagetti", "samyang",
+  "buldak", "carbonara", "bibim", "yeol", "chamkkae", "yukgaejang", "wangttukkeong", "teumsae",
+  "jin-jjamppong", "samyang-buldak-bigcup", "ojingeo", "sarigomtang", "twigim-udon", "gimchi-sabal",
+  "ottogi-ramyeon-bokki", "ottogi-cupnoodle-spicy", "snackmyeon", "mukpama", "jjawang", "baehongdong",
+  "paldo-dosirak", "kokomen", "kan-jjamppong", "nagasaki"
 ];
 /* 대진 상태: 종목·강수 선택(oly.cat/oly.size) → 진행 중(players·match·winners) → 결과(result) */
-const oly = {cat:"all", size:32, players:[], match:0, winners:[], result:null};
+const oly = {cat:"all", size:32, players:[], match:0, winners:[], result:null, namedMode:"best"};
 
+function olyHasBag(it) { return !!(it && Array.isArray(it.formats) && it.formats.indexOf("bag") >= 0); }
+function olyHasCup(it) { return !!(it && Array.isArray(it.formats) && it.formats.indexOf("cup") >= 0); }
+/* 인기 32강 재료: 올림픽 우승 기록(2점) · 리뷰(1점) · 내 TOP5(1점)를 라면별로 합산 */
+function olyTally() {
+  const tally = {};
+  const add = (id, w) => { if (!id || !find(id)) return; tally[id] = (tally[id] || 0) + w; };
+  olyHistory().forEach(h => add(h.w, 2));
+  Object.keys(store.reviews || {}).forEach(id => (store.reviews[id] || []).forEach(() => add(id, 1)));
+  Object.keys(store.peerReviews || {}).forEach(id => (store.peerReviews[id] || []).forEach(() => add(id, 1)));
+  (store.top5 || []).forEach(id => add(id, 1));
+  return tally;
+}
+function olyPopularCount() { return Object.keys(olyTally()).length; }
+function olyPopularPool() {
+  const tally = olyTally();
+  const ids = Object.keys(tally).filter(id => tally[id] > 0 && find(id))
+    .sort((a, b) => (tally[b] - tally[a]) || (String(a) < String(b) ? -1 : 1));
+  if (ids.length < OLY_SIZES[0]) return null; /* 32종 이상 모여야 열린다 */
+  return ids.slice(0, OLY_SIZES[0]).map(id => find(id));
+}
+function olyNamedSeedPool() {
+  return OLY_NAMED_SEEDS.map(id => find(id)).filter(Boolean);
+}
 function olyPool(catId) {
   if (catId === "soup") return RAMEN.filter(r => r.cat === "soup");
   if (catId === "stir") return RAMEN.filter(r => r.cat !== "soup");
+  if (catId === "bag") return RAMEN.filter(olyHasBag);
+  if (catId === "cup") return RAMEN.filter(olyHasCup);
+  if (catId === "named") {
+    if (oly.namedMode === "popular") {
+      const pop = olyPopularPool();
+      if (pop) return pop;
+    }
+    return olyNamedSeedPool();
+  }
   return RAMEN.slice();
 }
 /* 종목별 보유 종 수에 맞는 강수만 남긴다 (볶음·비빔은 25종 → 16강·8강) */
@@ -14666,6 +14722,8 @@ function renderOlyHist() {
 
 function renderOlyHome() {
   if (!el.olyCats) return;
+  const popOk = !!olyPopularPool();
+  if (oly.cat === "named" && oly.namedMode === "popular" && !popOk) oly.namedMode = "best";
   const pool = olyPool(oly.cat).length;
   const avail = olySizes(oly.cat);
   if (avail.indexOf(oly.size) < 0) oly.size = avail[0] || 0;
@@ -14676,7 +14734,7 @@ function renderOlyHome() {
     const on = oly.cat === c.id;
     return '<button class="oly-cat' + (on ? " on" : "") + '" type="button" data-olycat="' + c.id +
       '" aria-pressed="' + on + '">' +
-      '<span class="ico" aria-hidden="true">' + (c.id === "soup" ? "🍜" : (c.id === "stir" ? "🥢" : "🏁")) + '</span>' +
+      '<span class="ico" aria-hidden="true">' + c.ico + '</span>' +
       '<span class="nm">' + esc(t(c.key)) + '</span>' +
       '<span class="ct">' + esc(t("olyCnt").replace("{n}", n)) + '</span></button>';
   }).join("");
@@ -14688,9 +14746,37 @@ function renderOlyHome() {
       (ok ? "" : ' title="' + esc(t("olyShort").replace("{n}", pool)) + '"') + '>' +
       esc(olySizeLabel(s)) + '</button>';
   }).join("");
-  el.olyHint.textContent = (avail.length < OLY_SIZES.length)
-    ? t("olyHintStir").replace("{n}", pool).replace("{s}", olySizeLabel(avail[0] || 0))
-    : t("olyHintFull").replace("{n}", pool).replace("{s}", olySizeLabel(oly.size));
+  if (el.olyModes) {
+    if (oly.cat === "named") {
+      const have = Math.min(olyPopularCount(), OLY_SIZES[0]);
+      const lockTxt = t("olyNamedLock").replace(/\{n\}/g, OLY_SIZES[0]).replace("{c}", have);
+      const onBest = oly.namedMode !== "popular";
+      el.olyModes.hidden = false;
+      el.olyModes.setAttribute("aria-label", t("olyNamed"));
+      el.olyModes.innerHTML =
+        '<p class="oly-mode-desc">' + esc(t("olyNamedSub")) + '</p>' +
+        '<div class="oly-mode-row">' +
+          '<button class="oly-mode' + (onBest ? " on" : "") + '" type="button" data-olymode="best" aria-pressed="' + onBest + '">' +
+            esc(t("olyNamedBest")) + '</button>' +
+          '<button class="oly-mode' + (!onBest ? " on" : "") + '" type="button" data-olymode="popular" aria-pressed="' + (!onBest) + '"' +
+            (popOk ? "" : ' disabled aria-disabled="true" title="' + esc(lockTxt) + '"') + '>' +
+            esc(t("olyNamedPopular")) + '</button>' +
+        '</div>' +
+        (popOk ? "" : '<p class="oly-mode-lock">' + esc(lockTxt) + '</p>');
+    } else {
+      el.olyModes.hidden = true;
+      el.olyModes.innerHTML = "";
+    }
+  }
+  if (oly.cat === "named") {
+    el.olyHint.textContent = (oly.namedMode === "popular")
+      ? t("olyHintFull").replace("{n}", pool).replace("{s}", olySizeLabel(oly.size))
+      : t("olyNamedHint").replace("{s}", olySizeLabel(oly.size));
+  } else {
+    el.olyHint.textContent = (avail.length < OLY_SIZES.length)
+      ? t("olyHintStir").replace("{n}", pool).replace("{s}", olySizeLabel(avail[0] || 0))
+      : t("olyHintFull").replace("{n}", pool).replace("{s}", olySizeLabel(oly.size));
+  }
   el.olyStart.innerHTML = '<span class="emo" aria-hidden="true">🏆</span><span>' + esc(t("olyStart")) + '</span>';
   renderOlyHist();
 }
@@ -16123,6 +16209,15 @@ function wire() {
       oly.cat = ocat.dataset.olycat;
       const sizes = olySizes(oly.cat);
       if (sizes.indexOf(oly.size) < 0) oly.size = sizes[0] || 0;
+      renderOlyHome();
+      return;
+    }
+    const omode = e.target.closest("[data-olymode]");
+    if (omode) {
+      if (omode.disabled || omode.getAttribute("aria-disabled") === "true") return;
+      oly.namedMode = omode.dataset.olymode === "popular" ? "popular" : "best";
+      const modesizes = olySizes(oly.cat);
+      if (modesizes.indexOf(oly.size) < 0) oly.size = modesizes[0] || 0;
       renderOlyHome();
       return;
     }

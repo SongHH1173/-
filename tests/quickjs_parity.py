@@ -59,7 +59,7 @@ def run(app_source, ids, btns, label):
     return out
 
 
-def run_web_extra(app_source, ids, btns, label):
+def run_web_extra(app_source, ids, btns, label, i18n_source=""):
     """ramen-web에만 있는 v11 기능(간편 제보·관리자 편집·피드백)을 로컬 모드로 점검한다."""
     ctx = quickjs.Context()
     ctx.eval("globalThis.__IDS__ = %s; globalThis.__BTNS__ = %s;" %
@@ -67,6 +67,11 @@ def run_web_extra(app_source, ids, btns, label):
               json.dumps(json.dumps(btns, ensure_ascii=False))))
     ctx.set_memory_limit(2048 * 1024 * 1024)
     ctx.eval(SHIM)
+    if i18n_source:
+        try:
+            ctx.eval(i18n_source)
+        except Exception as e:
+            return {"label": label, "error": "i18n eval: %s" % e, "steps": []}
     try:
         ctx.eval(app_source)
     except Exception as e:
@@ -125,12 +130,13 @@ def main():
     v8_ids, v8_btns = page_parts(os.path.join(ROOT, "ramen-app", "index.html"))
 
     v9_src = io.open(os.path.join(WEB, "app.js"), encoding="utf-8").read()
+    i18n_src = io.open(os.path.join(WEB, "i18n.js"), encoding="utf-8").read()
     v8_src = sync_catalog(io.open(os.path.join(ROOT, "tmp2", "v8.script.js"), encoding="utf-8").read(), v9_src)
 
     v8 = run(v8_src, v8_ids, v8_btns, "v8")
     v9 = run(v9_src, ids, btns, "ramen-web")
 
-    extra = run_web_extra(v9_src, ids, btns, "v11 extra")
+    extra = run_web_extra(v9_src, ids, btns, "v11 extra", i18n_src)
 
     if dump:
         print(json.dumps({"v8": v8, "v9": v9, "extra": extra}, ensure_ascii=False, indent=2))

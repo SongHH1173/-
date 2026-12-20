@@ -569,6 +569,18 @@ svg{display:block}
 .oly-size.on{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 4px 10px rgba(20,21,24,.16)}
 .oly-size:active{transform:scale(.98)}
 .oly-size:disabled{opacity:.34;cursor:not-allowed;background:var(--tint);box-shadow:none}
+/* 네임드 올림픽: 베스트 32 / 인기 32 모드 */
+.oly-modes{margin:-4px 0 13px}
+.oly-modes[hidden]{display:none}
+.oly-mode-desc{font-size:10.5px;line-height:1.5;color:var(--muted);margin:0 2px 8px;word-break:keep-all}
+.oly-mode-row{display:flex;gap:7px}
+.oly-mode{flex:1;min-width:0;border:1px solid var(--line2);background:#fff;border-radius:12px;padding:8px 2px;
+  font-size:11.5px;font-weight:900;letter-spacing:-.2px;color:var(--ink2);cursor:pointer;
+  white-space:nowrap;transition:.16s}
+.oly-mode.on{background:#FFF3D6;border-color:#E7C56B;color:#7A5A12}
+.oly-mode:active{transform:scale(.98)}
+.oly-mode:disabled{opacity:.4;cursor:not-allowed;background:var(--tint);box-shadow:none}
+.oly-mode-lock{font-size:9.5px;font-weight:700;line-height:1.45;color:var(--muted2);margin:6px 2px 0;word-break:keep-all}
 .oly-hint{font-size:10.5px;line-height:1.5;color:var(--muted);margin:-3px 2px 13px;word-break:keep-all}
 .oly-start{width:100%;display:flex;align-items:center;justify-content:center;gap:7px;
   padding:12px 10px;border-radius:13px;font-size:13px;letter-spacing:-.2px}
