@@ -586,6 +586,13 @@ window.RAMEN_I18N = {
     sellerLotte: {zh:"乐天玛特", ja:"ロッテマート", th:"โลตัสมาร์ท", vi:"Lotte Mart", es:"Lotte Mart"},
     sellerHomeplus: {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"},
     sellerMart: {zh:"大型超市·线上", ja:"大型スーパー・オンライン", th:"ซูเปอร์มาร์เก็ต大型・ออนไลน์", vi:"Siêu thị lớn & trực tuyến", es:"Supermercados y en línea"},
+    cmpRowOrigin: {zh:"产地", ja:"原産地", th:"แหล่งผลิต", vi:"Xuất xứ", es:"Origen"},
+    cmpRowSeller: {zh:"主要销售渠道", ja:"主な販売店", th:"ช่องทางจำหน่ายหลัก", vi:"Nơi bán chính", es:"Dónde comprarlo"},
+    cmpRowCook: {zh:"食用方法", ja:"調理方法", th:"วิธีปรุง", vi:"Cách chế biến", es:"Modo de preparación"},
+    cookBag: {zh:"袋装 · 水煮", ja:"袋麺・鍋で煮る", th:"ซอง · ต้มในน้ำเดือด", vi:"Gói · nấu trong nước sôi", es:"Bolsa · cocer en agua"},
+    cmpCopy: {zh:"复制比较结果", ja:"比較結果をコピー", th:"คัดลอกผลเปรียบเทียบ", vi:"Sao chép kết quả so sánh", es:"Copiar comparación"},
+    cmpCopied: {zh:"已复制比较结果", ja:"比較結果をコピーしました", th:"คัดลอกผลเปรียบเทียบแล้ว", vi:"Đã sao chép kết quả so sánh", es:"Comparación copiada"},
+    cmpCopyFail: {zh:"复制失败，请长按屏幕内容手动复制", ja:"コピーできませんでした。画面の内容を長押ししてコピーしてください", th:"คัดลอกไม่สำเร็จ โปรดแตะค้างที่ข้อความบนหน้าจอเพื่อคัดลอกเอง", vi:"Không thể sao chép — hãy nhấn giữ nội dung trên màn hình để sao chép thủ công", es:"No se pudo copiar; mantén pulsado el texto de la pantalla para copiarlo"},
     // __MORE_UI__
   },
     names: {
@@ -1121,7 +1128,17 @@ window.RAMEN_I18N = {
     "samyang-buldak-swicy":{zh:"三养火鸡面 Swicy 甜辣味", ja:"サンヤン ブルダック スワイシー", th:"ซัมยัง บุลดัก สไวซี", vi:"Samyang Buldak Swicy", es:"Samyang Buldak Swicy"},
     "indomie-korean-k-rose":{zh:"营多韩式拉面 K-玫瑰味", ja:"インドミー 韓国ラーメン K-ロゼ", th:"อินโดมิ ราเมียนเกาหลี K-โรเซ่", vi:"Indomie Mì Hàn Quốc K-Rose", es:"Indomie Ramyeon Coreano K-Rose"},
     "indomie-korean-spicy-ramyeon":{zh:"营多韩式辣味汤面", ja:"インドミー 韓国ラーメン スパイシー", th:"อินโดมิ ราเมียนเกาหลี รสเผ็ด", vi:"Indomie Mì Hàn Quốc vị cay", es:"Indomie Ramyeon Coreano Picante"},
-    "indomie-korean-fiery-chikin":{zh:"营多韩式火辣鸡拌面", ja:"インドミー 韓国ラーメン ファイヤリーチキン", th:"อินโดมิ ราเมียนเกาหลี ไก่เผ็ด", vi:"Indomie Mì Hàn Quốc Gà cay", es:"Indomie Ramyeon Coreano Pollo Picante"}
+    "indomie-korean-fiery-chikin":{zh:"营多韩式火辣鸡拌面", ja:"インドミー 韓国ラーメン ファイヤリーチキン", th:"อินโดมิ ราเมียนเกาหลี ไก่เผ็ด", vi:"Indomie Mì Hàn Quốc Gà cay", es:"Indomie Ramyeon Coreano Pollo Picante"},
+    "hanil-pocha-bajirak-kalguksu":{zh:"韩一 布帐蛤蜊刀削面", ja:"ハニル ポチャ あさりカルグクス", th:"ฮานิล โพชา บาจิรัก คัลกุกซู", vi:"Mì bánh canh nghêu Pocha Hanil", es:"Kalguksu de Almejas Hanil Pocha"},
+    "hanil-mala-flat-noodle-bokki":{zh:"韩一 麻辣宽面拌面", ja:"ハニル 麻辣幅広麺焼きそば", th:"ฮานิล มะล่า หน้าแบนผัด", vi:"Mì bản rộng xào Mala Hanil", es:"Fideos Anchos Salteados Mala Hanil"},
+    "iga-hankki-nurungji-sujebi":{zh:"李家自然面 一餐锅巴面疙瘩", ja:"イガ ハンキ おこげすいとん", th:"อีกา ฮันกี ซูเจบีข้าวตัง", vi:"Sujebi cơm cháy Hankki Iga", es:"Sujebi con Arroz Crujiente Hankki Iga"},
+    "gs25-hyeja-jeontong-udon":{zh:"GS25 惠子 正宗乌冬", ja:"GS25 ヘジャ 本格うどん", th:"GS25 เฮจา อุด้งแท้", vi:"Udon Truyền Thống Hyeja GS25", es:"Udon Auténtico Hyeja GS25"},
+    "gs25-real-deep-kalguksu":{zh:"GS25 实惠牌 浓郁鲜味刀削面", ja:"GS25 リアルプライス 深い旨みのカルグクス", th:"GS25 เรียลไพรซ์ คัลกุกซูรสกลมกล่อม", vi:"Kalguksu Đậm Vị Real Price GS25", es:"Kalguksu de Sabor Profundo Real Price GS25"},
+    "seven-jp-chiikawa-haidoku-ramen":{zh:"7-Eleven日本 背德拉面（吉伊卡哇）", ja:"セブン-イレブン ちいかわ 背徳ラーメン", th:"เซเว่น-อีเลฟเว่น ญี่ปุ่น ฮาอิโดกุ ราเมง (จิบิคาวะ)", vi:"Mì Ramen Haidoku 7-Eleven Nhật (Chiikawa)", es:"Ramen Haidoku 7-Eleven Japón (Chiikawa)"},
+    "nissin-saikyo-donbei-kamodashi-soba":{zh:"日清 最强丼兵卫 鸭肉高汤荞麦面", ja:"日清の最強どん兵衛 鴨だしそば", th:"นิสชิน ไซคิว ดงเบย์ คาโมดาชิ โซบะ", vi:"Soba Vịt Donbei Saikyo Nissin", es:"Soba de Pato Donbei Saikyo Nissin"},
+    "nissin-sapporo-ichimaru-ginger-miso":{zh:"日清 札幌第四代壹丸监修 生姜味噌拉面", ja:"日清 四代目いちまる監修 しょうが味噌ラーメン", th:"นิสชิน ซัปโปโร อิชิมารุ โชงะมิโซะ ราเมน", vi:"Mì Ramen Miso Gừng Ichimaru Sapporo Nissin", es:"Ramen de Miso con Jengibre Ichimaru Sapporo Nissin"},
+    "nissin-cupnoodle-winter-milk-seafood":{zh:"日清杯面 冬限定 浓厚牛奶海鲜", ja:"日清カップヌードル 冬の濃厚ミルクシーフード", th:"นิสชิน คัพนูดเดิล ซีฟู้ดนมข้นฤดูหนาว", vi:"Cup Noodles Hải Sản Sữa Đậm Đặc Mùa Đông", es:"Cup Noodles Marisco con Leche Intensa de Invierno"},
+    "samyang-buldak-truffle":{zh:"三养 火鸡面 松露味", ja:"サンヤン ブルダック トリュフ", th:"ซัมยัง บุลดัก ทรัฟเฟิล", vi:"Samyang Buldak Sốt Truffle", es:"Samyang Buldak Trufa"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1173,7 +1190,8 @@ window.RAMEN_I18N = {
     "마루카식품": {zh:"Maruka食品", ja:"まるか食品", th:"มารุกะฟู้ดส์", vi:"Maruka Foods", es:"Maruka Foods"},
     "통이면": {zh:"统一面", ja:"統一麵", th:"ยูนิเพรสซิเดนท์", vi:"Uni-President", es:"Uni-President"},
     "럭키미": {zh:"Lucky Me!", ja:"ラッキーミー", th:"ลักกี้มี", vi:"Lucky Me!", es:"Lucky Me!"},
-    "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"}
+    "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"},
+    "이가자연면": {zh:"李家自然面", ja:"イガ自然麺", th:"อีก้าธรรมชาติ", vi:"Iga Natural Noodle", es:"Iga Natural Noodle"}
   }
   ,countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},

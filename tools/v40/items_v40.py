@@ -1,0 +1,233 @@
+# -*- coding: utf-8 -*-
+"""v40 신규 10종 데이터 (2026-12-21 확인분).
+
+국내 5종(CU 한일 2 · CU 이가자연면 1 · GS25 2)
++ 해외/수출 5종(세븐일레븐 재팬 1 · 닛신 3 · 삼양 불닭 트러플(미국) 1).
+중량·열량·나트륨은 제조사·판매처·식약처 DB·현지 영양표시에서 확인된 값만 넣는다.
+확인되지 않은 값(나트륨 등)은 비운다.
+"""
+
+ITEMS = [
+  # ---------------------------------------------------------------
+  # 국내 (5종)
+  # ---------------------------------------------------------------
+  dict(id="hanil-pocha-bajirak-kalguksu", ko="한일 포차바지락칼국수", en="Hanil Pocha Clam Kalguksu",
+       brand_ko="한일식품", brand_en="Hanil Foods", country="KR", cat="soup", formats=["cup"],
+       poster="images/hanil-pocha-bajirak-kalguksu.jpg", posterFrom="한일식품 제품컷(신메뉴)", tone="#D8B36B",
+       taste=dict(heat=1, salt=4, savor=4, nutty=1, sweet=1, body=3, noodle=4, arom=2),
+       price=dict(bag=None, cup=5500), released="2026-11-06",
+       desc=dict(
+         ko="한일식품의 면 브랜드 '본고장'이 CU에 내놓은 냉장 숙면 칼국수 컵. 기름에 튀기지 않은 칼국수 면에 바지락살을 넣고 시원한 바지락 국물을 담았다. 201.5g 365kcal·나트륨 2,200mg(100g당 1,092mg 기준). 2026년 11월 6일 출시, CU 5,500원(12월 2+1 행사 시 개당 3,670원).",
+         en="A chilled fresh kalguksu cup from Hanil Foods' noodle brand Bongojang, sold at CU. Non-fried kalguksu noodles with clam meat in a clean clam broth. 201.5 g, 365 kcal, 2,200 mg sodium (1,092 mg per 100 g). Out 6 November 2026; ₩5,500 at CU (about ₩3,670 each on a December 2+1 deal).",
+         zh="韩一食品旗下内面品牌“本故乡”在CU推出的冷藏生鲜刀削面杯。非油炸刀削面配蛤蜊肉，汤头清爽。201.5g、365kcal、钠2,200mg（每100g 1,092mg）。2026年11月6日上市，CU售价5,500韩元（12月2+1时每个约3,670韩元）。",
+         ja="ハニル食品の麺ブランド「本故郷」がCUに出す冷蔵生麺のカルグクスカップ。油で揚げないカルグクス麺にアサリ身を合わせ、すっきりしたアサリ出汁に仕上げた。201.5g・365kcal・ナトリウム2,200mg（100gあたり1,092mg）。2026年11月6日発売、CUで5,500ウォン（12月2+1で1個あたり約3,670ウォン）。",
+         th="คัลกุกซูแบบแช่เย็นของแบรนด์บงโกจังในเครือฮานิลฟู้ดส์ ขายที่ CU เส้นคัลกุกซูไม่อัดทอด ใส่เนื้อหอยตลับ น้ำซุปหอยตลับรสสดชื่น 201.5 กรัม 365 กิโลแคลอรี โซเดียม 2,200 มก. (1,092 มก. ต่อ 100 กรัม) เริ่มขาย 6 พ.ย. 2026 ราคา 5,500 วอนที่ CU (โปร 2+1 ธ.ค. เหลือประมาณ 3,670 วอนต่อชิ้น)",
+         vi="Cốc kalguksu tươi bảo quản lạnh của thương hiệu mì Bongo-jang thuộc Hanil Foods, bán tại CU. Sợi kalguksu không chiên kèm thịt ngao trong nước dùng ngao thanh mát. 201,5 g, 365 kcal, natri 2.200 mg (1.092 mg/100 g). Ra mắt ngày 6/11/2026; giá 5.500 won tại CU (khoảng 3.670 won/cốc khi mua 2+1 tháng 12).",
+         es="Vaso de kalguksu fresco refrigerado de la marca Bongojang de Hanil Foods, a la venta en CU. Fideos kalguksu sin freír con carne de almeja en un caldo de almeja limpio. 201,5 g, 365 kcal, 2.200 mg de sodio (1.092 mg por 100 g). A la venta el 6 de noviembre de 2026; 5.500 wones en CU (unos 3.670 wones cada uno con la oferta 2+1 de diciembre)."),
+       points=dict(ko=["한일식품 '본고장' 냉장 숙면 바지락칼국수", "기름에 튀기지 않은 칼국수 면 + 바지락살", "201.5g 365kcal·나트륨 2,200mg, CU 5,500원"],
+                   en=["Hanil Foods Bongojang chilled clam kalguksu", "Non-fried kalguksu noodles with clam meat", "201.5 g, 365 kcal, 2,200 mg sodium; ₩5,500 at CU"]),
+       reviews=[("해장러", 4, 1, "바지락 국물이 시원하고 칼국수 면이 쫄깃해요.", "Clean clam broth and chewy kalguksu noodles."),
+                ("가성비헌터", 3, 1, "5,500원이면 행사할 때 사는 게 낫겠어요.", "At ₩5,500 it is better to wait for the 2+1 deal."),
+                ("칼국수덕후", 4, 1, "기름에 안 튀긴 면이라 부담이 덜해요.", "Non-fried noodles feel lighter.")]),
+
+  dict(id="hanil-mala-flat-noodle-bokki", ko="한일 마라납작면볶이", en="Hanil Mala Flat Noodle Stir-Fry",
+       brand_ko="한일식품", brand_en="Hanil Foods", country="KR", cat="stir", formats=["cup"],
+       poster="images/hanil-mala-flat-noodle-bokki.jpg", posterFrom="CU 제품컷(나왔대)", tone="#E4B93A",
+       taste=dict(heat=3, salt=4, savor=4, nutty=2, sweet=4, body=4, noodle=5, arom=4),
+       price=dict(bag=None, cup=5500), released="2026-08",
+       desc=dict(
+         ko="한일식품이 CU에 내놓은 냉장 숙면 컵. 쫀득한 납작면에 마라 양념을 비벼 먹는다. 247g 530kcal·나트륨 2,211mg(100g당 895mg 기준). 2026년 8월 출시, CU 5,500원(12월 2+1 행사 시 개당 3,667원).",
+         en="A chilled fresh flat-noodle cup from Hanil Foods at CU: chewy wide noodles tossed in a mala sauce. 247 g, 530 kcal, 2,211 mg sodium (895 mg per 100 g). Launched in August 2026; ₩5,500 at CU (about ₩3,667 each on a December 2+1 deal).",
+         zh="韩一食品在CU推出的冷藏生鲜宽面杯。Q弹宽面拌麻辣酱。247g、530kcal、钠2,211mg（每100g 895mg）。2026年8月上市，CU售价5,500韩元（12月2+1时每个3,667韩元）。",
+         ja="ハニル食品がCUに出す冷蔵生麺の幅広麺カップ。もちもちの平麺に麻辣だれを絡めて食べる。247g・530kcal・ナトリウム2,211mg（100gあたり895mg）。2026年8月発売、CUで5,500ウォン（12月2+1で1個あたり3,667ウォン）。",
+         th="ถ้วยเส้นแบนแบบแช่เย็นของฮานิลฟู้ดส์ที่ CU เส้นแบนหนึบคลุกซอสมะล่า 247 กรัม 530 กิโลแคลอรี โซเดียม 2,211 มก. (895 มก. ต่อ 100 กรัม) เริ่มขาย ส.ค. 2026 ราคา 5,500 วอนที่ CU (โปร 2+1 ธ.ค. ประมาณ 3,667 วอนต่อชิ้น)",
+         vi="Cốc mì bản rộng tươi của Hanil Foods tại CU: sợi mì bản rộng dai trộn sốt mala. 247 g, 530 kcal, natri 2.211 mg (895 mg/100 g). Ra mắt tháng 8/2026; 5.500 won tại CU (khoảng 3.667 won/cốc khi mua 2+1 tháng 12).",
+         es="Vaso de fideos anchos frescos de Hanil Foods en CU: fideos anchos y elásticos con salsa mala. 247 g, 530 kcal, 2.211 mg de sodio (895 mg por 100 g). Lanzado en agosto de 2026; 5.500 wones en CU (unos 3.667 wones cada uno con la oferta 2+1 de diciembre)."),
+       points=dict(ko=["한일식품 냉장 숙면 납작면 컵", "마라 양념에 비벼 먹는 납작면 볶음", "247g 530kcal·나트륨 2,211mg, CU 5,500원"],
+                   en=["Hanil Foods chilled flat-noodle cup", "Mala stir-fry sauce", "247 g, 530 kcal, 2,211 mg sodium; ₩5,500 at CU"]),
+       reviews=[("마라러버", 4, 3, "마라 향이 알싸하고 면이 쫀득해요.", "Peppery mala aroma with chewy noodles."),
+                ("분식러버", 4, 3, "떡볶이처럼 달콤해서 좋아요.", "Sweet like tteokbokki — I like it."),
+                ("가성비헌터", 4, 2, "5,500원에 이 양이면 괜찮아요.", "Good portion for ₩5,500.")]),
+
+  dict(id="iga-hankki-nurungji-sujebi", ko="이가 한끼 누룽지수제비", en="Iga Hankki Nurungji Sujebi",
+       brand_ko="이가자연면", brand_en="Iga Natural Noodle", country="KR", cat="soup", formats=["cup"],
+       poster="images/iga-hankki-nurungji-sujebi.jpg", posterFrom="이가자연면 제품컷(나왔대)", tone="#7B5A3C",
+       taste=dict(heat=1, salt=3, savor=3, nutty=3, sweet=1, body=3, noodle=4, arom=2),
+       price=dict(bag=None, cup=4500), released="2026-12",
+       desc=dict(
+         ko="이가자연면이 CU에 내놓은 누룽지 수제비 컵. 시원한 멸치 육수에 구수한 누룽지와 쫄깃한 수제비를 함께 담았고, 전자레인지로 조리한다. 147g 447kcal. 나트륨은 확인되지 않았다. 2026년 12월 출시, CU 4,500원.",
+         en="A nurungji sujebi cup from Iga Natural Noodle at CU: savoury nurungji and chewy sujebi dumplings in a clean anchovy broth, prepared in the microwave. 147 g, 447 kcal; sodium not confirmed. Launched in December 2026; ₩4,500 at CU.",
+         zh="李家自然面在CU推出的锅巴面疙瘩杯。清爽鳀鱼汤底配香脆锅巴和软糯面疙瘩，用微波炉加热。147g、447kcal，钠含量未确认。2026年12月上市，CU售价4,500韩元。",
+         ja="イガ自然麺がCUに出すおこげすいとんカップ。すっきりした煮干し出汁におこげともちもちのすいとんを合わせ、電子レンジで調理する。147g・447kcal、ナトリウムは未確認。2026年12月発売、CUで4,500ウォン。",
+         th="อีก้าธรรมชาติคัพซูเจบีข้าวตังที่ CU น้ำซุปปลาเล็กปลาน้อยรสนัว ใส่ข้าวตังหอมและซูเจบีเหนียวนุ่ม อุ่นในไมโครเวฟ 147 กรัม 447 กิโลแคลอรี โซเดียมยังไม่ยืนยัน เริ่มขาย ธ.ค. 2026 ราคา 4,500 วอนที่ CU",
+         vi="Cốc sujebi cơm cháy của Iga Natural Noodle tại CU: cơm cháy thơm và bánh sujebi dai trong nước dùng cá cơm thanh, nấu bằng lò vi sóng. 147 g, 447 kcal; natri chưa xác nhận. Ra mắt tháng 12/2026; 4.500 won tại CU.",
+         es="Vaso de sujebi con arroz crujiente de Iga Natural Noodle en CU: arroz crujiente sabroso y sujebi tierno en caldo de anchoa limpio, listo en microondas. 147 g, 447 kcal; sodio sin confirmar. Lanzado en diciembre de 2026; 4.500 wones en CU."),
+       points=dict(ko=["이가자연면의 누룽지 수제비 컵", "시원한 멸치 육수 + 구수한 누룽지", "147g 447kcal, CU 4,500원, 전자레인지 조리"],
+                   en=["Nurungji sujebi cup from Iga Natural Noodle", "Clean anchovy broth with toasty nurungji", "147 g, 447 kcal; ₩4,500 at CU; microwave"]),
+       reviews=[("누룽지덕후", 5, 1, "누룽지가 구수하고 수제비가 쫄깃해요.", "Toasty nurungji and chewy sujebi."),
+                ("컵라면러버", 4, 1, "멸치 육수가 맑고 시원해요.", "Clear, clean anchovy broth."),
+                ("가성비헌터", 4, 1, "4,500원이면 한 끼로 괜찮아요.", "Fair as a meal at ₩4,500.")]),
+
+  dict(id="gs25-hyeja-jeontong-udon", ko="혜자로운 정통우동", en="GS25 Hyeja Authentic Udon",
+       brand_ko="GS25", brand_en="GS25", country="KR", cat="soup", formats=["cup"],
+       poster="images/gs25-hyeja-jeontong-udon.jpg", posterFrom="GS25 제품컷(모모찌)", tone="#D94B3D",
+       taste=dict(heat=1, salt=4, savor=4, nutty=1, sweet=2, body=4, noodle=4, arom=2),
+       price=dict(bag=None, cup=3900), released="2026-12-15",
+       desc=dict(
+         ko="GS25가 12월 15일 내놓은 '혜자로운' 컵우동. 탱글한 우동면에 어묵·유부·쑥갓·대파와 튀김볼을 담았고, 가쓰오 우동 소스를 뿌린 뒤 뜨거운 물을 부어 먹는다. 310g 541kcal. 나트륨은 확인되지 않았다. GS25 3,900원.",
+         en="A 'Hyeja' cup udon from GS25, launched on 15 December: springy udon noodles with fish cake, fried tofu, mugwort greens, scallion and a fried ball, ready by adding hot water and katsuobushi udon sauce. 310 g, 541 kcal; sodium not confirmed. ₩3,900 at GS25.",
+         zh="GS25于12月15日推出的“惠子”杯装乌冬。Q弹乌冬面配鱼糕、油豆腐、茼蒿、葱和炸丸子，浇上柴鱼乌冬酱汁后冲热水即可。310g、541kcal，钠含量未确认。GS25售价3,900韩元。",
+         ja="GS25が12月15日に発売した「ヘジャロウン」カップうどん。もちもちのうどん麺にさつま揚げ・油揚げ・春菊・ねぎ・揚げ玉をのせ、かつおうどんのたれをかけ熱湯を注いで食べる。310g・541kcal、ナトリウムは未確認。GS25で3,900ウォン。",
+         th="อุด้งถ้วยแบรนด์ 'เฮจา' ของ GS25 ออกขาย 15 ธ.ค. เส้นอุด้งหนึบนุ่มใส่ลูกชิ้นปลา เต้าหู้ทอด ผักโขม ต้นหอม และทอดลูกกลม ราดซอสอุด้งคัตสึโอะบชิแล้วเทน้ำร้อน 310 กรัม 541 กิโลแคลอรี โซเดียมยังไม่ยืนยัน GS25 3,900 วอน",
+         vi="Cốc udon 'Hyeja' của GS25 ra mắt ngày 15/12: sợi udon dai kèm chả cá, đậu hũ chiên, rau ngải cứu, hành lá và viên chiên giòn, dùng nước dùng udon katsuobushi và nước sôi. 310 g, 541 kcal; natri chưa xác nhận. Giá 3.900 won tại GS25.",
+         es="Vaso de udon 'Hyeja' de GS25, lanzado el 15 de diciembre: udon elástico con pastel de pescado, tofu frito, hierbas, cebolleta y una bolita frita, con salsa udon de katsuobushi y agua caliente. 310 g, 541 kcal; sodio sin confirmar. 3.900 wones en GS25."),
+       points=dict(ko=["GS25 '혜자로운' 컵우동, 2026-12-15 출시", "우동면 + 어묵·유부·쑥갓·대파·튀김볼", "310g 541kcal, GS25 3,900원"],
+                   en=["GS25 'Hyeja' cup udon, out 15 December 2026", "Udon noodles with fish cake, fried tofu and fried ball", "310 g, 541 kcal; ₩3,900 at GS25"]),
+       reviews=[("우동러버", 4, 2, "유부랑 튀김볼이 넉넉해요.", "Generous fried tofu and fried ball."),
+                ("해장러", 4, 1, "가쓰오 국물이 부드럽고 좋아요.", "Gentle katsuobushi broth."),
+                ("가성비헌터", 3, 1, "3,900원이면 편의점 우동치고는 비싼 편이에요.", "At ₩3,900 it is pricey for convenience-store udon.")]),
+
+  dict(id="gs25-real-deep-kalguksu", ko="리얼프라이스 깊은 감칠맛의 칼국수", en="GS25 Real Price Deep Savory Kalguksu",
+       brand_ko="GS25", brand_en="GS25", country="KR", cat="soup", formats=["cup"],
+       poster="images/gs25-real-deep-kalguksu.jpg", posterFrom="GS25 제품컷(리얼프라이스 패키지)", tone="#94A93A",
+       taste=dict(heat=1, salt=4, savor=5, nutty=2, sweet=2, body=4, noodle=4, arom=3),
+       price=dict(bag=None, cup=2900), released="2026-11-05",
+       desc=dict(
+         ko="GS25 리얼프라이스가 2026년 11월 5일 내놓은 컵 칼국수. 멸치 다시와 해물 베이스의 담백하고 진한 국물에 계란 지단·애호박·당근·미역 고명을 올렸다. 전자레인지 1,000W 3분(700W 3분 30초). 215g 342kcal·나트륨 1,780mg. GS25 2,900원.",
+         en="A cup kalguksu from GS25's Real Price line, launched on 5 November 2026: a clean, deep anchovy-and-seafood broth with egg strips, courgette, carrot and seaweed. Microwave 1,000 W for 3 min (700 W for 3 min 30 s). 215 g, 342 kcal, 1,780 mg sodium. ₩2,900 at GS25.",
+         zh="GS25实惠牌于2026年11月5日推出的杯装刀削面。以鳀鱼高汤和海鲜为底的清澈浓郁汤头，配蛋皮丝、西葫芦、胡萝卜和海藻。微波炉1,000W 3分钟（700W 3分30秒）。215g、342kcal、钠1,780mg。GS25售价2,900韩元。",
+         ja="GS25のリアルプライスが2026年11月5日に発売したカップカルグクス。煮干しだしと海鮮ベースの澄んだ濃厚スープに錦糸卵・ズッキーニ・にんじん・海藻をのせた。電子レンジ1,000Wで3分（700Wで3分30秒）。215g・342kcal・ナトリウム1,780mg。GS25で2,900ウォン。",
+         th="คัลกุกซูถ้วยของ GS25 เรียลไพรซ์ ออกขาย 5 พ.ย. 2026 น้ำซุปปลาเล็กปลาน้อยและซีฟู้ดรสกลมกล่อม ใส่ไข่ฝอย บวบ แครอท และสาหร่าย ไมโครเวฟ 1,000W 3 นาที (700W 3 นาที 30 วินาที) 215 กรัม 342 กิโลแคลอรี โซเดียม 1,780 มก. GS25 2,900 วอน",
+         vi="Cốc kalguksu của dòng Real Price GS25 ra mắt ngày 5/11/2026: nước dùng cá cơm và hải sản trong, đậm vị, kèm trứng thái sợi, bí ngòi, cà rốt và rong biển. Lò vi sóng 1.000 W 3 phút (700 W 3 phút 30 giây). 215 g, 342 kcal, natri 1.780 mg. Giá 2.900 won tại GS25.",
+         es="Vaso de kalguksu de la línea Real Price de GS25, lanzado el 5 de noviembre de 2026: caldo limpio y profundo de anchoa y marisco con tiras de huevo, calabacín, zanahoria y alga. Microondas 1.000 W 3 min (700 W 3 min 30 s). 215 g, 342 kcal, 1.780 mg de sodio. 2.900 wones en GS25."),
+       points=dict(ko=["GS25 리얼프라이스 컵 칼국수, 2026-11-05 출시", "멸치·해물 베이스 국물 + 계란·애호박·당근·미역", "215g 342kcal·나트륨 1,780mg, GS25 2,900원"],
+                   en=["GS25 Real Price cup kalguksu, out 5 November 2026", "Anchovy-seafood broth with egg, courgette and seaweed", "215 g, 342 kcal, 1,780 mg sodium; ₩2,900 at GS25"]),
+       reviews=[("해장러", 4, 1, "국물이 맑고 감칠맛이 좋아요.", "Clean, savoury broth."),
+                ("가성비헌터", 5, 1, "2,900원에 이 퀄리티면 최고예요.", "Excellent value at ₩2,900."),
+                ("컵라면러버", 4, 1, "전자레인지로 돌려야 면이 쫄깃해요.", "Microwaving keeps the noodles chewy.")]),
+
+  # ---------------------------------------------------------------
+  # 해외 / 수출 (5종)
+  # ---------------------------------------------------------------
+  dict(id="seven-jp-chiikawa-haidoku-ramen", ko="세븐일레븐 재팬 배덕 라멘 (치이카와)", en="7-Eleven Japan Haidoku Ramen (Chiikawa)",
+       brand_ko="세븐일레븐", brand_en="7-Eleven", country="JP", cat="soup", formats=["cup"],
+       poster="images/seven-jp-chiikawa-haidoku-ramen.jpg", posterFrom="세븐일레븐 재팬 공식 제품컷", tone="#E9C64B",
+       taste=dict(heat=2, salt=5, savor=5, nutty=3, sweet=2, body=5, noodle=4, arom=4),
+       price=dict(bag=None, cup=None), released="2026-12-02",
+       desc=dict(
+         ko="세븐일레븐 재팬이 치이카와 겨울 캠페인으로 2026년 12월 2일 내놓은 한정 라멘. 잡초뽑기 검정에 합격한 치이카와가 먹던 라멘을 재현한 작은 사이즈로, 굵은 면에 돈코츠 쇼유 국물, 차슈·숙주·튀김가루·등지방·마늘을 올렸다. 1식 431kcal·나트륨 1,847mg(식염상당량 4.7g×393 환산). 460엔(세후 496.8엔).",
+         en="A limited ramen from 7-Eleven Japan's winter Chiikawa campaign, out 2 December 2026. A small bowl recreating the ramen Chiikawa ate after passing the weed-pulling test: thick noodles in tonkotsu shoyu broth with chashu, bean sprouts, fried batter, back fat and garlic. 431 kcal, 1,847 mg sodium (4.7 g salt equivalent × 393). ¥460 before tax (¥496.80 with tax).",
+         zh="7-Eleven日本吉伊卡哇冬季联名限定拉面，2026年12月2日发售。复刻吉伊卡哇拔草检定合格后吃的拉面，小份粗面配豚骨酱油汤，加叉烧、豆芽、炸面衣、背脂和大蒜。每份431kcal、钠1,847mg（食盐相当量4.7g×393换算）。460日元（含税496.8日元）。",
+         ja="セブン-イレブンが「ちいかわ」冬キャンペーンで2026年12月2日に発売した限定ラーメン。草むしり検定に合格したちいかわが食べたラーメンを再現した小さいサイズで、太麺に豚骨醤油スープ、チャーシュー・もやし・揚げ玉・背脂・にんにくをのせた。1食431kcal・ナトリウム1,847mg（食塩相当量4.7g×393換算）。460円（税込496.80円）。",
+         th="ราเมงลิมิเต็ดของเซเว่น-อีเลฟเว่นญี่ปุ่น แคมเปญฤดูหนาวจิบิคาวะ ออกขาย 2 ธ.ค. 2026 ถ้วยเล็กที่จำลองราเมงที่จิบิคาวะกินหลังสอบผ่าน เส้นหนานุ่มในน้ำซุปโทนโกสึโชยุ ใส่ชาชู ถั่วงอก เศษแป้งทอด ไขมันหลัง และกระเทียม 1 เสิร์ฟ 431 กิโลแคลอรี โซเดียม 1,847 มก. (เกลือ 4.7 กรัม×393) 460 เยน (รวมภาษี 496.8 เยน)",
+         vi="Mì ramen giới hạn của 7-Eleven Nhật trong chiến dịch mùa đông Chiikawa, ra mắt 2/12/2026. Phiên bản nhỏ tái hiện món ramen Chiikawa ăn sau khi đậu bài kiểm tra nhổ cỏ: sợi mì dày trong nước dùng tonkotsu shoyu với chashu, giá đỗ, bột chiên, mỡ lưng và tỏi. 431 kcal, natri 1.847 mg (4,7 g muối tương đương × 393). 460 yên chưa thuế (496,8 yên đã thuế).",
+         es="Ramen limitado de la campaña de invierno de Chiikawa en 7-Eleven Japón, a la venta el 2 de diciembre de 2026. Tamaño pequeño que recrea el ramen que comió Chiikawa tras aprobar el examen de deshierbe: fideos gruesos en caldo tonkotsu shoyu con chashu, brotes de soja, tempura crujiente, grasa y ajo. 431 kcal, 1.847 mg de sodio (4,7 g de sal equivalente × 393). 460 yenes sin impuestos (496,80 con impuestos)."),
+       points=dict(ko=["세븐일레븐 재팬 × 치이카와 한정 라멘", "굵은 면 + 돈코츠 쇼유 국물, 차슈·숙주·튀김가루·마늘", "431kcal·나트륨 1,847mg, 460엔(세후 496.8엔)"],
+                   en=["7-Eleven Japan × Chiikawa limited ramen", "Thick noodles, tonkotsu shoyu broth, chashu and garlic", "431 kcal, 1,847 mg sodium; ¥460 (¥496.80 with tax)"]),
+       reviews=[("치이카와팬", 5, 2, "작은 사이즈인데 돈코츠 국물이 진해요.", "Small cup, but the tonkotsu broth is rich."),
+                ("컵라면러버", 4, 2, "굵은 면이 씹는 맛이 좋아요.", "Thick noodles have great chew."),
+                ("가성비헌터", 3, 2, "496.8엔이면 편의점 컵라면으로는 비싸요.", "At ¥496.8 it is pricey for a convenience-store cup.")]),
+
+  dict(id="nissin-saikyo-donbei-kamodashi-soba", ko="닛신 최강 돈베이 카모다시 소바", en="Nissin Saikyo Donbei Duck Dashi Soba",
+       brand_ko="닛신", brand_en="Nissin", country="JP", cat="soup", formats=["cup"],
+       poster="images/nissin-saikyo-donbei-kamodashi-soba.jpg", posterFrom="닛신 공식 제품컷", tone="#6B3FA0",
+       taste=dict(heat=1, salt=5, savor=4, nutty=2, sweet=2, body=4, noodle=3, arom=3),
+       price=dict(bag=None, cup=None), released="2026-12-07",
+       desc=dict(
+         ko="닛신의 '최강 돈베이' 시리즈로 2026년 12월 7일 내놓은 한정 소바. 일반 돈베이보다 굵은 '태소바' 면에 오리 육수를 더한 '오리 다시 국물', 숯불 향의 '향부른 완자'와 별첨 '특제 오리 오일'을 담았다. 103g 423kcal·나트륨 2,122mg(식염상당량 5.4g×393 환산). 일본 희망소매가 309엔(세전).",
+         en="A limited soba from Nissin's Saikyo Donbei line, out 7 December 2026: thicker 'futoseba' noodles in a duck dashi broth, with a charcoal-grilled duck meatball and a separate duck oil packet. 103 g, 423 kcal, 2,122 mg sodium (5.4 g salt equivalent × 393). ¥309 list price before tax in Japan.",
+         zh="日清“最强丼兵卫”系列于2026年12月7日发售的限定荞麦面。比普通丼兵卫更粗的“太荞麦面”，配鸭肉高汤、炭烤风味鸭肉丸和另附特制鸭油。103g、423kcal、钠2,122mg（食盐相当量5.4g×393换算）。日本建议零售价309日元（不含税）。",
+         ja="日清の「最強どん兵衛」シリーズから2026年12月7日に発売された限定そば。通常より太い「太そば」に、鴨のうまみをきかせた「鴨だしつゆ」、炭火焼き風の「香ばしつくね」、別添の「特製鴨オイル」を合わせた。103g・423kcal・ナトリウム2,122mg（食塩相当量5.4g×393換算）。希望小売価格309円（税別）。",
+         th="โซบะลิมิเต็ดจากซีรีส์ไซคิว ดงเบย์ ของนิสชิน ออกขาย 7 ธ.ค. 2026 เส้นโซบะหนาพิเศษในน้ำซุปเป็ด ใส่ลูกชิ้นเนื้อเป็ดย่างถ่านและน้ำมันเป็ดพิเศษแยกซอง 103 กรัม 423 กิโลแคลอรี โซเดียม 2,122 มก. (เกลือ 5.4 กรัม×393) ราคาแนะนำ 309 เยน ไม่รวมภาษี",
+         vi="Mì soba giới hạn của dòng Saikyo Donbei Nissin, ra mắt 7/12/2026: sợi soba dày hơn trong nước dùng vịt, kèm viên thịt vịt nướng than và gói dầu vịt đặc biệt. 103 g, 423 kcal, natri 2.122 mg (5,4 g muối tương đương × 393). Giá niêm yết 309 yên chưa thuế tại Nhật.",
+         es="Soba limitado de la línea Saikyo Donbei de Nissin, a la venta el 7 de diciembre de 2026: fideos soba más gruesos en caldo de pato, con albóndiga de pato a la parrilla y un sobre de aceite de pato. 103 g, 423 kcal, 2.122 mg de sodio (5,4 g de sal equivalente × 393). Precio recomendado 309 yenes sin impuestos en Japón."),
+       points=dict(ko=["닛신 '최강 돈베이' 한정 소바, 2026-12-07", "굵은 태소바 + 오리 다시 국물 + 향부른 완자", "103g 423kcal·나트륨 2,122mg, 309엔"],
+                   en=["Nissin Saikyo Donbei limited soba, out 7 December 2026", "Thick soba, duck dashi broth and grilled meatball", "103 g, 423 kcal, 2,122 mg sodium; ¥309"]),
+       reviews=[("소바러버", 4, 1, "오리 국물 향이 진하고 면이 굵어요.", "Deep duck broth with thick soba."),
+                ("컵라면러버", 4, 2, "완자가 큼직해서 좋아요.", "The meatball is big and satisfying."),
+                ("가성비헌터", 4, 1, "309엔이면 한정판치고 괜찮아요.", "Fair for a limited item at ¥309.")]),
+
+  dict(id="nissin-sapporo-ichimaru-ginger-miso", ko="닛신 삿포로 이치마루 쇼가미소 라멘", en="Nissin Sapporo Ichimaru Ginger Miso Ramen",
+       brand_ko="닛신", brand_en="Nissin", country="JP", cat="soup", formats=["cup"],
+       poster="images/nissin-sapporo-ichimaru-ginger-miso.jpg", posterFrom="닛신 공식 제품컷", tone="#D89A1E",
+       taste=dict(heat=2, salt=5, savor=5, nutty=2, sweet=2, body=5, noodle=4, arom=4),
+       price=dict(bag=None, cup=None), released="2026-12-21",
+       desc=dict(
+         ko="닛신이 삿포로의 라멘집 '라멘 4대째 이치마루' 감수로 2026년 12월 21일 내놓은 한정 컵라면. 돼지뼈 육수의 감칠맛을 베이스로 된장의 진한 맛을 살리고 생강 풍미를 더한 진한 국물, 삿포로 라멘을 닮은 쫄깃한 비유탕 꼬불면, 별첨 '특제 생강 풍미 오일'과 차슈풍 칩·대파·멘마를 담았다. 97g 383kcal·나트륨 2,201mg(식염상당량 5.6g×393 환산). 308엔(세전).",
+         en="A limited cup ramen from Nissin, supervised by Sapporo ramen shop Ramen Yodaime Ichimaru and released on 21 December 2026: a rich tonkotsu-and-miso broth accented with ginger, springy non-fried curly noodles, a separate ginger-flavoured oil packet, and chashu-style chips, scallion and menma. 97 g, 383 kcal, 2,201 mg sodium (5.6 g salt equivalent × 393). ¥308 before tax.",
+         zh="日清与札幌拉面店“拉面第四代壹丸”合作监制、于2026年12月21日发售的限定杯面。以猪骨鲜味为底，味噌醇厚并带生姜香气，配弹牙的非油炸卷面、另附特制生姜风味油、叉烧风味片、葱和笋干。97g、383kcal、钠2,201mg（食盐相当量5.6g×393换算）。308日元（不含税）。",
+         ja="日清が札幌のラーメン店「らーめん四代目いちまる」監修で2026年12月21日に発売した限定カップ麺。豚骨のうまみをベースに味噌のコクをきかせ、しょうがの風味を加えた濃厚スープに、弾力のあるノンフライちぢれ麺、別添の特製しょうが風味オイル、チャーシュー風チップ・ねぎ・メンマを合わせた。97g・383kcal・ナトリウム2,201mg（食塩相当量5.6g×393換算）。308円（税別）。",
+         th="คัพเมนลิมิเต็ดของนิสชิน ภายใต้การดูแลของร้านราเมงซัปโปโร 'ราเมงโยไดเมะอิชิมารุ' ออกขาย 21 ธ.ค. 2026 น้ำซุปโทนโกสึและมิโซะเข้มข้นหอมขิง เส้นบิดไม่อัดทอดหนึบ น้ำมันขิงพิเศษแยกซอง ใส่ชิ้นหมูชาชู ต้นหอม และเม็นมา 97 กรัม 383 กิโลแคลอรี โซเดียม 2,201 มก. (เกลือ 5.6 กรัม×393) 308 เยน ไม่รวมภาษี",
+         vi="Mì cốc giới hạn của Nissin do quán ramen Ramen Yodaime Ichimaru ở Sapporo giám sát, ra mắt 21/12/2026: nước dùng tonkotsu-miso đậm đà có hương gừng, sợi mì xoăn không chiên dai, gói dầu gừng đặc biệt, chip vị chashu, hành lá và măng. 97 g, 383 kcal, natri 2.201 mg (5,6 g muối tương đương × 393). 308 yên chưa thuế.",
+         es="Fideos de taza limitados de Nissin, supervisados por el restaurante de Sapporo Ramen Yodaime Ichimaru y lanzados el 21 de diciembre de 2026: caldo rico de tonkotsu y miso con toque de jengibre, fideos rizados sin freír, sobre de aceite aromático de jengibre, láminas sabor chashu, cebolleta y menma. 97 g, 383 kcal, 2.201 mg de sodio (5,6 g de sal equivalente × 393). 308 yenes sin impuestos."),
+       points=dict(ko=["닛신 × 삿포로 '라멘 4대째 이치마루' 감수, 2026-12-21", "돼지뼈·된장 국물에 생강 향, 비유탕 꼬불면", "97g 383kcal·나트륨 2,201mg, 308엔"],
+                   en=["Nissin × Sapporo Ramen Yodaime Ichimaru, out 21 December 2026", "Tonkotsu-miso broth with ginger, non-fried curly noodles", "97 g, 383 kcal, 2,201 mg sodium; ¥308"]),
+       reviews=[("미소러버", 5, 2, "된장 국물에 생강 향이 확 올라와요.", "Miso broth with a clear ginger lift."),
+                ("삿포로여행자", 4, 2, "삿포로에서 먹은 생강 미소와 비슷해요.", "Close to the ginger miso I had in Sapporo."),
+                ("가성비헌터", 4, 2, "308엔이면 가격은 무난해요.", "Reasonable at ¥308.")]),
+
+  dict(id="nissin-cupnoodle-winter-milk-seafood", ko="닛신 컵누들 겨울 밀크 씨푸드", en="Nissin Cup Noodles Winter Rich Milk Seafood",
+       brand_ko="닛신", brand_en="Nissin", country="JP", cat="soup", formats=["cup"],
+       poster="images/nissin-cupnoodle-winter-milk-seafood.jpg", posterFrom="닛신 공식 제품컷", tone="#2C5FA8",
+       taste=dict(heat=1, salt=4, savor=4, nutty=2, sweet=3, body=4, noodle=3, arom=3),
+       price=dict(bag=None, cup=None), released="2026-11-30",
+       desc=dict(
+         ko="닛신 컵누들의 겨울 한정판. 씨푸드 누들의 국물에 홋카이도산 분유를 더해 더 달고 진하며 크리미하게 만들었고, 양배추·계란·오징어·게살맛 어묵·당근·대파를 담았다. 80g 393kcal·나트륨 1,493mg(식염상당량 3.8g×393 환산). 248엔(세전). 2026년 11월 30일 발매.",
+         en="The winter limited Cup Noodles from Nissin: the Seafood Noodles broth enriched with Hokkaido milk powder for a sweeter, richer, creamier finish, with cabbage, egg, squid, crab-style fish cake, carrot and scallion. 80 g, 393 kcal, 1,493 mg sodium (3.8 g salt equivalent × 393). ¥248 before tax in Japan; out 30 November 2026.",
+         zh="日清杯面冬季限定版。在海鲜杯面的汤底中加入北海道奶粉，味道更甜、更浓、更顺滑，配卷心菜、鸡蛋、鱿鱼、蟹味鱼糕、胡萝卜和葱。80g、393kcal、钠1,493mg（食盐相当量3.8g×393换算）。日本建议零售价248日元（不含税），2026年11月30日发售。",
+         ja="日清カップヌードルの冬季限定品。シーフードヌードルのスープに北海道産粉乳を加えて甘みとコクのあるクリーミーな味わいに仕上げ、キャベツ・たまご・いか・カニ風味かまぼこ・にんじん・ねぎを入れた。80g・393kcal・ナトリウム1,493mg（食塩相当量3.8g×393換算）。248円（税別）、2026年11月30日発売。",
+         th="คัพนูดเดิลรุ่นฤดูหนาวของนิสชิน น้ำซุปซีฟู้ดนูดเดิลเติมนมผงฮอกไกโด ให้หวานมันครีมมี่ขึ้น ใส่กะหล่ำปลี ไข่ ปลาหมึก ปูอัด แครอท และต้นหอม 80 กรัม 393 กิโลแคลอรี โซเดียม 1,493 มก. (เกลือ 3.8 กรัม×393) 248 เยน ไม่รวมภาษี ออกขาย 30 พ.ย. 2026",
+         vi="Cup Noodles bản giới hạn mùa đông của Nissin: nước dùng Seafood Noodles bổ sung sữa bột Hokkaido để ngọt, đậm và béo hơn, kèm bắp cải, trứng, mực, chả cá vị cua, cà rốt và hành lá. 80 g, 393 kcal, natri 1.493 mg (3,8 g muối tương đương × 393). 248 yên chưa thuế tại Nhật; ra mắt 30/11/2026.",
+         es="Edición limitada de invierno de Cup Noodles de Nissin: el caldo de Seafood Noodles con leche en polvo de Hokkaido para un sabor más dulce, intenso y cremoso, con repollo, huevo, calamar, pastel de pescado sabor cangrejo, zanahoria y cebolleta. 80 g, 393 kcal, 1.493 mg de sodio (3,8 g de sal equivalente × 393). 248 yenes sin impuestos en Japón; a la venta el 30 de noviembre de 2026."),
+       points=dict(ko=["닛신 컵누들 겨울 한정, 2026-11-30", "씨푸드 국물 + 홋카이도산 분유로 더 진하고 크리미", "80g 393kcal·나트륨 1,493mg, 248엔"],
+                   en=["Nissin Cup Noodles winter limited, out 30 November 2026", "Seafood broth with Hokkaido milk powder", "80 g, 393 kcal, 1,493 mg sodium; ¥248"]),
+       reviews=[("컵누들마니아", 4, 1, "씨푸드 국물이 부드럽고 진해요.", "The seafood broth is mellow and rich."),
+                ("겨울캠퍼", 4, 1, "국물이 크리미해서 속이 따뜻해요.", "Creamy broth warms you up."),
+                ("가성비헌터", 4, 1, "248엔이면 무난해요.", "Fine at ¥248.")]),
+
+  dict(id="samyang-buldak-truffle", ko="삼양 불닭 트러플", en="Samyang Buldak Truffle Spicy Ramen",
+       brand_ko="삼양", brand_en="Samyang", country="KR", cat="stir", formats=["bag"],
+       poster="images/samyang-buldak-truffle.jpg", posterFrom="Samyang America 공식 제품컷", tone="#2A2E5A",
+       taste=dict(heat=4, salt=4, savor=4, nutty=2, sweet=3, body=4, noodle=4, arom=5),
+       price=dict(bag=None, cup=None), released="2026-08",
+       desc=dict(
+         ko="삼양이 미국 시장을 겨냥해 2026년 8월 말 월마트에서 먼저 선보인 불닭볶음면. 기존보다 굵은 면에 트러플 풍미의 불닭 소스, 트러플 오일, 후레이크 3종 스프가 따로 들어 있다. 미국 포장 기준 130g 520kcal·나트륨 1,490mg. 미국 불닭 공식 5단계 중 3단계 '핫 스파이시'로 까르보불닭보다 맵고 2배 매운맛보다는 덜하다. 5봉 멀티팩 7.48달러(봉당 약 1.50달러).",
+         en="A Buldak fried-noodle variant Samyang launched first in the US at Walmart in late August 2026. Thicker noodles with truffle-flavoured Buldak sauce, truffle oil and flakes — three separate packets. US label: 130 g, 520 kcal, 1,490 mg sodium. Level 3 of Buldak's official 5-step heat scale ('Hot Spicy'): hotter than Carbonara, milder than 2X. US$7.48 for a five-pack (about US$1.50 each).",
+         zh="三养为美国市场推出、2026年8月底先在沃尔玛上市的火鸡面。面条比经典款更粗，内含松露风味火鸡酱、松露油和碎料三种独立酱包。美国包装：130g、520kcal、钠1,490mg。辛辣度为官方5级中的第3级“Hot Spicy”，比奶油火鸡面辣、比双倍辣轻。五包装售价7.48美元（每包约1.50美元）。",
+         ja="サンヤンが米国市場向けに2026年8月末ウォルマートで先行発売したブルダック焼き麺。通常より太い麺にトリュフ風味のブルダックソース、トリュフオイル、フレークの3種のソースが別添。米国表示で130g・520kcal・ナトリウム1,490mg。ブルダック公式5段階のうち3段階目「ホットスパイシー」で、カルボより辛く2倍辛いよりは穏やか。5袋パック7.48ドル（1袋約1.50ドル）。",
+         th="บะหมี่คลุกบุลดักที่ซัมยังเปิดตัวก่อนในสหรัฐที่วอลมาร์ตเมื่อปลาย ส.ค. 2026 เส้นหนากว่าเดิม ซอสบูลดักกลิ่นทรัฟเฟิล น้ำมันทรัฟเฟิล และเศษเครื่องปรุง แยก 3 ซอง ฉลากสหรัฐ 130 กรัม 520 กิโลแคลอรี โซเดียม 1,490 มก. ระดับความเผ็ด 3 จาก 5 ตามทางการ 'Hot Spicy' เผ็ดกว่าคาร์โบนาราแต่น้อยกว่า 2X ราคา 7.48 ดอลลาร์ต่อ 5 ซอง (ประมาณ 1.50 ดอลลาร์ต่อซอง)",
+         vi="Biến thể mì xào Buldak mà Samyang ra mắt trước tại Mỹ ở Walmart cuối tháng 8/2026. Sợi mì dày hơn với sốt Buldak hương truffle, dầu truffle và topping — ba gói riêng. Nhãn Mỹ: 130 g, 520 kcal, natri 1.490 mg. Cấp 3 trong thang 5 cấp độ cay chính thức ('Hot Spicy'): cay hơn Carbonara, nhẹ hơn 2X. 7,48 USD cho lốc 5 gói (khoảng 1,50 USD/gói).",
+         es="Variante de fideos salteados Buldak que Samyang lanzó primero en EE. UU. en Walmart a finales de agosto de 2026. Fideos más gruesos con salsa Buldak sabor trufa, aceite de trufa y copos: tres sobres separados. Etiqueta de EE. UU.: 130 g, 520 kcal, 1.490 mg de sodio. Nivel 3 de la escala oficial de picante de 5 ('Hot Spicy'): más picante que Carbonara y menos que 2X. 7,48 dólares por paquete de cinco (unos 1,50 por unidad)."),
+       points=dict(ko=["삼양 불닭 트러플 — 미국 월마트 선출시(2026-08)", "굵은 면 + 트러플 소스·트러플 오일·후레이크 3종", "130g 520kcal·나트륨 1,490mg, 5봉 7.48달러"],
+                   en=["Samyang Buldak Truffle — first at US Walmart (Aug 2026)", "Thicker noodles, truffle sauce, oil and flakes (3 packets)", "130 g, 520 kcal, 1,490 mg sodium; US$7.48 for 5"]),
+       reviews=[("트러플러버", 4, 4, "트러플 오일 향이 확 올라와요.", "The truffle oil aroma really blooms."),
+                ("불닭마니아", 4, 4, "까르보보다 맵고 2배보다는 덜해요.", "Hotter than Carbonara, milder than 2X."),
+                ("가성비헌터", 4, 3, "5봉 7.48달러면 봉당 1.5달러라 괜찮아요.", "At $7.48 for five, about $1.50 a pack is fair.")]),
+]
+
+NAMES = {
+  "hanil-pocha-bajirak-kalguksu": dict(zh="韩一 布帐蛤蜊刀削面", ja="ハニル ポチャ あさりカルグクス", th="ฮานิล โพชา บาจิรัก คัลกุกซู", vi="Mì bánh canh nghêu Pocha Hanil", es="Kalguksu de Almejas Hanil Pocha"),
+  "hanil-mala-flat-noodle-bokki": dict(zh="韩一 麻辣宽面拌面", ja="ハニル 麻辣幅広麺焼きそば", th="ฮานิล มะล่า หน้าแบนผัด", vi="Mì bản rộng xào Mala Hanil", es="Fideos Anchos Salteados Mala Hanil"),
+  "iga-hankki-nurungji-sujebi": dict(zh="李家自然面 一餐锅巴面疙瘩", ja="イガ ハンキ おこげすいとん", th="อีกา ฮันกี ซูเจบีข้าวตัง", vi="Sujebi cơm cháy Hankki Iga", es="Sujebi con Arroz Crujiente Hankki Iga"),
+  "gs25-hyeja-jeontong-udon": dict(zh="GS25 惠子 正宗乌冬", ja="GS25 ヘジャ 本格うどん", th="GS25 เฮจา อุด้งแท้", vi="Udon Truyền Thống Hyeja GS25", es="Udon Auténtico Hyeja GS25"),
+  "gs25-real-deep-kalguksu": dict(zh="GS25 实惠牌 浓郁鲜味刀削面", ja="GS25 リアルプライス 深い旨みのカルグクス", th="GS25 เรียลไพรซ์ คัลกุกซูรสกลมกล่อม", vi="Kalguksu Đậm Vị Real Price GS25", es="Kalguksu de Sabor Profundo Real Price GS25"),
+  "seven-jp-chiikawa-haidoku-ramen": dict(zh="7-Eleven日本 背德拉面（吉伊卡哇）", ja="セブン-イレブン ちいかわ 背徳ラーメン", th="เซเว่น-อีเลฟเว่น ญี่ปุ่น ฮาอิโดกุ ราเมง (จิบิคาวะ)", vi="Mì Ramen Haidoku 7-Eleven Nhật (Chiikawa)", es="Ramen Haidoku 7-Eleven Japón (Chiikawa)"),
+  "nissin-saikyo-donbei-kamodashi-soba": dict(zh="日清 最强丼兵卫 鸭肉高汤荞麦面", ja="日清の最強どん兵衛 鴨だしそば", th="นิสชิน ไซคิว ดงเบย์ คาโมดาชิ โซบะ", vi="Soba Vịt Donbei Saikyo Nissin", es="Soba de Pato Donbei Saikyo Nissin"),
+  "nissin-sapporo-ichimaru-ginger-miso": dict(zh="日清 札幌第四代壹丸监修 生姜味噌拉面", ja="日清 四代目いちまる監修 しょうが味噌ラーメン", th="นิสชิน ซัปโปโร อิชิมารุ โชงะมิโซะ ราเมน", vi="Mì Ramen Miso Gừng Ichimaru Sapporo Nissin", es="Ramen de Miso con Jengibre Ichimaru Sapporo Nissin"),
+  "nissin-cupnoodle-winter-milk-seafood": dict(zh="日清杯面 冬限定 浓厚牛奶海鲜", ja="日清カップヌードル 冬の濃厚ミルクシーフード", th="นิสชิน คัพนูดเดิล ซีฟู้ดนมข้นฤดูหนาว", vi="Cup Noodles Hải Sản Sữa Đậm Đặc Mùa Đông", es="Cup Noodles Marisco con Leche Intensa de Invierno"),
+  "samyang-buldak-truffle": dict(zh="三养 火鸡面 松露味", ja="サンヤン ブルダック トリュフ", th="ซัมยัง บุลดัก ทรัฟเฟิล", vi="Samyang Buldak Sốt Truffle", es="Samyang Buldak Trufa"),
+}
+
+BRANDS = {
+  "이가자연면": dict(zh="李家自然面", ja="イガ自然麺", th="อีก้าธรรมชาติ", vi="Iga Natural Noodle", es="Iga Natural Noodle"),
+}
+
+UI = {
+  "cmpRowOrigin": dict(zh="产地", ja="原産地", th="แหล่งผลิต", vi="Xuất xứ", es="Origen"),
+  "cmpRowSeller": dict(zh="主要销售渠道", ja="主な販売店", th="ช่องทางจำหน่ายหลัก", vi="Nơi bán chính", es="Dónde comprarlo"),
+  "cmpRowCook": dict(zh="食用方法", ja="調理方法", th="วิธีปรุง", vi="Cách chế biến", es="Modo de preparación"),
+  "cookBag": dict(zh="袋装 · 水煮", ja="袋麺・鍋で煮る", th="ซอง · ต้มในน้ำเดือด", vi="Gói · nấu trong nước sôi", es="Bolsa · cocer en agua"),
+  "cmpCopy": dict(zh="复制比较结果", ja="比較結果をコピー", th="คัดลอกผลเปรียบเทียบ", vi="Sao chép kết quả so sánh", es="Copiar comparación"),
+  "cmpCopied": dict(zh="已复制比较结果", ja="比較結果をコピーしました", th="คัดลอกผลเปรียบเทียบแล้ว", vi="Đã sao chép kết quả so sánh", es="Comparación copiada"),
+  "cmpCopyFail": dict(zh="复制失败，请长按屏幕内容手动复制", ja="コピーできませんでした。画面の内容を長押ししてコピーしてください", th="คัดลอกไม่สำเร็จ โปรดแตะค้างที่ข้อความบนหน้าจอเพื่อคัดลอกเอง", vi="Không thể sao chép — hãy nhấn giữ nội dung trên màn hình để sao chép thủ công", es="No se pudo copiar; mantén pulsado el texto de la pantalla para copiarlo"),
+}

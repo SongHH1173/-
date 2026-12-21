@@ -1371,3 +1371,7 @@ svg{display:block}
 .seller-map svg{width:14px;height:14px;flex:none}
 .seller-arrow{font-size:12px;font-weight:900;opacity:.9}
 .seller-note{margin:6px 2px 0;font-size:9.5px;font-weight:700;line-height:1.45;color:#6B7B95;word-break:keep-all}
+
+/* v40: 2종 비교 결과 복사 버튼 */
+.cmp-copy{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;box-sizing:border-box;margin:10px 0 2px;padding:10px 12px;border:1px solid #C9DAF4;border-radius:10px;background:#F7FAFF;color:#1D3F8F;font-size:12px;font-weight:900;cursor:pointer;line-height:1.3}
+.cmp-copy:hover,.cmp-copy:focus-visible{background:#EAF1FF;outline:none}

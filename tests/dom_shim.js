@@ -33,13 +33,6 @@
     Object.keys(this.attrs).forEach(function (k) {
       if (k.indexOf("data-") === 0) self.dataset[camel(k.slice(5))] = self.attrs[k];
     });
-    Object.defineProperty(this, "id", {
-      get: function () { return self.attrs.id || ""; },
-      set: function (v) { self.attrs.id = String(v); }
-    });
-    Object.defineProperty(this, "tagName", {
-      get: function () { return self.tag.toUpperCase(); }
-    });
     this.classList = {
       add: function (c) { self._classes[c] = 1; },
       remove: function (c) { delete self._classes[c]; },
@@ -51,6 +44,13 @@
       }
     };
   }
+  Object.defineProperty(El.prototype, "id", {
+    get: function () { return this.attrs.id || ""; },
+    set: function (v) { this.attrs.id = String(v); }
+  });
+  Object.defineProperty(El.prototype, "tagName", {
+    get: function () { return this.tag.toUpperCase(); }
+  });
   El.prototype.addEventListener = function (type, fn) {
     (this.handlers[type] = this.handlers[type] || []).push(fn);
   };
@@ -78,7 +78,6 @@
   El.prototype.appendChild = function (child) {
     child.parentNode = this;
     this.children.push(child);
-    ALL.push(child);
     return child;
   };
   El.prototype.removeChild = function (child) {
@@ -105,16 +104,9 @@
     get: function () { return this._html; },
     set: function (v) {
       this._html = String(v == null ? "" : v);
-      /* 이전 자식들을 전역 목록(ALL)에서도 걷어낸다 — 반복 렌더 시 DOM 셰임의 메모리 누수 방지 */
-      if (this.children && this.children.length) {
-        var old = new Set();
-        (function mark(list) {
-          for (var i = 0; i < list.length; i++) { old.add(list[i]); mark(list[i].children || []); }
-        })(this.children);
-        ALL = ALL.filter(function (el) { return !old.has(el); });
-      }
       this.children = [];
-      parseInto(this, this._html);
+      this._gen = (this._gen || 0) + 1;
+      parseInto(this, this._html, this._gen);
     }
   });
   Object.defineProperty(El.prototype, "textContent", {
@@ -149,7 +141,8 @@
     polyline: 1, polygon: 1, rect: 1, use: 1
   };
 
-  function parseInto(root, html) {
+  var IDX = {};
+  function parseInto(root, html, gen) {
     var re = /<(\/?)([a-zA-Z][\w:-]*)([^>]*?)(\/?)>/g;
     var stack = [root];
     var m;
@@ -163,10 +156,13 @@
         continue;
       }
       var el = new El(tag, attrs);
+      el._owner = root;
+      el._gen = gen;
       var parent = stack[stack.length - 1];
       el.parentNode = parent;
       parent.children.push(el);
-      ALL.push(el);
+      if (attrs["data-open"] !== undefined && attrs["data-open"] !== "") IDX["data-open\u0001" + attrs["data-open"]] = el;
+      else if (attrs["data-cmp"] !== undefined && attrs["data-cmp"] !== "") IDX["data-cmp\u0001" + attrs["data-cmp"]] = el;
       if (!selfClose && !VOID[tag]) stack.push(el);
     }
   }
@@ -221,7 +217,6 @@
   BTN_LIST.forEach(function (b) {
     var el = new El(b.tag || "button", b.attrs || {});
     el.parentNode = null;
-    ALL.push(el);
     if (b.attrs && b.attrs.id && !BY_ID[b.attrs.id]) BY_ID[b.attrs.id] = el;
     BTN_LIST_ELS.push(el);
   });
@@ -255,6 +250,14 @@
     if (sel && sel.charAt(0) === "#") {
       var hit = byId(sel.slice(1));
       return hit || (globalQueryAll(sel)[0] || null);
+    }
+    if (sel && sel.charAt(0) === "[") {
+      var mm = /^\[(data-open|data-cmp)="([^"]*)"\]$/.exec(sel);
+      if (mm) {
+        var c = IDX[mm[1] + "\u0001" + mm[2]];
+        var o = c && c._owner;
+        if (c && o && o._gen === c._gen && TOP.indexOf(o) >= 0) return c;
+      }
     }
     return globalQueryAll(sel)[0] || null;
   };
