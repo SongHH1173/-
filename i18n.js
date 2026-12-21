@@ -593,6 +593,17 @@ window.RAMEN_I18N = {
     cmpCopy: {zh:"复制比较结果", ja:"比較結果をコピー", th:"คัดลอกผลเปรียบเทียบ", vi:"Sao chép kết quả so sánh", es:"Copiar comparación"},
     cmpCopied: {zh:"已复制比较结果", ja:"比較結果をコピーしました", th:"คัดลอกผลเปรียบเทียบแล้ว", vi:"Đã sao chép kết quả so sánh", es:"Comparación copiada"},
     cmpCopyFail: {zh:"复制失败，请长按屏幕内容手动复制", ja:"コピーできませんでした。画面の内容を長押ししてコピーしてください", th:"คัดลอกไม่สำเร็จ โปรดแตะค้างที่ข้อความบนหน้าจอเพื่อคัดลอกเอง", vi:"Không thể sao chép — hãy nhấn giữ nội dung trên màn hình để sao chép thủ công", es:"No se pudo copiar; mantén pulsado el texto de la pantalla para copiarlo"},
+    timerTitle: {zh:"煮面计时器", ja:"調理タイマー", th:"ตัวจับเวลาการปรุง", vi:"Hẹn giờ nấu", es:"Temporizador de cocción"},
+    timerHint: {zh:"按建议煮面时间倒计时", ja:"推奨の調理時間でカウントダウン", th:"นับถอยหลังตามเวลาปรุงที่แนะนำ", vi:"Đếm ngược theo thời gian nấu khuyến nghị", es:"Cuenta atrás con el tiempo de cocción recomendado"},
+    timerDefault: {zh:"按默认煮面时间", ja:"標準の調理時間", th:"ตามเวลาปรุงมาตรฐาน", vi:"Theo thời gian nấu mặc định", es:"Tiempo de cocción por defecto"},
+    timerStart: {zh:"开始", ja:"スタート", th:"เริ่ม", vi:"Bắt đầu", es:"Iniciar"},
+    timerPause: {zh:"暂停", ja:"一時停止", th:"หยุดชั่วคราว", vi:"Tạm dừng", es:"Pausar"},
+    timerResume: {zh:"继续", ja:"再開", th:"เล่นต่อ", vi:"Tiếp tục", es:"Reanudar"},
+    timerReset: {zh:"重置", ja:"リセット", th:"รีเซ็ต", vi:"Đặt lại", es:"Reiniciar"},
+    timerMinus: {zh:"−30秒", ja:"−30秒", th:"−30 วินาที", vi:"−30 giây", es:"−30 s"},
+    timerPlus: {zh:"+30秒", ja:"+30秒", th:"+30 วินาที", vi:"+30 giây", es:"+30 s"},
+    timerDone: {zh:"时间到！", ja:"できあがり！", th:"เสร็จแล้ว!", vi:"Xong rồi!", es:"¡Listo!"},
+    timerDoneSub: {zh:"请慢用", ja:"めしあがれ", th:"เชิญรับประทาน", vi:"Chúc ngon miệng!", es:"¡Que aproveche!"},
     // __MORE_UI__
   },
     names: {
@@ -1138,7 +1149,19 @@ window.RAMEN_I18N = {
     "nissin-saikyo-donbei-kamodashi-soba":{zh:"日清 最强丼兵卫 鸭肉高汤荞麦面", ja:"日清の最強どん兵衛 鴨だしそば", th:"นิสชิน ไซคิว ดงเบย์ คาโมดาชิ โซบะ", vi:"Soba Vịt Donbei Saikyo Nissin", es:"Soba de Pato Donbei Saikyo Nissin"},
     "nissin-sapporo-ichimaru-ginger-miso":{zh:"日清 札幌第四代壹丸监修 生姜味噌拉面", ja:"日清 四代目いちまる監修 しょうが味噌ラーメン", th:"นิสชิน ซัปโปโร อิชิมารุ โชงะมิโซะ ราเมน", vi:"Mì Ramen Miso Gừng Ichimaru Sapporo Nissin", es:"Ramen de Miso con Jengibre Ichimaru Sapporo Nissin"},
     "nissin-cupnoodle-winter-milk-seafood":{zh:"日清杯面 冬限定 浓厚牛奶海鲜", ja:"日清カップヌードル 冬の濃厚ミルクシーフード", th:"นิสชิน คัพนูดเดิล ซีฟู้ดนมข้นฤดูหนาว", vi:"Cup Noodles Hải Sản Sữa Đậm Đặc Mùa Đông", es:"Cup Noodles Marisco con Leche Intensa de Invierno"},
-    "samyang-buldak-truffle":{zh:"三养 火鸡面 松露味", ja:"サンヤン ブルダック トリュフ", th:"ซัมยัง บุลดัก ทรัฟเฟิล", vi:"Samyang Buldak Sốt Truffle", es:"Samyang Buldak Trufa"}
+    "samyang-buldak-truffle":{zh:"三养 火鸡面 松露味", ja:"サンヤン ブルダック トリュフ", th:"ซัมยัง บุลดัก ทรัฟเฟิล", vi:"Samyang Buldak Sốt Truffle", es:"Samyang Buldak Trufa"},
+    "cu-heyroo-cheongyang-jjamppong":{zh:"CU HEYROO 青阳辣椒海鲜面", ja:"CU HEYROO チョンヤン唐辛子チャンポン", th:"CU HEYROO จัมปงพริกชองยาง", vi:"Mì Jjamppong Ớt Cheongyang Heyroo CU", es:"Jjamppong de Pimiento Cheongyang Heyroo CU"},
+    "cu-heyroo-cheongyang-ramen":{zh:"CU HEYROO 青阳辣椒拉面", ja:"CU HEYROO チョンヤン唐辛子ラーメン", th:"CU HEYROO บะหมี่พริกชองยาง", vi:"Mì Ớt Cheongyang Heyroo CU", es:"Ramen de Pimiento Cheongyang Heyroo CU"},
+    "maruchan-miso-butter-ramen":{zh:"Maruchan 味噌黄油拉面", ja:"マルちゃん 味噌バター味ラーメン", th:"มารุจัง ราเมงมิโซะเนย", vi:"Mì Miso Bơ Maruchan", es:"Ramen de Miso con Mantequilla Maruchan"},
+    "myojo-hakata-kazu-barikata-tonkotsu":{zh:"明星 博多拉面和监修 超硬豚骨拉面", ja:"明星 博多ラーメン和監修 バリカタ豚骨ラーメン", th:"เมียวโจ ฮากาตะราเมง คาซุ บาริกาตะ โทนโกตสึ", vi:"Mì Tonkotsu Barikata Hakata Kazu Myojo", es:"Ramen Tonkotsu Barikata Hakata Kazu Myojo"},
+    "acecook-wakame-bancho-garlic-shoyu":{zh:"Acecook 高杯裙带菜番长 蒜香酱油拉面", ja:"エースコック タテロング わかめ番長 にんにくしょうゆ味ラーメン", th:"เอซคุก ทาเทลอง วาคาเมะบังโจ ราเมงโชยุกระเทียม", vi:"Mì Shoyu Tỏi Wakame Bancho Tatelong Acecook", es:"Ramen de Salsa de Soja y Ajo Wakame Bancho Acecook"},
+    "maruchan-seimen-cup-moyashi-karamiso":{zh:"Maruchan 正面杯 豆芽辛味噌", ja:"マルちゃん正麺 カップ もやし辛味噌", th:"มารุจัง เซเมน คัพ โมยาชิ คารามิโสะ", vi:"Mì Miso Cay Giá Đỗ Maruchan Seimen Cup", es:"Ramen Miso Picante con Brotes de Soja Maruchan Seimen"},
+    "sanyo-shioramen-donburi-udon":{zh:"札幌一番 盐味拉面碗 竟然是乌冬！？", ja:"サッポロ一番 塩らーめんどんぶり まさかのうどん！？", th:"ซัปโปโรอิจิبان ชิโอราเมง ดงบุริ อุด้งอย่างนี้เลย!?", vi:"Sapporo Ichiban Shio Ramen Donburi — Hóa ra là Udon!?", es:"Sapporo Ichiban Shio Ramen Donburi ¡¿Udon?!"},
+    "acecook-daikichi-taidashi-chukasoba":{zh:"Acecook 大吉 鲷鱼高汤中华面", ja:"エースコック 大吉 鯛だし中華そば", th:"เอซคุก ไดคิจิ ทาอิอาชิ ชูกะโซบะ", vi:"Mì Chukasoba Nước Dùng Cá Tráp Daikichi Acecook", es:"Chukasoba con Caldo de Dorada Daikichi Acecook"},
+    "acecook-soup-taberu-tokuno-toripaitan":{zh:"Acecook 吃掉汤底 特浓鸡白汤面", ja:"エースコック スープを食べる。特濃鶏白湯麺", th:"เอซคุก ซุปที่กินได้ โทริปายตันเข้มข้น", vi:"Mì Toripaitan Đậm Đặc — Ăn Cả Nước Dùng Acecook", es:"Ramen Toripaitan Intenso — Sopa para Comer Acecook"},
+    "sanyo-misomen-tatebig-yasai":{zh:"札幌一番 味噌拉面 高杯大份 蔬菜和面都这么多！？", ja:"サッポロ一番 みそラーメン タテビッグ こんなに野菜も麺も！？", th:"ซัปโปโรอิจิبان มิโสะราเมง ทาเทบิก ผักและเส้นเยอะขนาดนี้!?", vi:"Sapporo Ichiban Miso Ramen Tate Big — Nhiều Rau và Mì Đến Thế!?", es:"Sapporo Ichiban Miso Ramen Tate Big — ¡Tanto Verdura y Fideos!?"},
+    "acecook-daikichi-kanidashi-shio":{zh:"Acecook 大吉 蟹肉高汤盐味拉面", ja:"エースコック 大吉 蟹だし塩ラーメン", th:"เอซคุก ไดคิจิ คานิอาชิ ชิโอราเมง", vi:"Mì Shio Nước Dùng Cua Daikichi Acecook", es:"Ramen Shio con Caldo de Cangrejo Daikichi Acecook"},
+    "seven-iidashoten-miso-ramen":{zh:"7-Eleven Premium Gold 饭田商店 味噌拉面", ja:"セブンプレミアムゴールド 飯田商店 味噌らぁ麺", th:"เซเว่นพรีเมียมโกลด์ อิดะโชเต็น มิโสะราเมน", vi:"Mì Miso Iidashoten 7-Eleven Premium Gold", es:"Ramen de Miso Iidashoten 7-Eleven Premium Gold"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1191,7 +1214,9 @@ window.RAMEN_I18N = {
     "통이면": {zh:"统一面", ja:"統一麵", th:"ยูนิเพรสซิเดนท์", vi:"Uni-President", es:"Uni-President"},
     "럭키미": {zh:"Lucky Me!", ja:"ラッキーミー", th:"ลักกี้มี", vi:"Lucky Me!", es:"Lucky Me!"},
     "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"},
-    "이가자연면": {zh:"李家自然面", ja:"イガ自然麺", th:"อีก้าธรรมชาติ", vi:"Iga Natural Noodle", es:"Iga Natural Noodle"}
+    "이가자연면": {zh:"李家自然面", ja:"イガ自然麺", th:"อีก้าธรรมชาติ", vi:"Iga Natural Noodle", es:"Iga Natural Noodle"},
+    "명성": {zh:"明星食品", ja:"明星食品", th:"เมียวโจ", vi:"Myojo", es:"Myojo"},
+    "에이스콕": {zh:"Acecook", ja:"エースコック", th:"เอซคุก", vi:"Acecook", es:"Acecook"}
   }
   ,countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},

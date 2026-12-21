@@ -2772,8 +2772,8 @@ const RAMEN = [
     posterFrom:"농심 제품컷(이데일리)", tone:"#E08A1E",
     taste:{heat:1, salt:3, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:2},
     price:{bag:1600, cup:null},
-    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 2026년 12월 15일 기준 CU 편의점 판매가 1,600원이며, 봉지 1입은 121g(4입 484g)으로 확인됐지만 2026년 12월 21일까지 열량·나트륨은 공개되지 않았다(수출용 사발면의 영양정보는 봉지면과 달라 옮겨 적지 않았다). 농심몰 판매는 2027년 초 계획이다.",
-          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. It sells for ₩1,600 at CU as of 15 December 2026. The bag is 121 g (484 g for four); calories and sodium were still unpublished as of 21 December 2026. The export cup's nutrition is not transferred here. Nongshim Mall follows in early 2027."},
+    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 2026년 12월 15일 기준 CU 편의점 판매가 1,600원이며, 봉지 1입은 121g(4입 484g)으로 확인됐지만 2026년 12월 22일까지 열량·나트륨은 공개되지 않았다(수출용 사발면의 영양정보는 봉지면과 달라 옮겨 적지 않았다). 농심몰 판매는 2027년 초 계획이다.",
+          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. It sells for ₩1,600 at CU as of 15 December 2026. The bag is 121 g (484 g for four); calories and sodium were still unpublished as of 22 December 2026. The export cup's nutrition is not transferred here. Nongshim Mall follows in early 2027."},
     points:{
       ko:["닭 육수에 인삼 향을 더한 삼계탕 국물", "쌀을 넣어 쫄깃하게 만든 면발", "마늘·파·청경채 큼직한 건더기", "CU 1,600원(2026-12-15 기준), 봉지 영양정보 미공개"],
       en:["Chicken broth with ginseng aroma", "Rice added to the dough for a chewier noodle", "Big garlic, scallion and bok choy pieces", "₩1,600 at CU (15 Dec 2026); bag nutrition unpublished"]},
@@ -10164,8 +10164,8 @@ const RAMEN = [
     tone:"#C8A66A",
     taste:{heat:1, salt:3, savor:4, nutty:5, sweet:1, body:4, noodle:3, arom:4},
     price:{"bag":null, "cup":5900},
-    desc:{ko:"CU가 2026년 10월 말 내놓은 겨울 국물면. 담백하고 진한 들깨 국물에 고소한 누룽지와 쫄깃한 수제비를 넣었고, 전자레인지·가스레인지·인덕션 모두 쓸 수 있는 I2R 용기에 담았다. 177.7g 523kcal, 나트륨은 2026년 12월 21일까지 확인되지 않았다. CU 5,900원.",
-          en:"A winter soup noodle from CU, launched in late October 2026. Savoury perilla-seed broth with crispy nurungji and chewy sujebi dumplings, in an I2R bowl usable on microwave, gas or induction. 177.7 g, 523 kcal; sodium still not confirmed as of 21 December 2026. ₩5,900 at CU.",
+    desc:{ko:"CU가 2026년 10월 말 내놓은 겨울 국물면. 담백하고 진한 들깨 국물에 고소한 누룽지와 쫄깃한 수제비를 넣었고, 전자레인지·가스레인지·인덕션 모두 쓸 수 있는 I2R 용기에 담았다. 177.7g 523kcal, 나트륨은 2026년 12월 22일까지 확인되지 않았다. CU 5,900원.",
+          en:"A winter soup noodle from CU, launched in late October 2026. Savoury perilla-seed broth with crispy nurungji and chewy sujebi dumplings, in an I2R bowl usable on microwave, gas or induction. 177.7 g, 523 kcal; sodium still not confirmed as of 22 December 2026. ₩5,900 at CU.",
           zh:"CU于2026年10月底推出的冬季汤面。清香浓郁的紫苏籽汤底加入锅巴和软糯面疙瘩，装在可用微波炉、燃气灶和电磁炉的I2R容器中。177.7g、523kcal，钠含量未确认。CU 5,900韩元。",
           ja:"CUが2026年10月末に発売した冬のスープ麺。香ばしく濃厚なエゴマのスープに、おこげともちもちのすいとんを入れ、電子レンジ・ガス・IHに対応するI2R容器に入っている。177.7g・523kcal、ナトリウムは未確認。CUで5,900ウォン。",
           th:"บะหมี่น้ำร้อนของ CU ออกขายปลายตุลาคม 2026 น้ำซุปงาขาวหอมเข้มข้นใส่ข้าวตังและแป้งซูเจบีเหนียวนุ่ม ภาชนะ I2R ใช้ได้ทั้งไมโครเวฟ เตาแก๊ส และเตาเหนี่ยวนำ 177.7 กรัม 523 กิโลแคลอรี โซเดียมยังไม่ยืนยัน ราคา 5,900 วอนที่ CU",
@@ -10212,8 +10212,8 @@ const RAMEN = [
     tone:"#C8102F",
     taste:{heat:4, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:3, arom:3},
     price:{"bag":null, "cup":null},
-    desc:{ko:"신라면 출시 40주년 기념 한정판. 포장 오른쪽 위 '매울 신(辛)' 자리에 경복궁·숭례문·수원화성, 금동미륵보살반가사유상·백제금동대향로, 하회탈·나전칠기 등 한국 문화유산 40개의 이미지를 각각 넣었다. 봉지 11종·큰사발 13종·컵 16종 총 40종으로, 2026년 11월 10일부터 12월까지 약 두 달간 한정 판매한다. 맛은 기존 신라면과 같고 가격은 2026년 12월 21일까지 따로 공개되지 않았다.",
-          en:"A limited Shin Ramyun 40th-anniversary edition. The 辛 character at the top right is replaced by one of 40 Korean heritage images — Gyeongbokgung, Sungnyemun, Suwon Hwaseong, the Gilt-bronze Pensive Bodhisattva, the Baekje Incense Burner, Hahoe masks and more. There are 11 bag, 13 big-bowl and 16 cup designs — 40 in all — sold from 10 November through December 2026. Same taste as regular Shin; no separate price had been announced as of 21 December 2026.",
+    desc:{ko:"신라면 출시 40주년 기념 한정판. 포장 오른쪽 위 '매울 신(辛)' 자리에 경복궁·숭례문·수원화성, 금동미륵보살반가사유상·백제금동대향로, 하회탈·나전칠기 등 한국 문화유산 40개의 이미지를 각각 넣었다. 봉지 11종·큰사발 13종·컵 16종 총 40종으로, 2026년 11월 10일부터 12월까지 약 두 달간 한정 판매한다. 맛은 기존 신라면과 같고 가격은 2026년 12월 22일까지 따로 공개되지 않았다.",
+          en:"A limited Shin Ramyun 40th-anniversary edition. The 辛 character at the top right is replaced by one of 40 Korean heritage images — Gyeongbokgung, Sungnyemun, Suwon Hwaseong, the Gilt-bronze Pensive Bodhisattva, the Baekje Incense Burner, Hahoe masks and more. There are 11 bag, 13 big-bowl and 16 cup designs — 40 in all — sold from 10 November through December 2026. Same taste as regular Shin; no separate price had been announced as of 22 December 2026.",
           zh:"辛拉面上市40周年纪念限量版。包装右上角的辛字换成了景福宫、崇礼门、水原华城、金铜弥勒菩萨半跏思惟像、百济金铜大香炉、河回面具、螺钿漆器等40种韩国文化遗产图案。共40款：袋装11种、大碗13种、杯装16种，2026年11月10日至12月限量销售约两个月。味道与普通辛拉面相同，价格未单独公布。",
           ja:"辛ラーメン発売40周年記念の限定版。パッケージ右上の辛の一文字の位置に、景福宮・崇礼門・水原華城、金銅弥勒菩薩半跏思惟像・百済金銅大香炉、河回仮面・螺鈿漆器など韓国の文化遺産40点の絵柄をそれぞれあしらった。袋11種・大カップ13種・カップ16種の計40種で、2026年11月10日から12月まで約2か月限定販売。味は通常の辛ラーメンと同じで、価格は別途公開されていない。",
           th:"ชินรามยอนฉบับลิมิเต็ดครบรอบ 40 ปี ตัวอักษร 辛 มุมขวาบนเปลี่ยนเป็นภาพมรดกวัฒนธรรมเกาหลี 40 แบบ เช่น พระราชวังคยองบกกุง ซุงเนมุน ป้อมซูวอนฮวาซอง พระโพธิสัตว์สำริดแคว้นแพ็กเจ หน้ากากฮาฮเว และเครื่องมุกนาจอน รวม 40 แบบ ซอง 11 แบบ ถ้วยใหญ่ 13 แบบ ถ้วยเล็ก 16 แบบ ขายตั้งแต่วันที่ 10 พ.ย. ถึง ธ.ค. 2026 ประมาณสองเดือน รสชาติเหมือนชินรามยอนทั่วไป ไม่เปิดราคาแยก",
@@ -10707,6 +10707,294 @@ const RAMEN = [
       {u:"불닭마니아", s:4, sp:4, t:{ko:"까르보보다 맵고 2배보다는 덜해요.",en:"Hotter than Carbonara, milder than 2X."}},
       {u:"가성비헌터", s:4, sp:3, t:{ko:"5봉 7.48달러면 봉당 1.5달러라 괜찮아요.",en:"At $7.48 for five, about $1.50 a pack is fair."}}]
   },
+  {
+    id:"cu-heyroo-cheongyang-jjamppong", name:{ko:"CU HEYROO 청양고추짬뽕",en:"CU Heyroo Cheongyang Pepper Jjamppong"}, brand:{ko:"CU",en:"CU"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/cu-heyroo-cheongyang-jjamppong.jpg",
+    posterFrom:"CU 제품컷",
+    releasedAt:"2022-08-17",
+    tone:"#D8341E",
+    taste:{heat:5, salt:5, savor:4, nutty:1, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":1800},
+    desc:{ko:"CU가 2022년 8월 17일 내놓은 HEYROO 프리미엄 용기면. 충남 청양의 청양고추와 야채로 만든 건더기 블록에 부추·오징어 토핑을 넣고, 진한 고기 육수에 청양고추의 칼칼한 매운맛과 중식 불맛을 얹었다. 오뚜기가 제조했다. 115g 475kcal·나트륨 1,690mg. 끓는 물에 3분. CU 1,800원. 2015년부터 팔린 스테디셀러 HEYROO 청양고추라면의 업그레이드 판이다.",
+          en:"A Heyroo premium cup from CU launched on 17 August 2022. A dried garnish block of Cheongyang chillies from Cheongyang, Chungnam and vegetables with chive and squid toppings sits in a rich meat broth with the sharp heat of Cheongyang pepper and a wok-like char. Made by Ottogi. 115 g, 475 kcal, 1,690 mg sodium. Three minutes with boiling water; ₩1,800 at CU. It upgrades CU's Heyroo Cheongyang Pepper Ramen, a steady seller since 2015.",
+          zh:"CU于2022年8月17日推出的HEYROO高级杯面。用忠南青阳辣椒和蔬菜制成的干料块配上韭菜、鱿鱼配料，浓厚肉汤中带青阳辣椒的辛辣和中式锅气焦香。由不倒翁（Ottogi）生产。115g、475kcal、钠1,690mg。沸水3分钟。CU售价1,800韩元。是2015年起畅销的HEYROO青阳辣椒拉面的升级版。",
+          ja:"CUが2022年8月17日に発売したHEYROOのプレミアムカップ麺。忠南・青陽のチョンヤン唐辛子と野菜で作った具材ブロックにニラ・イカのトッピングを合わせ、濃厚な肉だしに青陽唐辛子のピリ辛さと中華風の香ばしさを利かせた。オットギ製造。115g・475kcal・ナトリウム1,690mg。熱湯3分。CUで1,800ウォン。2015年から売れ続けるHEYROO青陽唐辛子ラーメンの上位版。",
+          th:"คัพพรีเมียม HEYROO ของ CU เปิดตัว 17 ส.ค. 2022 บล็อกเครื่องเคียงพริกชองยางจากชองยาง จังหวัดชุงนัม กับผัก ใส่เครื่องเคียงกุยช่ายและปลาหมึก ในน้ำซุปเนื้อเข้มข้น รสเผ็ดซ่าของพริกชองยางและกลิ่นหอมไหม้แบบจีน ผลิตโดยออตโตกิ 115 กรัม 475 กิโลแคลอรี โซเดียม 1,690 มก. ใส่น้ำเดือด 3 นาที ราคา 1,800 วอนที่ CU เป็นรุ่นอัปเกรดของบะหมี่พริกชองยาง HEYROO ที่ขายดีมาตั้งแต่ปี 2015",
+          vi:"Cốc cao cấp HEYROO của CU ra mắt ngày 17/8/2022. Viên rau củ sấy khô làm từ ớt Cheongyang vùng Chungnam cùng các loại rau, kèm topping hẹ và mực, trong nước dùng thịt đậm đà mang vị cay sắc của ớt Cheongyang và hương khói kiểu Trung Hoa. Do Ottogi sản xuất. 115 g, 475 kcal, natri 1.690 mg. Nước sôi 3 phút; 1.800 won tại CU. Đây là bản nâng cấp của mì ớt Cheongyang HEYROO bán chạy từ năm 2015.",
+          es:"Vaso premium Heyroo de CU lanzado el 17 de agosto de 2022. Un bloque seco de guarnición con chiles Cheongyang de Chungnam y verduras, con toppings de cebollino y calamar, en un caldo de carne intenso con el picante penetrante del chile Cheongyang y un toque tostado estilo wok. Fabricado por Ottogi. 115 g, 475 kcal, 1.690 mg de sodio. Tres minutos con agua hirviendo; 1.800 wones en CU. Es la versión superior del Ramen de Pimiento Cheongyang Heyroo, un éxito de ventas desde 2015."},
+    points:{
+      ko:["CU HEYROO 청양고추짬뽕 (오뚜기 제조, 2022-08-17)", "충남 청양고추 건더기 블록 + 부추·오징어 토핑", "115g 475kcal·나트륨 1,690mg, CU 1,800원"],
+      en:["CU Heyroo Cheongyang Pepper Jjamppong (Ottogi-made, 17 Aug 2022)", "Cheongyang chilli garnish block with chive and squid toppings", "115 g, 475 kcal, 1,690 mg sodium; ₩1,800 at CU"]},
+    reviews:[
+      {u:"매운맛헌터", s:4, sp:5, t:{ko:"청양고추의 얼얼한 매운맛이 뒤에서 올라와요.",en:"The tingly Cheongyang heat builds from behind."}},
+      {u:"해장러", s:4, sp:4, t:{ko:"진짬뽕에 청양고추를 더한 듯한 국물이에요.",en:"Tastes like Jin Jjamppong with Cheongyang pepper added."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"1,800원에 이 양이면 컵라면치고 괜찮아요.",en:"For ₩1,800 the portion is fine for a cup."}}]
+  },
+  {
+    id:"cu-heyroo-cheongyang-ramen", name:{ko:"CU HEYROO 청양고추라면",en:"CU Heyroo Cheongyang Pepper Ramen"}, brand:{ko:"CU",en:"CU"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/cu-heyroo-cheongyang-ramen.jpg",
+    posterFrom:"CU 제품컷",
+    releasedAt:"2015-06-25",
+    tone:"#2E7D4F",
+    taste:{heat:5, salt:4, savor:4, nutty:1, sweet:1, body:3, noodle:3, arom:4},
+    price:{"bag":null, "cup":1800},
+    desc:{ko:"CU가 2015년 6월 지역 특산물 PB 라면으로 내놓은 HEYROO 청양고추라면. 충남 청양의 청양고추와 야채를 동결건조 블록으로 담아 얼큰한 국물을 냈고, 2021년에는 청양군·한국관광공사와 협업해 용기에 청양 관광 QR코드를 넣었다. 오뚜기 제조. 97g 430kcal·나트륨 1,690mg. 끓는 물에 3~4분. CU 1,800원.",
+          en:"CU's Heyroo Cheongyang Pepper Ramen, launched in June 2015 as a regional-specialty private-brand cup. Freeze-dried blocks of Cheongyang chillies from Cheongyang, Chungnam and vegetables give it a hot broth; in 2021 CU, Cheongyang County and the Korea Tourism Organization added a tourist QR code to the cup. Made by Ottogi. 97 g, 430 kcal, 1,690 mg sodium. 3–4 minutes with boiling water; ₩1,800 at CU.",
+          zh:"CU于2015年6月作为地方特产自有品牌推出的HEYROO青阳辣椒拉面。用忠南青阳的辣椒和蔬菜制成冻干块，汤头火辣；2021年与青阳郡、韩国观光公社合作，在杯身加入青阳旅游二维码。不倒翁生产。97g、430kcal、钠1,690mg。沸水3~4分钟。CU售价1,800韩元。",
+          ja:"CUが2015年6月に地域特産のPBラーメンとして出したHEYROO青陽唐辛子ラーメン。忠南・青陽のチョンヤン唐辛子と野菜のフリーズドライブロックで辛いスープに仕上げ、2021年には青陽郡・韓国観光公社と協力してカップに青陽観光のQRコードを入れた。オットギ製造。97g・430kcal・ナトリウム1,690mg。熱湯3〜4分。CUで1,800ウォン。",
+          th:"บะหมี่พริกชองยาง HEYROO ของ CU เปิดตัวเดือน มิ.ย. 2015 ในฐานะคัพสินค้าพื้นถิ่น ใส่บล็อกพริกชองยางจากชองยาง จังหวัดชุงนัมและผักแบบฟรีซดรายให้น้ำซุปรสเผ็ด ปี 2021 ร่วมกับอำเภอชองยางและองค์การการท่องเที่ยวเกาหลีเพิ่ม QR โค้ดแหล่งท่องเที่ยวบนถ้วย ผลิตโดยออตโตกิ 97 กรัม 430 กิโลแคลอรี โซเดียม 1,690 มก. ใส่น้ำเดือด 3~4 นาที ราคา 1,800 วอนที่ CU",
+          vi:"Mì ớt Cheongyang Heyroo của CU, ra mắt tháng 6/2015 như sản phẩm nhãn riêng đặc sản vùng. Viên đông khô từ ớt Cheongyang và rau củ vùng Chungnam cho nước dùng cay nồng; năm 2021 CU cùng huyện Cheongyang và Tổng cục Du lịch Hàn Quốc thêm mã QR du lịch lên cốc. Do Ottogi sản xuất. 97 g, 430 kcal, natri 1.690 mg. Nước sôi 3–4 phút; 1.800 won tại CU.",
+          es:"Ramen de Pimiento Cheongyang Heyroo de CU, lanzado en junio de 2015 como taza de marca propia con especialidades regionales. Bloques liofilizados de chiles Cheongyang de Chungnam y verduras dan un caldo picante; en 2021 CU, el condado de Cheongyang y la Organización de Turismo de Corea añadieron un código QR turístico a la taza. Fabricado por Ottogi. 97 g, 430 kcal, 1.690 mg de sodio. 3–4 minutos con agua hirviendo; 1.800 wones en CU."},
+    points:{
+      ko:["CU HEYROO 청양고추라면 (오뚜기 제조, 2015-06-25)", "청양고추·야채 동결건조 블록, 2021년 관광 QR코드 협업", "97g 430kcal·나트륨 1,690mg, CU 1,800원"],
+      en:["CU Heyroo Cheongyang Pepper Ramen (Ottogi-made, 25 June 2015)", "Freeze-dried chilli and vegetable block; 2021 tourism QR code tie-in", "97 g, 430 kcal, 1,690 mg sodium; ₩1,800 at CU"]},
+    reviews:[
+      {u:"매운맛헌터", s:5, sp:5, t:{ko:"녹색 포장과 달리 꽤 얼큰해요. 국물은 남기는 게 좋아요.",en:"Despite the green pack it is seriously hot — better leave some broth."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"청양고추 블록이 국물에 풀리며 진한 맛을 내요.",en:"The chilli block dissolves into a deep, sharp broth."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"오랜 스테디셀러인 만큼 무난한 맛이에요.",en:"A long-running steady seller with a dependable taste."}}]
+  },
+  {
+    id:"maruchan-miso-butter-ramen", name:{ko:"마루짱 미소버터라멘",en:"Maruchan Miso Butter Ramen"}, brand:{ko:"마루짱",en:"Maruchan"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/maruchan-miso-butter-ramen.jpg",
+    posterFrom:"동양수산 공식 제품컷",
+    releasedAt:"2026-12-21",
+    tone:"#D6A21E",
+    taste:{heat:1, salt:5, savor:4, nutty:2, sweet:3, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"동양수산이 2026년 12월 21일 2년 만에 되살린 겨울 한정 컵라멘. 포크 베이스에 채소 단맛을 더한 미소 돈코츠 스프에 마늘을 더했고, 별첨 버터풍 큐브로 버터 풍미를 올렸다. 옥수수·간 돼지고기·멘마·파가 들어간다. 99g(면 70g) 437kcal·나트륨 2,240mg(식염상당량 5.7g×393 환산). 298엔(세전). 끓는 물에 3분.",
+          en:"Toyo Suisan's winter-only cup, revived on 21 December 2026 after two years. A pork-based miso tonkotsu broth with vegetable sweetness and a stronger garlic note, finished with a separate butter-style cube. Corn, seasoned minced pork, menma and scallion. 99 g (70 g noodles), 437 kcal, 2,240 mg sodium (5.7 g salt equivalent × 393). ¥298 before tax. Three minutes with boiling water.",
+          zh:"东洋水产于2026年12月21日时隔两年复活的冬季限定杯面。猪肉底味的味噌豚骨汤带蔬菜甘甜，加强蒜香，另附黄油风味块。配玉米、调味肉末、笋干和葱。99g（面70g）、437kcal、钠2,240mg（食盐相当量5.7g×393换算）。日本建议零售价298日元（不含税）。沸水3分钟。",
+          ja:"東洋水産が2026年12月21日に2年ぶりに復活させた冬季限定カップ麺。ポークベースに野菜の甘みを加えた味噌豚骨スープににんにくを利かせ、別添のバター風キューブでコクを出した。コーン・味付挽肉・メンマ・ねぎ入り。99g（めん70g）・437kcal・ナトリウム2,240mg（食塩相当量5.7g×393換算）。298円（税別）。熱湯3分。",
+          th:"คัพฤดูหนาวของโทโยซุยซังที่กลับมาในรอบ 2 ปี เมื่อ 21 ธ.ค. 2026 น้ำซุปมิโสะโทนโกตสึฐานหมู เพิ่มความหวานจากผักและกลิ่นกระเทียมเข้มข้น พร้อมキューブรสเนยแยกซอง ใส่ข้าวโพด เนื้อหมูสับปรุงรส เม็นมะ และต้นหอม 99 กรัม (เส้น 70 กรัม) 437 กิโลแคลอรี โซเดียม 2,240 มก. (เกลือ 5.7 กรัม×393) 298 เยน ไม่รวมภาษี ใส่น้ำเดือด 3 นาที",
+          vi:"Cốc mì chỉ bán mùa đông của Toyo Suisan trở lại sau 2 năm vào ngày 21/12/2026. Nước dùng miso tonkotsu gốc thịt heo có vị ngọt rau củ và hương tỏi đậm hơn, kèm viên bơ tách riêng. Có bắp, thịt heo bằm nêm, menma và hành lá. 99 g (mì 70 g), 437 kcal, natri 2.240 mg (muối tương đương 5,7 g × 393). 298 yên chưa thuế. Nước sôi 3 phút.",
+          es:"Taza solo de invierno de Toyo Suisan, recuperada el 21 de diciembre de 2026 tras dos años. Caldo miso tonkotsu de cerdo con dulzor de verduras y un toque de ajo más intenso, terminado con un cubo estilo mantequilla aparte. Con maíz, carne de cerdo picada sazonada, menma y cebolleta. 99 g (70 g de fideos), 437 kcal, 2.240 mg de sodio (5,7 g de sal equivalente × 393). 298 yenes sin impuestos. Tres minutos con agua hirviendo."},
+    points:{
+      ko:["동양수산 마루짱 겨울 한정, 2026-12-21 부활", "미소 돈코츠 + 마늘, 별첨 버터풍 큐브", "99g 437kcal·나트륨 2,240mg, 298엔·3분"],
+      en:["Toyo Suisan Maruchan winter limited, back 21 Dec 2026", "Miso tonkotsu with garlic and a separate butter-style cube", "99 g, 437 kcal, 2,240 mg sodium; ¥298, 3 min"]},
+    reviews:[
+      {u:"겨울라멘러", s:4, sp:1, t:{ko:"버터 큐브가 녹으며 미소 국물이 부드러워져요.",en:"The butter cube melts into a mellow miso broth."}},
+      {u:"마루짱팬", s:4, sp:1, t:{ko:"옥수수와 간 돼지고기 건더기가 넉넉해요.",en:"Plenty of corn and seasoned minced pork."}},
+      {u:"가성비헌터", s:4, sp:1, t:{ko:"298엔이면 겨울 한정치고 괜찮아요.",en:"At ¥298 it is fair for a winter limited cup."}}]
+  },
+  {
+    id:"myojo-hakata-kazu-barikata-tonkotsu", name:{ko:"명성 하카타라멘 카즈 감수 바리카타 돈코츠",en:"Myojo Hakata Ramen Kazu Barikata Tonkotsu"}, brand:{ko:"명성",en:"Myojo"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/myojo-hakata-kazu-barikata-tonkotsu.jpg",
+    posterFrom:"명성식품 공식 제품컷",
+    releasedAt:"2026-12-21",
+    tone:"#B3261E",
+    taste:{heat:1, salt:5, savor:5, nutty:1, sweet:1, body:5, noodle:5, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"도쿄 아카사카의 돈코츠 라멘 전문점 '하카타라멘 카즈'가 감수한 컵라멘을 명성식품이 2026년 12월 21일 내놓았다. 끓는 물 90초면 풀리는 극세 비유탕면에 돼지 뼈와 간 에키스, 뼛가루를 더해 걸쭉한 식감을 낸 돈코츠 스프를 썼다. 둥근 차슈·참깨·파·목이버섯이 들어간다. 120g(면 70g) 448kcal·나트륨 3,694mg(식염상당량 9.4g×393 환산). 358엔(세전). 끓는 물 90초.",
+          en:"Myojo's cup supervised by Hakata Ramen Kazu, a tonkotsu specialist in Akasaka, Tokyo, out on 21 December 2026. Extra-thin non-fried noodles rehydrate in 90 seconds in a thick tonkotsu broth with pork, liver extract and bone powder for a grainy body. Round chashu, sesame, scallion and wood ear. 120 g (70 g noodles), 448 kcal, 3,694 mg sodium (9.4 g salt equivalent × 393). ¥358 before tax. 90 seconds with boiling water.",
+          zh:"由东京赤坂豚骨拉面专门店“博多拉面 和”监修、明星食品于2026年12月21日推出的杯面。只需沸水90秒的极细非油炸面，搭配猪骨、猪肝浸膏和骨粉带来沙感醇厚的豚骨汤。配圆形叉烧、芝麻、葱和木耳。120g（面70g）、448kcal、钠3,694mg（食盐相当量9.4g×393换算）。日本建议零售价358日元（不含税）。沸水90秒。",
+          ja:"東京・赤坂の豚骨ラーメン専門店「博多ラーメン和」監修のカップ麺を明星食品が2026年12月21日に発売。熱湯90秒で戻る極細ノンフライ麺に、豚・レバーエキス・骨粉を加えてざらつきのある濃厚な豚骨スープを合わせた。丸形チャーシュー・ごま・ねぎ・きくらげ入り。120g（めん70g）・448kcal・ナトリウム3,694mg（食塩相当量9.4g×393換算）。358円（税別）。熱湯90秒。",
+          th:"คัพของเมียวโจภายใต้การดูแลของร้านบะหมี่โทนโกตสึ Hakata Ramen Kazu ย่านอาคาซากะ โตเกียว ออก 21 ธ.ค. 2026 เส้นไม่ทอดเส้นเล็กมากคืนตัวใน 90 วินาที ในน้ำซุปโทนโกตสึเข้มข้นจากหมู เนื้อตับ และผงกระดูก ให้สัมผัสขรุขระ ใส่ชาชูแบบกลม งา ต้นหอม และเห็ดหูหนู 120 กรัม (เส้น 70 กรัม) 448 กิโลแคลอรี โซเดียม 3,694 มก. (เกลือ 9.4 กรัม×393) 358 เยน ไม่รวมภาษี น้ำเดือด 90 วินาที",
+          vi:"Cốc mì của Myojo do quán chuyên tonkotsu Hakata Ramen Kazu ở Akasaka, Tokyo giám định, ra mắt 21/12/2026. Sợi không chiên siêu nhỏ nở trong 90 giây với nước sôi, dùng nước dùng tonkotsu đậm đặc từ thịt heo, chiết xuất gan và bột xương tạo độ sánh. Kèm chashu tròn, vừng, hành lá và mộc nhĩ. 120 g (mì 70 g), 448 kcal, natri 3.694 mg (muối tương đương 9,4 g × 393). 358 yên chưa thuế. 90 giây với nước sôi.",
+          es:"Taza de Myojo supervisada por Hakata Ramen Kazu, especialista en tonkotsu de Akasaka, Tokio, lanzada el 21 de diciembre de 2026. Fideos sin freír extrafinos que se rehidratan en 90 segundos en un caldo tonkotsu espeso con cerdo, extracto de hígado y polvo de hueso para un cuerpo granuloso. Chashu redondo, sésamo, cebolleta y oreja de madera. 120 g (70 g de fideos), 448 kcal, 3.694 mg de sodio (9,4 g de sal equivalente × 393). 358 yenes sin impuestos. 90 segundos con agua hirviendo."},
+    points:{
+      ko:["명성식품 · 하카타라멘 카즈 감수, 2026-12-21", "끓는 물 90초의 극세 비유탕면", "120g 448kcal·나트륨 3,694mg, 358엔"],
+      en:["Myojo · supervised by Hakata Ramen Kazu, 21 Dec 2026", "Extra-thin non-fried noodles ready in 90 seconds", "120 g, 448 kcal, 3,694 mg sodium; ¥358"]},
+    reviews:[
+      {u:"돈코츠러버", s:4, sp:2, t:{ko:"90초 만에 진한 돈코츠가 나와요. 면이 아주 가늘어요.",en:"Rich tonkotsu in 90 seconds, with very thin noodles."}},
+      {u:"하카타파", s:4, sp:2, t:{ko:"뼛가루 식감이 살아 있어 전문점 느낌이에요.",en:"The bone-powder texture gives it a real shop feel."}},
+      {u:"가성비헌터", s:3, sp:2, t:{ko:"358엔이면 프리미엄 컵치고 괜찮아요.",en:"At ¥358 it is fair for a premium cup."}}]
+  },
+  {
+    id:"acecook-wakame-bancho-garlic-shoyu", name:{ko:"에이스콕 타테롱 와카메반초 마늘 간장라멘",en:"Acecook Tatelong Wakame Bancho Garlic Soy Sauce Ramen"}, brand:{ko:"에이스콕",en:"Acecook"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/acecook-wakame-bancho-garlic-shoyu.jpg",
+    posterFrom:"에이스콕 공식 제품컷",
+    releasedAt:"2026-12-21",
+    tone:"#D9B514",
+    taste:{heat:2, salt:5, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"1983년부터 이어온 '와카메라멘' 시리즈의 2026년 연말 한정 타테롱. 컵 위를 덮을 만큼 넉넉한 미역에 양배추·참깨·마늘·대두단백 가공품을 더했고, 포크 베이스에 마늘을 진하게 넣은 간장 스프에 별첨 액체스프로 어개 풍미를 올렸다. 97g(면 70g) 373kcal·나트륨 2,751mg(식염상당량 7.0g×393 환산). 298엔(세전). 끓는 물 3분.",
+          en:"A year-end Tatelong limited from Acecook's Wakame Ramen line, which began in 1983. A cup covered with wakame seaweed, plus cabbage, sesame, garlic and soy protein pieces, in a pork-based soy sauce broth packed with garlic and finished with a separate liquid soup for seafood aroma. 97 g (70 g noodles), 373 kcal, 2,751 mg sodium (7.0 g salt equivalent × 393). ¥298 before tax. Three minutes with boiling water.",
+          zh:"Acecook自1983年延续至今的“裙带菜拉面”系列2026年末限定高杯。铺满杯面的裙带菜，加上卷心菜、芝麻、蒜和大豆蛋白加工品，猪肉底味的酱油汤蒜香浓郁，另附液体汤包提升海鲜香气。97g（面70g）、373kcal、钠2,751mg（食盐相当量7.0g×393换算）。日本建议零售价298日元（不含税）。沸水3分钟。",
+          ja:"1983年から続く「わかめラーメン」シリーズの2026年年末限定タテロング。カップ一面を覆うたっぷりのわかめにキャベツ・ごま・にんにく・大豆たん白加工品を加え、ポークベースににんにくをしっかり利かせた醤油スープに別添液体スープで魚介の風味を足した。97g（めん70g）・373kcal・ナトリウム2,751mg（食塩相当量7.0g×393換算）。298円（税別）。熱湯3分。",
+          th:"รุ่นท้ายปี 2026 ของซีรีส์ Wakame Ramen ของเอซคุกที่เริ่มมาตั้งแต่ปี 1983 รูปแบบถ้วยสูง ใส่สาหร่ายวากาเมะจนเต็มปากถ้วย พร้อมกะหล่ำปลี งา กระเทียม และโปรตีนถั่วเหลือง ในน้ำซุปโชยุฐานหมูที่ใส่กระเทียมเข้มข้น พร้อมซองน้ำซุปเหลวแยกเพิ่มกลิ่นทะเล 97 กรัม (เส้น 70 กรัม) 373 กิโลแคลอรี โซเดียม 2,751 มก. (เกลือ 7.0 กรัม×393) 298 เยน ไม่รวมภาษี น้ำเดือด 3 นาที",
+          vi:"Bản giới hạn cuối năm 2026 dạng cốc cao của dòng Wakame Ramen ra đời từ năm 1983 của Acecook. Rong biển wakame phủ kín miệng cốc, thêm bắp cải, vừng, tỏi và đạm đậu nành, trong nước dùng shoyu gốc thịt heo đậm tỏi, kèm gói nước sốt lỏng riêng tăng hương hải sản. 97 g (mì 70 g), 373 kcal, natri 2.751 mg (muối tương đương 7,0 g × 393). 298 yên chưa thuế. Nước sôi 3 phút.",
+          es:"Edición limitada de fin de año 2026 de la línea Wakame Ramen de Acecook, nacida en 1983. Wakame cubriendo la tapa, con col, sésamo, ajo y proteína de soja, en un caldo de salsa de soja base cerdo con mucho ajo y un sobre de caldo líquido aparte que aporta aroma a mar. 97 g (70 g de fideos), 373 kcal, 2.751 mg de sodio (7,0 g de sal equivalente × 393). 298 yenes sin impuestos. Tres minutos con agua hirviendo."},
+    points:{
+      ko:["에이스콕 와카메라멘 연말 한정, 2026-12-21", "컵을 덮는 와카메 + 마늘 진한 간장 스프", "97g 373kcal·나트륨 2,751mg, 298엔·3분"],
+      en:["Acecook Wakame Ramen year-end limited, 21 Dec 2026", "Wakame covering the cup with a garlicky soy broth", "97 g, 373 kcal, 2,751 mg sodium; ¥298, 3 min"]},
+    reviews:[
+      {u:"와카메팬", s:4, sp:2, t:{ko:"미역이 정말 듬뿍 들어 있어요. 국물이 진해요.",en:"So much seaweed — and a deep broth."}},
+      {u:"마늘러버", s:4, sp:3, t:{ko:"마늘 향이 세지만 뒷맛은 깔끔해요.",en:"Strong garlic aroma but a clean finish."}},
+      {u:"가성비헌터", s:4, sp:2, t:{ko:"298엔이면 양도 맛도 만족스러워요.",en:"Fine portion and taste for ¥298."}}]
+  },
+  {
+    id:"maruchan-seimen-cup-moyashi-karamiso", name:{ko:"마루짱세이멘 컵 숙주 매운미소",en:"Maruchan Seimen Cup Spicy Miso with Bean Sprouts"}, brand:{ko:"마루짱",en:"Maruchan"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/maruchan-seimen-cup-moyashi-karamiso.jpg",
+    posterFrom:"동양수산 공식 제품컷",
+    releasedAt:"2026-12-14",
+    tone:"#D4621E",
+    taste:{heat:4, salt:5, savor:4, nutty:2, sweet:2, body:4, noodle:5, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"동양수산의 겨울 한정 '마루짱세이멘 컵 숙주 매운미소' 2026년 12월 14일 판. 매년 겨울 나오던 제품을 올해는 매운맛을 입힌 숙주 조리품으로 바꿨다. 손반죽풍 굵은 비유탕면에 고추·라유·마늘을 들인 된장 스프, 별첨 숙주·당근 조리품을 더한다. 150g(면 75g) 444kcal·나트륨 2,437mg(식염상당량 6.2g×393 환산). 368엔(세전). 끓는 물 5분 뒤 후첨 스프와 숙주를 넣는다.",
+          en:"Toyo Suisan's winter-only Maruchan Seimen Cup Spicy Miso with Bean Sprouts, out 14 December 2026. This year's version swaps the topping for spicy seasoned bean sprouts and carrot. Thick, hand-kneaded-style non-fried noodles with a chili, chili-oil and garlic miso broth, plus separate soup and bean-sprout packs to add after five minutes. 150 g (75 g noodles), 444 kcal, 2,437 mg sodium (6.2 g salt equivalent × 393). ¥368 before tax. Five minutes with boiling water, then add the soup and sprouts.",
+          zh:"东洋水产冬季限定“Maruchan正面杯 豆芽辛味噌”，2026年12月14日发售。今年把配料改为带辣味的豆芽调理包。手揉风格粗非油炸面，配辣椒、辣椒油和蒜香味噌汤，另附汤包与豆芽胡萝卜包，泡5分钟后加入。150g（面75g）、444kcal、钠2,437mg（食盐相当量6.2g×393换算）。日本建议零售价368日元（不含税）。沸水5分钟。",
+          ja:"東洋水産の冬季限定「マルちゃん正麺 カップ もやし辛味噌」2026年12月14日発売。毎年冬に出る商品を、今年は辛みを利かせたもやし調理品に変更した。手もみ風の太いノンフライ麺に、唐辛子・ラー油・にんにくを利かせた味噌スープ、別添のもやし・にんじん調理品を合わせる。150g（めん75g）・444kcal・ナトリウム2,437mg（食塩相当量6.2g×393換算）。368円（税別）。熱湯5分後、後入れスープともやしを加える。",
+          th:"รุ่นฤดูหนาวของโทโยซุยซัง Maruchan Seimen Cup โมยาชิ คารามิโสะ ออก 14 ธ.ค. 2026 ปีนี้เปลี่ยนเครื่องเคียงเป็นถั่วงอกปรุงรสเผ็ด เส้นไม่ทอดแบบหนานวดมือ กับน้ำซุปมิโสะใส่พริก น้ำมันพริก และกระเทียม พร้อมซองซุปและซองถั่วงอกแครอทแยก ใส่น้ำเดือด 5 นาทีแล้วจึงใส่ซุปและถั่วงอก 150 กรัม (เส้น 75 กรัม) 444 กิโลแคลอรี โซเดียม 2,437 มก. (เกลือ 6.2 กรัม×393) 368 เยน ไม่รวมภาษี",
+          vi:"Maruchan Seimen Cup Miso Cay Giá Đỗ của Toyo Suisan, ra mắt 14/12/2026. Bản năm nay thay topping bằng giá đỗ và cà rốt ướp cay. Sợi không chiên dày kiểu nhào tay, nước dùng miso có ớt, dầu ớt và tỏi, kèm gói nước dùng và gói giá đỗ riêng, thêm sau 5 phút. 150 g (mì 75 g), 444 kcal, natri 2.437 mg (muối tương đương 6,2 g × 393). 368 yên chưa thuế. Nước sôi 5 phút.",
+          es:"Maruchan Seimen Cup Miso Picante con Brotes de Soja de Toyo Suisan, lanzado el 14 de diciembre de 2026. La versión de este año cambia el topping por brotes de soja con zanahoria picantes. Fideos sin freír gruesos estilo amasado a mano, con caldo miso de chile, aceite de chile y ajo, más sobres aparte de caldo y brotes para añadir tras cinco minutos. 150 g (75 g de fideos), 444 kcal, 2.437 mg de sodio (6,2 g de sal equivalente × 393). 368 yenes sin impuestos. Cinco minutos con agua hirviendo."},
+    points:{
+      ko:["동양수산 마루짱세이멘 겨울 한정, 2026-12-14", "고추·라유·마늘 매운미소 + 별첨 숙주 조리품", "150g 444kcal·나트륨 2,437mg, 368엔·5분"],
+      en:["Toyo Suisan Maruchan Seimen winter limited, 14 Dec 2026", "Chili-oil garlic miso with a separate spicy bean-sprout pack", "150 g, 444 kcal, 2,437 mg sodium; ¥368, 5 min"]},
+    reviews:[
+      {u:"숙주덕후", s:4, sp:4, t:{ko:"숙주가 아삭하고 매운미소 국물이 진해요.",en:"Crunchy sprouts and a rich spicy miso broth."}},
+      {u:"정면팬", s:5, sp:4, t:{ko:"손반죽풍 면이 쫄깃해서 좋아요.",en:"The hand-kneaded-style noodles are nicely chewy."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"368엔이지만 양이 150g이라 배불러요.",en:"At ¥368 the 150 g portion is filling."}}]
+  },
+  {
+    id:"sanyo-shioramen-donburi-udon", name:{ko:"삿포로이치방 시오라멘 돈부리 우동이래요!?",en:"Sapporo Ichiban Shio Ramen Donburi — Udon!?"}, brand:{ko:"산요식품",en:"Sanyo Foods"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/sanyo-shioramen-donburi-udon.jpg",
+    posterFrom:"산요식품 공식 제품컷",
+    releasedAt:"2026-12-07",
+    tone:"#2A6F9E",
+    taste:{heat:1, salt:4, savor:4, nutty:1, sweet:1, body:3, noodle:5, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"삿포로이치방 시오라멘의 맛을 우동에 옮긴 이색 돈부리 컵. 닭·돼지 육수와 향채·향신료에 가쓰오 풍미를 더한 맑은 와풍 시오 스프에 쫄깃한 우동면, 튀긴 반죽 부스러기(아게다마)·미역·꽃모양 가마보코를 담았다. 66g(면 55g) 277kcal·나트륨 2,044mg(식염상당량 5.2g×393 환산). 236엔(세전). 끓는 물 5분.",
+          en:"An odd donburi cup that moves the taste of Sapporo Ichiban Shio Ramen onto udon noodles. A clear Japanese-style salt broth of chicken and pork with aromatics and bonito, chewy udon, fried batter bits (agedama), wakame and a flower-shaped fish cake. 66 g (55 g noodles), 277 kcal, 2,044 mg sodium (5.2 g salt equivalent × 393). ¥236 before tax. Five minutes with boiling water.",
+          zh:"把札幌一番盐味拉面的味道移到乌冬上的奇特碗装杯面。鸡猪高汤加香辛料与鲣鱼风味的清汤，配弹滑乌冬面、炸面衣碎、裙带菜和花形鱼糕。66g（面55g）、277kcal、钠2,044mg（食盐相当量5.2g×393换算）。日本建议零售价236日元（不含税）。沸水5分钟。",
+          ja:"サッポロ一番 塩らーめんの味わいをうどんに移した異色のどんぶりカップ。チキンとポークのうまみに香味野菜・香辛料・かつおの風味を加えた澄んだ和風塩スープに、コシのあるうどん麺、揚げ玉、わかめ、花形かまぼこを入れた。66g（めん55g）・277kcal・ナトリウム2,044mg（食塩相当量5.2g×393換算）。236円（税別）。熱湯5分。",
+          th:"คัพชามรูปทรงแปลกที่ยกเอารสชาติ Sapporo Ichiban ชิโอราเมงมาใส่เส้นอุด้ง น้ำซุปใสสไตล์ญี่ปุ่นจากไก่และหมู ผสมผักหอมและโบนิโตะ ใส่เส้นอุด้งเหนียวนุ่ม เศษแป้งทอด วากาเมะ และคามาโบโกะรูปดอกไม้ 66 กรัม (เส้น 55 กรัม) 277 กิโลแคลอรี โซเดียม 2,044 มก. (เกลือ 5.2 กรัม×393) 236 เยน ไม่รวมภาษี น้ำเดือด 5 นาที",
+          vi:"Cốc bát kỳ lạ đưa hương vị Sapporo Ichiban Shio Ramen sang sợi udon. Nước dùng muối kiểu Nhật trong vắt từ gà và heo, thêm rau thơm và cá bào, cùng sợi udon dai, vụn bột chiên, rong biển wakame và chả cá hình hoa. 66 g (mì 55 g), 277 kcal, natri 2.044 mg (muối tương đương 5,2 g × 393). 236 yên chưa thuế. Nước sôi 5 phút.",
+          es:"Una taza-bowl curiosa que traslada el sabor del Sapporo Ichiban Shio Ramen a fideos udon. Caldo salado japonés claro de pollo y cerdo con aromáticos y bonito, udon elástico, trocitos de masa frita, wakame y pastel de pescado en forma de flor. 66 g (55 g de fideos), 277 kcal, 2.044 mg de sodio (5,2 g de sal equivalente × 393). 236 yenes sin impuestos. Cinco minutos con agua hirviendo."},
+    points:{
+      ko:["산요식품 삿포로이치방 시오라멘 우동 버전, 2026-12-07", "맑은 와풍 시오 스프 + 쫄깃한 우동면", "66g 277kcal·나트륨 2,044mg, 236엔·5분"],
+      en:["Sanyo Foods Sapporo Ichiban Shio Ramen as udon, 7 Dec 2026", "Clear Japanese salt broth with chewy udon", "66 g, 277 kcal, 2,044 mg sodium; ¥236, 5 min"]},
+    reviews:[
+      {u:"우동팬", s:4, sp:1, t:{ko:"시오라멘 국물에 우동이 의외로 잘 어울려요.",en:"Udon goes surprisingly well with the shio ramen broth."}},
+      {u:"가성비헌터", s:4, sp:1, t:{ko:"236엔에 이 정도면 부담 없어요.",en:"At ¥236 it is an easy buy."}},
+      {u:"라면덕후", s:3, sp:1, t:{ko:"면이 55g이라 가볍게 먹기 좋아요.",en:"Only 55 g of noodles — good for a light bite."}}]
+  },
+  {
+    id:"acecook-daikichi-taidashi-chukasoba", name:{ko:"에이스콕 다이키치 도미다시 중화소바",en:"Acecook Daikichi Sea Bream Dashi Chukasoba"}, brand:{ko:"에이스콕",en:"Acecook"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/acecook-daikichi-taidashi-chukasoba.jpg",
+    posterFrom:"에이스콕 공식 제품컷",
+    releasedAt:"2026-12-14",
+    tone:"#C72C3A",
+    taste:{heat:1, salt:4, savor:4, nutty:1, sweet:1, body:3, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"에이스콕의 '다이키치' 시리즈가 새해를 앞두고 경사스러운 재료를 쓴 2종을 2026년 12월 14일 전국에 냈다. 그중 하나로, 도미와 가쓰오부시의 감칠맛을 들인 간장 베이스 중화소바 스프에 별첨 조미유로 도미 향을 더했고, 계란·부세(麩)·파를 넣었다. 69g(면 60g) 299kcal·나트륨 1,926mg(식염상당량 4.9g×393 환산). 255엔(세전). 끓는 물 3분.",
+          en:"One of two year-end Daikichi cups Acecook released nationwide on 14 December 2026 with auspicious ingredients. A soy-based chukasoba broth carrying sea bream and bonito dashi, finished with a separate seasoned oil for sea bream aroma, with egg, wheat gluten (fu) and scallion. 69 g (60 g noodles), 299 kcal, 1,926 mg sodium (4.9 g salt equivalent × 393). ¥255 before tax. Three minutes with boiling water.",
+          zh:"Acecook“大吉”系列在新年前推出用了吉祥食材的两款，于2026年12月14日全国发售。这是其中一款：酱油底中华面汤融入鲷鱼与鲣鱼干鲜味，另附调味油提升鲷鱼香气，配鸡蛋、面筋和葱。69g（面60g）、299kcal、钠1,926mg（食盐相当量4.9g×393换算）。日本建议零售价255日元（不含税）。沸水3分钟。",
+          ja:"エースコックの「大吉」シリーズが年末に縁起の良い素材を使った2品を2026年12月14日に全国発売。そのうちの一品で、鯛と鰹節のうまみを利かせた醤油ベースの中華そばスープに、別添の調味油で鯛の香りを加え、卵・麩・ねぎを入れた。69g（めん60g）・299kcal・ナトリウム1,926mg（食塩相当量4.9g×393換算）。255円（税別）。熱湯3分。",
+          th:"หนึ่งในสองคัพของเอซคุกซีรีส์ไดคิจิที่ออกทั่วประเทศ 14 ธ.ค. 2026 ด้วยวัตถุดิบมงคล น้ำซุปชูกะโซบะฐานซีอิ๊วหอมมันจากปลาไทและโบนิโตะ เติมน้ำมันปรุงรสแยกซองให้กลิ่นปลาไทชัดขึ้น ใส่ไข่ ฟู และต้นหอม 69 กรัม (เส้น 60 กรัม) 299 กิโลแคลอรี โซเดียม 1,926 มก. (เกลือ 4.9 กรัม×393) 255 เยน ไม่รวมภาษี น้ำเดือด 3 นาที",
+          vi:"Một trong hai cốc Daikichi của Acecook ra mắt toàn quốc ngày 14/12/2026 với nguyên liệu cầu may. Nước dùng chukasoba gốc nước tương mang vị ngọt cá tráp và cá bào, thêm gói dầu nêm riêng tăng hương cá tráp, kèm trứng, mì căn và hành lá. 69 g (mì 60 g), 299 kcal, natri 1.926 mg (muối tương đương 4,9 g × 393). 255 yên chưa thuế. Nước sôi 3 phút.",
+          es:"Una de las dos tazas de fin de año de la serie Daikichi de Acecook, lanzadas en todo Japón el 14 de diciembre de 2026 con ingredientes de buen augurio. Caldo chukasoba de soja con dashi de dorada y bonito, terminado con aceite sazonador aparte para el aroma de dorada, con huevo, gluten de trigo (fu) y cebolleta. 69 g (60 g de fideos), 299 kcal, 1.926 mg de sodio (4,9 g de sal equivalente × 393). 255 yenes sin impuestos. Tres minutos con agua hirviendo."},
+    points:{
+      ko:["에이스콕 다이키치 연말신제품, 2026-12-14", "도미·가쓰오 간장 스프 + 별첨 도미 조미유", "69g 299kcal·나트륨 1,926mg, 255엔·3분"],
+      en:["Acecook Daikichi year-end release, 14 Dec 2026", "Sea bream and bonito soy broth with seasoned oil", "69 g, 299 kcal, 1,926 mg sodium; ¥255, 3 min"]},
+    reviews:[
+      {u:"도미러버", s:4, sp:1, t:{ko:"조미유를 넣으면 도미 향이 확 살아나요.",en:"The finishing oil really lifts the sea bream aroma."}},
+      {u:"가성비헌터", s:4, sp:1, t:{ko:"255엔이면 가볍게 먹기 좋아요.",en:"A good light bite at ¥255."}},
+      {u:"라면덕후", s:3, sp:1, t:{ko:"국물이 깔끔하고 부세와 계란이 잘 어울려요.",en:"Clean broth; the fu and egg go well together."}}]
+  },
+  {
+    id:"acecook-soup-taberu-tokuno-toripaitan", name:{ko:"에이스콕 스프를 먹는다 특농 토리파이탄멘",en:"Acecook Eat the Soup — Rich Chicken Paitan"}, brand:{ko:"에이스콕",en:"Acecook"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/acecook-soup-taberu-tokuno-toripaitan.jpg",
+    posterFrom:"에이스콕 공식 제품컷",
+    releasedAt:"2026-12-14",
+    tone:"#D3A21C",
+    taste:{heat:2, salt:5, savor:5, nutty:2, sweet:1, body:5, noodle:4, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"닭을 여러 부위로 우려낸 진한 토리파이탄 스프를 '먹는다'는 콘셉트의 컵라멘을 에이스콕이 2026년 12월 14일 냈다. 별첨 닭콜라겐 함유 조미유로 더 걸쭉하고 진하게 만들었고, 양념 닭고기 소보로·파·고추를 넣었다. 96g(면 80g) 414kcal·나트륨 2,358mg(식염상당량 6.0g×393 환산). 298엔(세전). 끓는 물 5분.",
+          en:"Acecook's 14 December 2026 cup built around the idea of eating the rich chicken paitan soup. A chicken collagen seasoning oil added at the end makes it thicker and deeper, with seasoned minced chicken, scallion and chili. 96 g (80 g noodles), 414 kcal, 2,358 mg sodium (6.0 g salt equivalent × 393). ¥298 before tax. Five minutes with boiling water.",
+          zh:"Acecook于2026年12月14日推出的“把汤也吃掉”概念杯面。以多种鸡肉熬成的浓郁鸡白汤，另附含鸡胶原蛋白的调味油让汤更浓稠，配调味鸡肉末、葱和辣椒。96g（面80g）、414kcal、钠2,358mg（食盐相当量6.0g×393换算）。日本建议零售价298日元（不含税）。沸水5分钟。",
+          ja:"鶏を複数の部位から炊き出した濃厚な鶏白湯スープを「食べる」コンセプトのカップ麺を、エースコックが2026年12月14日に発売。別添の鶏コラーゲン入り調味油でさらにとろみとコクを出し、味付鶏肉そぼろ・ねぎ・唐辛子を入れた。96g（めん80g）・414kcal・ナトリウム2,358mg（食塩相当量6.0g×393換算）。298円（税別）。熱湯5分。",
+          th:"คัพของเอซคุกที่ออก 14 ธ.ค. 2026 ภายใต้แนวคิด 'กินซุปด้วย' ซุปไก่ต้มเข้มข้นจากไก่หลายส่วน ผสมน้ำมันปรุงรสที่มีคอลลาเจนไก่แยกซองให้ข้นและเข้มขึ้น ใส่เนื้อไก่สับปรุงรส ต้นหอม และพริก 96 กรัม (เส้น 80 กรัม) 414 กิโลแคลอรี โซเดียม 2,358 มก. (เกลือ 6.0 กรัม×393) 298 เยน ไม่รวมภาษี น้ำเดือด 5 นาที",
+          vi:"Cốc mì của Acecook ra mắt 14/12/2026 theo ý tưởng ăn cả nước dùng: nước dùng toripaitan đậm đặc từ nhiều phần thịt gà. Gói dầu nêm chứa collagen gà thêm sau giúp nước dùng sánh và đậm hơn, kèm thịt gà bằm nêm, hành lá và ớt. 96 g (mì 80 g), 414 kcal, natri 2.358 mg (muối tương đương 6,0 g × 393). 298 yên chưa thuế. Nước sôi 5 phút.",
+          es:"Taza de Acecook del 14 de diciembre de 2026 basada en la idea de comerse también el caldo: un toripaitan intenso cocido con varias partes de pollo. Un sobre de aceite sazonador con colágeno de pollo añadido al final lo espesa, con pollo picado sazonado, cebolleta y chile. 96 g (80 g de fideos), 414 kcal, 2.358 mg de sodio (6,0 g de sal equivalente × 393). 298 yenes sin impuestos. Cinco minutos con agua hirviendo."},
+    points:{
+      ko:["에이스콕 '스프를 먹는다' 시리즈, 2026-12-14", "닭콜라겐 조미유로 더 걸쭉한 토리파이탄", "96g 414kcal·나트륨 2,358mg, 298엔·5분"],
+      en:["Acecook Eat the Soup series, 14 Dec 2026", "Chicken collagen oil for a thicker paitan broth", "96 g, 414 kcal, 2,358 mg sodium; ¥298, 5 min"]},
+    reviews:[
+      {u:"토리파이탄팬", s:4, sp:3, t:{ko:"조미유를 넣으면 국물이 꽤 걸쭉해져요.",en:"The finishing oil makes the broth noticeably thicker."}},
+      {u:"라면덕후", s:3, sp:3, t:{ko:"면이 80g이라 배부르고 국물도 진해요.",en:"80 g of noodles is filling and the broth is rich."}},
+      {u:"가성비헌터", s:4, sp:2, t:{ko:"298엔이면 만족스러운 한 끼예요.",en:"A satisfying meal for ¥298."}}]
+  },
+  {
+    id:"sanyo-misomen-tatebig-yasai", name:{ko:"삿포로이치방 미소라멘 타테빅 야채도 면도 이만큼!?",en:"Sapporo Ichiban Miso Ramen Tate Big — This Much Veggies & Noodles!?"}, brand:{ko:"산요식품",en:"Sanyo Foods"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/sanyo-misomen-tatebig-yasai.jpg",
+    posterFrom:"산요식품 공식 제품컷",
+    releasedAt:"2026-12-07",
+    tone:"#D96B1C",
+    taste:{heat:2, salt:5, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"봉지 '삿포로이치방 미소라멘'의 맛을 세로형 빅컵으로 옮긴 한정판. 면을 보통의 1.2배(85g)로 늘리고 옥수수·숙주·파도 약 2배 넣었다. 포크 베이스에 8종 미소를 블렌드하고 향채 풍미를 더한 스프, 별첨 시치미 고춧가루. 105g(면 85g) 471kcal·나트륨 2,555mg(식염상당량 6.5g×393 환산). 288엔(세전). 끓는 물 5분.",
+          en:"A limited Tate Big cup that brings the bag Sapporo Ichiban Miso Ramen to a vertical cup. Noodles are 1.2 times the usual (85 g) and the corn, bean sprouts and scallion are about double. A pork-based broth with eight miso varieties and aromatic vegetables, plus a separate shichimi chili packet. 105 g (85 g noodles), 471 kcal, 2,555 mg sodium (6.5 g salt equivalent × 393). ¥288 before tax. Five minutes with boiling water.",
+          zh:"把袋装“札幌一番味噌拉面”味道搬进竖杯大份的限定版。面条增至通常的1.2倍（85g），玉米、豆芽、葱也约两倍。猪骨底味混合8种味噌并加香蔬风味，另附七味辣椒粉。105g（面85g）、471kcal、钠2,555mg（食盐相当量6.5g×393换算）。日本建议零售价288日元（不含税）。沸水5分钟。",
+          ja:"袋めん「サッポロ一番 みそラーメン」の味わいをタテ型ビッグカップに移した限定品。麺は通常の約1.2倍量（85g）に増やし、コーン・もやし・ねぎも約2倍入れた。ポークベースに8種類のみそをブレンドし香味野菜を利かせたスープに、別添の七味唐辛子付き。105g（めん85g）・471kcal・ナトリウム2,555mg（食塩相当量6.5g×393換算）。288円（税別）。熱湯5分。",
+          th:"รุ่นลิมิเต็ดถ้วยสูงแบบบิกที่ยกเอารสชาติมาม่าซอง Sapporo Ichiban มิโสะราเมงมาไว้ในถ้วย เส้นเพิ่มเป็น 1.2 เท่า (85 กรัม) ข้าวโพด ถั่วงอก และต้นหอมประมาณ 2 เท่า น้ำซุปฐานหมูผสมมิโสะ 8 ชนิดและผักหอม พร้อมซองผงพริกชิชิมิแยก 105 กรัม (เส้น 85 กรัม) 471 กิโลแคลอรี โซเดียม 2,555 มก. (เกลือ 6.5 กรัม×393) 288 เยน ไม่รวมภาษี น้ำเดือด 5 นาที",
+          vi:"Bản giới hạn cốc cao Tate Big đưa hương vị mì túi Sapporo Ichiban Miso Ramen vào cốc. Sợi mì tăng 1,2 lần (85 g), bắp, giá đỗ và hành lá khoảng gấp đôi. Nước dùng gốc thịt heo pha 8 loại miso cùng rau thơm, kèm gói bột ớt shichimi riêng. 105 g (mì 85 g), 471 kcal, natri 2.555 mg (muối tương đương 6,5 g × 393). 288 yên chưa thuế. Nước sôi 5 phút.",
+          es:"Edición limitada Tate Big que lleva el sabor del Sapporo Ichiban Miso Ramen de bolsa a una taza vertical grande. Los fideos son 1,2 veces lo normal (85 g) y el maíz, los brotes de soja y la cebolleta son el doble. Caldo base cerdo con ocho variedades de miso y verduras aromáticas, más un sobre de chile shichimi. 105 g (85 g de fideos), 471 kcal, 2.555 mg de sodio (6,5 g de sal equivalente × 393). 288 yenes sin impuestos. Cinco minutos con agua hirviendo."},
+    points:{
+      ko:["산요식품 삿포로이치방 미소라멘 타테빅, 2026-12-07", "면 1.2배(85g)·채소 약 2배, 8종 미소 블렌드", "105g 471kcal·나트륨 2,555mg, 288엔·5분"],
+      en:["Sanyo Foods Sapporo Ichiban Miso Ramen Tate Big, 7 Dec 2026", "1.2× noodles (85 g) and ~2× vegetables, eight-miso blend", "105 g, 471 kcal, 2,555 mg sodium; ¥288, 5 min"]},
+    reviews:[
+      {u:"미소덕후", s:4, sp:2, t:{ko:"면과 야채 양이 많아 한 끼로 든든해요.",en:"Lots of noodles and vegetables — a filling meal."}},
+      {u:"가성비헌터", s:4, sp:2, t:{ko:"288엔에 이 양이면 가성비 좋아요.",en:"Good value for ¥288 with this portion."}},
+      {u:"라면덕후", s:4, sp:2, t:{ko:"시치미 고춧가루가 국물을 살려 줘요.",en:"The shichimi chili lifts the broth."}}]
+  },
+  {
+    id:"acecook-daikichi-kanidashi-shio", name:{ko:"에이스콕 다이키치 게다시 시오라멘",en:"Acecook Daikichi Crab Dashi Shio Ramen"}, brand:{ko:"에이스콕",en:"Acecook"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/acecook-daikichi-kanidashi-shio.jpg",
+    posterFrom:"에이스콕 공식 제품컷",
+    releasedAt:"2026-12-14",
+    tone:"#1F6FA8",
+    taste:{heat:1, salt:4, savor:5, nutty:1, sweet:1, body:3, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"에이스콕 '다이키치'의 2026년 연말 신제품 2종 중 하나. 닭 육수를 베이스로 게 풍미를 들인 시오 스프에 별첨 조미유로 게의 고소한 향을 더했다. 계란·파·꽃모양 나루토를 넣었다. 70g(면 60g) 303kcal·나트륨 2,162mg(식염상당량 5.5g×393 환산). 255엔(세전). 끓는 물 3분.",
+          en:"One of Acecook's two year-end Daikichi cups from 14 December 2026. A chicken-based salt broth with crab flavor, finished with a separate seasoned oil for the roasted aroma of crab, with egg, scallion and flower-shaped naruto fish cake. 70 g (60 g noodles), 303 kcal, 2,162 mg sodium (5.5 g salt equivalent × 393). ¥255 before tax. Three minutes with boiling water.",
+          zh:"Acecook“大吉”2026年末两款新品之一。以鸡汤为底加入蟹风味的盐味汤，另附调味油提升蟹的焦香，配鸡蛋、葱和花形鱼糕。70g（面60g）、303kcal、钠2,162mg（食盐相当量5.5g×393换算）。日本建议零售价255日元（不含税）。沸水3分钟。",
+          ja:"エースコック「大吉」の2026年年末新商品2品のうちの一つ。チキンベースに蟹の風味を利かせた塩スープに、別添の調味油で蟹の香ばしい香りを加え、卵・ねぎ・花形なるとを入れた。70g（めん60g）・303kcal・ナトリウム2,162mg（食塩相当量5.5g×393換算）。255円（税別）。熱湯3分。",
+          th:"หนึ่งในสองรุ่นท้ายปี 2026 ของซีรีส์ไดคิจิ เอซคุก น้ำซุปชิโอฐานไก่ผสมกลิ่นปู เติมน้ำมันปรุงรสแยกซองให้กลิ่นปูหอมมัน ใส่ไข่ ต้นหอม และนารูโตะรูปดอกไม้ 70 กรัม (เส้น 60 กรัม) 303 กิโลแคลอรี โซเดียม 2,162 มก. (เกลือ 5.5 กรัม×393) 255 เยน ไม่รวมภาษี น้ำเดือด 3 นาที",
+          vi:"Một trong hai cốc Daikichi cuối năm 2026 của Acecook. Nước dùng shio gốc gà thêm hương cua, hoàn thiện bằng gói dầu nêm riêng tăng hương cua rang thơm, kèm trứng, hành lá và naruto hình hoa. 70 g (mì 60 g), 303 kcal, natri 2.162 mg (muối tương đương 5,5 g × 393). 255 yên chưa thuế. Nước sôi 3 phút.",
+          es:"Una de las dos tazas Daikichi de fin de año 2026 de Acecook. Caldo salado base pollo con sabor a cangrejo, terminado con aceite sazonador aparte que da el aroma tostado del cangrejo, con huevo, cebolleta y naruto en forma de flor. 70 g (60 g de fideos), 303 kcal, 2.162 mg de sodio (5,5 g de sal equivalente × 393). 255 yenes sin impuestos. Tres minutos con agua hirviendo."},
+    points:{
+      ko:["에이스콕 다이키치 연말신제품, 2026-12-14", "닭 육수 + 게 풍미 시오 스프, 별첨 게 조미유", "70g 303kcal·나트륨 2,162mg, 255엔·3분"],
+      en:["Acecook Daikichi year-end release, 14 Dec 2026", "Chicken salt broth with crab and a seasoned crab oil", "70 g, 303 kcal, 2,162 mg sodium; ¥255, 3 min"]},
+    reviews:[
+      {u:"게러버", s:4, sp:1, t:{ko:"게 향이 은은하게 올라와요. 조미유가 포인트예요.",en:"A gentle crab aroma — the finishing oil is the key."}},
+      {u:"가성비헌터", s:4, sp:1, t:{ko:"255엔이면 간식으로 딱 좋아요.",en:"Perfect as a snack at ¥255."}},
+      {u:"라면덕후", s:3, sp:1, t:{ko:"나루토와 계란이 보기 좋고 국물도 깔끔해요.",en:"Nice naruto and egg, with a clean broth."}}]
+  },
+  {
+    id:"seven-iidashoten-miso-ramen", name:{ko:"세븐일레븐 7프리미엄 골드 이다쇼텐 미소라멘",en:"7-Eleven Premium Gold Iidashoten Miso Ramen"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/seven-iidashoten-miso-ramen.jpg",
+    posterFrom:"7프리미엄 공식 제품컷",
+    releasedAt:"2026-12-15",
+    tone:"#D8B24A",
+    taste:{heat:2, salt:5, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"가나가와현 유가와라 온천의 인기 라멘집 '라멘 이다쇼텐'이 감수한 7프리미엄 골드 컵라멘. 여러 종류의 미소를 균형 있게 블렌드하고 포크·치킨 엑기스와 양파 풍미를 더했다. 동양수산이 제조했고 2026년 12월 15일부터 순차 발매(리뉴얼)했다. 139g 486kcal·나트륨 2,908mg(식염상당량 7.4g×393 환산). 328엔(세후 354엔). 끓는 물 5분 뒤 액체·분말 스프를 더한다.",
+          en:"A 7-Premium Gold cup supervised by Iidashoten, the popular ramen shop in Yugawara Onsen, Kanagawa. Several miso varieties are blended with pork and chicken extracts and onion aroma. Made by Toyo Suisan; rolling out from 15 December 2026 as a renewal. 139 g, 486 kcal, 2,908 mg sodium (7.4 g salt equivalent × 393). ¥328 (¥354 with tax). Five minutes with boiling water, then add the liquid and powder soups.",
+          zh:"由神奈川县汤河原温泉人气拉面店“拉面 饭田商店”监修的7-Premium Gold杯面。均衡混合多种味噌，加入猪、鸡浸膏与洋葱风味。东洋水产制造，2026年12月15日起陆续发售（焕新）。139g、486kcal、钠2,908mg（食盐相当量7.4g×393换算）。328日元（含税354日元）。沸水5分钟后加入液体与粉末汤。",
+          ja:"神奈川県湯河原温泉の人気ラーメン店「らぁ麺 飯田商店」監修のセブンプレミアムゴールド。数種類のみそをバランスよくブレンドし、ポーク・チキンエキスとたまねぎの風味を利かせた。東洋水産製造、2026年12月15日から順次リニューアル発売。139g・486kcal・ナトリウム2,908mg（食塩相当量7.4g×393換算）。328円（税込354円）。熱湯5分後、液体・粉末スープを加える。",
+          th:"คัพ 7-Premium Gold ภายใต้การดูแลของร้านラーメン イイダショテン ยอดนิยมในออนเซ็นยูกาวาระ คานางาวะ ผสมมิโสะหลายชนิดอย่างสมดุล ใส่สารสกัดหมูและไก่กับกลิ่นหอมหัวหอม ผลิตโดยโทโยซุยซัง เริ่มจำหน่ายต่อเนื่อง 15 ธ.ค. 2026 (ปรับปรุงใหม่) 139 กรัม 486 กิโลแคลอรี โซเดียม 2,908 มก. (เกลือ 7.4 กรัม×393) 328 เยน (รวมภาษี 354 เยน) ใส่น้ำเดือด 5 นาทีแล้วเติมซุปเหลวและผง",
+          vi:"Cốc 7-Premium Gold do quán mì nổi tiếng Iidashoten ở suối nước nóng Yugawara, Kanagawa giám định. Nhiều loại miso được pha cân bằng cùng chiết xuất thịt heo, gà và hương hành tây. Do Toyo Suisan sản xuất, bán ra từ 15/12/2026 (làm mới). 139 g, 486 kcal, natri 2.908 mg (muối tương đương 7,4 g × 393). 328 yên (354 yên đã gồm thuế). Nước sôi 5 phút rồi thêm nước dùng lỏng và bột.",
+          es:"Taza 7-Premium Gold supervisada por Iidashoten, la popular tienda de ramen de Yugawara Onsen, Kanagawa. Varias clases de miso se mezclan con extractos de cerdo y pollo y aroma de cebolla. Fabricada por Toyo Suisan; sale desde el 15 de diciembre de 2026 como renovación. 139 g, 486 kcal, 2.908 mg de sodio (7,4 g de sal equivalente × 393). 328 yenes (354 con impuestos). Cinco minutos con agua hirviendo y luego añadir los sobres de caldo líquido y en polvo."},
+    points:{
+      ko:["7프리미엄 골드 · 라멘 이다쇼텐 감수, 2026-12-15 리뉴얼", "여러 미소 블렌드 + 포크·치킨 엑기스·양파", "139g 486kcal·나트륨 2,908mg, 328엔·5분"],
+      en:["7-Premium Gold · supervised by Iidashoten, renewal 15 Dec 2026", "Blended miso with pork and chicken extracts and onion", "139 g, 486 kcal, 2,908 mg sodium; ¥328, 5 min"]},
+    reviews:[
+      {u:"미소덕후", s:4, sp:2, t:{ko:"여러 미소의 깊이가 느껴져요. 국물이 진해요.",en:"You can taste the depth of the blended miso; a rich broth."}},
+      {u:"이다쇼텐팬", s:4, sp:2, t:{ko:"5분 기다린 값이 있는 진한 맛이에요.",en:"Rich enough to justify the five-minute wait."}},
+      {u:"가성비헌터", s:4, sp:2, t:{ko:"354엔이지만 프리미엄 값은 해요.",en:"¥354, but it feels worth the premium."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -11035,7 +11323,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v40","Ramen Dex · v40"],
+  foot:["Ramen Dex · v41","Ramen Dex · v41"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -11345,7 +11633,19 @@ Object.assign(S, {
   cookBag:["봉지 · 끓는 물에 조리","Bag · boil in water"],
   cmpCopy:["비교 결과 복사","Copy comparison"],
   cmpCopied:["비교 결과를 복사했어요","Comparison copied"],
-  cmpCopyFail:["복사에 실패했어요. 화면의 내용을 직접 복사해 주세요.","Couldn't copy — please copy the text from the screen."]
+  cmpCopyFail:["복사에 실패했어요. 화면의 내용을 직접 복사해 주세요.","Couldn't copy — please copy the text from the screen."],
+  /* v41: 상세 시트 원터치 조리 타이머 */
+  timerTitle:["조리 타이머","Cooking timer"],
+  timerHint:["권장 조리 시간에 맞춰 카운트다운해요","Counts down the recommended cooking time"],
+  timerDefault:["기본 조리 시간 기준","Based on the default cook time"],
+  timerStart:["시작","Start"],
+  timerPause:["일시정지","Pause"],
+  timerResume:["계속","Resume"],
+  timerReset:["초기화","Reset"],
+  timerMinus:["−30초","−30 s"],
+  timerPlus:["+30초","+30 s"],
+  timerDone:["다 됐어요!","Time's up!"],
+  timerDoneSub:["맛있게 드세요!","Enjoy your meal!"]
 });
 
 /* ---------- v11 간편 제보 · 관리자 편집 · 개발자 피드백 문구 ---------- */
@@ -11691,6 +11991,176 @@ function cookHow(item) {
   const cup = cupCookText(item);
   if (cup) out.push(cup);
   return out.join(" · ");
+}
+
+/* ---------- v41: 원터치 조리 타이머 ----------
+   설명(desc.ko)에 적힌 조리 시간(분·초)을 먼저 읽고, 없으면 형태·분류 기본값
+   (봉지 4분, 컵 국물 3분, 컵 볶음·비빔·짜장 4분)을 쓴다.
+   전자레인지 조리 라면은 전자레인지 시간을 기준으로 하고, 시작·일시정지·
+   초기화와 ±30초 조절을 할 수 있다. 끝나면 화면 알림과 짧은 비프음을 낸다. */
+function parseCookSecs(text) {
+  if (!text) return null;
+  const d = String(text);
+  const toSec = m => (Number(m[1]) * 60 + Number(m[2] || 0));
+  let m;
+  if (d.indexOf("전자레인지") >= 0) {
+    const i = d.indexOf("전자레인지");
+    const after = d.slice(i, i + 44);
+    m = /(\d+)\s*분(?:\s*(\d+)\s*초)?/.exec(after);
+    if (m) return {sec:toSec(m), micro:true};
+    const before = d.slice(Math.max(0, i - 24), i + 12);
+    m = /(\d+)\s*분(?:\s*(\d+)\s*초)?[^.]{0,14}?전자레인지/.exec(before);
+    if (m) return {sec:toSec(m), micro:true};
+  }
+  m = /(?:끓는\s*물|끓는물|물\s*[\d,]+\s*(?:ml|㎖))[^.;]{0,24}?(\d+)\s*분(?:\s*(\d+)\s*초)?/.exec(d);
+  if (m) return {sec:toSec(m), micro:false};
+  m = /(?:끓는\s*물|끓는물|물\s*[\d,]+\s*(?:ml|㎖))[^.;]{0,24}?(\d+)\s*초/.exec(d);
+  if (m) return {sec:Number(m[1]), micro:false};
+  m = /(\d+)\s*분(?:\s*(\d+)\s*초)?\s*(?:정도\s*)?(?:간\s*)?(?:끓|삶|불리|익히|돌리|데우|조리|완성)/.exec(d);
+  if (m) return {sec:toSec(m), micro:false};
+  m = /(?:끓|삶|불리|익히|돌리|데우)[^.;]{0,14}?(\d+)\s*분(?:\s*(\d+)\s*초)?/.exec(d);
+  if (m) return {sec:toSec(m), micro:false};
+  m = /(\d+)\s*초(?:\s*(?:면|후|정도|간|조리|완성))/.exec(d);
+  if (m) return {sec:Number(m[1]), micro:false};
+  m = /[.,]\s*(\d+)\s*분(?:\s*(\d+)\s*초)?\s*[.)]?(?:\s|$)/.exec(d);
+  if (m) return {sec:toSec(m), micro:false};
+  return null;
+}
+function defaultCookSecs(item) {
+  if (!item) return 240;
+  const fm = item.formats || [];
+  const hasBag = fm.indexOf("bag") >= 0, hasCup = fm.indexOf("cup") >= 0;
+  if (hasCup && !hasBag) return (item.cat === "stir" || item.cat === "mix" || item.cat === "jjajang") ? 240 : 180;
+  return 240;
+}
+function cookTimeOf(item) {
+  if (!item) return {sec:240, exact:false, micro:false};
+  const p = parseCookSecs(item.desc && item.desc.ko);
+  if (p && p.sec >= 20) return {sec:p.sec, exact:true, micro:!!p.micro};
+  return {sec:defaultCookSecs(item), exact:false, micro:isMicro(item)};
+}
+var cookTimer = {id:null, total:240, remain:240, running:false, done:false, end:0, iv:null};
+function timerFmt(sec) {
+  sec = Math.max(0, Math.round(sec));
+  const m = Math.floor(sec / 60), s = sec % 60;
+  return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+}
+function timerStop() {
+  if (cookTimer.iv) { try { clearInterval(cookTimer.iv); } catch (e) {} cookTimer.iv = null; }
+}
+function timerEnsure(item) {
+  if (!item) return;
+  if (cookTimer.id === item.id) return;
+  timerStop();
+  const ct = cookTimeOf(item);
+  cookTimer = {id:item.id, total:ct.sec, remain:ct.sec, running:false, done:false, end:0, iv:null};
+}
+function timerBeep() {
+  try {
+    const AC = (typeof window !== "undefined") && (window.AudioContext || window.webkitAudioContext);
+    if (!AC) return;
+    const ctx = new AC();
+    [0, 0.18, 0.36].forEach((t0, i) => {
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = "sine"; o.frequency.value = i === 2 ? 1046 : 880;
+      g.gain.setValueAtTime(0.0001, ctx.currentTime + t0);
+      g.gain.exponentialRampToValueAtTime(0.22, ctx.currentTime + t0 + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + t0 + 0.14);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(ctx.currentTime + t0); o.stop(ctx.currentTime + t0 + 0.16);
+    });
+    setTimeout(() => { try { ctx.close(); } catch (e) {} }, 900);
+  } catch (e) {}
+}
+function timerTick() {
+  if (!cookTimer.running) return;
+  const left = Math.max(0, Math.ceil((cookTimer.end - Date.now()) / 1000));
+  cookTimer.remain = left;
+  if (left <= 0) {
+    cookTimer.running = false; cookTimer.done = true; cookTimer.remain = 0;
+    timerStop();
+    timerBeep();
+    toast(t("timerDone"));
+  }
+  paintTimer();
+}
+function timerToggle() {
+  const item = find(openId);
+  if (!item) return;
+  timerEnsure(item);
+  if (cookTimer.running) {
+    timerTick();
+    cookTimer.running = false;
+    timerStop();
+  } else {
+    if (cookTimer.remain <= 0) cookTimer.remain = cookTimer.total;
+    cookTimer.done = false;
+    cookTimer.running = true;
+    cookTimer.end = Date.now() + cookTimer.remain * 1000;
+    cookTimer.iv = setInterval(timerTick, 250);
+  }
+  paintTimer();
+}
+function timerReset() {
+  const item = find(openId);
+  if (!item) return;
+  timerStop();
+  const ct = cookTimeOf(item);
+  cookTimer = {id:item.id, total:ct.sec, remain:ct.sec, running:false, done:false, end:0, iv:null};
+  paintTimer();
+}
+function timerAdjust(delta) {
+  const item = find(openId);
+  if (!item) return;
+  timerEnsure(item);
+  const nextTotal = Math.max(30, Math.min(1800, cookTimer.total + delta));
+  const actual = nextTotal - cookTimer.total;
+  cookTimer.total = nextTotal;
+  if (cookTimer.running) {
+    cookTimer.remain = Math.max(1, cookTimer.remain + actual);
+    cookTimer.end += actual * 1000;
+  } else {
+    cookTimer.remain = Math.max(0, Math.min(cookTimer.total, cookTimer.remain + actual));
+    if (cookTimer.remain > 0) cookTimer.done = false;
+  }
+  paintTimer();
+}
+function paintTimer() {
+  const box = (typeof el !== "undefined" && el && el.sheetInner) ? $("#cookTimer", el.sheetInner) : null;
+  if (!box) return;
+  const timeEl = $("#timerTime", el.sheetInner);
+  const barEl = $("#timerBar", el.sheetInner);
+  const mainEl = $("#timerMain", el.sheetInner);
+  const doneEl = $("#timerDone", el.sheetInner);
+  const resetEl = $("#timerReset", el.sheetInner);
+  if (timeEl) timeEl.textContent = timerFmt(cookTimer.remain);
+  if (barEl && barEl.style) barEl.style.width = Math.max(0, Math.min(100, cookTimer.total ? cookTimer.remain / cookTimer.total * 100 : 0)) + "%";
+  const label = cookTimer.running ? "timerPause" : (cookTimer.done ? "timerStart" : (cookTimer.remain < cookTimer.total && cookTimer.remain > 0 ? "timerResume" : "timerStart"));
+  if (mainEl) mainEl.textContent = t(label);
+  if (resetEl) resetEl.setAttribute("aria-label", t("timerReset"));
+  if (box.classList) {
+    box.classList.toggle("running", !!cookTimer.running);
+    box.classList.toggle("done", !!cookTimer.done);
+  }
+  if (doneEl) doneEl.hidden = !cookTimer.done;
+}
+function timerHTML(item) {
+  const ct = cookTimeOf(item);
+  return '<div class="d-timer' + (cookTimer.running ? ' running' : '') + (cookTimer.done ? ' done' : '') + '" id="cookTimer" data-timer-box>' +
+    '<div class="d-timer-head"><span class="d-timer-t">⏱ ' + esc(t("timerTitle")) + '</span>' +
+      '<span class="d-timer-note">' + esc(t(ct.exact ? "timerHint" : "timerDefault")) + '</span></div>' +
+    '<div class="d-timer-row">' +
+      '<button class="timer-adj" type="button" data-timer="minus" aria-label="' + esc(t("timerMinus")) + '">' + esc(t("timerMinus")) + '</button>' +
+      '<span class="timer-time" id="timerTime">' + timerFmt(cookTimer.remain) + '</span>' +
+      '<button class="timer-adj" type="button" data-timer="plus" aria-label="' + esc(t("timerPlus")) + '">' + esc(t("timerPlus")) + '</button>' +
+    '</div>' +
+    '<div class="timer-bar"><i id="timerBar"></i></div>' +
+    '<div class="timer-btns">' +
+      '<button class="timer-main" type="button" id="timerMain" data-timer="toggle">' + esc(t(cookTimer.running ? "timerPause" : (cookTimer.remain < cookTimer.total && cookTimer.remain > 0 && !cookTimer.done ? "timerResume" : "timerStart"))) + '</button>' +
+      '<button class="timer-reset" type="button" id="timerReset" data-timer="reset" aria-label="' + esc(t("timerReset")) + '">' + esc(t("timerReset")) + '</button>' +
+    '</div>' +
+    '<div class="timer-done" id="timerDone"' + (cookTimer.done ? '' : ' hidden') + '>' + esc(t("timerDone")) + ' · ' + esc(t("timerDoneSub")) + '</div>' +
+  '</div>';
 }
 /* 도감 정렬 (v14) */
 const SORTS = [
@@ -15795,6 +16265,7 @@ function renderSheet(keepDraft) {
         '<div class="d-t5">' + t5SheetBtn(item) + eatSheetBtn(item) + favSheetBtn(item) + shareSheetBtn(item) + '</div>' +
         '<div class="d-rate">' + starRow(avg) + '<span class="num">' + fm(avg) + '</span>' +
           '<span style="color:#D5D8DE">·</span><span>' + rs.length + t("reviewUnit") + '</span></div>' +
+        timerHTML(item) +
       '</div>' +
     '</div>' +
     '<div class="d-body">' +
@@ -15821,6 +16292,7 @@ function renderSheet(keepDraft) {
       '</div>' +
     '</div>';
   paintForm();
+  paintTimer();
   const ta = $("#rvText", el.sheetInner);
   if (ta) {
     if (draft) {
@@ -15992,6 +16464,7 @@ function openDetail(id) {
   if (!item) return;
   openId = id;
   pushRecent(id);
+  timerEnsure(item);
   lastFocus = document.activeElement;
   ui.compareId = "";
   ui.form = {stars:0, spice:item.taste.heat, taste:tasteCopy(item.taste), base:tasteCopy(item.taste), touched:false};
@@ -17097,6 +17570,15 @@ function wire() {
     if (e.target.closest("#submitReview")) { submitReview(); return; }
     const del = e.target.closest("[data-del]");
     if (del) { deleteReview(del.dataset.del); return; }
+    const tmr = e.target.closest("[data-timer]");
+    if (tmr) {
+      const a = tmr.dataset.timer;
+      if (a === "toggle") timerToggle();
+      else if (a === "reset") timerReset();
+      else if (a === "minus") timerAdjust(-30);
+      else if (a === "plus") timerAdjust(30);
+      return;
+    }
     if (e.target.closest("[data-global]")) { toast(t("globalToast")); return; }
     if (e.target.closest("[data-poster-slot]")) { toast(t("posterToast")); return; }
   });

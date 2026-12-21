@@ -1375,3 +1375,26 @@ svg{display:block}
 /* v40: 2종 비교 결과 복사 버튼 */
 .cmp-copy{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;box-sizing:border-box;margin:10px 0 2px;padding:10px 12px;border:1px solid #C9DAF4;border-radius:10px;background:#F7FAFF;color:#1D3F8F;font-size:12px;font-weight:900;cursor:pointer;line-height:1.3}
 .cmp-copy:hover,.cmp-copy:focus-visible{background:#EAF1FF;outline:none}
+
+/* v41: 상세 시트 원터치 조리 타이머 */
+.d-timer{margin:12px auto 2px;max-width:420px;padding:12px 14px 11px;border:1px solid var(--line2);border-radius:16px;background:var(--tint2);text-align:center}
+.d-timer-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.d-timer-t{font-size:12.5px;font-weight:900;color:var(--ink);letter-spacing:-.2px}
+.d-timer-note{font-size:10.5px;font-weight:700;color:var(--muted)}
+.d-timer-row{display:flex;align-items:center;justify-content:center;gap:10px;margin:2px 0 8px}
+.timer-time{font-size:34px;font-weight:900;letter-spacing:-1.2px;line-height:1;font-variant-numeric:tabular-nums;color:var(--ink);min-width:118px}
+.d-timer.running .timer-time{color:var(--gochu)}
+.d-timer.done .timer-time{color:var(--red)}
+.timer-adj{height:32px;padding:0 10px;border:1px solid var(--line2);border-radius:999px;background:#fff;color:var(--ink2);font-size:11.5px;font-weight:800;cursor:pointer}
+.timer-adj:hover,.timer-adj:focus-visible{border-color:var(--ink);outline:none}
+.timer-bar{height:5px;border-radius:999px;background:#E7EAEE;overflow:hidden;margin-bottom:9px}
+.timer-bar i{display:block;height:100%;width:100%;border-radius:999px;background:var(--green);transition:width .25s linear}
+.d-timer.running .timer-bar i{background:var(--gochu)}
+.d-timer.done .timer-bar i{background:var(--red)}
+.timer-btns{display:flex;gap:8px;justify-content:center}
+.timer-main{flex:1;max-width:210px;height:38px;border:0;border-radius:11px;background:var(--ink);color:#fff;font-size:13px;font-weight:900;cursor:pointer}
+.timer-main:hover,.timer-main:focus-visible{opacity:.9;outline:none}
+.timer-reset{height:38px;padding:0 14px;border:1px solid var(--line2);border-radius:11px;background:#fff;color:var(--ink2);font-size:12.5px;font-weight:800;cursor:pointer}
+.timer-reset:hover,.timer-reset:focus-visible{border-color:var(--ink);outline:none}
+.timer-done{margin-top:8px;font-size:12px;font-weight:900;color:var(--red)}
+.timer-done[hidden]{display:none}
