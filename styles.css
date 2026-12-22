@@ -1404,3 +1404,27 @@ svg{display:block}
 .cstamp-chip .bstamp-bar i{background:linear-gradient(90deg,#2F7D5B,#7CC49B)}
 .cstamp-chip.done{border-color:#B6DFC9;background:#F1FBF5;color:#1E6146}
 .cstamp-chip.done .bstamp-n{color:#2F7D5B}
+
+/* v43: 내 수집 통계 요약 모달 */
+.stats-card{max-width:560px}
+.stats-sub{margin:0 0 10px;font-size:10.5px;font-weight:800;color:var(--muted2)}
+.stats-empty{margin:0 0 10px;font-size:11.5px;line-height:1.55;color:var(--muted2)}
+.st-hero{background:#FAF8F3;border:1px solid var(--line);border-radius:12px;padding:10px 11px;margin-bottom:10px}
+.st-hero-bar{display:block;height:7px;border-radius:99px;background:#EEF0F3;overflow:hidden;margin-bottom:7px}
+.st-hero-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#E0492D,#F2A27A)}
+.st-hero-t{font-size:12.5px;font-weight:900}
+.st-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.t-tile .st-num{display:inline;font-size:14px;font-weight:900;color:var(--ink);line-height:1.2}
+.st-tile small{font-size:9.5px;font-weight:800;color:#8A9099}
+.st-tile .heats{display:inline-flex;vertical-align:-1px}
+.st-recent{margin:2px 0 10px}
+.st-recent-t{display:block;font-size:10.5px;font-weight:900;color:#8A9099;margin-bottom:5px}
+.st-recent-item{display:inline-block;margin:0 5px 5px 0;padding:5px 9px;border:1px solid var(--line);border-radius:99px;
+  background:#fff;font-size:10.5px;font-weight:800;color:var(--ink);cursor:pointer;max-width:100%}
+.st-recent-item small{font-size:9px;color:#8A9099;font-weight:700}
+.st-recent-item:hover{border-color:#E0492D}
+.st-share{width:100%;min-height:86px;border:1px solid var(--line);border-radius:11px;padding:9px 10px;font-size:10.5px;
+  line-height:1.5;color:#4B5563;background:#FAFAFB;resize:vertical;font-family:inherit;box-sizing:border-box}
+.st-row{display:flex;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
+.st-msg{font-size:10.5px;font-weight:800;color:#2F7D5B}
+@media (max-width:460px){.st-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

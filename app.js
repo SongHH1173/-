@@ -11274,6 +11274,289 @@ const RAMEN = [
       {u:"라면덕후", s:4, sp:4, t:{ko:"오래된 맛이지만 지금 먹어도 어색하지 않아요.",en:"A vintage taste that still holds up today."}},
       {u:"가성비헌터", s:3, sp:4, t:{ko:"236엔이면 가성비가 좋은 편이에요.",en:"Good value at ¥236."}}]
   },
+  {
+    id:"baekje-myeolchi-rice-noodle", name:{ko:"백제 멸치맛 쌀국수",en:"Baekje Myeolchi Rice Noodle"}, brand:{ko:"백제",en:"Baekje"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/baekje-myeolchi-rice-noodle.jpg",
+    posterFrom:"롯데마트 제타 제품컷",
+    tone:"#3B7F8C",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":1590},
+    desc:{ko:"백제가 내놓은 멸치맛 컵 쌀국수. 국산 멸치분말 3.8%와 멸치로 우려낸 깔끔하고 구수한 국물에, 튀기지 않은 쌀국수면을 사용했다. 92g 320kcal·나트륨 1,870mg. 롯데마트 제타 1,590원, 온라인 최저 920원.",
+          en:"A cup rice noodle in anchovy flavour from Baekje. A clean, savoury anchovy broth made with 3.8% Korean anchovy powder and non-fried rice noodles. 92 g, 320 kcal, 1,870 mg sodium. ₩1,590 at Lotte Mart Zetta, from ₩920 online.",
+          zh:"百济的鳀鱼味杯装米线。用3.8%韩国产鳀鱼粉熬出的清爽鲜美汤底，搭配非油炸米线面条。92g、320kcal、钠1,870mg。乐天玛特Zetta 1,590韩元，网购最低920韩元。",
+          ja:"百済の煮干し味カップ米麺。国産煮干しパウダー3.8%と煮干しでだしを取ったすっきりした旨みのスープに、揚げていない米麺を使用。92g・320kcal・ナトリウム1,870mg。ロッテマートZetta 1,590ウォン、オンライン最安920ウォン。",
+          th:"บะหมี่ข้าวถ้วยรสปลาเล็กปลาน้อยของแพ็กเจ น้ำซุปกลมกล่อมจากผงปลาเล็กปลาน้อยเกาหลี 3.8% และเส้นข้าวไม่ทอด 92 กรัม 320 กิโลแคลอรี โซเดียม 1,870 มก. โลตมาร์ทเซตตา 1,590 วอน ออนไลน์ต่ำสุด 920 วอน",
+          vi:"Mì gạo cốc vị cá cơm của Baekje. Nước dùng thanh đậm từ 3,8% bột cá cơm Hàn Quốc và sợi mì gạo không chiên. 92 g, 320 kcal, natri 1.870 mg. 1.590 won tại Lotte Mart Zetta, giá online thấp nhất 920 won.",
+          es:"Fideos de arroz en vaso sabor anchoa de Baekje. Caldo limpio y sabroso con un 3,8 % de polvo de anchoa coreana y fideos de arroz no fritos. 92 g, 320 kcal, 1.870 mg de sodio. 1.590 wones en Lotte Mart Zetta, desde 920 wones en línea."},
+    points:{
+      ko:["국산 멸치분말 3.8% 멸치 국물", "튀기지 않은 쌀국수면", "92g 320kcal·나트륨 1,870mg, 롯데마트 1,590원"],
+      en:["Anchovy broth with 3.8% Korean anchovy powder", "Non-fried rice noodles", "92 g, 320 kcal, 1,870 mg sodium; ₩1,590 at Lotte Mart"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"멸치 국물이 깔끔하고 구수해요. 부담 없이 마시기 좋아요.",en:"Clean, savoury anchovy broth — easy to finish."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"튀기지 않은 쌀국수면이라 쫄깃하고 속이 편해요.",en:"Non-fried rice noodles are chewy and gentle on the stomach."}},
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"1,000원 안팎이면 부담 없는 한 끼예요.",en:"Around ₩1,000 makes it an easy meal."}}]
+  },
+  {
+    id:"baekje-pagomtang-rice-noodle", name:{ko:"백제 파곰탕면 쌀국수",en:"Baekje Pagomtang Rice Noodle"}, brand:{ko:"백제",en:"Baekje"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/baekje-pagomtang-rice-noodle.jpg",
+    posterFrom:"롯데마트 제타 제품컷",
+    tone:"#5C6B73",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":1590},
+    desc:{ko:"백제의 사골 쌀국수 '파곰탕면'. 사골 육수 베이스의 진한 국물에 쌀국수면을 담았고, 지방 0g·당류 3g으로 가볍게 즐길 수 있다. 93.5g 335kcal·나트륨 1,600mg. 롯데마트 제타 1,590원, 온라인 최저 1,060원.",
+          en:"Baekje's bone-broth rice noodle, 'Pagomtang-myeon'. Rice noodles in a rich beef-bone broth with 0 g fat and 3 g sugars. 93.5 g, 335 kcal, 1,600 mg sodium. ₩1,590 at Lotte Mart Zetta, from ₩1,060 online.",
+          zh:"百济的牛骨米线“帕骨汤面”。牛骨汤底浓郁，配米线面条，脂肪0g、糖类3g。93.5g、335kcal、钠1,600mg。乐天玛特Zetta 1,590韩元，网购最低1,060韩元。",
+          ja:"百済の牛骨スープ米麺「パゴムタンミョン」。コクのある牛骨スープに米麺を合わせ、脂質0g・糖類3gで軽やか。93.5g・335kcal・ナトリウム1,600mg。ロッテマートZetta 1,590ウォン、オンライン最安1,060ウォン。",
+          th:"บะหมี่ข้าวน้ำซุปกระดูกวัว 'พากมทังเมียน' ของแพ็กเจ น้ำซุปกระดูกวัวเข้มข้น เส้นข้าว ไขมัน 0 กรัม น้ำตาล 3 กรัม 93.5 กรัม 335 กิโลแคลอรี โซเดียม 1,600 มก. โลตมาร์ทเซตตา 1,590 วอน ออนไลน์ต่ำสุด 1,060 วอน",
+          vi:"Mì gạo nước dùng xương 'Pagomtang-myeon' của Baekje. Sợi mì gạo trong nước dùng xương bò đậm đà, 0 g chất béo, 3 g đường. 93,5 g, 335 kcal, natri 1.600 mg. 1.590 won tại Lotte Mart Zetta, giá online thấp nhất 1.060 won.",
+          es:"Fideos de arroz en caldo de hueso 'Pagomtang-myeon' de Baekje. Fideos de arroz en un caldo intenso de hueso de res, con 0 g de grasa y 3 g de azúcares. 93,5 g, 335 kcal, 1.600 mg de sodio. 1.590 wones en Lotte Mart Zetta, desde 1.060 wones en línea."},
+    points:{
+      ko:["사골 육수 베이스 파곰탕면", "지방 0g·당류 3g", "93.5g 335kcal·나트륨 1,600mg, 롯데마트 1,590원"],
+      en:["Bone-broth pagomtang rice noodle", "0 g fat, 3 g sugars", "93.5 g, 335 kcal, 1,600 mg sodium; ₩1,590 at Lotte Mart"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"사골 국물이 진하고 뽀얗게 우러나요.",en:"Deep, milky beef-bone broth."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"쌀국수면이 부드럽고 국물을 잘 머금어요.",en:"Soft rice noodles soak up the broth well."}},
+      {u:"위가약한사람", s:4, sp:4, t:{ko:"기름이 없어 속이 편하고 아침에 먹기 좋아요.",en:"No oil — easy on the stomach in the morning."}}]
+  },
+  {
+    id:"samyang-buldak-bokkeumtang-bigcup", name:{ko:"불닭볶음탕면 큰컵",en:"Buldak Bokkeumtang Big Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-buldak-bokkeumtang-bigcup.jpg",
+    posterFrom:"삼양식품 공식 제품컷",
+    releasedAt:"2023-05",
+    tone:"#D7261E",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":1550},
+    desc:{ko:"불닭볶음탕면을 큰컵으로 담은 제품. 마늘 풍미로 더 매콤해진 진하고 화끈한 국물에 굵은 면을 넣었다. 120g 465kcal·나트륨 1,500mg. 롯데마트 1,550원·올리브영 1,800원.",
+          en:"Buldak Bokkeumtang in a big cup: thick noodles in a rich, fiery broth kicked up with garlic. 120 g, 465 kcal, 1,500 mg sodium. ₩1,550 at Lotte Mart, ₩1,800 at Olive Young.",
+          zh:"火鸡烩汤面大杯版。蒜香让汤头更加火辣浓郁，配粗面条。120g、465kcal、钠1,500mg。乐天玛特1,550韩元，Olive Young 1,800韩元。",
+          ja:"プルダックポックムタンミョンの大カップ。ニンニクの風味でさらに辛く濃厚なスープに太めの麺。120g・465kcal・ナトリウム1,500mg。ロッテマート1,550ウォン、オリーブヤング1,800ウォン。",
+          th:"บุลดักบกกウムทังเมียนถ้วยใหญ่ เส้นหนาในน้ำซุปเข้มข้นเผ็ดร้อนหอมกระเทียม 120 กรัม 465 กิโลแคลอรี โซเดียม 1,500 มก. โลตมาร์ท 1,550 วอน โอลีฟยัง 1,800 วอน",
+          vi:"Buldak Bokkeumtang bản cốc lớn: sợi mì dày trong nước dùng đậm đà cay nồng thêm hương tỏi. 120 g, 465 kcal, natri 1.500 mg. 1.550 won tại Lotte Mart, 1.800 won tại Olive Young.",
+          es:"Buldak Bokkeumtang en vaso grande: fideos gruesos en un caldo intenso y picante realzado con ajo. 120 g, 465 kcal, 1.500 mg de sodio. 1.550 wones en Lotte Mart, 1.800 wones en Olive Young."},
+    points:{
+      ko:["큰컵 불닭볶음탕면, 마늘 풍미로 더 매콤", "진하고 화끈한 국물 + 굵은 면", "120g 465kcal·나트륨 1,500mg, 1,550원"],
+      en:["Buldak Bokkeumtang in a big cup, hotter with garlic", "Rich, fiery broth with thick noodles", "120 g, 465 kcal, 1,500 mg sodium; ₩1,550"]},
+    reviews:[
+      {u:"매운맛헌터", s:5, sp:5, t:{ko:"국물이 화끈하고 마늘 향이 확 살아요.",en:"Fiery broth with a big garlic hit."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"큰컵이라 면이 넉넉하고 국물이 자박해요.",en:"Big cup with plenty of noodles and a rich broth."}},
+      {u:"국물성애자", s:4, sp:4, t:{ko:"밥 말아 먹으면 딱 좋아요.",en:"Perfect with a spoonful of rice."}}]
+  },
+  {
+    id:"nongshim-shin-black-bigbowl", name:{ko:"신라면 블랙 큰사발",en:"Shin Ramyun Black Big Bowl"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/nongshim-shin-black-bigbowl.jpg",
+    posterFrom:"농심몰 제품컷",
+    tone:"#7A1220",
+    taste:{heat:4, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":1680},
+    desc:{ko:"신라면 블랙을 큰사발에 담은 국물 컵라면. 2011년 출시. 사골 육수에 건고추와 건표고버섯을 더한 깊고 진한 국물이 특징이다. 101g 445kcal·나트륨 1,530mg. 이마트 에브리데이 1,680원·농심몰 1,870원·올리브영 1,900원.",
+          en:"Shin Ramyun Black in a big bowl, launched in 2011: a deep bone-broth soup with dried chili and shiitake. 101 g, 445 kcal, 1,530 mg sodium. ₩1,680 at Emart Everyday, ₩1,870 at Nongshim Mall, ₩1,900 at Olive Young.",
+          zh:"辛拉面黑版大碗，2011年上市。牛骨汤加入干辣椒和干香菇，汤头深沉浓郁。101g、445kcal、钠1,530mg。易买得Everyday 1,680韩元，农心商城1,870韩元，Olive Young 1,900韩元。",
+          ja:"辛ラーメンブラックの大どんぶり。2011年発売。牛骨スープに乾燥唐辛子と干し椎茸を加えた深く濃厚なスープ。101g・445kcal・ナトリウム1,530mg。イーマートエブリデイ1,680ウォン、農心モール1,870ウォン、オリーブヤング1,900ウォン。",
+          th:"ชินรามยอนแบล็คถ้วยใหญ่ ออกขายปี 2011 น้ำซุปกระดูกวัวเข้มข้นใส่พริกแห้งและเห็ดหอมแห้ง 101 กรัม 445 กิโลแคลอรี โซเดียม 1,530 มก. อีมาร์ทเอฟวรีเดย์ 1,680 วอน นงชิมมอล 1,870 วอน โอลีฟยัง 1,900 วอน",
+          vi:"Shin Ramyun Black bản tô lớn, ra mắt năm 2011: nước dùng xương bò đậm đà với ớt khô và nấm hương khô. 101 g, 445 kcal, natri 1.530 mg. 1.680 won tại Emart Everyday, 1.870 won tại Nongshim Mall, 1.900 won tại Olive Young.",
+          es:"Shin Ramyun Black en tazón grande, lanzado en 2011: caldo profundo de hueso con chili seco y shiitake seco. 101 g, 445 kcal, 1.530 mg de sodio. 1.680 wones en Emart Everyday, 1.870 wones en Nongshim Mall, 1.900 wones en Olive Young."},
+    points:{
+      ko:["신라면 블랙을 큰사발로 (2011년 출시)", "사골 육수 + 건고추·건표고버섯", "101g 445kcal·나트륨 1,530mg, 1,680원"],
+      en:["Shin Ramyun Black in a big bowl (since 2011)", "Bone broth with dried chili and shiitake", "101 g, 445 kcal, 1,530 mg sodium; ₩1,680"]},
+    reviews:[
+      {u:"국물성애자", s:5, sp:4, t:{ko:"국물이 진하고 매운맛이 부드럽게 이어져요.",en:"Deep broth with a smooth, lingering heat."}},
+      {u:"매운맛헌터", s:4, sp:4, t:{ko:"블랙 특유의 묵직함이 그대로예요.",en:"Keeps the signature weight of Shin Black."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"큰사발치고 가격이 좀 있지만 국물은 값어치 해요.",en:"A bit pricey for a bowl, but the broth is worth it."}}]
+  },
+  {
+    id:"samyang-ramyun-small-cup", name:{ko:"삼양라면 소컵",en:"Samyang Ramyun Small Cup"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-ramyun-small-cup.jpg",
+    posterFrom:"G마켓 제품컷(6입 박스)",
+    tone:"#E2552B",
+    taste:{heat:3, salt:4, savor:4, nutty:3, sweet:2, body:3, noodle:3, arom:2},
+    price:{"bag":null, "cup":780},
+    desc:{ko:"삼양라면을 65g 소컵에 담은 기본 컵라면. 구수한 햄 향이 도는 국물과 쫄깃한 면발이 그대로다. 65g 295kcal·나트륨 1,160mg. 온라인 최저 780원, 6입 4,590원.",
+          en:"Classic Samyang Ramyun in a 65 g small cup: its savoury ham-tinged broth and springy noodles. 65 g, 295 kcal, 1,160 mg sodium. From ₩780 online; six cups ₩4,590.",
+          zh:"三养拉面65g小杯装的基本款杯面。保留带火腿香气的鲜香汤底和筋道面条。65g、295kcal、钠1,160mg。网购最低780韩元，6杯4,590韩元。",
+          ja:"サムヤンラーメンの65g小カップ。ハムのような香ばしいスープとコシのある麺はそのまま。65g・295kcal・ナトリウム1,160mg。オンライン最安780ウォン、6個入り4,590ウォン。",
+          th:"ซัมยังรามยอนถ้วยเล็ก 65 กรัม รสชาติดั้งเดิม น้ำซุปหอมคล้ายแฮมและเส้นหนึบ 65 กรัม 295 กิโลแคลอรี โซเดียม 1,160 มก. ออนไลน์ต่ำสุด 780 วอน 6 ถ้วย 4,590 วอน",
+          vi:"Samyang Ramyun cỡ cốc nhỏ 65 g: nước dùng thơm mùi giăm bông đặc trưng và sợi mì dai. 65 g, 295 kcal, natri 1.160 mg. Từ 780 won trên mạng; 6 cốc 4.590 won.",
+          es:"Samyang Ramyun clásico en vaso pequeño de 65 g: caldo sabroso con toque de jamón y fideos tiernos. 65 g, 295 kcal, 1.160 mg de sodio. Desde 780 wones en línea; seis vasos 4.590 wones."},
+    points:{
+      ko:["삼양라면을 65g 소컵으로", "구수한 햄 향 국물 + 쫄깃한 면", "65g 295kcal·나트륨 1,160mg, 온라인 780원"],
+      en:["Samyang Ramyun in a 65 g small cup", "Savoury ham-tinged broth with springy noodles", "65 g, 295 kcal, 1,160 mg sodium; from ₩780"]},
+    reviews:[
+      {u:"라면덕후", s:4, sp:4, t:{ko:"간식으로 딱 좋은 사이즈예요.",en:"Just the right size for a snack."}},
+      {u:"국물성애자", s:4, sp:4, t:{ko:"그 옛날 삼양라면 국물이 그대로예요.",en:"That old-school Samyang broth is all there."}},
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"6입 4,590원이면 사 두기 좋아요.",en:"Six for ₩4,590 is a good stock-up price."}}]
+  },
+  {
+    id:"ottogi-yeol-bigcup", name:{ko:"오뚜기 열라면 큰컵",en:"Ottogi Yeol Ramyun Big Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/ottogi-yeol-bigcup.jpg",
+    posterFrom:"롯데마트 제타 제품컷",
+    tone:"#E03C1F",
+    taste:{heat:5, salt:4, savor:4, nutty:2, sweet:1, body:4, noodle:3, arom:3},
+    price:{"bag":null, "cup":1300},
+    desc:{ko:"열나게 매운 국물로 유명한 열라면을 105g 큰컵에 담았다. 매운 고추맛 국물에 굵은 면과 건더기가 들어간다. 105g 460kcal·나트륨 1,520mg. 롯데마트 1,300원·이마트 에브리데이 1,300원, 온라인 최저 1,010원.",
+          en:"The famously hot Yeol Ramyun in a 105 g big cup: a fiery chili broth with thick noodles and garnish. 105 g, 460 kcal, 1,520 mg sodium. ₩1,300 at Lotte Mart and Emart Everyday, from ₩1,010 online.",
+          zh:"以火辣汤头闻名的热拉面105g大杯版。辣椒汤底配粗面条和配料。105g、460kcal、钠1,520mg。乐天玛特和易买得Everyday 1,300韩元，网购最低1,010韩元。",
+          ja:"激辛スープで有名なヨルラーメンの105g大カップ。唐辛子の効いたスープに太めの麺と具。105g・460kcal・ナトリウム1,520mg。ロッテマート・イーマートエブリデイ1,300ウォン、オンライン最安1,010ウォン。",
+          th:"ยอลรามยอนถ้วยใหญ่ 105 กรัม รสชาติเผ็ดร้อนจัด น้ำซุปพริกกับเส้นหนาและเครื่อง 105 กรัม 460 กิโลแคลอรี โซเดียม 1,520 มก. โลตมาร์ทและอีมาร์ทเอฟวรีเดย์ 1,300 วอน ออนไลน์ต่ำสุด 1,010 วอน",
+          vi:"Yeol Ramyun nổi tiếng cay nồng, bản cốc lớn 105 g: nước dùng ớt cay với sợi mì dày và topping. 105 g, 460 kcal, natri 1.520 mg. 1.300 won tại Lotte Mart và Emart Everyday, giá online thấp nhất 1.010 won.",
+          es:"El famoso Yeol Ramyun picante en vaso grande de 105 g: caldo de chile con fideos gruesos y guarnición. 105 g, 460 kcal, 1.520 mg de sodio. 1.300 wones en Lotte Mart y Emart Everyday, desde 1.010 wones en línea."},
+    points:{
+      ko:["열라면을 105g 큰컵으로", "매운 고추맛 국물 + 굵은 면", "105g 460kcal·나트륨 1,520mg, 1,300원"],
+      en:["Yeol Ramyun in a 105 g big cup", "Fiery chili broth with thick noodles", "105 g, 460 kcal, 1,520 mg sodium; ₩1,300"]},
+    reviews:[
+      {u:"매운맛헌터", s:5, sp:5, t:{ko:"매운맛이 제대로 올라와요. 국물이 끝까지 얼큰해요.",en:"Proper heat that stays sharp to the last sip."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"큰컵이라 면이 넉넉해서 좋아요.",en:"A big cup with a generous amount of noodles."}},
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"1,300원이면 가성비가 좋아요.",en:"Good value at ₩1,300."}}]
+  },
+  {
+    id:"sanyo-kuzefuku-wafu-curry-udon", name:{ko:"사포로이치방 구제후쿠상점 감수 와풍 카레우동",en:"Sapporo Ichiban Kuzefuku Wafu Curry Udon"}, brand:{ko:"산요식품",en:"Sanyo Foods"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/sanyo-kuzefuku-wafu-curry-udon.jpg",
+    posterFrom:"산요식품 공식 제품컷",
+    releasedAt:"2026-12-14",
+    tone:"#D9A21B",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":248},
+    desc:{ko:"산요식품이 구제후쿠상점의 '매일 다시' 분말을 베이스로 만든 와풍 카레우동. 가고시마산 흑돼지 엑기스의 감칠맛과 카레 스파이스가 어울리고, 매운 돼지고기와 파가 들어간다. 64g(면 50g) 281kcal·나트륨 1,651mg(식염상당량 4.2g×393 환산). 248엔(세전).",
+          en:"Sanyo Foods' Japanese-style curry udon built on Kuzefuku Shoten's 'Mainichi Dashi' powder. Kagoshima black pork extract meets curry spices, with seasoned pork and scallion. 64 g (50 g noodles), 281 kcal, 1,651 mg sodium (4.2 g salt equivalent × 393). ¥248 before tax.",
+          zh:"三洋食品以久世福商店“每日高汤”粉末为底的和风咖喱乌冬。鹿儿岛黑猪提取物的鲜味与咖喱香料融合，配调味猪肉和葱。64g（面50g）、281kcal、钠1,651mg（食盐相当量4.2g×393换算）。248日元（税前）。",
+          ja:"サンヨー食品が久世福商店「毎日だし」粉末をベースに仕上げた和風カレーうどん。鹿児島県産黒豚エキスの旨みとカレースパイスが合わさり、味付豚肉とねぎ入り。64g（めん50g）・281kcal・ナトリウム1,651mg（食塩相当量4.2g×393換算）。248円（税別）。",
+          th:"อุด้งแกงกะหรี่สไตล์ญี่ปุ่นของซันโยฟู้ดส์ ใช้ผง 'ไมนิจิ ดาชิ' ของคุเซฟุกุ น้ำซุปหมูดำคาโกชิมะผสมเครื่องแกงกะหรี่ ใส่หมูปรุงรสและต้นหอม 64 กรัม (เส้น 50 กรัม) 281 กิโลแคลอรี โซเดียม 1,651 มก. (เกลือ 4.2 กรัม × 393) 248 เยน (ก่อนภาษี)",
+          vi:"Udon cà ri kiểu Nhật của Sanyo Foods, dùng bột 'Mainichi Dashi' của Kuzefuku Shoten. Nước cốt heo đen Kagoshima hòa với gia vị cà ri, kèm thịt heo nêm và hành lá. 64 g (50 g mì), 281 kcal, natri 1.651 mg (muối 4,2 g × 393). 248 yên (chưa thuế).",
+          es:"Udon al curry estilo japonés de Sanyo Foods, con el polvo 'Mainichi Dashi' de Kuzefuku Shoten. Extracto de cerdo negro de Kagoshima y especias de curry, con cerdo sazonado y cebolleta. 64 g (50 g de fideos), 281 kcal, 1.651 mg de sodio (4,2 g de sal × 393). 248 yenes antes de impuestos."},
+    points:{
+      ko:["구제후쿠상점 '매일 다시' 베이스 와풍 카레우동", "가고시마산 흑돼지 엑기스 + 카레 스파이스", "64g 281kcal·나트륨 1,651mg, 248엔"],
+      en:["Wafu curry udon on Kuzefuku 'Mainichi Dashi'", "Kagoshima black pork extract with curry spices", "64 g, 281 kcal, 1,651 mg sodium; ¥248"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"카레 국물이 진하고 우동면이 국물을 잘 머금어요.",en:"Rich curry soup that the udon soaks up well."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"매운 돼지고기 건더기가 잘 어울려요.",en:"The seasoned pork topping works nicely."}},
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"248엔이면 가성비가 좋아요.",en:"Good value at ¥248."}}]
+  },
+  {
+    id:"acecook-fm-peperon-tamago-mazesoba", name:{ko:"에이스콕 패밀리마트 페페론타마고 마제소바",en:"Acecook FamilyMart Peperon Tamago Mazesoba"}, brand:{ko:"에이스콕",en:"Acecook"},
+    cat:"stir", formats:["cup"], country:"JP",
+    posterUrl:"images/acecook-fm-peperon-tamago-mazesoba.jpg",
+    posterFrom:"패밀리마트 공식 제품컷",
+    releasedAt:"2026-12-15",
+    tone:"#F2C230",
+    taste:{heat:3, salt:4, savor:4, nutty:3, sweet:1, body:4, noodle:5, arom:4},
+    price:{"bag":null, "cup":278},
+    desc:{ko:"패밀리마트·수량 한정으로 나온 에이스콕의 사각 용기 비빔면. 마늘의 감칠맛에 부드러운 계란을 더하고, 고추의 매운맛을 포인트로 삼았다. 면은 삶아 물을 버린 뒤 4분 조리한다. 98g(면 85g) 443kcal·나트륨 1,415mg(식염상당량 3.6g×393 환산). 278엔(세후, 세전 258엔).",
+          en:"An Acecook square-tub mixed noodle, FamilyMart-only and limited. Garlic savour with a soft egg and a touch of chili heat. Boil, drain, and mix (4 minutes). 98 g (85 g noodles), 443 kcal, 1,415 mg sodium (3.6 g salt equivalent × 393). ¥278 including tax (¥258 before tax).",
+          zh:"Acecook在FamilyMart限定、数量发售的方盒拌面。蒜香加上嫩滑鸡蛋，以辣椒微辣点缀。泡4分钟倒掉水后拌匀。98g（面85g）、443kcal、钠1,415mg（食盐相当量3.6g×393换算）。含税278日元（税前258日元）。",
+          ja:"ファミリーマート限定・数量限定のエースコック四角容器の汁なし混ぜそば。にんにくの旨みにふわっとした卵、唐辛子の辛みをアクセントに。熱湯4分で湯切りして混ぜる。98g（めん85g）・443kcal・ナトリウム1,415mg（食塩相当量3.6g×393換算）。税込278円（税別258円）。",
+          th:"มาม่าผสมแห้งถ้วยสี่เหลี่ยมของเอซึคุก ขายเฉพาะแฟมิลี่มาร์ทและจำนวนจำกัด รสมันกระเทียมกับไข่นุ่ม เผ็ดเล็กน้อยจากพริก แช่น้ำร้อน 4 นาที เทน้ำทิ้งแล้วคลุก 98 กรัม (เส้น 85 กรัม) 443 กิโลแคลอรี โซเดียม 1,415 มก. (เกลือ 3.6 กรัม × 393) 278 เยนรวมภาษี (258 เยนก่อนภาษี)",
+          vi:"Mì trộn khô hộp vuông của Acecook, độc quyền FamilyMart và số lượng giới hạn. Vị tỏi thơm với trứng mềm và chút cay từ ớt. Chần 4 phút, đổ nước rồi trộn. 98 g (85 g mì), 443 kcal, natri 1.415 mg (muối 3,6 g × 393). 278 yên đã gồm thuế (258 yên chưa thuế).",
+          es:"Fideos mezclados sin caldo en envase cuadrado de Acecook, exclusivos de FamilyMart y por tiempo limitado. Sabor a ajo con huevo tierno y un toque de chile. Se deja 4 minutos, se escurre y se mezcla. 98 g (85 g de fideos), 443 kcal, 1.415 mg de sodio (3,6 g de sal × 393). 278 yenes con impuestos (258 yenes sin impuestos)."},
+    points:{
+      ko:["패밀리마트 한정·수량 한정, 2026-12-15 발매", "마늘 + 부드러운 계란 + 고추", "98g 443kcal·나트륨 1,415mg, 278엔"],
+      en:["FamilyMart-only and limited, released 15 Dec 2026", "Garlic with soft egg and chili", "98 g, 443 kcal, 1,415 mg sodium; ¥278"]},
+    reviews:[
+      {u:"매운맛헌터", s:4, sp:4, t:{ko:"마늘 향이 진하고 은은하게 매워요.",en:"Big garlic aroma with a gentle heat."}},
+      {u:"라면덕후", s:5, sp:4, t:{ko:"면이 굵고 쫄깃해서 비벼 먹는 맛이 좋아요.",en:"Thick, chewy noodles mix beautifully."}},
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"278엔이면 양과 맛 모두 만족해요.",en:"Satisfying portion and taste for ¥278."}}]
+  },
+  {
+    id:"acecook-fm-tantan-mazesoba", name:{ko:"에이스콕 패밀리마트 탄탄멘 마제소바",en:"Acecook FamilyMart Tantan Mazesoba"}, brand:{ko:"에이스콕",en:"Acecook"},
+    cat:"stir", formats:["cup"], country:"JP",
+    posterUrl:"images/acecook-fm-tantan-mazesoba.jpg",
+    posterFrom:"패밀리마트 공식 제품컷",
+    releasedAt:"2026-12-15",
+    tone:"#C8452A",
+    taste:{heat:4, salt:4, savor:4, nutty:4, sweet:1, body:4, noodle:5, arom:4},
+    price:{"bag":null, "cup":278},
+    desc:{ko:"패밀리마트·수량 한정으로 나온 에이스콕의 탄탄면 비빔면. 고소한 참깨의 진한 맛에 화자오 향을 더했고, 고기소보로·파·고추가 들어간다. 102g(면 85g) 424kcal·나트륨 1,808mg(식염상당량 4.6g×393 환산). 278엔(세후, 세전 258엔).",
+          en:"Acecook's tantanmen mixed noodles, FamilyMart-only and limited. Deep sesame richness with Sichuan pepper aroma, minced meat, scallion and chili. 102 g (85 g noodles), 424 kcal, 1,808 mg sodium (4.6 g salt equivalent × 393). ¥278 including tax (¥258 before tax).",
+          zh:"Acecook在FamilyMart限定、数量发售的担担面拌面。浓郁芝麻香配花椒风味，含肉末、葱和辣椒。102g（面85g）、424kcal、钠1,808mg（食盐相当量4.6g×393换算）。含税278日元（税前258日元）。",
+          ja:"ファミリーマート限定・数量限定のエースコック担々麺混ぜそば。練りごまの濃厚なコクに花椒の香り、肉そぼろ・ねぎ・唐辛子入り。102g（めん85g）・424kcal・ナトリウム1,808mg（食塩相当量4.6g×393換算）。税込278円（税別258円）。",
+          th:"มาม่าผสมแห้งตันตันเมนของเอซึคุก ขายเฉพาะแฟมิลี่มาร์ทและจำนวนจำกัด งาคั่วเข้มข้นหอมพริกเสฉวน ใส่เนื้อสับ ต้นหอม พริก 102 กรัม (เส้น 85 กรัม) 424 กิโลแคลอรี โซเดียม 1,808 มก. (เกลือ 4.6 กรัม × 393) 278 เยนรวมภาษี (258 เยนก่อนภาษี)",
+          vi:"Mì trộn khô vị đan đan của Acecook, độc quyền FamilyMart và số lượng giới hạn. Vị mè đậm đà với hương hạt tiêu Tứ Xuyên, thịt băm, hành lá và ớt. 102 g (85 g mì), 424 kcal, natri 1.808 mg (muối 4,6 g × 393). 278 yên đã gồm thuế (258 yên chưa thuế).",
+          es:"Fideos mezclados estilo tantanmen de Acecook, exclusivos de FamilyMart y por tiempo limitado. Intensa untuosidad de sésamo con aroma de pimienta de Sichuan, carne picada, cebolleta y chile. 102 g (85 g de fideos), 424 kcal, 1.808 mg de sodio (4,6 g de sal × 393). 278 yenes con impuestos (258 yenes sin impuestos)."},
+    points:{
+      ko:["패밀리마트 한정·수량 한정, 2026-12-15 발매", "참깨 진한 맛 + 화자오 향", "102g 424kcal·나트륨 1,808mg, 278엔"],
+      en:["FamilyMart-only and limited, released 15 Dec 2026", "Deep sesame with Sichuan pepper aroma", "102 g, 424 kcal, 1,808 mg sodium; ¥278"]},
+    reviews:[
+      {u:"매운맛헌터", s:4, sp:5, t:{ko:"화자오 향이 톡 쏘고 고기소보로가 씹혀요.",en:"A sharp Sichuan pepper tingle with real minced meat."}},
+      {u:"라면덕후", s:5, sp:4, t:{ko:"참깨 소스가 진해서 면에 잘 붙어요.",en:"Rich sesame sauce clings to the noodles."}},
+      {u:"국물성애자", s:4, sp:3, t:{ko:"국물이 없어 국물러는 조금 아쉬워요.",en:"No broth, so soup lovers may miss it."}}]
+  },
+  {
+    id:"seven-onion-gratin-noodle", name:{ko:"세븐일레븐 7프리미엄 오니온그라탕맛 누들",en:"7-Eleven 7 Premium Onion Gratin Noodle"}, brand:{ko:"세븐일레븐",en:"7-Eleven"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/seven-onion-gratin-noodle.jpg",
+    posterFrom:"세븐일레븐 공식 제품컷",
+    releasedAt:"2026-12-15",
+    tone:"#B9852E",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:3, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":181},
+    desc:{ko:"세븐일레븐 기획 상품(에이스콕 제조)으로 겨울 양파그라탕 수프를 컵면으로 풀어낸 제품. 잘 볶은 양파의 단맛이 스프의 중심이고, 별첨 후리카케를 넣으면 치즈 향이 더해진다. 면 55g, 63g 288kcal·나트륨 1,651mg(식염상당량 4.2g×393 환산). 181엔(세후). 끓는 물 280ml·3분.",
+          en:"A 7-Eleven (made by Acecook) winter cup noodle that turns onion-gratin soup into ramen. Slowly cooked onion sweetness leads, and a separate sprinkle adds cheese aroma. 55 g noodles, 63 g, 288 kcal, 1,651 mg sodium (4.2 g salt equivalent × 393). ¥181 including tax. 280 ml boiling water, 3 minutes.",
+          zh:"7-Eleven企划（Acecook制造）的冬季杯面，把洋葱焗汤做成面。慢炒洋葱的甜味为主，附赠撒料增添芝士香。面55g、63g、288kcal、钠1,651mg（食盐相当量4.2g×393换算）。含税181日元。沸水280ml、3分钟。",
+          ja:"セブン-イレブン企画（エースコック製造）の冬のカップ麺。玉ねぎグラタンスープを麺にした一品。しっかり炒めた玉ねぎの甘みがスープの主役で、別添ふりかけでチーズの風味が加わる。めん55g、63g・288kcal・ナトリウム1,651mg（食塩相当量4.2g×393換算）。税込181円。熱湯280ml・3分。",
+          th:"คัพบะหมี่ฤดูหนาวของเซเว่นอีเลฟเว่น (ผลิตโดยเอซึคุก) ที่ยกซุปออนియองกราแตงมาทำเป็นบะหมี่ ความหวานของหอมใหญ่ผัดเป็นตัวเอก ใส่ผงโรยชีสเพิ่ม 63 กรัม (เส้น 55 กรัม) 288 กิโลแคลอรี โซเดียม 1,651 มก. (เกลือ 4.2 กรัม × 393) 181 เยนรวมภาษี น้ำเดือด 280 มล. 3 นาที",
+          vi:"Cốc mì mùa đông của 7-Eleven (Acecook sản xuất), đưa súp hành tây gratin lên mì. Vị ngọt hành tây chậm chín dẫn đầu, gói rắc kèm tạo mùi phô mai. 63 g (55 g mì), 288 kcal, natri 1.651 mg (muối 4,2 g × 393). 181 yên đã gồm thuế. 280 ml nước sôi, 3 phút.",
+          es:"Vaso de fideos invernal de 7-Eleven (fabricado por Acecook) que lleva la sopa de cebolla gratinada a los fideos. Domina la dulzura de la cebolla bien cocinada y el sobre aparte aporta aroma a queso. 63 g (55 g de fideos), 288 kcal, 1.651 mg de sodio (4,2 g de sal × 393). 181 yenes con impuestos. 280 ml de agua hirviendo, 3 minutos."},
+    points:{
+      ko:["세븐일레븐 기획(에이스콕 제조), 2026-12-15 발매", "볶은 양파 단맛 스프 + 치즈 후리카케", "63g 288kcal·나트륨 1,651mg, 181엔"],
+      en:["7-Eleven exclusive (made by Acecook), 15 Dec 2026", "Cooked onion soup with cheese sprinkle", "63 g, 288 kcal, 1,651 mg sodium; ¥181"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"양파 단맛이 진하고 치즈 향이 고소해요.",en:"Sweet cooked onion with a savoury cheese finish."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"면이 적당히 넓고 국물을 잘 머금어요.",en:"Medium-wide noodles soak up the soup well."}},
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"181엔이면 가볍게 즐기기 딱 좋아요.",en:"An easy treat at ¥181."}}]
+  },
+  {
+    id:"myojo-shinasobaya-kake-shoyu-ramen", name:{ko:"명성 지나소바야 감수 카케쇼유 라멘",en:"Myojo Shinasobaya Kake Shoyu Ramen"}, brand:{ko:"명성",en:"Myojo"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/myojo-shinasobaya-kake-shoyu-ramen.jpg",
+    posterFrom:"패밀리마트 공식 제품컷",
+    releasedAt:"2026-12-15",
+    tone:"#3E3A36",
+    taste:{heat:1, salt:5, savor:4, nutty:2, sweet:1, body:3, noodle:5, arom:3},
+    price:{"bag":null, "cup":288},
+    desc:{ko:"라멘의 귀재 사노 미노루가 세운 '지나소바야' 감수의 카케(맑은) 간장 라멘. 1년 만에 패밀리마트에 다시 나왔고, 논프라이(비유탕) 중세면을 쓴다. 간장의 깔끔한 맛에 별첨 얇은 파를 후첨해 향을 더한다. 106g(면 70g) 405kcal·나트륨 2,515mg(식염상당량 6.4g×393 환산). 288엔(세후, 세전 267엔). 끓는 물 420ml·5분.",
+          en:"A clear 'kake' soy ramen supervised by Shinasobaya, the shop founded by ramen legend Minoru Sano. Back at FamilyMart after a year, with non-fried medium-thin noodles. A clean soy broth finished with thin scallion added at the end. 106 g (70 g noodles), 405 kcal, 2,515 mg sodium (6.4 g salt equivalent × 393). ¥288 including tax (¥267 before tax). 420 ml boiling water, 5 minutes.",
+          zh:"由拉面名匠佐野实创立的“支那そばや”监制的清汤酱油拉面。隔一年再次在FamilyMart上市，采用非油炸中细面，后加细葱提香，酱油汤头清爽。106g（面70g）、405kcal、钠2,515mg（食盐相当量6.4g×393换算）。含税288日元（税前267日元）。沸水420ml、5分钟。",
+          ja:"ラーメンの鬼・佐野実氏創業「支那そばや」監修のかけ醤油らぁ麺。1年ぶりにファミリーマートに登場、ノンフライの中細麺。キレのある醤油スープに、あとのせの千切りねぎで香りをプラス。106g（めん70g）・405kcal・ナトリウム2,515mg（食塩相当量6.4g×393換算）。税込288円（税別267円）。熱湯420ml・5分。",
+          th:"ราเมงโชยุซุปใส (คาเกะ) ที่กำกับโดยชินะโซบะยะ ร้านของตำนานราเมง ซาโนะ มิโนรุ กลับมาที่แฟมิลี่มาร์ทอีกครั้งในรอบปี ใช้เส้นไม่ทอดขนาดกลางค่อนเล็ก น้ำซุปโชยุกลมกล่อม โรยต้นหอมซอยภายหลัง 106 กรัม (เส้น 70 กรัม) 405 กิโลแคลอรี โซเดียม 2,515 มก. (เกลือ 6.4 กรัม × 393) 288 เยนรวมภาษี (267 เยนก่อนภาษี) น้ำเดือด 420 มล. 5 นาที",
+          vi:"Ramen nước dùng xì dầu trong (kake) do Shinasobaya — quán của huyền thoại ramen Sano Minoru — giám sát. Trở lại FamilyMart sau một năm, dùng mì không chiên cỡ vừa nhỏ. Nước dùng xì dầu thanh, rắc hành lá thái sợi sau cùng. 106 g (70 g mì), 405 kcal, natri 2.515 mg (muối 6,4 g × 393). 288 yên đã gồm thuế (267 yên chưa thuế). 420 ml nước sôi, 5 phút.",
+          es:"Ramen de salsa de soja claro ('kake') supervisado por Shinasobaya, la tienda fundada por la leyenda del ramen Minoru Sano. Vuelve a FamilyMart tras un año, con fideos no fritos de grosor medio-fino. Caldo limpio de soja terminado con cebolleta fina añadida al final. 106 g (70 g de fideos), 405 kcal, 2.515 mg de sodio (6,4 g de sal × 393). 288 yenes con impuestos (267 yenes sin impuestos). 420 ml de agua hirviendo, 5 minutos."},
+    points:{
+      ko:["지나소바야 감수 카케쇼유, 2026-12-15 재출시", "논프라이 중세면 + 후첨 얇은 파", "106g 405kcal·나트륨 2,515mg, 288엔"],
+      en:["Shinasobaya-supervised kake shoyu, back 15 Dec 2026", "Non-fried medium-thin noodles, scallion at the end", "106 g, 405 kcal, 2,515 mg sodium; ¥288"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"간장 국물이 맑고 깔끔해요. 파를 넣으면 향이 확 살아요.",en:"Clear, sharp soy broth — the scallion lifts the aroma."}},
+      {u:"라면덕후", s:5, sp:4, t:{ko:"논프라이 면이라 식감이 확실히 달라요.",en:"The non-fried noodles really stand out."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"288엔이면 조금 비싸지만 면 품질은 좋아요.",en:"A bit steep at ¥288, but the noodles are worth it."}}]
+  },
+  {
+    id:"myojo-charumera-shoten-taidashi-shoyu", name:{ko:"명성 차루메라컵 쇼텐 도미다시 쇼유라멘",en:"Myojo Charumera Cup Shoten Taidashi Shoyu Ramen"}, brand:{ko:"명성",en:"Myojo"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/myojo-charumera-shoten-taidashi-shoyu.jpg",
+    posterFrom:"명성식품 공식 제품컷",
+    releasedAt:"2026-11-30",
+    tone:"#C23B2E",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:2, arom:4},
+    price:{"bag":null, "cup":252},
+    desc:{ko:"차루메라와 쇼텐이 함께 60주년을 맞아 내놓은 기념 콜라보 컵라면. '경사스럽다(めでたい)'는 뜻에 걸맞게 도미 육수의 풍부한 향과 감칠맛을 살린 간장 라멘이다. 65g(면 55g) 291kcal·나트륨 1,493mg(식염상당량 3.8g×393 환산). 252엔(세전). 끓는 물 270ml·3분.",
+          en:"A 60th-anniversary collaboration cup between Charumera and Shoten. A soy ramen rich with sea-bream dashi aroma and umami, fitting the 'medetai' (auspicious) pun. 65 g (55 g noodles), 291 kcal, 1,493 mg sodium (3.8 g salt equivalent × 393). ¥252 before tax. 270 ml boiling water, 3 minutes.",
+          zh:"Charumera与《笑点》共同迎来60周年推出的纪念联名杯面。借“めでたい”（可喜可贺）谐音，主打鲷鱼高汤的丰富香气与鲜味酱油拉面。65g（面55g）、291kcal、钠1,493mg（食盐相当量3.8g×393换算）。252日元（税前）。沸水270ml、3分钟。",
+          ja:"チャルメラ×笑点、ともに60周年を迎える記念コラボ。鯛だしのふくよかな香りと旨みが広がる、めでたい醤油ラーメン。65g（めん55g）・291kcal・ナトリウム1,493mg（食塩相当量3.8g×393換算）。252円（税別）。熱湯270ml・3分。",
+          th:"คัพบะหมี่คอลแลบครบรอบ 60 ปีของชารุเมระและโชเท็น ราเมงโชยุหอมน้ำซุปปลาทรายแดงเข้มข้น สื่อความหมายมงคล 65 กรัม (เส้น 55 กรัม) 291 กิโลแคลอรี โซเดียม 1,493 มก. (เกลือ 3.8 กรัม × 393) 252 เยน (ก่อนภาษี) น้ำเดือด 270 มล. 3 นาที",
+          vi:"Cốc mì hợp tác kỷ niệm 60 năm của Charumera và Shoten. Ramen xì dầu thơm đậm nước dùng cá tráp, hợp với ý 'medetai' (may mắn). 65 g (55 g mì), 291 kcal, natri 1.493 mg (muối 3,8 g × 393). 252 yên (chưa thuế). 270 ml nước sôi, 3 phút.",
+          es:"Vaso de fideos de la colaboración por el 60.º aniversario de Charumera y Shoten. Un ramen de soja con abundante aroma y umami de caldo de dorada, a tono con el juego de palabras 'medetai' (auspicioso). 65 g (55 g de fideos), 291 kcal, 1.493 mg de sodio (3,8 g de sal × 393). 252 yenes antes de impuestos. 270 ml de agua hirviendo, 3 minutos."},
+    points:{
+      ko:["차루메라×쇼텐 60주년 기념 콜라보, 2026-11-30 발매", "도미 육수 향·감칠맛 간장 라멘", "65g 291kcal·나트륨 1,493mg, 252엔"],
+      en:["Charumera × Shoten 60th anniversary collab, 30 Nov 2026", "Sea-bream dashi soy ramen", "65 g, 291 kcal, 1,493 mg sodium; ¥252"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"도미 육수 향이 은은하고 국물이 깔끔해요.",en:"Subtle sea-bream aroma and a clean broth."}},
+      {u:"라면덕후", s:3, sp:3, t:{ko:"면이 적은 편이라 한 끼로는 살짝 아쉬워요.",en:"A smaller noodle portion, a bit light for a meal."}},
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"252엔이면 가성비가 좋아요.",en:"Good value at ¥252."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -11475,6 +11758,27 @@ const S = {
   cstampTitle:["국가별 도장깨기","Country stamps"],
   cstampSummary:["{done}/{total}개국 완주","{done}/{total} countries completed"],
   cstampHint:["먹어봤어요(✓)를 표시하면 나라별 도장이 쌓여요","Mark bowls as tried (✓) to fill each country's stamp"],
+  /* v43: 내 수집 통계 요약 */
+  statsBtn:["수집 통계","My stats"],
+  statsTitle:["내 수집 통계","My collection stats"],
+  statsSub:["먹어본 기록을 한눈에 정리했어요","A summary of what you've tried"],
+  statsEaten:["먹어본 라면","Ramen tried"],
+  statsFav:["찜한 라면","Saved"],
+  statsBrandDone:["완주한 제조사","Makers completed"],
+  statsCountryDone:["완주한 나라","Countries completed"],
+  statsTopCat:["가장 많이 먹은 분류","Top category"],
+  statsTopForm:["가장 많이 먹은 형태","Top format"],
+  statsAvgHeat:["먹어본 평균 맵기","Avg heat tried"],
+  statsAvgKcal:["먹어본 평균 열량","Avg kcal tried"],
+  statsRecent:["최근 본 라면","Recently viewed"],
+  statsNone:["아직 기록이 없어요","No records yet"],
+  statsNeed:["먹어봤어요(✓)를 표시하면 통계가 쌓여요","Mark bowls as tried (✓) to build your stats"],
+  statsCopy:["통계 텍스트 복사","Copy stats as text"],
+  statsCopied:["수집 통계를 복사했어요","Stats copied"],
+  statsCopyFail:["복사가 막혀 있어요 — 아래 요약을 직접 복사해 주세요","Copy blocked — select the summary below"],
+  statsShareHead:["🍜 내 라면 수집 통계","🍜 My Ramen Dex stats"],
+  statsBrandLine:["제조사 완주 {done}/{total}","Makers {done}/{total} completed"],
+  statsCountryLine:["국가 완주 {done}/{total}","Countries {done}/{total} completed"],
   /* v35: 내 기록 백업 (JSON 내보내기·가져오기) */
   backupBtn:["기록 백업","Backup"],
   bkTitle:["내 기록 백업","Back up my records"],
@@ -11606,7 +11910,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v42","Ramen Dex · v42"],
+  foot:["Ramen Dex · v43","Ramen Dex · v43"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -15375,6 +15679,131 @@ function countryStampDone() {
   });
   return n;
 }
+
+/* ---------- v43: 내 수집 통계 요약 ----------
+   먹어본(EAT)·찜(FAV)·최근 본(RECENT) 기록을 한 화면에 정리한다.
+   먹어본 수/비율, 완주한 제조사·나라, 가장 자주 먹은 분류·형태,
+   평균 맵기·열량, 최근 본 라면을 보여 주고 텍스트로 복사할 수 있다. */
+function collectionStats() {
+  const eaten = RAMEN.filter(r => isEaten(r.id));
+  const n = eaten.length, total = RAMEN.length;
+  const pct = total ? Math.round(n / total * 100) : 0;
+  const catN = {}, formN = {bag:0, cup:0};
+  let heat = 0, kcal = 0, kcalN = 0;
+  eaten.forEach(r => {
+    catN[r.cat] = (catN[r.cat] || 0) + 1;
+    (r.formats || []).forEach(f => { if (formN[f] !== undefined) formN[f]++; });
+    heat += (r.taste && r.taste.heat) || 0;
+    const v = nutriOf(r);
+    if (v && v.kcal) { kcal += v.kcal; kcalN++; }
+  });
+  const topCat = n ? (Object.keys(catN).sort((a, b) => catN[b] - catN[a] || a.localeCompare(b))[0] || "") : "";
+  const topForm = n ? (formN.cup >= formN.bag ? "cup" : "bag") : "";
+  return {
+    n: n, total: total, pct: pct,
+    fav: favCount(),
+    brandDone: brandStampDone(), brandTotal: BRANDS.length,
+    countryDone: countryStampDone(), countryTotal: countryStampTotal(),
+    topCat: topCat, topCatN: topCat ? catN[topCat] : 0,
+    topForm: topForm,
+    avgHeat: n ? heat / n : null,
+    avgKcal: kcalN ? Math.round(kcal / kcalN) : null,
+    recent: RECENT.slice(0, 5).map(find).filter(Boolean)
+  };
+}
+function statsShareText() {
+  const s = collectionStats();
+  const lines = [t("statsShareHead"),
+    t("collectLine").replace("{done}", s.n).replace("{total}", s.total).replace("{pct}", s.pct),
+    t("statsBrandLine").replace("{done}", s.brandDone).replace("{total}", s.brandTotal) +
+      " · " + t("statsCountryLine").replace("{done}", s.countryDone).replace("{total}", s.countryTotal)];
+  if (s.n) {
+    lines.push(t("statsTopCat") + ": " + t(CAT[s.topCat]) +
+      " · " + t("statsTopForm") + ": " + t(s.topForm === "cup" ? "fmtCup" : "fmtBag"));
+    lines.push(t("statsAvgHeat") + ": " + fm(s.avgHeat) + "/5" +
+      (s.avgKcal ? " · " + t("statsAvgKcal") + ": " + s.avgKcal + " kcal" : ""));
+  }
+  if (s.recent.length) lines.push(t("statsRecent") + ": " + s.recent.map(r => nm(r.name)).join(", "));
+  lines.push(siteBase());
+  return lines.join("\n");
+}
+let statsModalRef = null;
+function statsModalNode() {
+  if (statsModalRef) return statsModalRef;
+  try { statsModalRef = document.getElementById("statsModal") || null; } catch (e) { statsModalRef = null; }
+  return statsModalRef;
+}
+function statsModalEl() {
+  let d = statsModalNode();
+  if (!d) {
+    d = document.createElement("div");
+    d.id = "statsModal";
+    if (d.setAttribute) d.setAttribute("id", "statsModal");
+    d.className = "cmp-modal";
+    if (d.setAttribute) d.setAttribute("class", "cmp-modal");
+    d.innerHTML = '<div class="cmp-card stats-card" role="dialog" aria-modal="true" aria-labelledby="statsTitle"></div>';
+    d.addEventListener("click", e => {
+      const rec = e.target.closest("[data-statsrec]");
+      if (rec) {
+        e.stopPropagation();
+        closeStatsModal();
+        openDetail(rec.dataset.statsrec);
+        return;
+      }
+      if (e.target.closest("[data-statscopy]")) { e.stopPropagation(); copyStatsText(); return; }
+      if (e.target === d || e.target.closest("[data-statsclose]")) closeStatsModal();
+    });
+    if (document.body && document.body.appendChild) document.body.appendChild(d);
+  }
+  statsModalRef = d;
+  return d;
+}
+function closeStatsModal() {
+  const d = statsModalNode();
+  if (d) d.classList.remove("open");
+}
+function openStats() {
+  const s = collectionStats();
+  const card = statsModalEl().querySelector(".stats-card");
+  const none = '<span class="cmp-na">' + esc(t("statsNone")) + '</span>';
+  const tiles = [
+    ["statsEaten", '<strong class="st-num">' + s.n + '</strong><small>/' + s.total + ' · ' + s.pct + '%</small>'],
+    ["statsFav", '<strong class="st-num">' + s.fav + '</strong>'],
+    ["statsBrandDone", '<strong class="st-num">' + s.brandDone + '</strong><small>/' + s.brandTotal + '</small>'],
+    ["statsCountryDone", '<strong class="st-num">' + s.countryDone + '</strong><small>/' + s.countryTotal + '</small>'],
+    ["statsTopCat", s.n && s.topCat ? esc(t(CAT[s.topCat])) + ' <small>' + s.topCatN + '</small>' : none],
+    ["statsTopForm", s.n && s.topForm ? esc(t(s.topForm === "cup" ? "fmtCup" : "fmtBag")) : none],
+    ["statsAvgHeat", s.avgHeat !== null ? '<span class="heats">' + flames(Math.round(s.avgHeat)) + '</span> <small>' + fm(s.avgHeat) + '/5</small>' : none],
+    ["statsAvgKcal", s.avgKcal !== null ? '<strong class="st-num">' + s.avgKcal + '</strong><small> kcal</small>' : none]
+  ].map(x => '<div class="t-tile st-tile"><b>' + esc(t(x[0])) + '</b><span>' + x[1] + '</span></div>').join("");
+  const recent = s.recent.length
+    ? '<div class="st-recent"><b class="st-recent-t">' + esc(t("statsRecent")) + '</b>' +
+      s.recent.map(r => '<button class="st-recent-item" type="button" data-statsrec="' + esc(r.id) + '">' +
+        esc(nm(r.name)) + ' <small>' + esc(nm(r.brand)) + '</small></button>').join("") + '</div>'
+    : "";
+  card.innerHTML =
+    '<div class="cmp-head"><h3 id="statsTitle">' + esc(t("statsTitle")) + '</h3>' +
+    '<button class="cmp-close" type="button" data-statsclose="1" aria-label="' + esc(t("cmpClose")) + '">✕</button></div>' +
+    '<p class="stats-sub">' + esc(t("statsSub")) + '</p>' +
+    '<div class="st-hero"><span class="st-hero-bar" aria-hidden="true"><i style="width:' + s.pct + '%"></i></span>' +
+      '<span class="st-hero-t">' + esc(t("collectLine").replace("{done}", s.n).replace("{total}", s.total).replace("{pct}", s.pct)) + '</span></div>' +
+    (s.n ? '' : '<p class="stats-empty">' + esc(t("statsNeed")) + '</p>') +
+    '<div class="t-grid st-grid">' + tiles + '</div>' + recent +
+    '<textarea id="statsShare" class="st-share" readonly aria-label="' + esc(t("statsShareHead")) + '"></textarea>' +
+    '<div class="st-row"><button class="btn btn-light" type="button" data-statscopy="1">' + esc(t("statsCopy")) + '</button>' +
+      '<span class="st-msg" id="statsMsg" aria-live="polite"></span></div>';
+  const ta = card.querySelector ? card.querySelector("#statsShare") : null;
+  if (ta) ta.value = statsShareText();
+  statsModalEl().classList.add("open");
+}
+function copyStatsText() {
+  const ok = copyText(statsShareText());
+  const msg = ok ? t("statsCopied") : t("statsCopyFail");
+  let m = null;
+  try { m = statsModalEl().querySelector ? statsModalEl().querySelector("#statsMsg") : null; } catch (e) { m = null; }
+  if (m) m.textContent = msg;
+  toast(msg);
+}
 function renderCollect() {
   if (!el.collect) return;
   const total = RAMEN.length, done = eatenCount(), saved = favCount();
@@ -15415,6 +15844,7 @@ function renderCollect() {
     '<span class="c-txt">' + esc(t("collectLine").replace("{done}", done).replace("{total}", total).replace("{pct}", pct)) + '</span>' +
     (saved ? '<span class="c-fav" aria-live="polite">' + esc(t("favLine").replace("{n}", saved)) + '</span>' : '') +
     '<button class="t-btn" type="button" data-taste="1">' + esc(t("tasteBtn")) + '</button>' +
+    '<button class="t-btn" type="button" data-stats="1">' + esc(t("statsBtn")) + '</button>' +
     '<button class="t-btn" type="button" data-backup="1">' + esc(t("backupBtn")) + '</button></div>' + stampHTML + cstampHTML;
 }
 function renderRankChips() {
@@ -17591,6 +18021,9 @@ function wire() {
 
     const backupBtn = e.target.closest("[data-backup]");
     if (backupBtn) { openBackup(); return; }
+
+    const statsBtn = e.target.closest("[data-stats]");
+    if (statsBtn) { openStats(); return; }
 
     const ctryBtn = e.target.closest("[data-ctry]");
     if (ctryBtn) { setRankCountry(ctryBtn.dataset.ctry); return; }
