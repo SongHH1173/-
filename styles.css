@@ -1398,3 +1398,9 @@ svg{display:block}
 .timer-reset:hover,.timer-reset:focus-visible{border-color:var(--ink);outline:none}
 .timer-done{margin-top:8px;font-size:12px;font-weight:900;color:var(--red)}
 .timer-done[hidden]{display:none}
+
+/* v42: 국가별 도장깨기 (제조사 도장깨기와 같은 칩 모양, 초록 계열 진행 바) */
+.cstamp{margin-top:6px}
+.cstamp-chip .bstamp-bar i{background:linear-gradient(90deg,#2F7D5B,#7CC49B)}
+.cstamp-chip.done{border-color:#B6DFC9;background:#F1FBF5;color:#1E6146}
+.cstamp-chip.done .bstamp-n{color:#2F7D5B}

@@ -604,6 +604,9 @@ window.RAMEN_I18N = {
     timerPlus: {zh:"+30秒", ja:"+30秒", th:"+30 วินาที", vi:"+30 giây", es:"+30 s"},
     timerDone: {zh:"时间到！", ja:"できあがり！", th:"เสร็จแล้ว!", vi:"Xong rồi!", es:"¡Listo!"},
     timerDoneSub: {zh:"请慢用", ja:"めしあがれ", th:"เชิญรับประทาน", vi:"Chúc ngon miệng!", es:"¡Que aproveche!"},
+    cstampTitle: {zh:"国家制霸印章", ja:"国別制覇スタンプ", th:"สะสมตราตามประเทศ", vi:"Bộ tem theo quốc gia", es:"Sellos por país"},
+    cstampSummary: {zh:"{done}/{total}国已通关", ja:"{done}/{total}か国 制覇", th:"ครบ {done}/{total} ประเทศ", vi:"Hoàn thành {done}/{total} quốc gia", es:"{done}/{total} países completados"},
+    cstampHint: {zh:"勾选“吃过”就会积累各国家的印章", ja:"「食べた」にチェックすると国ごとのスタンプがたまります", th:"กดเครื่องหมายเคยกิน (✓) แล้วตราของแต่ละประเทศจะค่อย ๆ เต็ม", vi:"Đánh dấu đã ăn (✓) để tích tem từng quốc gia", es:"Marca «Ya lo probé» (✓) para llenar los sellos de cada país"},
     // __MORE_UI__
   },
     names: {
@@ -1161,7 +1164,19 @@ window.RAMEN_I18N = {
     "acecook-soup-taberu-tokuno-toripaitan":{zh:"Acecook 吃掉汤底 特浓鸡白汤面", ja:"エースコック スープを食べる。特濃鶏白湯麺", th:"เอซคุก ซุปที่กินได้ โทริปายตันเข้มข้น", vi:"Mì Toripaitan Đậm Đặc — Ăn Cả Nước Dùng Acecook", es:"Ramen Toripaitan Intenso — Sopa para Comer Acecook"},
     "sanyo-misomen-tatebig-yasai":{zh:"札幌一番 味噌拉面 高杯大份 蔬菜和面都这么多！？", ja:"サッポロ一番 みそラーメン タテビッグ こんなに野菜も麺も！？", th:"ซัปโปโรอิจิبان มิโสะราเมง ทาเทบิก ผักและเส้นเยอะขนาดนี้!?", vi:"Sapporo Ichiban Miso Ramen Tate Big — Nhiều Rau và Mì Đến Thế!?", es:"Sapporo Ichiban Miso Ramen Tate Big — ¡Tanto Verdura y Fideos!?"},
     "acecook-daikichi-kanidashi-shio":{zh:"Acecook 大吉 蟹肉高汤盐味拉面", ja:"エースコック 大吉 蟹だし塩ラーメン", th:"เอซคุก ไดคิจิ คานิอาชิ ชิโอราเมง", vi:"Mì Shio Nước Dùng Cua Daikichi Acecook", es:"Ramen Shio con Caldo de Cangrejo Daikichi Acecook"},
-    "seven-iidashoten-miso-ramen":{zh:"7-Eleven Premium Gold 饭田商店 味噌拉面", ja:"セブンプレミアムゴールド 飯田商店 味噌らぁ麺", th:"เซเว่นพรีเมียมโกลด์ อิดะโชเต็น มิโสะราเมน", vi:"Mì Miso Iidashoten 7-Eleven Premium Gold", es:"Ramen de Miso Iidashoten 7-Eleven Premium Gold"}
+    "seven-iidashoten-miso-ramen":{zh:"7-Eleven Premium Gold 饭田商店 味噌拉面", ja:"セブンプレミアムゴールド 飯田商店 味噌らぁ麺", th:"เซเว่นพรีเมียมโกลด์ อิดะโชเต็น มิโสะราเมน", vi:"Mì Miso Iidashoten 7-Eleven Premium Gold", es:"Ramen de Miso Iidashoten 7-Eleven Premium Gold"},
+    "samlip-haimyeon-jang-kalguksu":{zh:"三立 海面 江陵式大酱刀削面", ja:"サムリプ ハイミョン チャンカルグクス", th:"ซัมลิป ไฮมยอน ชังคัลกุกซู", vi:"SAMLIP Haimyeon Jang Kalguksu", es:"SAMLIP Haimyeon Jang Kalguksu"},
+    "samlip-haimyeon-gwangcheon-kim-udon":{zh:"三立 海面 广川海苔乌冬", ja:"サムリプ ハイミョン 広川海苔うどん", th:"ซัมลิป ไฮมยอน คิมอูด้ง กวางชอน", vi:"SAMLIP Haimyeon Gwangcheon Kim Udon", es:"SAMLIP Haimyeon Gwangcheon Kim Udon"},
+    "hanil-bon-gojang-katsuo-udon":{zh:"韩一 本场 柴鱼乌冬", ja:"ハニル 本場 かつおうどん", th:"ฮานิล บอนจัง คัตสึโอะอุด้ง", vi:"Hanil Bonjang Katsuo Udon", es:"Hanil Bonjang Katsuo Udon"},
+    "hanil-bon-gojang-eolkeun-yubu-udon":{zh:"韩一 本场 香辣油豆腐乌冬", ja:"ハニル 本場 辛口油揚げうどん", th:"ฮานิล บอนจัง อูด้งเต้าหู้ทอดเผ็ด", vi:"Hanil Bonjang Eolkeun Yubu Udon", es:"Hanil Bonjang Eolkeun Yubu Udon"},
+    "hanil-jeongtong-twigim-udon":{zh:"韩一 正宗炸物乌冬", ja:"ハニル 正統天ぷらうどん", th:"ฮานิล จองทง ทวีคิมอุด้ง", vi:"Hanil Jeongtong Twigim Udon", es:"Hanil Jeongtong Twigim Udon"},
+    "ottogi-jeju-ttot-cup":{zh:"不倒翁 济州暖心拉面 杯装", ja:"オットギ 済州トゥットゥッラーメン カップ", th:"ออตโตกิ บะหมี่เจจูตตด คัพ", vi:"Ottogi Jeju Ttot Ramen Cốc", es:"Ottogi Jeju Ttot Ramen Vaso"},
+    "ottogi-mensarang-yubu-udon-2p":{zh:"不倒翁 面爱 油豆腐乌冬 2人份", ja:"オットギ 麺サラン 油揚げうどん 2人前", th:"ออตโตกี เมียนซารัง อูด้งเต้าหู้ทอด 2 ที่", vi:"Ottogi Mensarang Yubu Udon 2 người", es:"Ottogi Mensarang Yubu Udon 2 porciones"},
+    "nissin-cupnoodle-miso":{zh:"日清 杯面 味噌", ja:"日清 カップヌードル 味噌", th:"นิสชิน คัพนูดเดิล มิโซะ", vi:"Nissin Cup Noodles Miso", es:"Nissin Cup Noodles Miso"},
+    "nissin-cupnoodle-karamiso":{zh:"日清 杯面 辣味噌", ja:"日清 カップヌードル 辛味噌", th:"นิสชิน คัพนูดเดิล คารามิโซะ", vi:"Nissin Cup Noodles Karamiso", es:"Nissin Cup Noodles Karamiso"},
+    "maruchan-akai-kitsune-udon-higashi":{zh:"丸酱 红狐狸乌冬 (东日本)", ja:"マルちゃん 赤いきつねうどん 東", th:"มารุจัง อาไกคิทสึเนะ อุด้ง (ตะวันออก)", vi:"Maruchan Akai Kitsune Udon (Đông Nhật)", es:"Maruchan Akai Kitsune Udon (Japón oriental)"},
+    "maruchan-midori-no-tanuki-soba-higashi":{zh:"丸酱 绿狸天妇罗荞麦面 (东日本)", ja:"マルちゃん 緑のたぬき天そば 東", th:"มารุจัง มิโดริโนะทานุกิ เทมโซบะ (ตะวันออก)", vi:"Maruchan Midori no Tanuki Soba (Đông Nhật)", es:"Maruchan Midori no Tanuki Soba (Japón oriental)"},
+    "sanyo-cupstar-shoyu":{zh:"札幌一番 CupStar 酱油", ja:"サッポロ一番 カップスター 醤油", th:"ซัปโปโรอิชิบัง คัพสตาร์ โชยุ", vi:"Sapporo Ichiban Cup Star Shoyu", es:"Sapporo Ichiban Cup Star Shoyu"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},

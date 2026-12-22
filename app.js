@@ -2772,11 +2772,11 @@ const RAMEN = [
     posterFrom:"농심 제품컷(이데일리)", tone:"#E08A1E",
     taste:{heat:1, salt:3, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:2},
     price:{bag:1600, cup:null},
-    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 2026년 12월 15일 기준 CU 편의점 판매가 1,600원이며, 봉지 1입은 121g(4입 484g)으로 확인됐지만 2026년 12월 22일까지 열량·나트륨은 공개되지 않았다(수출용 사발면의 영양정보는 봉지면과 달라 옮겨 적지 않았다). 농심몰 판매는 2027년 초 계획이다.",
-          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. It sells for ₩1,600 at CU as of 15 December 2026. The bag is 121 g (484 g for four); calories and sodium were still unpublished as of 22 December 2026. The export cup's nutrition is not transferred here. Nongshim Mall follows in early 2027."},
+    desc:{ko:"일본 수출용으로 먼저 선보인 삼계탕사발면을 국내 조리 환경에 맞춰 봉지면으로 다시 만든 제품. 진한 닭 육수에 인삼 향을 얹고 마늘·파·청경채 등 큼직한 건더기를 넣었으며, 면 반죽에 쌀을 더해 쫄깃하게 만들었다. 2026년 12월 14일 국내 출시가 확인됐고(연합뉴스), 서울 명동·부산·제주 등 외국인 관광객이 많은 전국 60여 개 매장에 먼저 들어갔다. 2026년 12월 15일 기준 CU 편의점 판매가 1,600원. 봉지 1입 121g(4입 484g) 500kcal·나트륨 1,780mg(2026년 12월 22일 영양정보 공개). 농심몰 판매는 2027년 초 계획이다.",
+          en:"The samgyetang cup sold in Japan first, rebuilt as a bag noodle for Korean kitchens. Deep chicken broth with ginseng aroma, big pieces of garlic, scallion and bok choy, and rice added to the noodle dough for chew. It went on sale in Korea on 14 December 2026 (Yonhap), first in about 60 stores in tourist areas such as Myeongdong, Busan and Jeju. It sells for ₩1,600 at CU as of 15 December 2026. One bag is 121 g (484 g for four), 500 kcal, 1,780 mg sodium (nutrition published on 22 December 2026). Nongshim Mall follows in early 2027."},
     points:{
-      ko:["닭 육수에 인삼 향을 더한 삼계탕 국물", "쌀을 넣어 쫄깃하게 만든 면발", "마늘·파·청경채 큼직한 건더기", "CU 1,600원(2026-12-15 기준), 봉지 영양정보 미공개"],
-      en:["Chicken broth with ginseng aroma", "Rice added to the dough for a chewier noodle", "Big garlic, scallion and bok choy pieces", "₩1,600 at CU (15 Dec 2026); bag nutrition unpublished"]},
+      ko:["닭 육수에 인삼 향을 더한 삼계탕 국물", "쌀을 넣어 쫄깃하게 만든 면발", "마늘·파·청경채 큼직한 건더기", "121g 500kcal·나트륨 1,780mg, CU 1,600원"],
+      en:["Chicken broth with ginseng aroma", "Rice added to the dough for a chewier noodle", "Big garlic, scallion and bok choy pieces", "121 g, 500 kcal, 1,780 mg sodium; ₩1,600 at CU"]},
     reviews:[
       {u:"보양식러버", s:5, sp:1, t:{ko:"일본에서 사발면으로 먹어보고 반했는데 봉지로 나온다니 기다렸어요.",en:"I fell for the cup version in Japan — I have been waiting for the bag."}},
       {u:"국물파", s:4, sp:1, t:{ko:"닭 육수라서 맵지 않고 부드러워요. 인삼 향은 은은한 정도예요.",en:"Chicken broth, so no heat and very soft; the ginseng is gentle."}},
@@ -10995,6 +10995,285 @@ const RAMEN = [
       {u:"이다쇼텐팬", s:4, sp:2, t:{ko:"5분 기다린 값이 있는 진한 맛이에요.",en:"Rich enough to justify the five-minute wait."}},
       {u:"가성비헌터", s:4, sp:2, t:{ko:"354엔이지만 프리미엄 값은 해요.",en:"¥354, but it feels worth the premium."}}]
   },
+  {
+    id:"samlip-haimyeon-jang-kalguksu", name:{ko:"삼립 하이면 장칼국수",en:"SAMLIP Haimyeon Jang Kalguksu"}, brand:{ko:"삼립",en:"SAMLIP"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samlip-haimyeon-jang-kalguksu.jpg",
+    posterFrom:"CU 제품컷(행사 정보)",
+    tone:"#C8472B",
+    taste:{heat:3, salt:4, savor:4, nutty:3, sweet:2, body:4, noodle:5, arom:3},
+    price:{"bag":null, "cup":3800},
+    desc:{ko:"삼립 하이면이 강릉식 장칼국수를 컵면으로 옮긴 제품. 고추장·된장의 얼큰하고 깊은 국물에 계란 고명을 올렸고, 기름에 튀기지 않고 1만 번 치댄 숙면이라 쫄깃하다. 면·스프·계란고명을 넣고 표시선까지 물을 부은 뒤 전자레인지에 돌린다(1,000W 4분·700W 4분 30초). 206g 408kcal·나트륨 2,450mg. 편의점 3,800원.",
+          en:"SAMLIP's Gangneung-style jang kalguksu in a cup. A hot, deep gochujang-doenjang broth with an egg garnish and a non-fried noodle kneaded 10,000 times for chew. Add noodles, soup and egg garnish, fill with water to the line and microwave (1,000 W 4 min, 700 W 4 min 30 s). 206 g, 408 kcal, 2,450 mg sodium. ₩3,800 at convenience stores.",
+          zh:"三立海面把江陵式大酱刀削面做成杯面。辣椒酱和大酱熬出的香辣浓郁汤底配鸡蛋丝，非油炸面团经一万次揉打，口感筋道。放入面、汤料和鸡蛋丝，加水至刻度线后用微波炉加热（1,000W 4分钟，700W 4分30秒）。206g、408kcal、钠2,450mg。便利店3,800韩元。",
+          ja:"サムリプ「ハイミョン」が江陵式チャンカルグクスをカップ麺にした商品。コチュジャンとテンジャンの辛く深いスープに卵の具を合わせ、揚げずに1万回こねた熟麺でもちもち。麺・スープ・卵の具を入れ、線まで水を注いで電子レンジで加熱（1,000W 4分・700W 4分30秒）。206g・408kcal・ナトリウム2,450mg。コンビニ3,800ウォン。",
+          th:"ซัมลิป ไฮมยอน ชังกัลกุกซูฉบับถ้วย เส้นหนึบแบบไม่ทอด อบน้ำซุปเผ็ดลึกจากโคชูจังและเต้าเจี้ยว ใส่เครื่องหน้าไข่ ใส่เส้น ซอส และเครื่องหน้า แล้วเติมน้ำถึงขีด อบไมโครเวฟ (1,000W 4 นาที, 700W 4 นาที 30 วินาที) 206 กรัม 408 กิโลแคลอรี โซเดียม 2,450 มก. ร้านสะดวกซื้อ 3,800 วอน",
+          vi:"Mì cốc Jang Kalguksu kiểu Gangneung của SAMLIP. Nước dùng gochujang và doenjang cay đậm, thêm trứng trang trí, sợi mì không chiên nhào 10.000 lần nên dai. Cho mì, sốt và trứng, châm nước đến vạch rồi quay lò vi sóng (1.000W 4 phút, 700W 4 phút 30 giây). 206 g, 408 kcal, natri 2.450 mg. 3.800 won tại cửa hàng tiện lợi.",
+          es:"Versión en vaso del jang kalguksu de estilo Gangneung de SAMLIP. Caldo profundo y picante de gochujang y doenjang con huevo de guarnición y fideos no fritos amasados 10.000 veces. Se pone todo, se llena hasta la marca y se calienta en microondas (1.000 W 4 min, 700 W 4 min 30 s). 206 g, 408 kcal, 2.450 mg de sodio. 3.800 wones en tiendas de conveniencia."},
+    points:{
+      ko:["강릉식 장칼국수를 컵면으로 (전자레인지 조리)", "고추장·된장 국물 + 계란고명, 비유탕 숙면", "206g 408kcal·나트륨 2,450mg, 편의점 3,800원"],
+      en:["Gangneung-style jang kalguksu in a cup (microwave)", "Gochujang-doenjang broth with egg garnish; non-fried noodle", "206 g, 408 kcal, 2,450 mg sodium; ₩3,800 at convenience stores"]},
+    reviews:[
+      {u:"해장러", s:4, sp:4, t:{ko:"전자레인지에 4분 돌리면 국물이 깊어요. 계란고명이 잘 어울려요.",en:"Four minutes in the microwave gives a deep broth; the egg garnish fits well."}},
+      {u:"면발연구소", s:4, sp:5, t:{ko:"숙면이라 확실히 쫄깃해요. 양도 많아서 한 끼로 든든해요.",en:"The non-fried noodle is really chewy, and the portion is filling."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"3,800원이면 괜찮지만 전자레인지가 있어야 해요.",en:"Fine for ₩3,800, but you need a microwave."}}]
+  },
+  {
+    id:"samlip-haimyeon-gwangcheon-kim-udon", name:{ko:"삼립 하이면 광천식 소문난 김우동",en:"SAMLIP Haimyeon Gwangcheon Kim Udon"}, brand:{ko:"삼립",en:"SAMLIP"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samlip-haimyeon-gwangcheon-kim-udon.jpg",
+    posterFrom:"CU 제품컷(행사 정보)",
+    releasedAt:"2026-01-21",
+    tone:"#2E6B3E",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":4500},
+    desc:{ko:"삼립 하이면이 2026년 1월 21일 내놓은 컵 우동. 멸치 육수에 광천김 8장과 잘게 부순 완도산 김, 파를 넉넉히 올렸고, 기름에 튀기지 않은 숙면을 써서 물만 부으면 3분 만에 완성된다. 206g 321kcal·나트륨 1,830mg. 4,500원(CU·세븐일레븐, 2026년 12월 2+1 행사).",
+          en:"A cup udon from SAMLIP's Haimyeon line, launched on 21 January 2026. Anchovy broth topped with eight sheets of Gwangcheon seaweed, crumbled Wando seaweed and plenty of scallion; the non-fried noodle is done in three minutes with boiling water. 206 g, 321 kcal, 1,830 mg sodium. ₩4,500 at CU and 7-Eleven (2+1 promotion in December 2026).",
+          zh:"三立海面于2026年1月21日推出的杯装乌冬。鳀鱼汤底上放8片广川海苔、碎莞岛海苔和大量葱花，非油炸面团只需冲入热水焖3分钟。206g、321kcal、钠1,830mg。CU与7-Eleven售价4,500韩元（2026年12月2+1）。",
+          ja:"サムリプ「ハイミョン」が2026年1月21日に出したカップうどん。煮干し出汁に広川海苔8枚、細かく砕いた莞島産海苔とネギをたっぷり載せ、揚げていない熟麺はお湯を注いで3分で完成。206g・321kcal・ナトリウム1,830mg。CU・セブンイレブンで4,500ウォン（2026年12月2+1）。",
+          th:"อูด้งถ้วยของซัมลิป ไฮมยอน ออกขาย 21 ม.ค. 2026 น้ำซุปปลาเล็กปลาน้อยใส่สาหร่าย กวางชอน 8 แผ่น สาหร่ายวันโดฉีก และต้นหอม เส้นแบบไม่ทอดพร้อมใน 3 นาทีเมื่อเทน้ำร้อน 206 กรัม 321 กิโลแคลอรี โซเดียม 1,830 มก. CU และเซเว่นอีเลฟเว่น 4,500 วอน (โปร 2+1 ธ.ค. 2026)",
+          vi:"Udon cốc của dòng Haimyeon, SAMLIP ra mắt ngày 21/1/2026. Nước dùng cá cơm với 8 miếng rong biển Gwangcheon, rong biển Wando vụn và nhiều hành lá; mì không chiên chín sau 3 phút với nước sôi. 206 g, 321 kcal, natri 1.830 mg. 4.500 won tại CU và 7-Eleven (2+1 tháng 12/2026).",
+          es:"Udon en vaso de la línea Haimyeon de SAMLIP, lanzado el 21 de enero de 2026. Caldo de anchoa con 8 hojas de alga Gwangcheon, alga Wando desmenuzada y cebolleta; el fideo no frito se hace en 3 minutos con agua hirviendo. 206 g, 321 kcal, 1.830 mg de sodio. 4.500 wones en CU y 7-Eleven (2+1 en diciembre de 2026)."},
+    points:{
+      ko:["2026-01-21 출시, 삼립 하이면 컵 우동", "멸치 육수 + 광천김 8장·완도산 김·파", "206g 321kcal·나트륨 1,830mg, 4,500원"],
+      en:["Launched 21 Jan 2026 from SAMLIP Haimyeon", "Anchovy broth with 8 Gwangcheon seaweed sheets and Wando seaweed", "206 g, 321 kcal, 1,830 mg sodium; ₩4,500"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"김 향이 진하고 국물이 깔끔해요. 멸치 육수가 제대로 나요.",en:"Strong seaweed aroma and a clean anchovy broth."}},
+      {u:"라면덕후", s:4, sp:5, t:{ko:"튀기지 않은 면이라 부담이 적고 면발이 탱탱해요.",en:"Non-fried noodles sit light and stay springy."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"4,500원이면 조금 비싸지만 2+1 때 사면 가성비가 좋아요.",en:"A bit steep at ₩4,500, but good value during 2+1."}}]
+  },
+  {
+    id:"hanil-bon-gojang-katsuo-udon", name:{ko:"한일 본고장 가쓰오우동",en:"Hanil Bonjang Katsuo Udon"}, brand:{ko:"한일식품",en:"Hanil Foods"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/hanil-bon-gojang-katsuo-udon.jpg",
+    posterFrom:"CU 제품컷(행사 정보)",
+    tone:"#C77A16",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":2500},
+    desc:{ko:"한일식품이 '본고장' 브랜드로 내놓은 컵우동. 가쓰오부시 육수에 쫄깃한 우동면을 담아 깔끔하고 감칠맛이 진하다. 145.7g 220kcal·나트륨 1,500mg. CU 편의점 2,500원(2026년 12월 2+1).",
+          en:"A cup udon from Hanil Foods' Bonjang line: chewy udon noodles in a clean, savoury bonito broth. 145.7 g, 220 kcal, 1,500 mg sodium. ₩2,500 at CU (2+1 promotion in December 2026).",
+          zh:"韩一食品“本场”品牌杯装乌冬。柴鱼汤底配筋道乌冬面，清爽鲜美。145.7g、220kcal、钠1,500mg。CU售价2,500韩元（2026年12月2+1）。",
+          ja:"ハニル食品「本場」ブランドのカップうどん。かつお節の出汁に、もちもちのうどん麺が入ったすっきり上品な味わい。145.7g・220kcal・ナトリウム1,500mg。CUで2,500ウォン（2026年12月2+1）。",
+          th:"อูด้งถ้วยแบรนด์ 'บอนจัง' ของฮานิลฟู้ดส์ เส้นอุด้งหนึบในน้ำซุปคัตสึโอะบุชิรสนัวสะอาด 145.7 กรัม 220 กิโลแคลอรี โซเดียม 1,500 มก. CU 2,500 วอน (โปร 2+1 ธ.ค. 2026)",
+          vi:"Udon cốc nhãn Bonjang của Hanil Foods: sợi udon dai trong nước dùng katsuobushi thanh đậm. 145,7 g, 220 kcal, natri 1.500 mg. 2.500 won tại CU (2+1 tháng 12/2026).",
+          es:"Udon en vaso de la marca Bonjang de Hanil Foods: fideos udon tiernos en un caldo limpio y sabroso de katsuobushi. 145,7 g, 220 kcal, 1.500 mg de sodio. 2.500 wones en CU (2+1 en diciembre de 2026)."},
+    points:{
+      ko:["한일식품 '본고장' 컵우동", "가쓰오부시 육수 + 쫄깃한 우동면", "145.7g 220kcal·나트륨 1,500mg, CU 2,500원"],
+      en:["Hanil Foods Bonjang cup udon", "Bonito broth with chewy udon noodles", "145.7 g, 220 kcal, 1,500 mg sodium; ₩2,500 at CU"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"가쓰오 향이 은은하고 국물이 깔끔해요.",en:"Light bonito aroma and a clean broth."}},
+      {u:"위가약한사람", s:4, sp:4, t:{ko:"기름기가 적어 아침에 먹기 좋아요.",en:"Low in oil — easy on the stomach in the morning."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"2+1 행사 때 사면 부담 없는 한 끼예요.",en:"A cheap meal during the 2+1 promotion."}}]
+  },
+  {
+    id:"hanil-bon-gojang-eolkeun-yubu-udon", name:{ko:"한일 본고장 얼큰유부우동",en:"Hanil Bonjang Eolkeun Yubu Udon"}, brand:{ko:"한일식품",en:"Hanil Foods"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/hanil-bon-gojang-eolkeun-yubu-udon.jpg",
+    posterFrom:"CU 제품컷(행사 정보)",
+    tone:"#C0392B",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:1, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":2500},
+    desc:{ko:"한일식품 '본고장' 시리즈의 얼큰한 유부우동. 칼칼한 국물에 유부와 쫄깃한 우동면을 담았다. 149.2g 230kcal·나트륨 2,200mg. CU 편의점 2,500원(2026년 12월 2+1).",
+          en:"The spicy yubu udon in Hanil Foods' Bonjang line: fried tofu and chewy udon in a hot, clean broth. 149.2 g, 230 kcal, 2,200 mg sodium. ₩2,500 at CU (2+1 promotion in December 2026).",
+          zh:"韩一食品“本场”系列香辣油豆腐乌冬。火辣汤底配油豆腐和筋道乌冬面。149.2g、230kcal、钠2,200mg。CU售价2,500韩元（2026年12月2+1）。",
+          ja:"ハニル食品「本場」シリーズの辛口油揚げうどん。ピリッと辛いスープに油揚げともちもちのうどん麺。149.2g・230kcal・ナトリウム2,200mg。CUで2,500ウォン（2026年12月2+1）。",
+          th:"อูด้งเต้าหู้ทอดเผ็ดในซีรีส์ 'บอนจัง' ของฮานิลฟู้ดส์ เต้าหู้ทอดและเส้นอุด้งหนึบในน้ำซุปเผ็ดซ่า 149.2 กรัม 230 กิโลแคลอรี โซเดียม 2,200 มก. CU 2,500 วอน (โปร 2+1 ธ.ค. 2026)",
+          vi:"Udon đậu hũ chiên cay trong dòng Bonjang của Hanil Foods: đậu hũ chiên và sợi udon dai trong nước dùng cay thanh. 149,2 g, 230 kcal, natri 2.200 mg. 2.500 won tại CU (2+1 tháng 12/2026).",
+          es:"Udon picante con tofu frito de la línea Bonjang de Hanil Foods: tofu frito y fideos udon tiernos en un caldo picante y limpio. 149,2 g, 230 kcal, 2.200 mg de sodio. 2.500 wones en CU (2+1 en diciembre de 2026)."},
+    points:{
+      ko:["한일식품 '본고장' 얼큰 유부우동", "칼칼한 국물 + 유부·우동면", "149.2g 230kcal·나트륨 2,200mg, CU 2,500원"],
+      en:["Hanil Foods Bonjang spicy yubu udon", "Hot broth with fried tofu and udon", "149.2 g, 230 kcal, 2,200 mg sodium; ₩2,500 at CU"]},
+    reviews:[
+      {u:"매운맛헌터", s:4, sp:4, t:{ko:"국물이 칼칼해서 해장용으로 괜찮아요.",en:"The hot broth works well as a hangover cure."}},
+      {u:"유부덕후", s:5, sp:4, t:{ko:"유부가 국물을 머금어서 맛있어요.",en:"The fried tofu soaks up the broth nicely."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"나트륨이 높아서 국물은 절반만 마셔요.",en:"High sodium, so I drink only half the broth."}}]
+  },
+  {
+    id:"hanil-jeongtong-twigim-udon", name:{ko:"한일 정통튀김우동",en:"Hanil Jeongtong Twigim Udon"}, brand:{ko:"한일식품",en:"Hanil Foods"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/hanil-jeongtong-twigim-udon.jpg",
+    posterFrom:"CU 제품컷(행사 정보)",
+    tone:"#B8862E",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:4, arom:3},
+    price:{"bag":null, "cup":3900},
+    desc:{ko:"한일식품의 정통 튀김우동 컵. 우동면에 어묵·튀김 건더기를 넣고 가쓰오 국물을 더했다. 224.5g 415kcal·나트륨 2,180mg. CU 편의점 3,900원(2026년 12월 2+1).",
+          en:"Hanil Foods' classic fried-topping udon cup: udon noodles with fish cake and fried garnish in a bonito broth. 224.5 g, 415 kcal, 2,180 mg sodium. ₩3,900 at CU (2+1 promotion in December 2026).",
+          zh:"韩一食品的正宗炸物乌冬杯。乌冬面配鱼糕和炸物配料，加入柴鱼汤。224.5g、415kcal、钠2,180mg。CU售价3,900韩元（2026年12月2+1）。",
+          ja:"ハニル食品の正統天ぷらうどんカップ。うどん麺にかまぼこ・揚げ玉を合わせ、かつお出汁を加えた。224.5g・415kcal・ナトリウム2,180mg。CUで3,900ウォン（2026年12月2+1）。",
+          th:"อุด้งทอดกรอบสไตล์ดั้งเดิมของฮานิลฟู้ดส์ เส้นอุด้งใส่ลูกชิ้นปลาและทอดกรอบในน้ำซุปคัตสึโอะ 224.5 กรัม 415 กิโลแคลอรี โซเดียม 2,180 มก. CU 3,900 วอน (โปร 2+1 ธ.ค. 2026)",
+          vi:"Udon chiên giòn truyền thống của Hanil Foods: sợi udon với chả cá và đồ chiên trong nước dùng katsuobushi. 224,5 g, 415 kcal, natri 2.180 mg. 3.900 won tại CU (2+1 tháng 12/2026).",
+          es:"Udon clásico con fritura de Hanil Foods: fideos udon con pastel de pescado y guarnición frita en caldo de katsuobushi. 224,5 g, 415 kcal, 2.180 mg de sodio. 3.900 wones en CU (2+1 en diciembre de 2026)."},
+    points:{
+      ko:["한일식품 정통 튀김우동 컵", "어묵·튀김 건더기 + 가쓰오 국물", "224.5g 415kcal·나트륨 2,180mg, CU 3,900원"],
+      en:["Hanil Foods classic twigim udon cup", "Fish cake and fried garnish in bonito broth", "224.5 g, 415 kcal, 2,180 mg sodium; ₩3,900 at CU"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"양이 많고 튀김 건더기가 씹는 맛을 줘요.",en:"Generous portion and the fried bits add texture."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"국물이 진해서 밥 말아 먹기 좋아요.",en:"Rich broth — great with rice."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"3,900원이면 큰 컵이라 배부르게 먹어요.",en:"Big cup for ₩3,900, quite filling."}}]
+  },
+  {
+    id:"ottogi-jeju-ttot-cup", name:{ko:"오뚜기 제주똣똣라면 용기",en:"Ottogi Jeju Ttot Ramen Cup"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/ottogi-jeju-ttot-cup.jpg",
+    posterFrom:"오뚜기몰 제품컷",
+    tone:"#D3541E",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":2500},
+    desc:{ko:"오뚜기가 2026년 봄 내놓은 제주똣똣라면의 용기(큰컵) 버전. 진라면 매운맛에 제주 금악 똣똣라면의 비법 양념장을 더해 얼큰하고 진한 국물을 냈고, 제주 대정마늘 블록과 제주산 돼지고기·대파 건더기가 들어간다. 뚜껑을 떼고 액체스프를 넣은 뒤 끓는 물 320ml를 붓고 전자레인지 3분 조리한다. 100g 430kcal·나트륨 1,560mg. 편의점 2,500원(2+1), 오뚜기몰 1,980원.",
+          en:"The big-cup version of Ottogi's Jeju Ttot Ramen, launched in spring 2026. Jin Ramyun's heat meets the secret sauce of Geumak Ttot Ramen in Jeju, with a Jeju Daejeong garlic block, Jeju pork and scallion. Remove the lid, add liquid soup and 320 ml boiling water, microwave 3 minutes. 100 g, 430 kcal, 1,560 mg sodium. ₩2,500 at convenience stores (2+1), ₩1,980 at Ottogi Mall.",
+          zh:"不倒翁2026年春季推出的济州暖心拉面杯装（大杯）版。在真拉面辣味中加入济州今岳暖心拉面秘制酱料，汤头辛辣浓郁，配济州大静蒜块、济州产猪肉和葱花。撕开盖，放入液体汤料，加沸水320ml，微波炉加热3分钟。100g、430kcal、钠1,560mg。便利店2,500韩元（2+1），不倒翁商城1,980韩元。",
+          ja:"オットギが2026年春に出した済州トゥットゥッラーメンのカップ（大カップ）版。ジンラーメンの辛口に済州・今岳トゥットゥッラーメンの秘伝ダレを加え、済州大静ニンニクブロックと済州産豚肉・ネギを入れた。蓋を外して液体スープを入れ、熱湯320mlを注いでレンジ3分。100g・430kcal・ナトリウム1,560mg。コンビニ2,500ウォン（2+1）、オットギモール1,980ウォン。",
+          th:"เวอร์ชันถ้วยใหญ่ของบะหมี่เจจูตตด ของออตโตกิ ออกขายปี 2026 นำจินรามยอนรสเผ็ดมาผสมซอสลับของคึมอักตตดรามยอน ใส่บล็อกกระเทียมแดจอง เนื้อหมูและต้นหอมจากเชจู แกะฝา ใส่ซุปเหลว เติมน้ำเดือด 320 มล. อบไมโครเวฟ 3 นาที 100 กรัม 430 กิโลแคลอรี โซเดียม 1,560 มก. ร้านสะดวกซื้อ 2,500 วอน (2+1) ออตโตกิมอล 1,980 วอน",
+          vi:"Phiên bản cốc lớn của mì Jeju Ttot của Ottogi, ra mắt mùa xuân 2026. Vị cay của Jin Ramyun hòa cùng sốt bí truyền của mì Ttot Geumak ở Jeju, thêm viên tỏi Daejeong, thịt heo và hành lá Jeju. Bóc nắp, cho sốt lỏng, châm 320 ml nước sôi, quay lò vi sóng 3 phút. 100 g, 430 kcal, natri 1.560 mg. 2.500 won tại cửa hàng tiện lợi (2+1), 1.980 won tại Ottogi Mall.",
+          es:"La versión grande en vaso del Jeju Ttot Ramen de Ottogi, lanzado en la primavera de 2026. El picante de Jin Ramyun se une a la salsa secreta del Ttot Ramen de Geumak (Jeju), con un bloque de ajo Daejeong, cerdo de Jeju y cebolleta. Quitar la tapa, añadir la salsa líquida y 320 ml de agua hirviendo, microondas 3 minutos. 100 g, 430 kcal, 1.560 mg de sodio. 2.500 wones en tiendas (2+1), 1.980 wones en Ottogi Mall."},
+    points:{
+      ko:["제주똣똣라면 용기(큰컵) 버전, 2026년 봄 출시", "진라면 매운맛 + 금악 똣똣 양념장, 대정마늘 블록", "100g 430kcal·나트륨 1,560mg, 편의점 2,500원"],
+      en:["Cup version of Jeju Ttot Ramen, spring 2026", "Jin Ramyun heat with Geumak sauce and Daejeong garlic block", "100 g, 430 kcal, 1,560 mg sodium; ₩2,500 at convenience stores"]},
+    reviews:[
+      {u:"매운맛헌터", s:4, sp:4, t:{ko:"진라면보다 얼큰하고 마늘 향이 확실히 올라와요.",en:"Hotter than Jin Ramyun with a clear garlic note."}},
+      {u:"국물성애자", s:4, sp:4, t:{ko:"돼지고기 건더기가 씹혀서 푸짐한 느낌이에요.",en:"The pork pieces make it feel substantial."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"용량이 100g이라 2,500원은 조금 비싸요. 2+1 때 사요.",en:"Only 100 g, so ₩2,500 is a bit high — I buy during 2+1."}}]
+  },
+  {
+    id:"ottogi-mensarang-yubu-udon-2p", name:{ko:"오뚜기 면사랑 유부우동 2인",en:"Ottogi Mensarang Yubu Udon 2 Servings"}, brand:{ko:"오뚜기",en:"Ottogi"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/ottogi-mensarang-yubu-udon-2p.jpg",
+    posterFrom:"오뚜기몰 제품컷",
+    tone:"#E0B52E",
+    taste:{heat:1, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:4, arom:3},
+    price:{"bag":8480, "cup":null},
+    desc:{ko:"오뚜기 면사랑이 내놓은 냉장 2인분 유부우동. 유부와 간장 베이스 가쓰오 국물에 숙면 우동면을 담아 냄비에 끓여 먹는다. 543g(2인분, 1인분 271.5g). 100g당 160kcal·나트륨 737mg으로 한 분량(271.5g) 기준 435kcal·나트륨 2,001mg. 오뚜기몰 8,480원, 롯데마트 8,490원.",
+          en:"Ottogi Mensarang's chilled two-serving yubu udon: fried tofu and a soy-based bonito broth with non-fried udon noodles, heated in a pot. 543 g (two servings, 271.5 g each). Per 100 g: 160 kcal, 737 mg sodium — one serving (271.5 g) is 435 kcal and 2,001 mg sodium. ₩8,480 at Ottogi Mall, ₩8,490 at Lotte Mart.",
+          zh:"不倒翁面爱推出的冷藏2人份油豆腐乌冬。油豆腐与酱油底柴鱼汤配熟面，用锅煮热食用。543g（2人份，每份271.5g）。每100g 160kcal、钠737mg，一份（271.5g）435kcal、钠2,001mg。不倒翁商城8,480韩元，乐天玛特8,490韩元。",
+          ja:"オットギ「麺サラン」の冷蔵2人前油揚げうどん。油揚げとしょうゆベースのかつお出汁に熟麺のうどんを合わせ、鍋で温めて食べる。543g（2人前、1人前271.5g）。100g当たり160kcal・ナトリウム737mgで、1人前（271.5g）は435kcal・ナトリウム2,001mg。オットギモール8,480ウォン、ロッテマート8,490ウォン。",
+          th:"อูด้งเต้าหู้ทอด 2 ที่แบบแช่เย็นของออตโตกิ เมียนซารัง เต้าหู้ทอดและน้ำซุปคัตสึโอะโชยุกับเส้นอุด้งแบบไม่ทอด ต้มในหม้อ 543 กรัม (2 ที่ ที่ละ 271.5 กรัม) ต่อ 100 กรัม 160 กิโลแคลอรี โซเดียม 737 มก. หนึ่งที่ 435 กิโลแคลอรี โซเดียม 2,001 มก. ออตโตกิมอล 8,480 วอน โลตัสมาร์ท 8,490 วอน",
+          vi:"Udon đậu hũ 2 người ăn dạng lạnh của Ottogi Mensarang: đậu hũ chiên và nước dùng katsuobushi gốc xì dầu với sợi udon không chiên, đun nóng trong nồi. 543 g (2 phần, 271,5 g mỗi phần). Mỗi 100 g: 160 kcal, natri 737 mg — một phần 435 kcal, natri 2.001 mg. 8.480 won tại Ottogi Mall, 8.490 won tại Lotte Mart.",
+          es:"Udon con tofu frito para dos porciones en versión refrigerada de Ottogi Mensarang: tofu frito y caldo de katsuobushi con base de soja con fideos udon no fritos, para calentar en olla. 543 g (dos porciones de 271,5 g). Por 100 g: 160 kcal, 737 mg de sodio; una porción: 435 kcal y 2.001 mg de sodio. 8.480 wones en Ottogi Mall, 8.490 wones en Lotte Mart."},
+    points:{
+      ko:["오뚜기 면사랑 냉장 2인분 유부우동", "유부 + 간장 베이스 가쓰오 국물, 숙면 우동", "543g 1인분 435kcal·나트륨 2,001mg, 오뚜기몰 8,480원"],
+      en:["Ottogi Mensarang chilled yubu udon for two", "Fried tofu in soy-bonito broth with non-fried udon", "543 g; one serving 435 kcal, 2,001 mg sodium; ₩8,480 at Ottogi Mall"]},
+    reviews:[
+      {u:"국물성애자", s:5, sp:4, t:{ko:"간장 베이스 가쓰오 국물이 달지 않고 깊어요.",en:"The soy-katsuobushi broth is deep rather than sweet."}},
+      {u:"집밥러", s:4, sp:4, t:{ko:"냄비에 2인분 한 번에 끓이니 편하고 유부도 큼직해요.",en:"Cooking two servings at once is easy, and the tofu pieces are big."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"8,480원이면 1인 4,240원이라 가성비는 보통이에요.",en:"₩8,480 means ₩4,240 per serving — average value."}}]
+  },
+  {
+    id:"nissin-cupnoodle-miso", name:{ko:"닛신 컵누들 미소",en:"Nissin Cup Noodles Miso"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-miso.jpg",
+    posterFrom:"닛신 공식 제품컷",
+    tone:"#C98A1E",
+    taste:{heat:1, salt:5, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"닛신 컵누들의 미소맛. 3종 미소를 섞고 생강·마늘로 향을 낸 진한 된장국물에 산초가 들어간 '산쇼나쿠니쿠'가 들어간다. 82g(면 60g) 385kcal·나트륨 1,926mg(식염상당량 4.9g×393 환산). 248엔(세전). 끓는 물 320ml.",
+          en:"Nissin Cup Noodles Miso: a rich broth of three miso pastes accented with ginger and garlic, with 'sansho niku' (peppercorn-seasoned minced pork) in the cup. 82 g (60 g noodles), 385 kcal, 1,926 mg sodium (4.9 g salt equivalent × 393). ¥248 before tax. 320 ml boiling water.",
+          zh:"日清杯面味噌味。三种味噌混合，以姜蒜提香的浓厚味噌汤，配有山椒调味肉末。82g（面60g）、385kcal、钠1,926mg（食盐相当量4.9g×393换算）。248日元（税前）。沸水320ml。",
+          ja:"日清カップヌードル味噌。3種の味噌を合わせ、生姜とニンニクをきかせた濃厚スープに「山椒謎肉」が入る。82g（麺60g）・385kcal・ナトリウム1,926mg（食塩相当量4.9g×393換算）。248円（税別）。熱湯320ml。",
+          th:"นิสชิน คัพนูดเดิล มิโซะ ซุปรสชูมิโซะ 3 ชนิดหอมขิงกระเทียม ใส่เนื้อหมูปรุงรสพริกไทยเสฉวน 82 กรัม (เส้น 60 กรัม) 385 กิโลแคลอรี โซเดียม 1,926 มก. (เกลือ 4.9 กรัม × 393) 248 เยน (ก่อนภาษี) น้ำเดือด 320 มล.",
+          vi:"Nissin Cup Noodles Miso: nước dùng đậm từ ba loại tương miso, thêm gừng và tỏi, với thịt heo băm tẩm tiêu Tứ Xuyên. 82 g (60 g mì), 385 kcal, natri 1.926 mg (muối 4,9 g × 393). 248 yên (chưa thuế). 320 ml nước sôi.",
+          es:"Nissin Cup Noodles Miso: caldo intenso de tres pastas de miso con jengibre y ajo, con carne picada de cerdo sazonada con pimienta de Sichuan. 82 g (60 g de fideos), 385 kcal, 1.926 mg de sodio (4,9 g de sal × 393). 248 yenes antes de impuestos. 320 ml de agua hirviendo."},
+    points:{
+      ko:["닛신 컵누들 미소맛", "3종 미소 + 생강·마늘 향, 산초 '산쇼나쿠니쿠'", "82g 385kcal·나트륨 1,926mg, 248엔"],
+      en:["Nissin Cup Noodles Miso", "Three misos with ginger, garlic and sansho pork", "82 g, 385 kcal, 1,926 mg sodium; ¥248"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"된장 향이 진하고 산초가 끝맛을 깔끔하게 잡아요.",en:"Deep miso aroma with a clean sansho finish."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"컵누들 특유의 면발에 미소 국물이 잘 어울려요.",en:"The Cup Noodle noodle works well with the miso broth."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"248엔이면 일본 컵라면 중 무난한 가격이에요.",en:"¥248 is a fair price for a Japanese cup."}}]
+  },
+  {
+    id:"nissin-cupnoodle-karamiso", name:{ko:"닛신 컵누들 카라미소",en:"Nissin Cup Noodles Karamiso"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/nissin-cupnoodle-karamiso.jpg",
+    posterFrom:"닛신 보도자료 제품컷",
+    releasedAt:"2026-01-12",
+    tone:"#C4341E",
+    taste:{heat:4, salt:5, savor:4, nutty:3, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"닛신 컵누들의 2026년 겨울 한정판. 3종 미소에 고기·야채 감칠맛을 더하고 두반장 향과 고추 매운맛을 올린 얼큰하고 진한 된장국물이다. 83g(면 60g) 398kcal·나트륨 1,729mg(식염상당량 4.4g×393 환산). 236엔(세전). 2026년 1월 12일 출시.",
+          en:"Nissin Cup Noodles Karamiso, a winter 2026 limited run: three miso pastes with meat and vegetable savour, doubanjiang aroma and chilli heat in a rich, spicy broth. 83 g (60 g noodles), 398 kcal, 1,729 mg sodium (4.4 g salt equivalent × 393). ¥236 before tax. Released 12 January 2026.",
+          zh:"日清杯面辣味噌，2026年冬季限定。三种味噌加肉与蔬菜鲜味，融入豆瓣酱香气和辣椒辛辣，汤头浓厚香辣。83g（面60g）、398kcal、钠1,729mg（食盐相当量4.4g×393换算）。236日元（税前）。2026年1月12日发售。",
+          ja:"日清カップヌードル辛味噌。2026年冬限定。3種の味噌に肉・野菜の旨みを加え、豆板醤の風味と唐辛子の辛みをきかせた旨辛濃厚スープ。83g（麺60g）・398kcal・ナトリウム1,729mg（食塩相当量4.4g×393換算）。236円（税別）。2026年1月12日発売。",
+          th:"นิสชิน คัพนูดเดิล คารามิโซะ รุ่นจำกัดฤดูหนาว 2026 มิโซะ 3 ชนิดผสมเนื้อและผัก เพิ่มกลิ่นเต้าเจี้ยวเผ็ดและพริก รสเผ็ดเข้มข้น 83 กรัม (เส้น 60 กรัม) 398 กิโลแคลอรี โซเดียม 1,729 มก. (เกลือ 4.4 กรัม × 393) 236 เยน (ก่อนภาษี) ออกขาย 12 ม.ค. 2026",
+          vi:"Nissin Cup Noodles Karamiso, phiên bản giới hạn mùa đông 2026: ba loại miso thêm vị thịt rau, hương tương đậu cay và ớt cho nước dùng đậm cay. 83 g (60 g mì), 398 kcal, natri 1.729 mg (muối 4,4 g × 393). 236 yên (chưa thuế). Ra mắt 12/1/2026.",
+          es:"Nissin Cup Noodles Karamiso, edición limitada del invierno de 2026: tres misos con sabor a carne y verduras, aroma de doubanjiang y picante de chile. 83 g (60 g de fideos), 398 kcal, 1.729 mg de sodio (4,4 g de sal × 393). 236 yenes antes de impuestos. Lanzado el 12 de enero de 2026."},
+    points:{
+      ko:["닛신 컵누들 2026년 겨울 한정판", "3종 미소 + 두반장·고추 매운맛", "83g 398kcal·나트륨 1,729mg, 236엔, 2026-01-12 출시"],
+      en:["Nissin Cup Noodles winter 2026 limited", "Three misos with doubanjiang and chilli heat", "83 g, 398 kcal, 1,729 mg sodium; ¥236; released 12 Jan 2026"]},
+    reviews:[
+      {u:"매운맛헌터", s:4, sp:4, t:{ko:"된장 맛에 고추 매운맛이 제대로 올라와요.",en:"Proper chilli heat layered over the miso."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"겨울에 생각나는 얼큰한 된장 컵라면이에요.",en:"A hot miso cup that fits winter."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"한정판이라 구하기 어려운 게 아쉬워요.",en:"Shame it was a limited run and got hard to find."}}]
+  },
+  {
+    id:"maruchan-akai-kitsune-udon-higashi", name:{ko:"마루짱 아카이키츠네 우동 (동일본)",en:"Maruchan Akai Kitsune Udon (East Japan)"}, brand:{ko:"마루짱",en:"Maruchan"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/maruchan-akai-kitsune-udon-higashi.jpg",
+    posterFrom:"동양수산 공식 제품컷",
+    tone:"#C8311F",
+    taste:{heat:1, salt:5, savor:4, nutty:2, sweet:3, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"동양수산(마루짱)의 대표 키츠네 우동, 동일본(東) 버전. 가쓰오부시와 다시마 육수에 쫄깃한 우동면, 양념이 밴 큼직한 유부·계란·가마보코를 담았다. 1978년 출시. 96g(면 74g) 412kcal·나트륨 2,279mg(식염상당량 5.8g×393 환산). 248엔(세전). 끓는 물에 5분.",
+          en:"Toyo Suisan (Maruchan)'s classic kitsune udon, East Japan version: chewy udon in bonito and kelp broth with a big seasoned fried-tofu pouch, egg and fish cake. Launched in 1978. 96 g (74 g noodles), 412 kcal, 2,279 mg sodium (5.8 g salt equivalent × 393). ¥248 before tax. Five minutes with boiling water.",
+          zh:"东洋水产（丸酱）招牌狐狸乌冬，东日本版。柴鱼与昆布汤底，配筋道乌冬面、入味的大块油豆腐、鸡蛋和鱼糕。1978年上市。96g（面74g）、412kcal、钠2,279mg（食盐相当量5.8g×393换算）。248日元（税前）。沸水5分钟。",
+          ja:"東洋水産（マルちゃん）の看板きつねうどん、東向け。かつお節と昆布の出汁に、コシのあるうどん、味のしみた大きな油揚げ・卵・かまぼこ。1978年発売。96g（麺74g）・412kcal・ナトリウム2,279mg（食塩相当量5.8g×393換算）。248円（税別）。熱湯5分。",
+          th:"อูด้งคิทสึเนะคลาสสิกของโทโยซุยซัง (มารุจัง) รุ่นญี่ปุ่นตะวันออก เส้นอุด้งหนึบในน้ำซุปคัตสึโอะบชิและสาหร่ายคมบุ ใส่เต้าหู้ทอดชิ้นใหญ่ ไข่ และลูกชิ้นปลา เปิดตัวปี 1978 96 กรัม (เส้น 74 กรัม) 412 กิโลแคลอรี โซเดียม 2,279 มก. (เกลือ 5.8 กรัม × 393) 248 เยน (ก่อนภาษี) น้ำเดือด 5 นาที",
+          vi:"Udon kitsune kinh điển của Toyo Suisan (Maruchan), bản Đông Nhật: sợi udon dai trong nước dùng katsuobushi và tảo bẹ, kèm miếng đậu hũ chiên lớn ướp vị, trứng và chả cá. Ra mắt năm 1978. 96 g (74 g mì), 412 kcal, natri 2.279 mg (muối 5,8 g × 393). 248 yên (chưa thuế). Nước sôi 5 phút.",
+          es:"Udon kitsune clásico de Toyo Suisan (Maruchan), versión de Japón oriental: udon tierno en caldo de katsuobushi y alga kombu con un gran trozo de tofu frito sazonado, huevo y pastel de pescado. Lanzado en 1978. 96 g (74 g de fideos), 412 kcal, 2.279 mg de sodio (5,8 g de sal × 393). 248 yenes antes de impuestos. Cinco minutos con agua hirviendo."},
+    points:{
+      ko:["동양수산 아카이키츠네 우동 동일본 버전", "가쓰오·다시마 육수 + 큰 유부·계란·가마보코", "96g 412kcal·나트륨 2,279mg, 248엔, 1978년 출시"],
+      en:["Toyo Suisan Akai Kitsune Udon, East Japan", "Bonito-kelp broth with fried tofu, egg and fish cake", "96 g, 412 kcal, 2,279 mg sodium; ¥248; since 1978"]},
+    reviews:[
+      {u:"국물성애자", s:5, sp:5, t:{ko:"유부에 국물이 배어서 한입 물면 달콤 짭짤해요.",en:"The fried tofu is soaked in broth — sweet and savoury."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"오리지널 우동면이 부드럽고 국물이 깊어요.",en:"Soft original udon noodles and a deep broth."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"248엔이면 오래된 스테디셀러답게 무난해요.",en:"¥248 for a long-running classic is fair."}}]
+  },
+  {
+    id:"maruchan-midori-no-tanuki-soba-higashi", name:{ko:"마루짱 미도리노타누키 텐소바 (동일본)",en:"Maruchan Midori no Tanuki Soba (East Japan)"}, brand:{ko:"마루짱",en:"Maruchan"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/maruchan-midori-no-tanuki-soba-higashi.jpg",
+    posterFrom:"동양수산 공식 제품컷",
+    tone:"#2C7A3F",
+    taste:{heat:1, salt:5, savor:4, nutty:2, sweet:3, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"동양수산(마루짱)의 대표 튀김 소바, 동일본(東) 버전. 가쓰오 육수에 간장·설탕으로 간을 맞추고 메밀면과 작은 새우 튀김·가마보코를 담았다. 1978년 출시. 101g(면 72g) 482kcal·나트륨 2,279mg(식염상당량 5.8g×393 환산). 248엔(세전). 끓는 물에 3분.",
+          en:"Toyo Suisan (Maruchan)'s classic tempura soba, East Japan version: bonito broth seasoned with soy and sugar with soba noodles and a small shrimp tempura. Launched in 1978. 101 g (72 g noodles), 482 kcal, 2,279 mg sodium (5.8 g salt equivalent × 393). ¥248 before tax. Three minutes with boiling water.",
+          zh:"东洋水产（丸酱）招牌天妇罗荞麦面，东日本版。柴鱼汤加酱油、糖调味，配荞麦面和小虾天妇罗。1978年上市。101g（面72g）、482kcal、钠2,279mg（食盐相当量5.8g×393换算）。248日元（税前）。沸水3分钟。",
+          ja:"東洋水産（マルちゃん）の看板天そば、東向け。かつお出汁に醤油と砂糖で味を調え、そば麺と小さなえび天ぷら・かまぼこを合わせた。1978年発売。101g（麺72g）・482kcal・ナトリウム2,279mg（食塩相当量5.8g×393換算）。248円（税別）。熱湯3分。",
+          th:"โซบะเทมปุระคลาสสิกของโทโยซุยซัง (มารุจัง) รุ่นญี่ปุ่นตะวันออก น้ำซุปคัตสึโอะปรุงด้วยโชยุและน้ำตาล ใส่เส้นโซบะและเทมปุระกุ้งเล็ก ลูกชิ้นปลา เปิดตัวปี 1978 101 กรัม (เส้น 72 กรัม) 482 กิโลแคลอรี โซเดียม 2,279 มก. (เกลือ 5.8 กรัม × 393) 248 เยน (ก่อนภาษี) น้ำเดือด 3 นาที",
+          vi:"Soba tempura kinh điển của Toyo Suisan (Maruchan), bản Đông Nhật: nước dùng katsuobushi nêm xì dầu và đường với sợi soba và tempura tôm nhỏ, chả cá. Ra mắt năm 1978. 101 g (72 g mì), 482 kcal, natri 2.279 mg (muối 5,8 g × 393). 248 yên (chưa thuế). Nước sôi 3 phút.",
+          es:"Soba con tempura clásico de Toyo Suisan (Maruchan), versión de Japón oriental: caldo de katsuobushi sazonado con soja y azúcar con fideos soba y una pequeña tempura de gambas. Lanzado en 1978. 101 g (72 g de fideos), 482 kcal, 2.279 mg de sodio (5,8 g de sal × 393). 248 yenes antes de impuestos. Tres minutos con agua hirviendo."},
+    points:{
+      ko:["동양수산 미도리노타누키 텐소바 동일본 버전", "가쓰오 육수 + 메밀면·작은 새우 튀김", "101g 482kcal·나트륨 2,279mg, 248엔, 1978년 출시"],
+      en:["Toyo Suisan Midori no Tanuki Soba, East Japan", "Bonito broth with soba and small shrimp tempura", "101 g, 482 kcal, 2,279 mg sodium; ¥248; since 1978"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"가쓰오 국물이 진하고 메밀 향도 살아 있어요.",en:"Deep bonito broth with a clear soba aroma."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"작은 새우 튀김이 국물을 불어서 맛있어요.",en:"The small shrimp tempura soaks up the broth nicely."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"양이 101g이라 한 끼로는 살짝 아쉬워요.",en:"At 101 g it is a little light for a full meal."}}]
+  },
+  {
+    id:"sanyo-cupstar-shoyu", name:{ko:"삿포로이치방 컵스타 쇼유",en:"Sapporo Ichiban Cup Star Shoyu"}, brand:{ko:"산요식품",en:"Sanyo Foods"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/sanyo-cupstar-shoyu.jpg",
+    posterFrom:"산요식품 공식 제품컷",
+    releasedAt:"1975-01",
+    tone:"#D22B1E",
+    taste:{heat:1, salt:5, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":null},
+    desc:{ko:"산요식품이 1975년 1월 내놓은 컵스타 시리즈의 간장맛. 간장 향을 살린 얇은 튀김면에 소고기 육수·가리비·가쓰오·마늘 풍미를 합친 간장 스프를 더했다. 2024년 10월 리뉴얼. 71g(면 60g) 300kcal·나트륨 1,808mg(식염상당량 4.6g×393 환산). 236엔(세전). 끓는 물에 3분.",
+          en:"The soy-sauce original of Sanyo Foods' Cup Star series, launched in January 1975: thin fried noodles with soy aroma in a soy broth combining beef, scallop, bonito and garlic savour. Renewed in October 2024. 71 g (60 g noodles), 300 kcal, 1,808 mg sodium (4.6 g salt equivalent × 393). ¥236 before tax. Three minutes with boiling water.",
+          zh:"三洋食品1975年1月推出的CupStar系列酱油味。带酱油香的细炸面，配融合牛肉、扇贝、柴鱼和蒜香的酱油汤。2024年10月更新。71g（面60g）、300kcal、钠1,808mg（食盐相当量4.6g×393换算）。236日元（税前）。沸水3分钟。",
+          ja:"サンヨー食品が1975年1月に出したカップスターシリーズのしょうゆ味。しょうゆの香りをきかせた細めの揚げ麺に、ビーフ・ほたて・かつお・ガーリックのうまみを合わせたしょうゆスープ。2024年10月リニューアル。71g（麺60g）・300kcal・ナトリウム1,808mg（食塩相当量4.6g×393換算）。236円（税別）。熱湯3分。",
+          th:"รสโชยุต้นตำรับของซีรีส์คัพสตาร์จากซันโยฟู้ดส์ ออกขาย ม.ค. 1975 เส้นทอดเส้นเล็กหอมโชยุในน้ำซุปโชยุผสมรสเนื้อ หอยเชลล์ คัตสึโอะ และกระเทียม รีนิวส์ ต.ค. 2024 71 กรัม (เส้น 60 กรัม) 300 กิโลแคลอรี โซเดียม 1,808 มก. (เกลือ 4.6 กรัม × 393) 236 เยน (ก่อนภาษี) น้ำเดือด 3 นาที",
+          vi:"Vị xì dầu nguyên bản của dòng Cup Star do Sanyo Foods ra mắt tháng 1/1975: mì chiên sợi nhỏ thơm xì dầu trong nước dùng xì dầu kết hợp thịt bò, sò điệp, katsuobushi và tỏi. Làm mới tháng 10/2024. 71 g (60 g mì), 300 kcal, natri 1.808 mg (muối 4,6 g × 393). 236 yên (chưa thuế). Nước sôi 3 phút.",
+          es:"El original de salsa de soja de la serie Cup Star de Sanyo Foods, lanzado en enero de 1975: fideos finos fritos con aroma a soja en un caldo de soja con sabores a ternera, vieira, katsuobushi y ajo. Renovado en octubre de 2024. 71 g (60 g de fideos), 300 kcal, 1.808 mg de sodio (4,6 g de sal × 393). 236 yenes antes de impuestos. Tres minutos con agua hirviendo."},
+    points:{
+      ko:["산요식품 컵스타 쇼유, 1975년 1월 출시", "얇은 튀김면 + 소고기·가리비·가쓰오·마늘 간장 스프", "71g 300kcal·나트륨 1,808mg, 236엔, 2024-10 리뉴얼"],
+      en:["Sanyo Foods Cup Star Shoyu, launched January 1975", "Thin fried noodles in beef-scallop-bonito-garlic soy broth", "71 g, 300 kcal, 1,808 mg sodium; ¥236; renewed Oct 2024"]},
+    reviews:[
+      {u:"국물성애자", s:4, sp:4, t:{ko:"간장 향이 진하고 국물이 깔끔해요.",en:"Strong soy aroma with a clean broth."}},
+      {u:"라면덕후", s:4, sp:4, t:{ko:"오래된 맛이지만 지금 먹어도 어색하지 않아요.",en:"A vintage taste that still holds up today."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"236엔이면 가성비가 좋은 편이에요.",en:"Good value at ¥236."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -11192,6 +11471,10 @@ const S = {
   stampTitle:["제조사 도장깨기","Maker stamps"],
   stampSummary:["{done}/{total}곳 완주","{done}/{total} completed"],
   stampHint:["먹어봤어요(✓)를 표시하면 제조사별 도장이 쌓여요","Mark bowls as tried (✓) to fill each maker's stamp"],
+  /* v42: 국가별 도장깨기 */
+  cstampTitle:["국가별 도장깨기","Country stamps"],
+  cstampSummary:["{done}/{total}개국 완주","{done}/{total} countries completed"],
+  cstampHint:["먹어봤어요(✓)를 표시하면 나라별 도장이 쌓여요","Mark bowls as tried (✓) to fill each country's stamp"],
   /* v35: 내 기록 백업 (JSON 내보내기·가져오기) */
   backupBtn:["기록 백업","Backup"],
   bkTitle:["내 기록 백업","Back up my records"],
@@ -11323,7 +11606,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v41","Ramen Dex · v41"],
+  foot:["Ramen Dex · v42","Ramen Dex · v42"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -15061,6 +15344,37 @@ function brandStampDone() {
   });
   return n;
 }
+
+/* ---------- v42: 국가별 도장깨기 ----------
+   도감에 있는 나라마다 먹어본 수를 세어 칩에 국기+나라 이름과 n/N을 보여 준다.
+   먹어본 라면이 있는 나라만 칩으로 쌓이고, 한 나라 전부를 먹으면 done 표시.
+   칩을 누르면 그 나라 국가 필터로 바로 이동한다. */
+function countryStamps() {
+  const out = [];
+  const counts = nationCounts();
+  NATIONS.filter(c => counts[c.code]).forEach(c => {
+    let total = 0, done = 0;
+    RAMEN.forEach(r => { if (nationOf(r) === c.code) { total++; if (isEaten(r.id)) done++; } });
+    if (done > 0) out.push({code:c.code, done:done, total:total});
+  });
+  out.sort((a, b) => ((b.done === b.total) - (a.done === a.total)) || (b.done / b.total - a.done / a.total) ||
+    (b.done - a.done) || (NATIONS.findIndex(x => x.code === a.code) - NATIONS.findIndex(x => x.code === b.code)));
+  return out;
+}
+function countryStampTotal() {
+  const counts = nationCounts();
+  return NATIONS.filter(c => counts[c.code]).length;
+}
+function countryStampDone() {
+  let n = 0;
+  const counts = nationCounts();
+  NATIONS.filter(c => counts[c.code]).forEach(c => {
+    let total = 0, done = 0;
+    RAMEN.forEach(r => { if (nationOf(r) === c.code) { total++; if (isEaten(r.id)) done++; } });
+    if (total > 0 && done === total) n++;
+  });
+  return n;
+}
 function renderCollect() {
   if (!el.collect) return;
   const total = RAMEN.length, done = eatenCount(), saved = favCount();
@@ -15081,11 +15395,27 @@ function renderCollect() {
         }).join("") + '</div>'
       : '<p class="bstamp-hint">' + esc(t("stampHint")) + '</p>') +
     '</div>';
+  const cstamps = countryStamps();
+  const cstampHTML = '<div class="bstamp cstamp">' +
+    '<div class="bstamp-head"><span class="bstamp-title">' + esc(t("cstampTitle")) + '</span>' +
+      '<span class="bstamp-sum">' + esc(t("cstampSummary").replace("{done}", countryStampDone()).replace("{total}", countryStampTotal())) + '</span></div>' +
+    (cstamps.length
+      ? '<div class="bstamp-row">' + cstamps.map(c => {
+          const sp = Math.round(c.done / c.total * 100);
+          const full = c.done === c.total;
+          return '<button class="bstamp-chip cstamp-chip' + (full ? " done" : "") + (ui.country === c.code ? " on" : "") +
+            '" type="button" data-country="' + c.code + '" aria-pressed="' + (ui.country === c.code) + '">' +
+            '<span class="bstamp-name">' + nationFlag(c.code) + ' ' + esc(nationName(c.code)) + '</span>' +
+            '<span class="bstamp-n">' + c.done + '/' + c.total + (full ? ' ✓' : '') + '</span>' +
+            '<span class="bstamp-bar" aria-hidden="true"><i style="width:' + sp + '%"></i></span></button>';
+        }).join("") + '</div>'
+      : '<p class="bstamp-hint">' + esc(t("cstampHint")) + '</p>') +
+    '</div>';
   el.collect.innerHTML = '<div class="c-line"><span class="c-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
     '<span class="c-txt">' + esc(t("collectLine").replace("{done}", done).replace("{total}", total).replace("{pct}", pct)) + '</span>' +
     (saved ? '<span class="c-fav" aria-live="polite">' + esc(t("favLine").replace("{n}", saved)) + '</span>' : '') +
     '<button class="t-btn" type="button" data-taste="1">' + esc(t("tasteBtn")) + '</button>' +
-    '<button class="t-btn" type="button" data-backup="1">' + esc(t("backupBtn")) + '</button></div>' + stampHTML;
+    '<button class="t-btn" type="button" data-backup="1">' + esc(t("backupBtn")) + '</button></div>' + stampHTML + cstampHTML;
 }
 function renderRankChips() {
   if (!el.rankChips) return;
