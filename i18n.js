@@ -627,6 +627,16 @@ window.RAMEN_I18N = {
     statsShareHead: {zh:"🍜 我的拉面收集统计", ja:"🍜 マイラーメン収集統計", th:"🍜 สถิติสะสมบะหมี่ของฉัน", vi:"🍜 Thống kê bộ sưu tập mì của tôi", es:"🍜 Mis estadísticas de Ramen Dex"},
     statsBrandLine: {zh:"厂商制霸 {done}/{total}", ja:"メーカー制覇 {done}/{total}", th:"แบรนด์ที่ครบ {done}/{total}", vi:"Hãng đã chinh phục {done}/{total}", es:"Marcas {done}/{total} completadas"},
     statsCountryLine: {zh:"国家制霸 {done}/{total}", ja:"国制覇 {done}/{total}", th:"ประเทศที่ครบ {done}/{total}", vi:"Quốc gia đã chinh phục {done}/{total}", es:"Países {done}/{total} completados"},
+    qcLbl: {zh:"快捷合集", ja:"クイックコレクション", th:"คอลเลกชันด่วน", vi:"Bộ sưu tập nhanh", es:"Colecciones rápidas"},
+    qcNew: {zh:"2026新品", ja:"2026新作", th:"ใหม่ปี 2026", vi:"Hàng mới 2026", es:"Novedades 2026"},
+    qcLight: {zh:"轻食一碗", ja:"軽めの一杯", th:"มื้อเบา ๆ", vi:"Nhẹ bụng", es:"Comida ligera"},
+    qcLowNa: {zh:"低钠", ja:"低塩分", th:"โซเดียมต่ำ", vi:"Ít natri", es:"Bajo en sodio"},
+    qcValue: {zh:"1,000韩元以下", ja:"1,000ウォン以下", th:"ไม่เกิน 1,000 วอน", vi:"Dưới 1.000 won", es:"Menos de ₩1.000"},
+    qcHot: {zh:"超辣", ja:"激辛", th:"เผ็ดจัด", vi:"Rất cay", es:"Muy picante"},
+    qcMicro: {zh:"微波炉", ja:"電子レンジ", th:"ไมโครเวฟ", vi:"Lò vi sóng", es:"Microondas"},
+    qcImport: {zh:"进口·海外", ja:"輸入・海外", th:"นำเข้า·ต่างประเทศ", vi:"Nhập khẩu·nước ngoài", es:"Importados"},
+    qcApplied: {zh:"快捷合集：{name}", ja:"クイックコレクション：{name}", th:"คอลเลกชันด่วน: {name}", vi:"Bộ sưu tập nhanh: {name}", es:"Colección rápida: {name}"},
+    qcHint: {zh:"一键只看这一主题的拉面", ja:"ワンタップでこのテーマのラーメンだけ表示", th:"แตะครั้งเดียวดูเฉพาะบะหมี่ธีมนี้", vi:"Chạm một lần để chỉ xem mì của chủ đề này", es:"Un toque para ver solo los ramen de este tema"},
     // __MORE_UI__
   },
     names: {
@@ -1208,7 +1218,19 @@ window.RAMEN_I18N = {
     "acecook-fm-tantan-mazesoba":{zh:"Acecook 担担面控福音 无汤拌面 担担面味", ja:"エースコック 担々麺好きに朗報です 汁なしまぜそば 担々麺味", th:"เอซึคุก มาม่าตันตันเมน มาเซโซบะ", vi:"Acecook Tantan Mazesoba", es:"Acecook Tantan Mazesoba"},
     "seven-onion-gratin-noodle":{zh:"7-Eleven 7精选 洋葱焗汤味面", ja:"セブン-イレブン 7プレミアム オニオングラタン味ヌードル", th:"เซเว่นอีเลฟเว่น 7 พรีเมียม บะหมี่รสออนియองกราแตง", vi:"7-Eleven 7 Premium Mì vị súp hành tây gratin", es:"7-Eleven 7 Premium Fideos sabor cebolla gratinada"},
     "myojo-shinasobaya-kake-shoyu-ramen":{zh:"明星 支那そばや监修 清汤酱油拉面", ja:"明星 支那そばや監修 かけ醤油らぁ麺", th:"เมียวโจ ชินะโซบะยะ ราเมงโชยุซุปใส", vi:"Myojo Shinasobaya Ramen xì dầu trong", es:"Myojo Shinasobaya Ramen de soja claro"},
-    "myojo-charumera-shoten-taidashi-shoyu":{zh:"明星 Charumera 笑点 鲷鱼汤酱油拉面", ja:"明星 チャルメラカップ 笑点 鯛だし醤油ラーメン", th:"เมียวโจ ชารุเมระ โชเท็น ราเมงโชยุน้ำซุปปลาทรายแดง", vi:"Myojo Charumera Shoten Ramen xì dầu vị cá tráp", es:"Myojo Charumera Shoten Ramen de soja con caldo de dorada"}
+    "myojo-charumera-shoten-taidashi-shoyu":{zh:"明星 Charumera 笑点 鲷鱼汤酱油拉面", ja:"明星 チャルメラカップ 笑点 鯛だし醤油ラーメン", th:"เมียวโจ ชารุเมระ โชเท็น ราเมงโชยุน้ำซุปปลาทรายแดง", vi:"Myojo Charumera Shoten Ramen xì dầu vị cá tráp", es:"Myojo Charumera Shoten Ramen de soja con caldo de dorada"},
+    "pulmuone-seoul-kalguksu":{zh:"烘焙首尔刀削面", ja:"ロースティング ソウルカルグクス", th:"บะหมี่กัลกุกซูโซลย่าง", vi:"Mì gà cắt tay Seoul nướng", es:"Kalguksu Seoul Rostizado"},
+    "acecook-corn-shio-butter":{zh:"Acecook 竖杯 一饮而尽 玉米盐味黄油拉面", ja:"エースコック タテ型 飲み干す一杯 コーン塩バター味ラーメン", th:"เอซคุก แนวตั้ง โนมิโฮสึ อิปปาย บะหมี่รสเกลือเนยข้าวโพด", vi:"Acecook Nomihosu Ippai Mì Bơ Muối Ngô", es:"Acecook Nomihosu Ippai Ramen de Sal y Mantequilla con Maíz"},
+    "acecook-asari-shoyu-butter":{zh:"Acecook 竖杯 一饮而尽 花蛤高汤酱油黄油拉面", ja:"エースコック タテ型 飲み干す一杯 あさりだし醤油バター味ラーメン", th:"เอซคุก แนวตั้ง โนมิโฮสึ อิปปาย บะหมี่รสซีอิ๊วเนยน้ำซุปหอยลาย", vi:"Acecook Nomihosu Ippai Mì Bơ Nước Tương Nước Dùng Nghêu", es:"Acecook Nomihosu Ippai Ramen de Soja y Mantequilla con Caldo de Almeja"},
+    "seven-premium-sendai-karamiso":{zh:"7-Eleven 7 Premium 仙台风辣味噌拉面", ja:"セブン-イレブン 7プレミアム 仙台辛味噌ラーメン", th:"เซเว่นอีเลฟเว่น 7 พรีเมียม บะหมี่มิโซะเผ็ดเซนได", vi:"7-Eleven 7 Premium Mì Miso Cay Kiểu Sendai", es:"7-Eleven 7 Premium Ramen de Miso Picante de Sendai"},
+    "myojo-ippei-chan-yakisoba":{zh:"明星 一平酱夜店炒面", ja:"明星 一平ちゃん夜店の焼そば", th:"เมียวโจ อิปเปจัง ยากิโซบะแผงลอยยามค่ำ", vi:"Myojo Ippei-chan Yakisoba Quầy Đêm", es:"Myojo Ippei-chan Yakisoba de Puesto Nocturno"},
+    "acecook-supercup-tonkotsu":{zh:"Acecook Super Cup 1.5倍 豚骨拉面", ja:"エースコック スーパーカップ1.5倍 とんこつラーメン", th:"เอซคุก ซูเปอร์คัพ 1.5 เท่า บะหมี่ตงกตสึ", vi:"Acecook Super Cup 1.5x Mì Tonkotsu", es:"Acecook Super Cup 1.5x Ramen Tonkotsu"},
+    "unipresident-manhan-tsaoshao-beef":{zh:"统一 满汉大餐 葱烧牛肉面", ja:"統一 満漢大餐 葱焼牛肉麺", th:"ยูนิเพรสซิเดนท์ หม่านฮั่นต้าชาน บะหมี่เนื้อต้นหอม", vi:"Uni-President Man Han Feast Mì Bò Hành Phi", es:"Uni-President Man Han Feast Fideos de Res con Cebolleta"},
+    "unipresident-laotan-suancai-beef":{zh:"统一 老坛酸菜牛肉面", ja:"統一 老壇酸菜牛肉面", th:"ยูนิเพรสซิเดนท์ เหลากถานสุยช่าย บะหมี่เนื้อผักดอง", vi:"Uni-President Laotan Suancai Mì Bò Cải Chua", es:"Uni-President Laotan Suancai Fideos de Res con Verduras Encurtidas"},
+    "luckyme-pancit-canton-chilimansi":{zh:"Lucky Me! Pancit Canton 辣椒酸橘味", ja:"ラッキーミー パンシット・カントン チリマンシ味", th:"ลักกี้มี แปนซิต แคนตอน รสชิลีมันซี", vi:"Lucky Me! Pancit Canton Vị Ớt Calamansi", es:"Lucky Me! Pancit Canton Sabor Chile y Calamansi"},
+    "popmie-ayam-bawang":{zh:"Pop Mie 蒜香鸡肉味", ja:"ポップミー ラサ アヤム バワン（にんにく鶏味）", th:"ป๊อปมี รสอายัมบาวัง", vi:"Pop Mie Vị Gà Tỏi", es:"Pop Mie Sabor Pollo Ajo"},
+    "waiwai-tom-yum-shrimp":{zh:"Wai Wai 冬阴功虾味", ja:"Wai Wai トムヤムシュリンプ", th:"ไวไว รสต้มยำกุ้ง", vi:"Wai Wai Vị Tom Yum Tôm", es:"Wai Wai Sabor Tom Yum de Gamba"},
+    "maggi-kari":{zh:"美极咖喱味", ja:"マギー カリー", th:"มากี กะรี", vi:"Maggi Cà Ri", es:"Maggi Kari"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1263,7 +1285,11 @@ window.RAMEN_I18N = {
     "홈플러스": {zh:"Homeplus", ja:"ホームプラス", th:"โฮมพลัส", vi:"Homeplus", es:"Homeplus"},
     "이가자연면": {zh:"李家自然面", ja:"イガ自然麺", th:"อีก้าธรรมชาติ", vi:"Iga Natural Noodle", es:"Iga Natural Noodle"},
     "명성": {zh:"明星食品", ja:"明星食品", th:"เมียวโจ", vi:"Myojo", es:"Myojo"},
-    "에이스콕": {zh:"Acecook", ja:"エースコック", th:"เอซคุก", vi:"Acecook", es:"Acecook"}
+    "에이스콕": {zh:"Acecook", ja:"エースコック", th:"เอซคุก", vi:"Acecook", es:"Acecook"},
+    "통일": {zh:"统一", ja:"統一", th:"ยูนิเพรสซิเดนท์", vi:"Uni-President", es:"Uni-President"},
+    "팝미": {zh:"Pop Mie", ja:"ポップミー", th:"ป๊อปมี", vi:"Pop Mie", es:"Pop Mie"},
+    "와이와이": {zh:"Wai Wai", ja:"Wai Wai", th:"ไวไว", vi:"Wai Wai", es:"Wai Wai"},
+    "마기": {zh:"美极", ja:"マギー", th:"มากี", vi:"Maggi", es:"Maggi"}
   }
   ,countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},
