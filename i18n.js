@@ -549,7 +549,7 @@ window.RAMEN_I18N = {
     dailyNa:    {zh:"钠 {n}%", ja:"ナトリウム {n}%", th:"โซเดียม {n}%", vi:"{n}% natri", es:"{n}% de sodio"},
     dailyNote:  {zh:"以每日2,000kcal·2,000mg钠为基准的比例。", ja:"1日2,000kcal・ナトリウム2,000mgを基準にした割合。", th:"สัดส่วนเทียบเกณฑ์ต่อวัน 2,000 กิโลแคลอรี · โซเดียม 2,000 มก.", vi:"Tỷ lệ so với mức 2.000 kcal và 2.000 mg natri mỗi ngày.", es:"Proporción sobre 2.000 kcal y 2.000 mg de sodio al día."},
     distTitle:  {zh:"图鉴分布", ja:"図鑑の内訳", th:"ภาพรวมสารานุกรม", vi:"Phân bố sổ tay", es:"Reparto de la guía"},
-    distBadge:  {zh:"突破500种", ja:"500種突破", th:"เกิน 500 ชนิด", vi:"Vượt 500 loại", es:"Más de 500"},
+    distBadge:  {zh:"突破600种", ja:"600種突破", th:"เกิน 600 ชนิด", vi:"Vượt 600 loại", es:"Más de 600"},
     distLine:   {zh:"图鉴{n}种 · 袋面{b} · 杯面{c}", ja:"図鑑{n}種・袋{b}・カップ{c}", th:"สารานุกรม {n} ชนิด · ซอง {b} · ถ้วย {c}", vi:"{n} loại · gói {b} · cốc {c}", es:"{n} tipos · sobre {b} · vaso {c}"},
     distBrands: {zh:"制造商{n}家 · 收录最多的三家", ja:"メーカー{n}社・多く収録した3社", th:"ผู้ผลิต {n} ราย · สามอันดับแรก", vi:"{n} hãng · ba hãng nhiều nhất", es:"{n} fabricantes · tres primeros"},
     pbAll:      {zh:"全部价格", ja:"すべての価格", th:"ทุกราคา", vi:"Mọi mức giá", es:"Cualquier precio"},
@@ -637,6 +637,8 @@ window.RAMEN_I18N = {
     qcImport: {zh:"进口·海外", ja:"輸入・海外", th:"นำเข้า·ต่างประเทศ", vi:"Nhập khẩu·nước ngoài", es:"Importados"},
     qcApplied: {zh:"快捷合集：{name}", ja:"クイックコレクション：{name}", th:"คอลเลกชันด่วน: {name}", vi:"Bộ sưu tập nhanh: {name}", es:"Colección rápida: {name}"},
     qcHint: {zh:"一键只看这一主题的拉面", ja:"ワンタップでこのテーマのラーメンだけ表示", th:"แตะครั้งเดียวดูเฉพาะบะหมี่ธีมนี้", vi:"Chạm một lần để chỉ xem mì của chủ đề này", es:"Un toque para ver solo los ramen de este tema"},
+    distHeat: {zh:"辣度分布", ja:"辛さの内訳", th:"การกระจายความเผ็ด", vi:"Phân bố độ cay", es:"Reparto de picante"},
+    distCountry: {zh:"国家分布", ja:"国別の内訳", th:"การกระจายตามประเทศ", vi:"Phân bố theo quốc gia", es:"Reparto por país"},
     // __MORE_UI__
   },
     names: {
@@ -1230,7 +1232,19 @@ window.RAMEN_I18N = {
     "luckyme-pancit-canton-chilimansi":{zh:"Lucky Me! Pancit Canton 辣椒酸橘味", ja:"ラッキーミー パンシット・カントン チリマンシ味", th:"ลักกี้มี แปนซิต แคนตอน รสชิลีมันซี", vi:"Lucky Me! Pancit Canton Vị Ớt Calamansi", es:"Lucky Me! Pancit Canton Sabor Chile y Calamansi"},
     "popmie-ayam-bawang":{zh:"Pop Mie 蒜香鸡肉味", ja:"ポップミー ラサ アヤム バワン（にんにく鶏味）", th:"ป๊อปมี รสอายัมบาวัง", vi:"Pop Mie Vị Gà Tỏi", es:"Pop Mie Sabor Pollo Ajo"},
     "waiwai-tom-yum-shrimp":{zh:"Wai Wai 冬阴功虾味", ja:"Wai Wai トムヤムシュリンプ", th:"ไวไว รสต้มยำกุ้ง", vi:"Wai Wai Vị Tom Yum Tôm", es:"Wai Wai Sabor Tom Yum de Gamba"},
-    "maggi-kari":{zh:"美极咖喱味", ja:"マギー カリー", th:"มากี กะรี", vi:"Maggi Cà Ri", es:"Maggi Kari"}
+    "maggi-kari":{zh:"美极咖喱味", ja:"マギー カリー", th:"มากี กะรี", vi:"Maggi Cà Ri", es:"Maggi Kari"},
+    "cu-cheatkey-fried-udon":{zh:"CU Cheat Key 轰炸天妇罗乌冬面", ja:"CU チートキー 天ぷら爆弾うどん", th:"CU ชีทคีย์ อุด้งเทมปุระระเบิด", vi:"CU Cheat Key Udon Tempura Bom", es:"CU Cheat Key Udon Tempura Bomba"},
+    "hanil-jinhan-gogi-jjamppong":{zh:"韩一 浓郁肉片海鲜汤面", ja:"ハニル 濃厚肉チャンポン", th:"ฮานิล จัมปงเนื้อเข้มข้น", vi:"Hanil Jjamppong Thịt Đậm Vị", es:"Hanil Jjamppong de Carne Intenso"},
+    "sapporo-misogin-miso-butter-corn":{zh:"札幌一番 札幌拉面 味噌吟监修 味噌黄油风味玉米拉面", ja:"サッポロ一番 札幌ラーメンみそ吟監修 味噌バター風コーンラーメン", th:"ซัปโปโรอิชิบัง ราเมง รสซุปมิโซะเนยข้าวโพด มิโซะงิน", vi:"Sapporo Ichiban Ramen Miso Bơ Kiểu Ngô Misogin", es:"Sapporo Ichiban Ramen Miso Mantequilla Estilo Maíz Misogin"},
+    "myojo-charumera-fugu-shio":{zh:"明星 呼噜面杯 笑点 河豚高汤盐味拉面", ja:"明星 チャルメラカップ 笑点 ふぐだし塩ラーメン", th:"เมียวโจ จารุเมระ คัพ โชเท็น ราเมงเกลือน้ำซุปปลาปักเป้า", vi:"Myojo Charumera Cup Shoten Ramen Vị Muối Nước Dùng Cá Nóc", es:"Myojo Charumera Cup Shoten Ramen de Sal Caldo de Pez Globo"},
+    "acecook-sakebishio-miso":{zh:"Acecook 整条鲑鱼的鲜味 鲑鱼酱味噌拉面", ja:"エースコック まるごと鮭の旨み 鮭醤味噌ラーメン", th:"เอสคุก ราเมงมิโซะน้ำปลาแซลมอนทั้งตัว", vi:"Acecook Ramen Miso Mắm Cá Hồi Nguyên Con", es:"Acecook Ramen de Miso con Salsa de Salmón Entero"},
+    "maruchan-kogane-tanuki-soba":{zh:"Maruchan 黄金色狸猫天妇罗荞麦面 大盛", ja:"マルちゃん 黄金色のたぬきつそば でか盛", th:"มารุจัง โซบะทานุกิสีทอง เมนูพิเศษ", vi:"Maruchan Soba Tanuki Màu Vàng Cỡ Lớn", es:"Maruchan Soba Tanuki Dorado Tamaño Grande"},
+    "myojo-bakuabura-haitoku-aburasoba":{zh:"明星 爆脂 背德油拌面", ja:"明星 爆脂 背徳油そば", th:"เมียวโจ บาคุอาบุระ ไฮโตคุ อับราโซบะ", vi:"Myojo Bakuabura Haitoku Aburasoba", es:"Myojo Bakuabura Haitoku Aburasoba"},
+    "yamadai-sugomen-sugoi-shoyu":{zh:"Yamadai 牛太奇 凄面 超厉害拉面 酱油", ja:"ヤマダイ ニュータッチ 凄麺 スゴイラーメン とにかくスゴイ醤油味", th:"ยามาได นิวทัช สึโกเม็น ราเมง สึโกอิ รสโชยุ", vi:"Yamadai New Touch Sugomen Ramen Sugoi Vị Xì Dầu", es:"Yamadai New Touch Sugomen Ramen Sugoi Sabor Soya"},
+    "indomie-mi-goreng-satay":{zh:"营多 炒面 沙爹味", ja:"インドミー ミーゴレン サテ味", th:"อินโดมี มีโกเร็ง รสสะเต๊ะ", vi:"Indomie Mì Xào Satay", es:"Indomie Mi Goreng Satay"},
+    "prima-taste-chilli-crab-lamian":{zh:"百胜厨 新加坡辣椒螃蟹拉面", ja:"プリマテイスト シンガポール チリクラブ ラミアン", th:"พรีม่าทาสต์ สิงคโปร์ ปูผัดพริก ลาเมียน", vi:"Prima Taste Singapore LaMian Cua Sốt Ớt", es:"Prima Taste Singapur LaMian Cangrejo al Chili"},
+    "nissin-demae-iccho-big-cup-sesame-oil":{zh:"日清 出前一丁 大杯麻油味", ja:"日清 出前一丁 大盛りBIG ごま油味", th:"นิสชิน เดมาเอะ อิจโจ บิ๊กคัพ รสน้ำมันงา", vi:"Nissin Demae Iccho Big Cup Vị Dầu Mè", es:"Nissin Demae Iccho Big Cup Sabor Aceite de Sésamo"},
+    "maruchan-ramen-chicken-us":{zh:"Maruchan 鸡肉味即食拉面", ja:"マルちゃん ラーメン ヌードルスープ チキン味（米国）", th:"มารุจัง ราเมง นูดเดิลซุป รสไก่", vi:"Maruchan Mì Ramen Noodle Soup Vị Gà", es:"Maruchan Sopa de Fideos Ramen Sabor Pollo"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1289,7 +1303,8 @@ window.RAMEN_I18N = {
     "통일": {zh:"统一", ja:"統一", th:"ยูนิเพรสซิเดนท์", vi:"Uni-President", es:"Uni-President"},
     "팝미": {zh:"Pop Mie", ja:"ポップミー", th:"ป๊อปมี", vi:"Pop Mie", es:"Pop Mie"},
     "와이와이": {zh:"Wai Wai", ja:"Wai Wai", th:"ไวไว", vi:"Wai Wai", es:"Wai Wai"},
-    "마기": {zh:"美极", ja:"マギー", th:"มากี", vi:"Maggi", es:"Maggi"}
+    "마기": {zh:"美极", ja:"マギー", th:"มากี", vi:"Maggi", es:"Maggi"},
+    "야마다이": {zh:"Yamadai", ja:"ヤマダイ", th:"ยามาได", vi:"Yamadai", es:"Yamadai"}
   }
   ,countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},
@@ -1303,6 +1318,7 @@ window.RAMEN_I18N = {
     CN: {ko:"중국", en:"China", zh:"中国", ja:"中国", th:"จีน", vi:"Trung Quốc", es:"China"},
     HK: {ko:"홍콩", en:"Hong Kong", zh:"香港", ja:"香港", th:"ฮ่องกง", vi:"Hồng Kông", es:"Hong Kong"},
     IN: {ko:"인도", en:"India", zh:"印度", ja:"インド", th:"อินเดีย", vi:"Ấn Độ", es:"India"},
-    PH: {ko:"필리핀", en:"Philippines", zh:"菲律宾", ja:"フィリピン", th:"ฟิลิปปินส์", vi:"Philippines", es:"Filipinas"}
+    PH: {ko:"필리핀", en:"Philippines", zh:"菲律宾", ja:"フィリピン", th:"ฟิลิปปินส์", vi:"Philippines", es:"Filipinas"},
+    US: {ko:"미국", en:"United States", zh:"美国", ja:"アメリカ", th:"สหรัฐอเมริกา", vi:"Hoa Kỳ", es:"Estados Unidos"}
   }
 };

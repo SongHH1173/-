@@ -1439,3 +1439,21 @@ svg{display:block}
 .qc-chip.on{background:var(--ink,#1B1B1F);border-color:var(--ink,#1B1B1F);color:#fff}
 .qc-chip.on .chip-n{opacity:.85}
 @media (max-width:460px){.qcoll{margin:10px 12px 2px;padding:8px 9px 7px}}
+
+/* v45: 도감 분포 막대 (맵기 5단계 · 국가별) */
+.dist-sub{margin-top:6px;border-top:1px dashed var(--line2);padding-top:6px}
+.dist-sub-t{display:block;font-size:10.5px;font-weight:900;color:var(--ink2);letter-spacing:-.2px;margin-bottom:4px}
+.dist-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}
+.dist-bar-row{display:flex;align-items:center;gap:6px;border:0;background:transparent;padding:2px 3px;border-radius:7px;cursor:pointer;font:inherit;text-align:left;width:100%}
+.dist-bar-row:hover{background:#FAF8F3}
+.dist-bar-row.on{background:var(--ink,#1B1B1F);color:#fff}
+.dist-bar-row.on .dist-bar-lbl,.dist-bar-row.on .dist-bar-n{color:#fff}
+.dist-bar-row.on .dist-bar-track{background:rgba(255,255,255,.22)}
+.dist-bar-row.on .dist-bar-track i{background:#fff}
+.dist-bar-lbl{flex:0 0 64px;font-size:10px;font-weight:800;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dist-bar-track{flex:1 1 auto;height:5px;border-radius:999px;background:#EDEAE3;overflow:hidden;min-width:24px}
+.dist-bar-track i{display:block;height:100%;border-radius:999px;background:#E4572E}
+.dist-ctry .dist-bar-track i{background:#3B6FD4}
+.dist-bar-n{flex:0 0 auto;font-size:10px;font-weight:900;color:var(--ink2);font-variant-numeric:tabular-nums}
+@media (min-width:700px){.dist-bars{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:400px){.dist-bar-lbl{flex-basis:56px}}
