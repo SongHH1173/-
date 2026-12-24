@@ -1457,3 +1457,16 @@ svg{display:block}
 .dist-bar-n{flex:0 0 auto;font-size:10px;font-weight:900;color:var(--ink2);font-variant-numeric:tabular-nums}
 @media (min-width:700px){.dist-bars{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:400px){.dist-bar-lbl{flex-basis:56px}}
+
+/* v46: 100g당 비교 지표 */
+.d-p100{margin-top:10px;border:1px solid var(--line2);border-radius:12px;padding:10px 12px;background:#FCFBF8}
+.d-p100-t{display:block;font-size:11px;font-weight:900;letter-spacing:.02em;color:var(--ink2);margin-bottom:6px}
+.d-p100-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.d-p100-item{display:flex;flex-direction:column;gap:1px;padding:7px 9px;border-radius:9px;background:#F4F1EA;border:1px solid var(--line2);min-width:0}
+.d-p100-k{font-size:10px;font-weight:800;color:var(--ink2)}
+.d-p100-v{display:flex;align-items:baseline;gap:3px}
+.d-p100-v b{font-size:19px;font-weight:900;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink,#1B1B1F)}
+.d-p100-v span{font-size:10px;font-weight:800;color:var(--ink2)}
+.d-p100-avg{font-size:10px;font-weight:700;color:var(--ink2);line-height:1.35;word-break:keep-all}
+.d-p100-note{display:block;margin-top:6px;font-size:10px;line-height:1.45;color:#8A8F98}
+@media (max-width:400px){.d-p100-row{grid-template-columns:1fr}}

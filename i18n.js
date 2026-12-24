@@ -639,6 +639,14 @@ window.RAMEN_I18N = {
     qcHint: {zh:"一键只看这一主题的拉面", ja:"ワンタップでこのテーマのラーメンだけ表示", th:"แตะครั้งเดียวดูเฉพาะบะหมี่ธีมนี้", vi:"Chạm một lần để chỉ xem mì của chủ đề này", es:"Un toque para ver solo los ramen de este tema"},
     distHeat: {zh:"辣度分布", ja:"辛さの内訳", th:"การกระจายความเผ็ด", vi:"Phân bố độ cay", es:"Reparto de picante"},
     distCountry: {zh:"国家分布", ja:"国別の内訳", th:"การกระจายตามประเทศ", vi:"Phân bố theo quốc gia", es:"Reparto por país"},
+    p100Title: {zh:"每100克对比", ja:"100gあたり比較", th:"เปรียบเทียบต่อ 100 กรัม", vi:"So sánh mỗi 100 g", es:"Por 100 g"},
+    p100Kcal: {zh:"热量 / 100g", ja:"カロリー / 100g", th:"แคลอรี / 100 กรัม", vi:"Calo / 100 g", es:"Calorías / 100 g"},
+    p100Na: {zh:"钠 / 100g", ja:"ナトリウム / 100g", th:"โซเดียม / 100 กรัม", vi:"Natri / 100 g", es:"Sodio / 100 g"},
+    p100Avg: {zh:"图鉴平均 {v}", ja:"図鑑平均 {v}", th:"ค่าเฉลี่ยในสารบัญ {v}", vi:"Trung bình trong danh mục {v}", es:"Media del catálogo {v}"},
+    p100Low: {zh:"比平均低 {p}%", ja:"平均より {p}%低い", th:"ต่ำกว่าค่าเฉลี่ย {p}%", vi:"Thấp hơn trung bình {p}%", es:"{p}% por debajo de la media"},
+    p100High: {zh:"比平均高 {p}%", ja:"平均より {p}%高い", th:"สูงกว่าค่าเฉลี่ย {p}%", vi:"Cao hơn trung bình {p}%", es:"{p}% por encima de la media"},
+    p100Same: {zh:"与图鉴平均相同", ja:"図鑑平均と同じ", th:"เท่ากับค่าเฉลี่ย", vi:"Bằng trung bình danh mục", es:"Igual que la media"},
+    p100Note: {zh:"按说明中的单份重量与营养标示换算为每100克，并与图鉴{n}种计算出的平均值比较。", ja:"説明に書かれた1食分の重量と栄養表示を100gに換算し、図鑑{n}品の平均と比較しています。", th:"คำนวณจากน้ำหนักและข้อมูลโภชนาการต่อหนึ่งมื้อที่ระบุในคำอธิบายเป็นต่อ 100 กรัม แล้วเทียบค่าเฉลี่ยจาก {n} รายการในสารบัญ", vi:"Quy đổi từ khối lượng và thông tin dinh dưỡng một phần ghi trong mô tả sang mỗi 100 g, rồi so với giá trị trung bình của {n} món trong danh mục.", es:"Convertido a 100 g a partir del peso y la información nutricional de una ración que aparece en la descripción, y comparado con la media de {n} productos del catálogo."},
     // __MORE_UI__
   },
     names: {
@@ -1244,7 +1252,19 @@ window.RAMEN_I18N = {
     "indomie-mi-goreng-satay":{zh:"营多 炒面 沙爹味", ja:"インドミー ミーゴレン サテ味", th:"อินโดมี มีโกเร็ง รสสะเต๊ะ", vi:"Indomie Mì Xào Satay", es:"Indomie Mi Goreng Satay"},
     "prima-taste-chilli-crab-lamian":{zh:"百胜厨 新加坡辣椒螃蟹拉面", ja:"プリマテイスト シンガポール チリクラブ ラミアン", th:"พรีม่าทาสต์ สิงคโปร์ ปูผัดพริก ลาเมียน", vi:"Prima Taste Singapore LaMian Cua Sốt Ớt", es:"Prima Taste Singapur LaMian Cangrejo al Chili"},
     "nissin-demae-iccho-big-cup-sesame-oil":{zh:"日清 出前一丁 大杯麻油味", ja:"日清 出前一丁 大盛りBIG ごま油味", th:"นิสชิน เดมาเอะ อิจโจ บิ๊กคัพ รสน้ำมันงา", vi:"Nissin Demae Iccho Big Cup Vị Dầu Mè", es:"Nissin Demae Iccho Big Cup Sabor Aceite de Sésamo"},
-    "maruchan-ramen-chicken-us":{zh:"Maruchan 鸡肉味即食拉面", ja:"マルちゃん ラーメン ヌードルスープ チキン味（米国）", th:"มารุจัง ราเมง นูดเดิลซุป รสไก่", vi:"Maruchan Mì Ramen Noodle Soup Vị Gà", es:"Maruchan Sopa de Fideos Ramen Sabor Pollo"}
+    "maruchan-ramen-chicken-us":{zh:"Maruchan 鸡肉味即食拉面", ja:"マルちゃん ラーメン ヌードルスープ チキン味（米国）", th:"มารุจัง ราเมง นูดเดิลซุป รสไก่", vi:"Maruchan Mì Ramen Noodle Soup Vị Gà", es:"Maruchan Sopa de Fideos Ramen Sabor Pollo"},
+    "cu-miseong-haejang-pollock":{zh:"CU 美成解酒杯面 明太鱼味", ja:"CU ミソン ヘジャンハンコプ 干しスケトウダラ味", th:"CU มีซอง เฮจังฮันคัพ รสปลาตากแห้ง", vi:"CU Miseong Haejang Hancup Vị Cá Khô Bugeo", es:"CU Miseong Haejang Hancup Sabor Abadejo Seco"},
+    "cu-miseong-haejang-eomuk":{zh:"CU 美成解酒杯面 鱼饼味", ja:"CU ミソン ヘジャンハンコプ オムク味", th:"CU มีซอง เฮจังฮันคัพ รสลูกชิ้นปลา", vi:"CU Miseong Haejang Hancup Vị Chả Cá Eomuk", es:"CU Miseong Haejang Hancup Sabor Pastel de Pescado"},
+    "seven-premium-hakata-motsunabe-ramen":{zh:"札幌一番 博多牛杂锅 ARIZUKI监修 牛杂锅风味拉面", ja:"サッポロ一番 博多もつ鍋 蟻月監修 博多もつ鍋風ラーメン", th:"ซัปโปโรอิชิบัง ฮากาตะโมทสึนาเบะ อาริซูกิ ราเมงรสโมทสึนาเบะ", vi:"Sapporo Ichiban Ramen Kiểu Lẩu Lòng Bò Hakata Arizuki", es:"Sapporo Ichiban Ramen Estilo Motsunabe Hakata Arizuki"},
+    "nissin-mao-daimaou-miso":{zh:"日清 魔王 大魔王味噌", ja:"日清マ王 大魔王味噌", th:"นิสชิน มาว โอห์ ไดมาโอ มิโซะ", vi:"Nissin Maoh Daimaou Miso", es:"Nissin Maoh Daimaou Miso"},
+    "myojo-megami-sapporo-black-shoyu":{zh:"明星 面神杯 札幌风黑酱油拉面", ja:"明星 麺神カップ 札幌風ブラック醤油ラーメン", th:"เมียวโจ เมงามิคัพ ราเมงโชยุดำสไตล์ซัปโปโร", vi:"Myojo Megami Cup Ramen Xì Dầu Đen Kiểu Sapporo", es:"Myojo Megami Cup Ramen de Salsa de Soja Negra Estilo Sapporo"},
+    "sanyo-goma-mania-tantanmen":{zh:"札幌一番 Goma Mania 浓厚芝麻担担面", ja:"サッポロ一番 ゴママニア 濃厚胡麻担担麺", th:"ซัปโปโรอิชิบัง โกมะมาเนีย ทันตันเม็งงาเข้มข้น", vi:"Sapporo Ichiban Goma Mania Tantanmen Vừng Đậm Đà", es:"Sapporo Ichiban Goma Mania Tantanmen de Sésamo Intenso"},
+    "nissin-cupnoodles-spicy-birria-beef-us":{zh:"日清杯面 辣味Birria牛肉", ja:"日清 カップヌードル スパイシー・ビリア・ビーフ（米国）", th:"นิสชิน คัพนูดเดิล สไปซี่ บีเรีย บีฟ", vi:"Nissin Cup Noodles Birria Bò Cay", es:"Nissin Cup Noodles Birria de Ternera Picante"},
+    "nissin-cupnoodles-spicy-jalapeno-chicken-us":{zh:"日清杯面 辣味墨西哥辣椒鸡肉", ja:"日清 カップヌードル スパイシー・ハラペーニョ・チキン（米国）", th:"นิสชิน คัพนูดเดิล สไปซี่ ฮาลาเปญโญ่ ชิคเก้น", vi:"Nissin Cup Noodles Gà Cay Ớt Jalapeño", es:"Nissin Cup Noodles Pollo Picante con Jalapeño"},
+    "nissin-geki-kimcheese-in":{zh:"日清Geki 泡菜芝士韩式拉面", ja:"日清 ゲキ キムチーズ コリアンラーメン（インド）", th:"นิสชิน เกกิ กิมชีส โคเรียนราเมน", vi:"Nissin Geki KimCheese Ramen Hàn Quốc", es:"Nissin Geki KimCheese Ramen Coreano"},
+    "nissin-geki-truffcarbo-in":{zh:"日清Geki 松露卡邦尼韩式拉面", ja:"日清 ゲキ トリュフカルボ コリアンラーメン（インド）", th:"นิสชิน เกกิ ทรัฟฟ์คาร์โบ โคเรียนราเมน", vi:"Nissin Geki TruffCarbo Ramen Hàn Quốc", es:"Nissin Geki TruffCarbo Ramen Coreano"},
+    "luckyme-pancit-canton-original-barbecue":{zh:"Lucky Me! 炒面 原味+烧烤（限定版）", ja:"ラッキーミー パンシット・カントン オリジナル＋バーベキュー（限定）", th:"ลัคกี้มี แพนซิท กันตอน ออริจินัล+บาร์บีคิว (ลิมิเต็ด)", vi:"Lucky Me! Pancit Canton Vị Gốc + Barbecue (Giới Hạn)", es:"Lucky Me! Pancit Canton Original + Barbacoa (Edición Limitada)"},
+    "luckyme-pancit-canton-extra-hot-chili-cheese":{zh:"Lucky Me! 炒面 特辣辣椒+芝士（限定版）", ja:"ラッキーミー パンシット・カントン 激辛チリ＋チーズ（限定）", th:"ลัคกี้มี แพนซิท กันตอน เอ็กซ์ตร้า ฮอท ชิลี+ชีส (ลิมิเต็ด)", vi:"Lucky Me! Pancit Canton Ớt Cay Gắt + Phô Mai (Giới Hạn)", es:"Lucky Me! Pancit Canton Chile Extra Picante + Queso (Edición Limitada)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1304,7 +1324,8 @@ window.RAMEN_I18N = {
     "팝미": {zh:"Pop Mie", ja:"ポップミー", th:"ป๊อปมี", vi:"Pop Mie", es:"Pop Mie"},
     "와이와이": {zh:"Wai Wai", ja:"Wai Wai", th:"ไวไว", vi:"Wai Wai", es:"Wai Wai"},
     "마기": {zh:"美极", ja:"マギー", th:"มากี", vi:"Maggi", es:"Maggi"},
-    "야마다이": {zh:"Yamadai", ja:"ヤマダイ", th:"ยามาได", vi:"Yamadai", es:"Yamadai"}
+    "야마다이": {zh:"Yamadai", ja:"ヤマダイ", th:"ยามาได", vi:"Yamadai", es:"Yamadai"},
+    "미성": {zh:"美成", ja:"ミソン", th:"มีซอง", vi:"Miseong", es:"Miseong"}
   }
   ,countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},
