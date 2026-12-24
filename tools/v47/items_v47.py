@@ -1,0 +1,313 @@
+# -*- coding: utf-8 -*-
+"""v47 신규 12종 데이터 (2026-12-25 확인분).
+
+국내 2종(농심 카구리 봉지 · 오뚜기 스낵면 큰컵, 미수록 스테디셀러)
++ 일본 4종(에이스콕 와카메라멘 · 사포로이치방 컵스타 미소/카레우동 · 닛신 돈베이 텐푸라 소바[동])
++ 해외 6종(미국 닛신 컵누들 프로틴/뱀파이어 · 인도네시아 인도미 카베 이조 · 인도 매기 코리안 BBQ
+· 태국 마마 컵 크리미 똠얌꿍 · 대만 통일 라이이커 새우·어묵).
+
+중량·열량·나트륨·가격·출시일은 제조사·판매처 공식 페이지와 보도로 확인된 값만 넣는다.
+일본 제품 나트륨은 日 영양표시 食塩相当量(g)×393 환산(기존 버전과 같은 방식).
+해외(일본 외) 제품은 현지 영양표의 나트륨(mg)을 그대로 쓴다.
+확인되지 않은 값은 비운다.
+
+가격 필드는 한국 원화만 숫자로 넣는다(엔·달러·루피·페소·바트·위안 등은 설명과 포인트에 표기).
+"""
+
+ITEMS = [
+  # ---------------------------------------------------------------
+  # 국내 2종 — 미수록 스테디셀러
+  # ---------------------------------------------------------------
+  dict(id="nongshim-kaguri-bag", ko="농심 카구리", en="Nongshim Kaguri",
+       brand_ko="농심", brand_en="Nongshim", country="KR", cat="soup", formats=["bag"],
+       poster="images/nongshim-kaguri-bag.jpg", posterFrom="판매처 제품컷(다누리·카탈로그)", tone="#F2C230",
+       taste=dict(heat=2, salt=4, savor=5, nutty=2, sweet=3, body=4, noodle=4, arom=4),
+       price=dict(bag=1245, cup=None), released="2022-02-25",
+       desc=dict(
+         ko="PC방 인기 조리법 '카레+너구리'를 농심이 그대로 제품화한 봉지라면. 너구리의 해물 국물에 카레의 진한 향과 단맛을 더했고, 물 400ml로 자작하게 끓이는 것이 포인트다. 2022년 2월 25일 출시. 125g 530kcal·나트륨 1,600mg. 4입 4,980원(개당 1,245원).",
+         en="Nongshim turned the cult PC-room recipe of curry powder plus Neoguri into a bag ramyun. Neoguri's seafood broth meets the deep aroma and sweetness of curry; simmer with just 400 ml of water for a rich, slightly thick soup. Launched 25 February 2022. 125 g, 530 kcal, 1,600 mg sodium. ₩4,980 for four (₩1,245 each).",
+         zh="农心把PC房的人气吃法“咖喱+浣熊拉面”直接做成袋装拉面。在浣熊的海鲜汤底里加入咖喱的浓郁香气和甜味，用400毫升水煮成稍稠的汤是诀窍。2022年2月25日上市。125克、530千卡、钠1,600毫克。4包装4,980韩元（每包1,245韩元）。",
+         ja="PCゲーム店で人気の「カレー＋ノグリ」の食べ方を農心がそのまま袋麺にしたカグリ。ノグリの海鮮スープにカレーの深い香りと甘さを加え、水400mlで少しとろみのあるスープに仕上げるのがコツ。2022年2月25日発売。125g・530kcal・ナトリウム1,600mg。4食入り4,980ウォン（1袋1,245ウォン）。",
+         th="คากุริ บะหมี่ซองของนงชิมที่ยกสูตรดังจากร้านเกม 'ผงกะหรี่ + โนกูริ' มาทำเป็นสินค้าจริง น้ำซุปซีฟู้ดของโนกูริผสานกลิ่นหอมเข้มและความหวานของแกงกะหรี่ ต้มด้วยน้ำเพียง 400 มล. ให้ซุปเข้มข้น วางขาย 25 กุมภาพันธ์ 2022 125 กรัม 530 กิโลแคลอรี โซเดียม 1,600 มก. แพ็ก 4 ซอง 4,980 วอน (ซองละ 1,245 วอน)",
+         vi="Nongshim biến công thức nổi tiếng ở quán net 'cà ri + Neoguri' thành mì gói. Nước dùng hải sản của Neoguri kết hợp hương cà ri đậm và vị ngọt; nấu với chỉ 400 ml nước để có nước dùng sệt nhẹ. Ra mắt 25/02/2022. 125 g, 530 kcal, natri 1.600 mg. Gói 4 4.980 won (1.245 won/gói).",
+         es="Nongshim convirtió la receta de culto de los cibercafés «curry + Neoguri» en un ramyun de bolsa. El caldo de marisco de Neoguri se une al aroma intenso y al dulzor del curry; cocer con solo 400 ml de agua para un caldo espeso. Lanzado el 25 de febrero de 2022. 125 g, 530 kcal, 1.600 mg de sodio. 4.980 wones por 4 (1.245 wones cada uno)."),
+       points=dict(ko=["PC방 인기 조합 '카레+너구리'", "400ml로 자작하게 끓이는 진한 카레 국물", "125g 530kcal·나트륨 1,600mg, 개당 1,245원"],
+                   en=["The cult PC-room combo: curry + Neoguri", "Simmer with 400 ml for a rich curry broth", "125 g, 530 kcal, 1,600 mg sodium; ₩1,245 each"]),
+       reviews=[("카레덕후", 5, 4, "카레 향이 진하고 너구리 특유의 감칠맛이 살아 있어요.", "Deep curry aroma with Neoguri's savoury seafood edge."),
+                ("PC방단골", 4, 4, "물 400ml로 자작하게 끓이니 PC방 그 맛이 나요.", "Cooked with 400 ml it tastes just like the PC room."),
+                ("면발탐험가", 4, 3, "국물이 살짝 걸쭉해서 면에 잘 붙어요.", "The slightly thick broth clings to the noodles.")]),
+
+  dict(id="ottogi-snackmyeon-bigcup", ko="오뚜기 스낵면 큰컵", en="Ottogi Snackmyeon Big Cup",
+       brand_ko="오뚜기", brand_en="Ottogi", country="KR", cat="soup", formats=["cup"],
+       poster="images/ottogi-snackmyeon-bigcup.jpg", posterFrom="오뚜기몰 제품컷", tone="#F5A623",
+       taste=dict(heat=1, salt=4, savor=4, nutty=1, sweet=2, body=3, noodle=4, arom=3),
+       price=dict(bag=None, cup=1380), released="2013-05",
+       desc=dict(
+         ko="오뚜기 스낵면을 큰 용기(90g)에 담은 컵라면. 깔끔한 쇠고기 국물과 얇고 꼬들꼬들한 면발이 그대로다. 2013년 출시. 90g 390kcal·나트륨 1,750mg. 오뚜기몰 1,380원(2026-12).",
+         en="Ottogi's Snackmyeon packed into a 90 g big cup. The clean beef broth and thin, springy noodles stay just as they are. Launched in 2013. 90 g, 390 kcal, 1,750 mg sodium. ₩1,380 at Ottogi Mall (December 2026).",
+         zh="把不倒翁Snackmyeon装进90克大杯的杯面。清爽的牛肉汤底和细细弹牙的面条原样保留。2013年上市。90克、390千卡、钠1,750毫克。不倒翁商城1,380韩元（2026年12月）。",
+         ja="オットギのスナック麺を90gの大きなカップに詰めたカップ麺。すっきりした牛肉スープと細くてコリコリした麺はそのまま。2013年発売。90g・390kcal・ナトリウム1,750mg。オットギモール1,380ウォン（2026年12月）。",
+         th="สแน็กมยอนของออตโตกิในถ้วยใหญ่ 90 กรัม น้ำซุปเนื้อสดใสและเส้นบางกรุบกรอบเหมือนต้นฉบับ เปิดตัวปี 2013 90 กรัม 390 กิโลแคลอรี โซเดียม 1,750 มก. ราคา 1,380 วอนที่ Ottogi Mall (ธันวาคม 2026)",
+         vi="Snackmyeon của Ottogi trong cốc lớn 90 g. Nước dùng thịt bò thanh vị và sợi mì mỏng dai giòn vẫn giữ nguyên. Ra mắt năm 2013. 90 g, 390 kcal, natri 1.750 mg. Giá 1.380 won tại Ottogi Mall (12/2026).",
+         es="El Snackmyeon de Ottogi en un vaso grande de 90 g. El caldo limpio de ternera y los fideos finos y crujientes siguen igual. Lanzado en 2013. 90 g, 390 kcal, 1.750 mg de sodio. 1.380 wones en Ottogi Mall (diciembre de 2026)."),
+       points=dict(ko=["스낵면을 큰 용기 90g에", "깔끔한 쇠고기 국물 + 얇은 꼬들면", "90g 390kcal·나트륨 1,750mg, 1,380원"],
+                   en=["Snackmyeon in a 90 g big cup", "Clean beef broth with thin, springy noodles", "90 g, 390 kcal, 1,750 mg sodium; ₩1,380"]),
+       reviews=[("스낵면팬", 5, 3, "그 스낵면 맛 그대로인데 양이 넉넉해요.", "The same Snackmyeon taste, in a bigger portion."),
+                ("국물성애자", 4, 3, "국물이 깔끔해서 밥 말아 먹기 좋아요.", "Clean broth — great with a spoonful of rice."),
+                ("가성비헌터", 4, 4, "1,380원이면 큰컵으로 가성비 좋아요.", "At ₩1,380 it is good value for a big cup.")]),
+
+  # ---------------------------------------------------------------
+  # 일본 4종 (나트륨은 日 食塩相当量(g)×393 환산)
+  # ---------------------------------------------------------------
+  dict(id="acecook-wakame-ramen-goma-shoyu", ko="에이스콕 와카메라멘 고마·쇼유",
+       en="Acecook Wakame Ramen Sesame & Soy Sauce",
+       brand_ko="에이스콕", brand_en="Acecook", country="JP", cat="soup", formats=["cup"],
+       poster="images/acecook-wakame-ramen-goma-shoyu.jpg", posterFrom="에이스콕 공식 제품컷", tone="#2E8B57",
+       taste=dict(heat=1, salt=4, savor=4, nutty=3, sweet=1, body=3, noodle=3, arom=4),
+       price=dict(bag=None, cup=255), released="2025-02-03",
+       desc=dict(
+         ko="1983년 탄생한 에이스콕 '와카메라멘'의 기본형. 컵을 덮을 만큼 넉넉한 와카메에 볶은 참깨·옥수수·멘마를 올리고, 유기농 간장과 어패류 감칠맛의 깊은 간장 수프에 후첨 스파이스로 악센트를 더했다. 2025년 2월 리뉴얼·2026년 10월 가격 인상. 93g(면 64g) 329kcal·나트륨 2,279mg(식염상당량 5.8g×393 환산). 255엔(세전), 끓는 물 410ml.",
+         en="The original Acecook Wakame Ramen, born in 1983. Wakame covers the top of the cup along with roasted sesame, corn and menma; a deep soy broth of organic soy sauce and seafood umami gets a finishing spice sachet. Renewed in February 2025, with a price rise in October 2026. 93 g (64 g noodles), 329 kcal, 2,279 mg sodium (5.8 g salt equivalent × 393). ¥255 before tax, 410 ml boiling water.",
+         zh="1983年诞生的Acecook“裙带菜拉面”经典款。铺满杯面的裙带菜上放着炒芝麻、玉米和笋干，有机酱油与海鲜鲜味熬成的浓郁酱油汤，再用后加香料提味。2025年2月更新，2026年10月调价。93克（面64克）、329千卡、钠2,279毫克（食盐相当量5.8克×393换算）。255日元（税前），沸水410毫升。",
+         ja="1983年誕生のエースコック「わかめラーメン」の基本形。カップ一面を覆うたっぷりのわかめに、焙煎ごま・コーン・メンマを合わせ、有機丸大豆醤油と魚介のうまみが効いた深い醤油スープに後がけスパイスでアクセントを加えた。2025年2月リニューアル・2026年10月価格改定。93g（めん64g）・329kcal・ナトリウム2,279mg（食塩相当量5.8g×393換算）。255円（税別）、熱湯410ml。",
+         th="ราเมงสาหร่ายวากาเมะของเอซคุกที่เกิดปี 1983 สาหร่ายวากาเมะปิดปากถ้วยจนเต็ม พร้อมงาคั่ว ข้าวโพด และเม็นมะ ในน้ำซุปโชยุเข้มข้นจากซีอิ๊วออร์แกนิกและอูมามิอาหารทะเล เติมเครื่องเทศหลังปรุง 93 กรัม (เส้น 64 กรัม) 329 กิโลแคลอรี โซเดียม 2,279 มก. (เกลือ 5.8 กรัม × 393) 255 เยน (ก่อนภาษี) น้ำร้อน 410 มล.",
+         vi="Wakame Ramen bản gốc của Acecook ra đời năm 1983. Rong biển wakame phủ kín miệng cốc cùng mè rang, ngô và menma; nước dùng xì dầu đậm từ xì dầu hữu cơ và vị umami hải sản, thêm gói gia vị rắc sau. 93 g (mì 64 g), 329 kcal, natri 2.279 mg (muối 5,8 g × 393). 255 yên chưa thuế, 410 ml nước sôi.",
+         es="El Wakame Ramen original de Acecook, nacido en 1983. El wakame cubre la taza junto a sésamo tostado, maíz y menma; caldo de soja profundo de soja orgánica y umami de marisco con sobre de especias final. Renovado en febrero de 2025 y con subida de precio en octubre de 2026. 93 g (64 g de fideos), 329 kcal, 2.279 mg de sodio (5,8 g de sal × 393). 255 yenes sin impuestos, 410 ml de agua hirviendo."),
+       points=dict(ko=["1983년 탄생 와카메라멘 시리즈", "와카메·참깨·옥수수·멘마, 후첨 스파이스", "93g 329kcal·나트륨 2,279mg, 255엔"],
+                   en=["The Wakame Ramen line since 1983", "Wakame, sesame, corn, menma and a finishing spice", "93 g, 329 kcal, 2,279 mg sodium; ¥255"]),
+       reviews=[("국물성애자", 4, 4, "와카메 향이 진하고 간장 수프가 깔끔해요.", "Strong wakame aroma with a clean soy broth."),
+                ("가벼운한끼", 4, 3, "해장겸 가볍게 먹기 좋은 담백한 라멘.", "A light, gentle ramen for a calm morning."),
+                ("면발탐험가", 3, 3, "면은 부드럽고 국물에 잘 어울려요.", "Soft noodles that soak up the broth nicely.")]),
+
+  dict(id="sanyo-cupstar-miso", ko="사포로이치방 컵스타 미소", en="Sapporo Ichiban Cup Star Miso",
+       brand_ko="산요식품", brand_en="Sanyo Foods", country="JP", cat="soup", formats=["cup"],
+       poster="images/sanyo-cupstar-miso.jpg", posterFrom="산요식품 공식 제품컷", tone="#E8A317",
+       taste=dict(heat=1, salt=4, savor=4, nutty=2, sweet=2, body=4, noodle=4, arom=4),
+       price=dict(bag=None, cup=236), released="1975-08",
+       desc=dict(
+         ko="1975년 출시한 컵스타의 미소맛. 면에 미소를 직접 넣어 면에서도 미소 향이 나고, 여러 종류의 미소와 마늘·볶은 야채 풍미를 살린 돼지고기 베이스 수프가 어우러진다. 건더기는 고기소보로·완두콩·옥수수·파. 2024년 10월 리뉴얼. 78g(면 60g) 371kcal·나트륨 1,847mg(식염상당량 4.7g×393 환산). 236엔(세전).",
+         en="The miso flavour of Cup Star, on sale since 1975. Miso is kneaded into the noodles, and a pork-based soup blends several misos with garlic and sautéed-vegetable notes. Toppings are meat soboro, snow peas, corn and scallion. Renewed in October 2024. 78 g (60 g noodles), 371 kcal, 1,847 mg sodium (4.7 g salt equivalent × 393). ¥236 before tax.",
+         zh="1975年上市的杯星味噌味。面条里直接揉进味噌，面身也带味噌香；以猪肉为底，融合多种味噌、大蒜和炒蔬菜香气的汤底。配料有肉碎、荷兰豆、玉米和葱。2024年10月更新。78克（面60克）、371千卡、钠1,847毫克（食盐相当量4.7克×393换算）。236日元（税前）。",
+         ja="1975年発売のカップスター味噌味。麺に味噌を練り込んで麺からも味噌の風味が感じられ、数種の味噌ににんにくや炒め野菜の風味をきかせたポークベースのスープがなじむ。具材は味付肉そぼろ・キヌサヤ・コーン・ねぎ。2024年10月リニューアル。78g（めん60g）・371kcal・ナトリウム1,847mg（食塩相当量4.7g×393換算）。236円（税別）。",
+         th="มิโซะของ Cup Star ที่วางขายมาตั้งแต่ปี 1975 เส้นผสมมิโซะโดยตรงให้หอมมิโซะจากเส้น น้ำซุปฐานหมูผสมมิโซะหลายชนิด กระเทียม และผักผัด ใส่เนื้อสับ ถั่วลันเตา ข้าวโพด ต้นหอม 78 กรัม (เส้น 60 กรัม) 371 กิโลแคลอรี โซเดียม 1,847 มก. (เกลือ 4.7 กรัม × 393) 236 เยน (ก่อนภาษี)",
+         vi="Vị miso của Cup Star bán từ năm 1975. Miso được nhào trực tiếp vào sợi mì nên mì cũng thơm miso; nước dùng nền thịt heo pha nhiều loại miso với tỏi và hương rau xào. Topping gồm thịt băm, đậu Hà Lan, ngô và hành lá. 78 g (mì 60 g), 371 kcal, natri 1.847 mg (muối 4,7 g × 393). 236 yên chưa thuế.",
+         es="El sabor a miso de Cup Star, a la venta desde 1975. El miso va amasado en los fideos y el caldo de cerdo combina varios misos con ajo y verduras salteadas. Topping de soboro de carne, guisantes, maíz y cebolleta. Renovado en octubre de 2024. 78 g (60 g de fideos), 371 kcal, 1.847 mg de sodio (4,7 g de sal × 393). 236 yenes sin impuestos."),
+       points=dict(ko=["1975년 출시 컵스타 미소맛", "면에 미소를 넣은 독자 제법, 고기소보로·완두·옥수수", "78g 371kcal·나트륨 1,847mg, 236엔"],
+                   en=["Cup Star miso, on sale since 1975", "Miso kneaded into the noodles; soboro, peas, corn", "78 g, 371 kcal, 1,847 mg sodium; ¥236"]),
+       reviews=[("미소마니아", 5, 4, "면에서도 미소 향이 나서 좋아요.", "You taste the miso even in the noodles."),
+                ("국물성애자", 4, 4, "마늘 향이 살짝 돌아 깊은 맛이에요.", "A light garlic lift makes the broth deep."),
+                ("가성비헌터", 4, 4, "236엔이면 컵스타 미소가 이 가격이에요.", "Cup Star miso at ¥236 is a solid deal.")]),
+
+  dict(id="nissin-donbei-tempura-soba-east", ko="닛신 돈베이 텐푸라 소바 (동일본)",
+       en="Nissin Donbei Tempura Soba (East Japan)",
+       brand_ko="닛신", brand_en="Nissin", country="JP", cat="soup", formats=["cup"],
+       poster="images/nissin-donbei-tempura-soba-east.jpg", posterFrom="닛신 공식 제품컷", tone="#B22222",
+       taste=dict(heat=1, salt=5, savor=5, nutty=2, sweet=2, body=4, noodle=4, arom=4),
+       price=dict(bag=None, cup=248), released="2026-10-16",
+       desc=dict(
+         ko="닛신의 간판 소바 컵 '돈베이 텐푸라 소바' 동일본판. 가다랑어와 소다가쓰오의 겹다시에 마루다이즈 간장을 맞춘 진한 국물에, 나중에 넣는 사각사각 튀김과 붉은 고추의 '이로도리 시치미'를 더했다. 2026년 10월 '혼가레부시' 분말을 더해 리뉴얼. 100g(면 74g) 491kcal·나트륨 2,083mg(식염상당량 5.3g×393 환산). 248엔(세전), 끓는 물 360ml.",
+         en="The East Japan version of Nissin's flagship soba cup, Donbei Tempura Soba. A deep broth of bonito and sōdakatsuo with marudaizu soy comes with a crispy tempura added at the end and a colourful shichimi of red chili. Renewed in October 2026 with honkarebushi powder. 100 g (74 g noodles), 491 kcal, 2,083 mg sodium (5.3 g salt equivalent × 393). ¥248 before tax, 360 ml boiling water.",
+         zh="日清招牌荞麦面杯“どん兵衛天妇罗荞麦面”东日本版。鲣鱼与宗田鲣双高汤配丸大豆酱油的浓郁面汤，加上最后放入的酥脆天妇罗与红辣椒七味粉。2026年10月加入本枯节粉末更新。100克（面74克）、491千卡、钠2,083毫克（食盐相当量5.3克×393换算）。248日元（税前），沸水360毫升。",
+         ja="日清の看板そばカップ「どん兵衛 天ぷらそば」の東日本向け。鰹と宗田鰹の重ねだしに丸大豆醤油を合わせた濃いつゆに、あとのせサクサクの天ぷらと赤唐辛子の彩り七味を添えた。2026年10月に本枯節粉末を配合してリニューアル。100g（めん74g）・491kcal・ナトリウム2,083mg（食塩相当量5.3g×393換算）。248円（税別）、熱湯360ml。",
+         th="บะหมี่โซบะถ้วยระดับเรือธงของนิสชิน 'ดงเบ เท็มปุระโซบะ' เวอร์ชันญี่ปุ่นตะวันออก น้ำซุปเข้มจากโบนิโตะและโซดาคัตสึโอะกับซีอิ๊วมารุไดสึ ใส่เท็มปุระกรุบกรอบทีหลังกับชิชิมิพริกแดง 100 กรัม (เส้น 74 กรัม) 491 กิโลแคลอรี โซเดียม 2,083 มก. (เกลือ 5.3 กรัม × 393) 248 เยน (ก่อนภาษี) น้ำร้อน 360 มล.",
+         vi="Phiên bản Đông Nhật của dòng soba chủ lực Nissin Donbei Tempura Soba. Nước dùng đậm từ cá ngừ và sōdakatsuo với xì dầu marudaizu, kèm tempura giòn rắc sau và shichimi ớt đỏ. 100 g (mì 74 g), 491 kcal, natri 2.083 mg (muối 5,3 g × 393). 248 yên chưa thuế, 360 ml nước sôi.",
+         es="La versión de Japón Oriental del soba estrella de Nissin, Donbei Tempura Soba. Caldo profundo de bonito y sōdakatsuo con soja marudaizu, tempura crujiente añadida al final y shichimi de chile rojo. 100 g (74 g de fideos), 491 kcal, 2.083 mg de sodio (5,3 g de sal × 393). 248 yenes sin impuestos, 360 ml de agua hirviendo."),
+       points=dict(ko=["돈베이 텐푸라 소바 동일본판", "가다랑어·소다가쓰오 겹다시 + 나중에 넣는 튀김", "100g 491kcal·나트륨 2,083mg, 248엔"],
+                   en=["Donbei Tempura Soba, East Japan recipe", "Double bonito dashi with a crispy added-last tempura", "100 g, 491 kcal, 2,083 mg sodium; ¥248"]),
+       reviews=[("소바러버", 5, 4, "국물이 진하고 튀김이 끝까지 바삭해요.", "Deep broth and the tempura stays crisp."),
+                ("국물성애자", 5, 5, "가쓰오 향이 정말 진하게 올라와요.", "The bonito aroma really rises."),
+                ("면발탐험가", 4, 4, "메밀 향 살아 있는 면이 국물과 잘 맞아요.", "The soba noodles pair perfectly with the broth.")]),
+
+  dict(id="sanyo-cupstar-curry-udon", ko="사포로이치방 컵스타 카레우동", en="Sapporo Ichiban Cup Star Curry Udon",
+       brand_ko="산요식품", brand_en="Sanyo Foods", country="JP", cat="soup", formats=["cup"],
+       poster="images/sanyo-cupstar-curry-udon.jpg", posterFrom="산요식품 공식 제품컷", tone="#D9822B",
+       taste=dict(heat=2, salt=4, savor=4, nutty=2, sweet=2, body=4, noodle=4, arom=4),
+       price=dict(bag=None, cup=236), released="1991-06",
+       desc=dict(
+         ko="1991년 출시한 컵스타의 카레우동. 향과 매운맛에 신경 쓴 향신료에 소고기 다시가 도는 카레 국물과 부드러운 우동면을 맞췄다. 2025년 10월 리뉴얼. 80g(면 55g) 362kcal·나트륨 1,769mg(식염상당량 4.5g×393 환산). 236엔(세전).",
+         en="Cup Star's curry udon, on sale since 1991. Spices chosen for aroma and heat meet a curry broth with a beef-dashi note, paired with soft udon noodles. Renewed in October 2025. 80 g (55 g noodles), 362 kcal, 1,769 mg sodium (4.5 g salt equivalent × 393). ¥236 before tax.",
+         zh="1991年上市的杯星咖喱乌冬。讲究香气与辣度的香料加上带牛肉高汤风味的咖喱汤，配柔软乌冬面。2025年10月更新。80克（面55克）、362千卡、钠1,769毫克（食盐相当量4.5克×393换算）。236日元（税前）。",
+         ja="1991年発売のカップスター カレーうどん。香りや辛みにこだわった香辛料に牛だしが香るカレースープ、やわらかなうどん麺を合わせた。2025年10月リニューアル。80g（めん55g）・362kcal・ナトリウム1,769mg（食塩相当量4.5g×393換算）。236円（税別）。",
+         th="คาร์เรย์อุด้งของ Cup Star ที่ขายมาตั้งแต่ปี 1991 เครื่องเทศที่ใส่ใจกลิ่นและความเผ็ด ผสานน้ำซุปแกงกะหรี่หอมน้ำสต๊อกเนื้อกับเส้นอุด้งนุ่ม 80 กรัม (เส้น 55 กรัม) 362 กิโลแคลอรี โซเดียม 1,769 มก. (เกลือ 4.5 กรัม × 393) 236 เยน (ก่อนภาษี)",
+         vi="Curry udon của Cup Star bán từ năm 1991. Gia vị chọn kỹ về hương và độ cay hòa cùng nước cà ri thơm vị nước dùng bò, kết hợp sợi udon mềm. 80 g (mì 55 g), 362 kcal, natri 1,769 mg (muối 4,5 g × 393). 236 yên chưa thuế.",
+         es="El curry udon de Cup Star, a la venta desde 1991. Especias elegidas por aroma y picante se unen a un caldo de curry con notas de dashi de ternera y fideos udon suaves. 80 g (55 g de fideos), 362 kcal, 1.769 mg de sodio (4,5 g de sal × 393). 236 yenes sin impuestos."),
+       points=dict(ko=["1991년 출시 컵스타 카레우동", "소고기 다시가 도는 카레 국물 + 부드러운 우동", "80g 362kcal·나트륨 1,769mg, 236엔"],
+                   en=["Cup Star curry udon since 1991", "Beef-dashi curry broth with soft udon", "80 g, 362 kcal, 1,769 mg sodium; ¥236"]),
+       reviews=[("카레덕후", 5, 4, "카레 향이 풍부하고 우동면이 부드러워요.", "Rich curry aroma with soft udon noodles."),
+                ("국물성애자", 4, 4, "소고기 다시 향이 은은하게 돌아 좋아요.", "A gentle beef-dashi note comes through."),
+                ("가성비헌터", 4, 4, "저렴한 가격에 카레우동 한 그릇이면 충분해요.", "A whole bowl of curry udon for a low price.")]),
+
+  # ---------------------------------------------------------------
+  # 해외 6종
+  # ---------------------------------------------------------------
+  dict(id="nissin-cupnoodles-protein-hot-spicy-chicken-us",
+       ko="닛신 컵누들 프로틴 핫 & 스파이시 치킨", en="Nissin Cup Noodles Protein Hot & Spicy Chicken",
+       brand_ko="닛신", brand_en="Nissin", country="US", cat="soup", formats=["cup"],
+       poster="images/nissin-cupnoodles-protein-hot-spicy-chicken-us.jpg", posterFrom="닛신 미국 공식 제품컷(Kroger)", tone="#E63B7A",
+       taste=dict(heat=3, salt=5, savor=5, nutty=2, sweet=1, body=4, noodle=3, arom=4),
+       price=dict(bag=None, cup=1.33), released="2026-02-25",
+       desc=dict(
+         ko="미국 닛신이 2026년 2월 25일 전국 출시한 고단백 컵누들. 뼈 육수 베이스에 닭고기 풍미와 하바네로의 매운맛을 더하고 옥수수·붉은 파프리카·완두를 올렸다. 1컵 단백질 16g으로 일반 컵누들의 두 배, MSG 무첨가. 72g(2.54oz) 320kcal·나트륨 1,520mg. 권장소비자가 $1.33, Kroger 판매가 $1.49(2026-12).",
+         en="Nissin Foods USA's high-protein Cup Noodles line, nationwide from 25 February 2026. A bone-broth base with chicken flavour and habanero heat, topped with corn, red bell pepper and green peas. 16 g of protein per cup — double regular Cup Noodles — with no added MSG. 72 g (2.54 oz), 320 kcal, 1,520 mg sodium. $1.33 suggested retail, $1.49 at Kroger (December 2026).",
+         zh="美国日清于2026年2月25日全国上市的16克高蛋白杯面。骨汤基底加上鸡肉风味与哈瓦那辣椒的辣味，配玉米、红甜椒和青豆。每杯蛋白质16克，是一般杯面的两倍，无添加味精。72克（2.54盎司）、320千卡、钠1,520毫克。建议零售价1.33美元，Kroger售价1.49美元（2026年12月）。",
+         ja="日清食品アメリカが2026年2月25日に全米発売した高たんぱくカップヌードル。骨だしベースにチキンの風味とハバネロの辛みを加え、コーン・赤パプリカ・グリンピースをトッピング。1杯16gのたんぱく質は通常のカップヌードルの2倍で、MSG無添加。72g（2.54oz）・320kcal・ナトリウム1,520mg。希望小売価格$1.33、Krogerでは$1.49（2026年12月）。",
+         th="คัพนูดเดิลโปรตีนจากนิสชินสหรัฐฯ วางขายทั่วประเทศ 25 กุมภาพันธ์ 2026 ฐานน้ำซุปกระดูกกับรสไก่และความเผ็ดฮาบาเนโร ใส่ข้าวโพด พริกหวานแดง ถั่วลันเตา โปรตีน 16 กรัมต่อถ้วย เป็นสองเท่าของคัพนูดเดิลทั่วไป ไม่เติมผงชูรส 72 กรัม (2.54 ออนซ์) 320 กิโลแคลอรี โซเดียม 1,520 มก. ราคาแนะนำ $1.33 ที่ Kroger $1.49 (ธันวาคม 2026)",
+         vi="Dòng Cup Noodles Protein giàu đạm của Nissin Foods Mỹ, bán toàn quốc từ 25/02/2026. Nền nước dùng xương hầm với hương gà và độ cay habanero, thêm ngô, ớt chuông đỏ và đậu Hà Lan. 16 g đạm mỗi cốc — gấp đôi Cup Noodles thường — không thêm MSG. 72 g (2,54 oz), 320 kcal, natri 1.520 mg. Giá đề xuất $1,33, Kroger $1,49 (12/2026).",
+         es="La línea Cup Noodles Protein de Nissin Foods USA, disponible en todo el país desde el 25 de febrero de 2026. Base de caldo de huesos con sabor a pollo y picante habanero, con maíz, pimiento rojo y guisantes. 16 g de proteína por taza —el doble que el Cup Noodles normal— sin MSG añadido. 72 g (2,54 oz), 320 kcal, 1.520 mg de sodio. Precio sugerido $1,33; $1,49 en Kroger (diciembre de 2026)."),
+       points=dict(ko=["미국 닛신 2026-02-25 고단백 컵누들", "뼈 육수 + 하바네로 매운맛, 단백질 16g", "72g 320kcal·나트륨 1,520mg, $1.33"],
+                   en=["Nissin USA high-protein Cup Noodles, Feb 25, 2026", "Bone broth, habanero heat, 16 g protein", "72 g, 320 kcal, 1,520 mg sodium; $1.33"]),
+       reviews=[("헬스라면러", 4, 4, "컵라면에서 단백질 16g이면 대단해요.", "16 g of protein in a cup noodle is impressive."),
+                ("매운맛헌터", 4, 4, "하바네로 매운맛이 은근히 올라와요.", "The habanero heat builds gently."),
+                ("가성비헌터", 4, 3, "1달러 남짓으로 한 끼면 가성비 좋아요.", "Around a dollar for a meal is good value.")]),
+
+  dict(id="nissin-cupnoodles-vampire-noodles-us",
+       ko="닛신 컵누들 뱀파이어 누들 (핫 갈릭 치킨)", en="Nissin Cup Noodles Vampire Noodles (Hot Garlic Chicken)",
+       brand_ko="닛신", brand_en="Nissin", country="US", cat="soup", formats=["cup"],
+       poster="images/nissin-cupnoodles-vampire-noodles-us.jpg", posterFrom="Walmart 판매처 제품컷", tone="#7B1E2B",
+       taste=dict(heat=4, salt=4, savor=4, nutty=2, sweet=1, body=4, noodle=3, arom=5),
+       price=dict(bag=None, cup=1.18), released="2026-09-24",
+       desc=dict(
+         ko="할로윈 한정판. 뜨거운 물을 넣으면 비트 색소로 면과 국물이 핏빛으로 변하는 핫 갈릭 치킨맛 컵누들이다. 2026년 9월 24일 출시, 미국 월마트 전용. 78g(2.75oz) 360kcal·나트륨 960mg. $1.18. 전자레인지 4분 뒤 1분 더 두고 비벼 먹는다.",
+         en="A Halloween limited edition: a Hot Garlic Chicken Cup Noodles whose noodles and broth turn blood-red when hot water is added, thanks to beet colouring. Released 24 September 2026, exclusively at Walmart in the US. 78 g (2.75 oz), 360 kcal, 960 mg sodium. $1.18. Microwave for 4 minutes, let stand 1 minute, stir.",
+         zh="万圣节限定版。加入热水后，甜菜色素会让面和汤变成血红色的热蒜香鸡味杯面。2026年9月24日上市，美国沃尔玛独家销售。78克（2.75盎司）、360千卡、钠960毫克。1.18美元。微波炉加热4分钟后再静置1分钟拌匀。",
+         ja="ハロウィン限定。お湯を注ぐとビート色素で麺とスープが血の色に変わるホットガーリックチキン味のカップヌードル。2026年9月24日発売、米ウォルマート限定。78g（2.75oz）・360kcal・ナトリウム960mg。$1.18。電子レンジ4分＋1分置いて混ぜる。",
+         th="รุ่นฉลองฮาโลวีน คัพนูดเดิลรสกระเทียมเผ็ดไก่ เมื่อใส่น้ำร้อน สีจากบีทรูทจะทำให้เส้นและซุปกลายเป็นสีโลหิต วางขาย 24 กันยายน 2026 เฉพาะ Walmart สหรัฐฯ 78 กรัม (2.75 ออนซ์) 360 กิโลแคลอรี โซเดียม 960 มก. $1.18 ไมโครเวฟ 4 นาที พัก 1 นาที คนให้เข้ากัน",
+         vi="Bản giới hạn Halloween: Cup Noodles vị gà tỏi cay có sợi mì và nước dùng chuyển màu đỏ như máu khi thêm nước nóng nhờ màu củ dền. Ra mắt 24/09/2026, độc quyền tại Walmart (Mỹ). 78 g (2,75 oz), 360 kcal, natri 960 mg. $1,18. Quay lò vi sóng 4 phút, để thêm 1 phút rồi trộn.",
+         es="Edición limitada de Halloween: un Cup Noodles de pollo al ajo picante cuyos fideos y caldo se vuelven rojos como sangre al añadir agua caliente, gracias al colorante de remolacha. Lanzado el 24 de septiembre de 2026, exclusivo de Walmart en EE. UU. 78 g (2,75 oz), 360 kcal, 960 mg de sodio. $1,18. Microondas 4 minutos, reposar 1 minuto y remover."),
+       points=dict(ko=["2026 할로윈 한정판 컵누들", "뜨거운 물에 핏빛으로 변하는 비트 색소 면", "78g 360kcal·나트륨 960mg, $1.18"],
+                   en=["Halloween 2026 limited-edition Cup Noodles", "Noodles turn blood-red in hot water via beet colour", "78 g, 360 kcal, 960 mg sodium; $1.18"]),
+       reviews=[("할로윈덕후", 5, 4, "물만 부으면 핏빛으로 변하는 게 신기해요.", "Watching it turn blood-red in hot water is a thrill."),
+                ("매운맛헌터", 4, 4, "마늘 향이 세고 매운맛도 제법 있어요.", "Bold garlic aroma and a decent kick."),
+                ("라면덕후", 4, 3, "캔디처럼 이벤트성으로 먹기 좋은 한정판.", "A fun limited edition for the season.")]),
+
+  dict(id="indomie-goreng-cabe-ijo", ko="인도미 고렝 카베 이조", en="Indomie Mi Goreng Cabe Ijo (Green Chili)",
+       brand_ko="인도미", brand_en="Indomie", country="ID", cat="stir", formats=["bag"],
+       poster="images/indomie-goreng-cabe-ijo.jpg", posterFrom="판매처 제품컷(인도미)", tone="#2E9B4E",
+       taste=dict(heat=4, salt=4, savor=4, nutty=2, sweet=2, body=4, noodle=4, arom=4),
+       price=dict(bag=3560, cup=None), released="2026-06-11",
+       desc=dict(
+         ko="인도네시아 인도미의 녹색 고추 볶음면이 2026년 6월 11일 더 매콤하고 진한 레시피와 점보 팩으로 돌아왔다. '카베 이조'의 신선한 매운맛과 단짠 간장 소스가 어우러진다. 85g 410kcal·나트륨 830mg. 토코페디아 공식 스토어 10팩 Rp35,600(개당 약 Rp3,560, 2026-12).",
+         en="Indonesia's Indomie Mi Goreng Cabe Ijo came back on 11 June 2026 with a hotter, richer recipe and a jumbo pack. The fresh heat of green chili (cabe ijo) meets Indomie's sweet-savoury soy seasoning. 85 g, 410 kcal, 830 mg sodium. Rp35,600 for 10 packs at the Tokopedia official store (about Rp3,560 each, December 2026).",
+         zh="印尼Indomie的青辣椒炒面于2026年6月11日以更辣更浓的配方和加大包装回归。新鲜青辣椒的辣味与甜咸酱油酱料相融合。85克、410千卡、钠830毫克。Tokopedia官方店10包Rp35,600（每包约Rp3,560，2026年12月）。",
+         ja="インドネシアのインドミー焼きそば「カベ・イジョ（青唐辛子）」が2026年6月11日、より辛く濃いレシピとジャンボパックで復活。青唐辛子のフレッシュな辛さと甘辛い醤油タレが絡む。85g・410kcal・ナトリウム830mg。Tokopedia公式ストア10袋Rp35,600（1袋約Rp3,560、2026年12月）。",
+         th="อินโดมี กอเรง กาเบะ อีโจ กลับมา 11 มิถุนายน 2026 ในสูตรเผ็ดเข้มข้นขึ้นและแพ็กจัมโบ้ ความเผ็ดสดของพริกเขียวเข้ากับซอสซีอิ๊วหวานเค็ม 85 กรัม 410 กิโลแคลอรี โซเดียม 830 มก. ร้านทางการ Tokopedia 10 ซอง Rp35,600 (ซองละประมาณ Rp3,560 ธันวาคม 2026)",
+         vi="Indomie Mi Goreng Cabe Ijo của Indonesia trở lại ngày 11/06/2026 với công thức cay đậm hơn và gói jumbo. Vị cay tươi của ớt xanh hòa cùng nước sốt xì dầu ngọt mặn. 85 g, 410 kcal, natri 830 mg. Cửa hàng chính thức Tokopedia 10 gói Rp35.600 (khoảng Rp3.560/gói, 12/2026).",
+         es="El Indomie Mi Goreng Cabe Ijo de Indonesia volvió el 11 de junio de 2026 con una receta más picante e intensa y un formato jumbo. El picante fresco del chile verde se une al aliño de soja dulce y salado. 85 g, 410 kcal, 830 mg de sodio. Rp35.600 por 10 paquetes en la tienda oficial de Tokopedia (unos Rp3.560 cada uno, diciembre de 2026)."),
+       points=dict(ko=["인도미 2026-06-11 컴백 한정판", "생 청고추의 신선한 매운맛 + 단짠 간장 소스", "85g 410kcal·나트륨 830mg, Rp3,560"],
+                   en=["Indomie's June 11, 2026 comeback flavour", "Fresh green chili heat with sweet-savoury soy sauce", "85 g, 410 kcal, 830 mg sodium; Rp3,560"]),
+       reviews=[("청고추러버", 5, 4, "생 고추처럼 알싸한 매운맛이 좋아요.", "A fresh, green-chili kind of heat."),
+                ("볶음면장인", 4, 4, "인도미 특유의 단짠 소스가 그대로예요.", "That signature sweet-savoury Indomie sauce."),
+                ("가성비헌터", 4, 4, "Rp3,560이면 한 끼로 충분히 착해요.", "Rp3,560 is a fair price for a meal.")]),
+
+  dict(id="maggi-korean-bbq-chicken-in", ko="매기 코리안 BBQ 치킨 누들", en="Maggi Korean BBQ Chicken Noodles",
+       brand_ko="네슬레(매기)", brand_en="Maggi", country="IN", cat="stir", formats=["bag"],
+       poster="images/maggi-korean-bbq-chicken-in.jpg", posterFrom="판매처 제품컷(Zopping)", tone="#C62828",
+       taste=dict(heat=4, salt=4, savor=4, nutty=2, sweet=3, body=4, noodle=4, arom=4),
+       price=dict(bag=57, cup=None), released="",
+       desc=dict(
+         ko="인도 매기의 '코리안 BBQ' 시리즈 치킨맛 볶음면. 한국식 바비큐 풍미에 매운 고추의 화끈함을 더한 볶음 누들이다. 90g 302kcal·나트륨 773mg. Blinkit ₹57(2026-12-10), Flipkart ₹47~50. 인도·네팔·부탄 판매.",
+         en="The chicken flavour of Maggi India's 'Korean BBQ' line: a stir-style noodle that pairs Korean barbecue savouriness with fiery chili heat. 90 g, 302 kcal, 773 mg sodium. ₹57 at Blinkit (10 December 2026), ₹47–50 at Flipkart. Sold in India, Nepal and Bhutan.",
+         zh="印度美极“韩式BBQ”系列鸡肉味炒面。韩式烧烤香气加上辣椒的火辣。90克、302千卡、钠773毫克。Blinkit ₹57（2026年12月10日），Flipkart ₹47~50。在印度、尼泊尔、不丹销售。",
+         ja="インドのマギー「コリアンBBQ」シリーズのチキン味焼き麺。韓国風バーベキューの風味に唐辛子の激しい辛さを加えた。90g・302kcal・ナトリウム773mg。Blinkit ₹57（2026年12月10日）、Flipkart ₹47〜50。インド・ネパール・ブータンで販売。",
+         th="แม็กกี้ รสไก่ BBQ เกาหลีของอินเดีย บะหมี่กึ่งสำเร็จรูปแบบผัดที่ผสานกลิ่นบาร์บีคิวเกาหลีกับความเผ็ดร้อนของพริก 90 กรัม 302 กิโลแคลอรี โซเดียม 773 มก. Blinkit ₹57 (10 ธันวาคม 2026) Flipkart ₹47-50 ขายในอินเดีย เนปาล ภูฏาน",
+         vi="Vị gà của dòng 'Korean BBQ' Maggi Ấn Độ: mì ăn kiểu xào kết hợp hương thịt nướng Hàn Quốc với vị ớt cay gắt. 90 g, 302 kcal, natri 773 mg. ₹57 trên Blinkit (10/12/2026), ₹47–50 trên Flipkart. Bán tại Ấn Độ, Nepal và Bhutan.",
+         es="El sabor a pollo de la línea «Korean BBQ» de Maggi India: un fideo al estilo salteado que combina el sabor de la barbacoa coreana con un picante de chile intenso. 90 g, 302 kcal, 773 mg de sodio. ₹57 en Blinkit (10 de diciembre de 2026), ₹47–50 en Flipkart. Se vende en India, Nepal y Bután."),
+       points=dict(ko=["인도 매기 코리안 BBQ 시리즈", "한국식 바비큐 풍미 + 화끈한 고추 매운맛", "90g 302kcal·나트륨 773mg, ₹57"],
+                   en=["Maggi India's Korean BBQ line", "Korean barbecue savour plus fiery chili heat", "90 g, 302 kcal, 773 mg sodium; ₹57"]),
+       reviews=[("매운맛헌터", 4, 4, "매기가 이렇게 매운 맛도 내는 게 신기해요.", "Funny to see Maggi this fiery."),
+                ("라면덕후", 4, 3, "바비큐 달큰함과 고추 매운맛이 잘 어울려요.", "Smoky-sweet BBQ meets chili heat well."),
+                ("가성비헌터", 4, 4, "₹57이면 간식으로 부담 없어요.", "At ₹57 it is an easy snack.")]),
+
+  dict(id="mama-cup-creamy-tom-yum-kung", ko="마마 컵 크리미 똠얌꿍", en="Mama Cup Creamy Tom Yum Kung",
+       brand_ko="마마", brand_en="Mama", country="TH", cat="soup", formats=["cup"],
+       poster="images/mama-cup-creamy-tom-yum-kung.jpg", posterFrom="판매처 제품컷(Lotus's)", tone="#E06A1B",
+       taste=dict(heat=4, salt=5, savor=5, nutty=2, sweet=2, body=4, noodle=3, arom=5),
+       price=dict(bag=None, cup=14), released="",
+       desc=dict(
+         ko="태국 마마의 대표 컵라면. 새우 똠얌꿍의 매콤한 향에 크리미한 풍미를 더한 '크리미' 버전이다. 60g 270kcal·나트륨 1,800mg. ฿14(Lotus's 2026-12). 끓는 물 3분.",
+         en="A flagship cup noodle from Thailand's Mama: the 'creamy' version of shrimp tom yum kung, adding a rich, smooth note to the spicy-sour tom yum aroma. 60 g, 270 kcal, 1,800 mg sodium. ฿14 at Lotus's (December 2026). Three minutes with boiling water.",
+         zh="泰国Mama的代表杯面。在虾味冬阴功的酸辣香气中加入浓郁奶香口感的“浓汤”版。60克、270千卡、钠1,800毫克。Lotus's ฿14（2026年12月）。沸水3分钟。",
+         ja="タイのママを代表するカップ麺。海老トムヤムクンの辛酸っぱい香りにまろやかなコクを加えた「クリーミー」版。60g・270kcal・ナトリウム1,800mg。Lotus's ฿14（2026年12月）。熱湯3分。",
+         th="มาม่า คัพรสต้มยำกุ้งน้ำข้น เอกลักษณ์ความหอมเผ็ดของต้มยำกุ้งกับความมน creamy 60 กรัม 270 กิโลแคลอรี โซเดียม 1,800 มก. ฿14 (Lotus's ธันวาคม 2026) น้ำร้อน 3 นาที",
+         vi="Mì cốc chủ lực của Mama Thái Lan: phiên bản 'kem' của tôm tom yum kung, thêm vị béo mượt cho hương tom yum chua cay. 60 g, 270 kcal, natri 1.800 mg. ฿14 tại Lotus's (12/2026). Nước sôi 3 phút.",
+         es="Un vaso estrella de Mama de Tailandia: la versión «cremosa» del tom yum kung de gambas, con un toque suave y untuoso sobre el aroma ácido y picante. 60 g, 270 kcal, 1.800 mg de sodio. ฿14 en Lotus's (diciembre de 2026). Tres minutos con agua hirviendo."),
+       points=dict(ko=["태국 마마 컵 크리미 똠얌꿍", "새우 똠얌 + 크리미한 코코넛 풍미", "60g 270kcal·나트륨 1,800mg, ฿14"],
+                   en=["Thailand's Mama Cup Creamy Tom Yum Kung", "Shrimp tom yum with a creamy coconut finish", "60 g, 270 kcal, 1,800 mg sodium; ฿14"]),
+       reviews=[("똠얌러버", 5, 5, "새콤매콤하고 국물이 부드러워요.", "Sour, spicy and the broth is silky."),
+                ("매운맛헌터", 4, 4, "레몬그라스 향이 진하게 나요.", "Strong lemongrass aroma."),
+                ("가성비헌터", 4, 4, "฿14면 한 끼로 충분히 저렴해요.", "At ฿14 it is a cheap little meal.")]),
+
+  dict(id="unipresident-laiyike-shrimp-fishcake", ko="통일 라이이커 새우·어묵맛",
+       en="Uni-President Lai Yi Ke Shrimp & Fish Cake",
+       brand_ko="통일", brand_en="Uni-President", country="TW", cat="soup", formats=["cup"],
+       poster="images/unipresident-laiyike-shrimp-fishcake.jpg", posterFrom="판매처 제품컷(PChome)", tone="#2E6DB4",
+       taste=dict(heat=1, salt=4, savor=4, nutty=1, sweet=2, body=3, noodle=3, arom=4),
+       price=dict(bag=None, cup=25), released="",
+       desc=dict(
+         ko="대만 7-ELEVEN에서 파는 통일의 소용량 컵라면 '라이이커(來一客)'. 새우의 단맛과 작은 어묵, 다시마 싹을 넣은 맑은 해물 국물이 특징이다. 63g 292kcal·나트륨 1,419mg. NT$25(7-ELEVEN 2026-12-22).",
+         en="Uni-President's small-format cup noodle Lai Yi Ke (來一客), sold at 7-ELEVEN in Taiwan. A clear seafood broth with the sweetness of shrimp, small fish cake pieces and kelp sprouts. 63 g, 292 kcal, 1,419 mg sodium. NT$25 at 7-ELEVEN (22 December 2026).",
+         zh="统一在台湾7-ELEVEN销售的小杯面“來一客”。清甜虾味、小魚板与海带嫩芽组成的清澈海鲜汤。63克、292千卡、钠1,419毫克。NT$25（7-ELEVEN 2026年12月22日）。",
+         ja="台湾のセブン-イレブンで売る統一の小容量カップ麺「來一客」。海老の甘みと小さな魚板、海帯の若芽を入れた澄んだ海鮮スープ。63g・292kcal・ナトリウム1,419mg。NT$25（セブン-イレブン 2026年12月22日）。",
+         th="บะหมี่ถ้วยเล็กของ統一 'ไหลอี้เค่อ' ขายที่ 7-ELEVEN ไต้หวัน น้ำซุปซีฟู้ดใส รสหวานของกุ้ง กับลูกชิ้นปลาเล็กและยอดสาหร่ายทะเล 63 กรัม 292 กิโลแคลอรี โซเดียม 1,419 มก. NT$25 (7-ELEVEN 22 ธันวาคม 2026)",
+         vi="Mì cốc nhỏ Lai Yi Ke (來一客) của Uni-President, bán tại 7-ELEVEN Đài Loan. Nước dùng hải sản trong, vị ngọt của tôm, chả cá nhỏ và mầm rong biển. 63 g, 292 kcal, natri 1.419 mg. NT$25 tại 7-ELEVEN (22/12/2026).",
+         es="El vaso pequeño de Uni-President Lai Yi Ke (來一客), a la venta en 7-ELEVEN de Taiwán. Caldo claro de marisco con el dulzor de la gamba, trocitos de pastel de pescado y brotes de alga kelp. 63 g, 292 kcal, 1.419 mg de sodio. NT$25 en 7-ELEVEN (22 de diciembre de 2026)."),
+       points=dict(ko=["대만 7-ELEVEN 소용량 컵라면", "새우·어묵·다시마 싹의 맑은 해물 국물", "63g 292kcal·나트륨 1,419mg, NT$25"],
+                   en=["Taiwan 7-ELEVEN small cup noodle", "Clear seafood broth with shrimp, fish cake and kelp", "63 g, 292 kcal, 1,419 mg sodium; NT$25"]),
+       reviews=[("해물러버", 4, 4, "국물이 맑고 새우 향이 은은해요.", "A clear broth with a gentle shrimp aroma."),
+                ("가벼운한끼", 4, 4, "63g이라 야식으로 부담이 없어요.", "At 63 g it is a light late-night bite."),
+                ("가성비헌터", 4, 4, "NT$25면 부담 없는 간식이에요.", "An easy snack at NT$25.")]),
+]
+
+# i18n.js names: id -> zh/ja/th/vi/es
+NAMES = {
+  "nongshim-kaguri-bag": dict(zh="农心 咖喱浣熊拉面（袋装）", ja="農心 カグリ（袋麺）",
+      th="นิสชิน คากุริ (บะหมี่ซอง)", vi="Nongshim Kaguri (Mì gói)",
+      es="Nongshim Kaguri (Bolsa)"),
+  "ottogi-snackmyeon-bigcup": dict(zh="不倒翁 Snackmyeon 大杯面", ja="オットギ スナック麺 ビッグカップ",
+      th="ออตโตกิ สแน็กมยอน บิ๊กคัพ", vi="Ottogi Snackmyeon Cốc Lớn",
+      es="Ottogi Snackmyeon Vaso Grande"),
+  "acecook-wakame-ramen-goma-shoyu": dict(zh="Acecook 裙带菜拉面 芝麻酱油", ja="エースコック わかめラーメン ごま・しょうゆ",
+      th="เอซคุก วากาเมะราเมง งา-โชยุ", vi="Acecook Wakame Ramen Mè & Xì Dầu",
+      es="Acecook Wakame Ramen Sésamo y Soja"),
+  "sanyo-cupstar-miso": dict(zh="札幌一番 杯星 味噌", ja="サッポロ一番 カップスター 味噌",
+      th="ซัปโปโรอิชิบัง คัพสตาร์ มิโซะ", vi="Sapporo Ichiban Cup Star Miso",
+      es="Sapporo Ichiban Cup Star Miso"),
+  "nissin-donbei-tempura-soba-east": dict(zh="日清 どん兵衛 天妇罗荞麦面（东日本）", ja="日清のどん兵衛 天ぷらそば［東］",
+      th="นิสชิน ดงเบ เท็มปุระโซบะ (ญี่ปุ่นตะวันออก)", vi="Nissin Donbei Soba Tempura (Đông Nhật)",
+      es="Nissin Donbei Soba con Tempura (Japón Oriental)"),
+  "sanyo-cupstar-curry-udon": dict(zh="札幌一番 杯星 咖喱乌冬", ja="サッポロ一番 カップスター カレーうどん",
+      th="ซัปโปโรอิชิบัง คัพสตาร์ คาร์เรย์อุด้ง", vi="Sapporo Ichiban Cup Star Curry Udon",
+      es="Sapporo Ichiban Cup Star Curry Udon"),
+  "nissin-cupnoodles-protein-hot-spicy-chicken-us": dict(zh="日清杯面 蛋白 香辣鸡肉", ja="日清 カップヌードル プロテイン ホット＆スパイシーチキン（米国）",
+      th="นิสชิน คัพนูดเดิล โปรตีน ฮอตแอนด์สไปซี่ชิคเก้น", vi="Nissin Cup Noodles Protein Gà Cay Nóng",
+      es="Nissin Cup Noodles Protein Pollo Picante"),
+  "nissin-cupnoodles-vampire-noodles-us": dict(zh="日清杯面 吸血鬼面 蒜香辣鸡", ja="日清 カップヌードル ヴァンパイアヌードル ホットガーリックチキン（米国）",
+      th="นิสชิน คัพนูดเดิล แวมไพร์นูดเดิล กระเทียมเผ็ดไก่", vi="Nissin Cup Noodles Vampire Noodles Gà Tỏi Cay",
+      es="Nissin Cup Noodles Vampire Noodles Pollo al Ajo Picante"),
+  "indomie-goreng-cabe-ijo": dict(zh="Indomie 炒面 青辣椒味", ja="インドミー ミーゴレン カベ・イジョ（青唐辛子）",
+      th="อินโดมี กอเรง กาเบะ อีโจ (พริกเขียว)", vi="Indomie Mi Goreng Cabe Ijo (Ớt Xanh)",
+      es="Indomie Mi Goreng Cabe Ijo (Chile Verde)"),
+  "maggi-korean-bbq-chicken-in": dict(zh="美极 韩式烧烤鸡肉面", ja="マギー コリアンBBQチキンヌードル（インド）",
+      th="แม็กกี้ โคเรียนบีบีคิว ชิคเก้นนูดเดิล", vi="Maggi Mì Gà BBQ Hàn Quốc",
+      es="Maggi Fideos Pollo BBQ Coreano"),
+  "mama-cup-creamy-tom-yum-kung": dict(zh="Mama 杯面 浓汤冬阴功虾", ja="ママ カップ クリーミートムヤムクン",
+      th="มาม่า คัพ ต้มยำกุ้งน้ำข้น", vi="Mama Cốc Tom Yum Kung Béo",
+      es="Mama Vaso Tom Yum Kung Cremoso"),
+  "unipresident-laiyike-shrimp-fishcake": dict(zh="统一 來一客 鲜虾鱼板", ja="統一 来一客 海老と魚板",
+      th="統一 ไหลอี้เค่อ กุ้งและลูกชิ้นปลา", vi="Uni-President Lai Yi Ke Tôm & Chả Cá",
+      es="Uni-President Lai Yi Ke Gamba y Pastel de Pescado"),
+}
+
+# 새 제조사 없음(기존 브랜드) — i18n.js brands 추가 생략
+BRANDS = {}
+
+# i18n.js UI keys: v47 해외 통화별 가격 표시
+UI = {
+  "priceLocal": dict(zh="按当地货币标示", ja="現地通貨表示", th="แสดงเป็นสกุลเงินท้องถิ่น",
+                     vi="Hiển thị theo tiền tệ địa phương", es="En moneda local"),
+  "priceLocalNote": dict(zh="海外产品价格以当地货币显示，可能因汇率和销售渠道而异。",
+                         ja="海外製品の価格は現地通貨で表記しています。為替や販売店により異なる場合があります。",
+                         th="ราคาสินค้าต่างประเทศแสดงเป็นสกุลเงินท้องถิ่น อาจต่างกันตามอัตราแลกเปลี่ยนและร้านค้า",
+                         vi="Giá sản phẩm nước ngoài được hiển thị theo tiền tệ địa phương và có thể khác nhau tùy tỷ giá và cửa hàng.",
+                         es="Los precios de productos extranjeros se muestran en su moneda local y pueden variar según la tienda y el tipo de cambio."),
+}

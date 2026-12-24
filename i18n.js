@@ -647,6 +647,8 @@ window.RAMEN_I18N = {
     p100High: {zh:"比平均高 {p}%", ja:"平均より {p}%高い", th:"สูงกว่าค่าเฉลี่ย {p}%", vi:"Cao hơn trung bình {p}%", es:"{p}% por encima de la media"},
     p100Same: {zh:"与图鉴平均相同", ja:"図鑑平均と同じ", th:"เท่ากับค่าเฉลี่ย", vi:"Bằng trung bình danh mục", es:"Igual que la media"},
     p100Note: {zh:"按说明中的单份重量与营养标示换算为每100克，并与图鉴{n}种计算出的平均值比较。", ja:"説明に書かれた1食分の重量と栄養表示を100gに換算し、図鑑{n}品の平均と比較しています。", th:"คำนวณจากน้ำหนักและข้อมูลโภชนาการต่อหนึ่งมื้อที่ระบุในคำอธิบายเป็นต่อ 100 กรัม แล้วเทียบค่าเฉลี่ยจาก {n} รายการในสารบัญ", vi:"Quy đổi từ khối lượng và thông tin dinh dưỡng một phần ghi trong mô tả sang mỗi 100 g, rồi so với giá trị trung bình của {n} món trong danh mục.", es:"Convertido a 100 g a partir del peso y la información nutricional de una ración que aparece en la descripción, y comparado con la media de {n} productos del catálogo."},
+    priceLocal: {zh:"按当地货币标示", ja:"現地通貨表示", th:"แสดงเป็นสกุลเงินท้องถิ่น", vi:"Hiển thị theo tiền tệ địa phương", es:"En moneda local"},
+    priceLocalNote: {zh:"海外产品价格以当地货币显示，可能因汇率和销售渠道而异。", ja:"海外製品の価格は現地通貨で表記しています。為替や販売店により異なる場合があります。", th:"ราคาสินค้าต่างประเทศแสดงเป็นสกุลเงินท้องถิ่น อาจต่างกันตามอัตราแลกเปลี่ยนและร้านค้า", vi:"Giá sản phẩm nước ngoài được hiển thị theo tiền tệ địa phương và có thể khác nhau tùy tỷ giá và cửa hàng.", es:"Los precios de productos extranjeros se muestran en su moneda local y pueden variar según la tienda y el tipo de cambio."},
     // __MORE_UI__
   },
     names: {
@@ -1264,7 +1266,19 @@ window.RAMEN_I18N = {
     "nissin-geki-kimcheese-in":{zh:"日清Geki 泡菜芝士韩式拉面", ja:"日清 ゲキ キムチーズ コリアンラーメン（インド）", th:"นิสชิน เกกิ กิมชีส โคเรียนราเมน", vi:"Nissin Geki KimCheese Ramen Hàn Quốc", es:"Nissin Geki KimCheese Ramen Coreano"},
     "nissin-geki-truffcarbo-in":{zh:"日清Geki 松露卡邦尼韩式拉面", ja:"日清 ゲキ トリュフカルボ コリアンラーメン（インド）", th:"นิสชิน เกกิ ทรัฟฟ์คาร์โบ โคเรียนราเมน", vi:"Nissin Geki TruffCarbo Ramen Hàn Quốc", es:"Nissin Geki TruffCarbo Ramen Coreano"},
     "luckyme-pancit-canton-original-barbecue":{zh:"Lucky Me! 炒面 原味+烧烤（限定版）", ja:"ラッキーミー パンシット・カントン オリジナル＋バーベキュー（限定）", th:"ลัคกี้มี แพนซิท กันตอน ออริจินัล+บาร์บีคิว (ลิมิเต็ด)", vi:"Lucky Me! Pancit Canton Vị Gốc + Barbecue (Giới Hạn)", es:"Lucky Me! Pancit Canton Original + Barbacoa (Edición Limitada)"},
-    "luckyme-pancit-canton-extra-hot-chili-cheese":{zh:"Lucky Me! 炒面 特辣辣椒+芝士（限定版）", ja:"ラッキーミー パンシット・カントン 激辛チリ＋チーズ（限定）", th:"ลัคกี้มี แพนซิท กันตอน เอ็กซ์ตร้า ฮอท ชิลี+ชีส (ลิมิเต็ด)", vi:"Lucky Me! Pancit Canton Ớt Cay Gắt + Phô Mai (Giới Hạn)", es:"Lucky Me! Pancit Canton Chile Extra Picante + Queso (Edición Limitada)"}
+    "luckyme-pancit-canton-extra-hot-chili-cheese":{zh:"Lucky Me! 炒面 特辣辣椒+芝士（限定版）", ja:"ラッキーミー パンシット・カントン 激辛チリ＋チーズ（限定）", th:"ลัคกี้มี แพนซิท กันตอน เอ็กซ์ตร้า ฮอท ชิลี+ชีส (ลิมิเต็ด)", vi:"Lucky Me! Pancit Canton Ớt Cay Gắt + Phô Mai (Giới Hạn)", es:"Lucky Me! Pancit Canton Chile Extra Picante + Queso (Edición Limitada)"},
+    "nongshim-kaguri-bag":{zh:"农心 咖喱浣熊拉面（袋装）", ja:"農心 カグリ（袋麺）", th:"นิสชิน คากุริ (บะหมี่ซอง)", vi:"Nongshim Kaguri (Mì gói)", es:"Nongshim Kaguri (Bolsa)"},
+    "ottogi-snackmyeon-bigcup":{zh:"不倒翁 Snackmyeon 大杯面", ja:"オットギ スナック麺 ビッグカップ", th:"ออตโตกิ สแน็กมยอน บิ๊กคัพ", vi:"Ottogi Snackmyeon Cốc Lớn", es:"Ottogi Snackmyeon Vaso Grande"},
+    "acecook-wakame-ramen-goma-shoyu":{zh:"Acecook 裙带菜拉面 芝麻酱油", ja:"エースコック わかめラーメン ごま・しょうゆ", th:"เอซคุก วากาเมะราเมง งา-โชยุ", vi:"Acecook Wakame Ramen Mè & Xì Dầu", es:"Acecook Wakame Ramen Sésamo y Soja"},
+    "sanyo-cupstar-miso":{zh:"札幌一番 杯星 味噌", ja:"サッポロ一番 カップスター 味噌", th:"ซัปโปโรอิชิบัง คัพสตาร์ มิโซะ", vi:"Sapporo Ichiban Cup Star Miso", es:"Sapporo Ichiban Cup Star Miso"},
+    "nissin-donbei-tempura-soba-east":{zh:"日清 どん兵衛 天妇罗荞麦面（东日本）", ja:"日清のどん兵衛 天ぷらそば［東］", th:"นิสชิน ดงเบ เท็มปุระโซบะ (ญี่ปุ่นตะวันออก)", vi:"Nissin Donbei Soba Tempura (Đông Nhật)", es:"Nissin Donbei Soba con Tempura (Japón Oriental)"},
+    "sanyo-cupstar-curry-udon":{zh:"札幌一番 杯星 咖喱乌冬", ja:"サッポロ一番 カップスター カレーうどん", th:"ซัปโปโรอิชิบัง คัพสตาร์ คาร์เรย์อุด้ง", vi:"Sapporo Ichiban Cup Star Curry Udon", es:"Sapporo Ichiban Cup Star Curry Udon"},
+    "nissin-cupnoodles-protein-hot-spicy-chicken-us":{zh:"日清杯面 蛋白 香辣鸡肉", ja:"日清 カップヌードル プロテイン ホット＆スパイシーチキン（米国）", th:"นิสชิน คัพนูดเดิล โปรตีน ฮอตแอนด์สไปซี่ชิคเก้น", vi:"Nissin Cup Noodles Protein Gà Cay Nóng", es:"Nissin Cup Noodles Protein Pollo Picante"},
+    "nissin-cupnoodles-vampire-noodles-us":{zh:"日清杯面 吸血鬼面 蒜香辣鸡", ja:"日清 カップヌードル ヴァンパイアヌードル ホットガーリックチキン（米国）", th:"นิสชิน คัพนูดเดิล แวมไพร์นูดเดิล กระเทียมเผ็ดไก่", vi:"Nissin Cup Noodles Vampire Noodles Gà Tỏi Cay", es:"Nissin Cup Noodles Vampire Noodles Pollo al Ajo Picante"},
+    "indomie-goreng-cabe-ijo":{zh:"Indomie 炒面 青辣椒味", ja:"インドミー ミーゴレン カベ・イジョ（青唐辛子）", th:"อินโดมี กอเรง กาเบะ อีโจ (พริกเขียว)", vi:"Indomie Mi Goreng Cabe Ijo (Ớt Xanh)", es:"Indomie Mi Goreng Cabe Ijo (Chile Verde)"},
+    "maggi-korean-bbq-chicken-in":{zh:"美极 韩式烧烤鸡肉面", ja:"マギー コリアンBBQチキンヌードル（インド）", th:"แม็กกี้ โคเรียนบีบีคิว ชิคเก้นนูดเดิล", vi:"Maggi Mì Gà BBQ Hàn Quốc", es:"Maggi Fideos Pollo BBQ Coreano"},
+    "mama-cup-creamy-tom-yum-kung":{zh:"Mama 杯面 浓汤冬阴功虾", ja:"ママ カップ クリーミートムヤムクン", th:"มาม่า คัพ ต้มยำกุ้งน้ำข้น", vi:"Mama Cốc Tom Yum Kung Béo", es:"Mama Vaso Tom Yum Kung Cremoso"},
+    "unipresident-laiyike-shrimp-fishcake":{zh:"统一 來一客 鲜虾鱼板", ja:"統一 来一客 海老と魚板", th:"統一 ไหลอี้เค่อ กุ้งและลูกชิ้นปลา", vi:"Uni-President Lai Yi Ke Tôm & Chả Cá", es:"Uni-President Lai Yi Ke Gamba y Pastel de Pescado"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
