@@ -445,7 +445,7 @@ window.RAMEN_I18N = {
     cmpNone: {"zh": "暂无数据", "ja": "データなし", "th": "ไม่มีข้อมูล", "vi": "Chưa có", "es": "Sin dato"},
     cmpClose: {"zh": "关闭", "ja": "閉じる", "th": "ปิด", "vi": "Đóng", "es": "Cerrar"},
     cmpWinTally: {"zh": "占优项目 A {a} · B {b}", "ja": "優勢項目 A {a} · B {b}", "th": "รายการที่เหนือกว่า A {a} · B {b}", "vi": "Mục chiếm ưu thế — A {a} · B {b}", "es": "Filas ganadas — A {a} · B {b}"},
-    cmpWinHint: {"zh": "标色的一侧在该项占优。热量、钠为每份包装基准。", "ja": "色付きの側がその項目で優勢。カロリー・ナトリウムは1個あたりの表示値。", "th": "ด้านที่มีสีคือฝ่ายที่เหนือกว่าในรายการนั้น แคลอรีและโซเดียมเป็นค่าต่อหนึ่งซอง", "vi": "Bên được tô màu là bên nhỉnh hơn ở mục đó. Calo và natri tính theo một gói.", "es": "El lado resaltado gana esa fila. Calorías y sodio son por envase."},
+    cmpWinHint: {"zh": "标色的一侧在该项占优。热量、钠为每份包装基准，每100克指标已按重量换算。", "ja": "色付きの側がその項目で優勢。カロリー・ナトリウムは1個あたりの表示値、100gあたり指標は重量をそろえた値。", "th": "ด้านที่มีสีคือฝ่ายที่เหนือกว่าในรายการนั้น แคลอรีและโซเดียมเป็นค่าต่อหนึ่งซอง ส่วนค่าเฉลี่ยต่อ 100 กรัมปรับตามน้ำหนักแล้ว", "vi": "Bên được tô màu là bên nhỉnh hơn ở mục đó. Calo và natri tính theo một gói; mục trên 100 g đã quy về cùng khối lượng.", "es": "El lado resaltado gana esa fila. Calorías y sodio son por envase; las filas por 100 g ajustan por peso."},
     tasteBtn:   {zh:"我的口味总结", ja:"好みのまとめ", th:"สรุปรสนิยมของฉัน", vi:"Tóm tắt khẩu vị", es:"Mi gusto"},
     tasteTitle: {zh:"我的拉面口味", ja:"私のラーメンの好み", th:"รสนิยมราเมนของฉัน", vi:"Khẩu vị ramen của tôi", es:"Mi gusto en ramen"},
     tasteNeed:  {zh:"把三种以上拉面标记为吃过或收藏后，就能总结口味。", ja:"食べた・保存済みを3種以上にすると好みをまとめます。", th:"ทำเครื่องหมายกินแล้วหรือบันทึกไว้ 3 อย่างขึ้นไป แล้วจะสรุปให้", vi:"Đánh dấu ít nhất ba loại đã ăn hoặc đã lưu để xem tóm tắt.", es:"Marca al menos tres como probadas o guardadas y verás tu resumen."},
@@ -651,6 +651,8 @@ window.RAMEN_I18N = {
     priceLocalNote: {zh:"海外产品价格以当地货币显示，可能因汇率和销售渠道而异。", ja:"海外製品の価格は現地通貨で表記しています。為替や販売店により異なる場合があります。", th:"ราคาสินค้าต่างประเทศแสดงเป็นสกุลเงินท้องถิ่น อาจต่างกันตามอัตราแลกเปลี่ยนและร้านค้า", vi:"Giá sản phẩm nước ngoài được hiển thị theo tiền tệ địa phương và có thể khác nhau tùy tỷ giá và cửa hàng.", es:"Los precios de productos extranjeros se muestran en su moneda local y pueden variar según la tienda y el tipo de cambio."},
     sortP100Kcal: {zh:"每100克热量从低到高", ja:"100gあたりカロリーが低い順", th:"แคลอรีต่อ 100 กรัมต่ำสุด", vi:"Ít calo nhất trên 100 g", es:"Menos kcal por 100 g"},
     sortP100Na: {zh:"每100克钠含量从低到高", ja:"100gあたりナトリウムが少ない順", th:"โซเดียมต่อ 100 กรัมต่ำสุด", vi:"Ít natri nhất trên 100 g", es:"Menos sodio por 100 g"},
+    cmpRowP100Kcal: {zh:"每100克热量", ja:"100gあたりカロリー", th:"แคลอรีต่อ 100 กรัม", vi:"Calo mỗi 100 g", es:"Calorías por 100 g"},
+    cmpRowP100Na: {zh:"每100克钠", ja:"100gあたりナトリウム", th:"โซเดียมต่อ 100 กรัม", vi:"Natri mỗi 100 g", es:"Sodio por 100 g"},
     // __MORE_UI__
   },
     names: {
@@ -1292,7 +1294,19 @@ window.RAMEN_I18N = {
     "nissin-cupnoodles-kansas-city-bbq-us":{zh:"日清 Cup Noodles 堪萨斯城烧烤味（美国）", ja:"日清 カップヌードル カンザスシティBBQ（米国）", th:"นิสชิน คัพนูดเดิล แคนซัสซิตี บาร์บีคิว (สหรัฐฯ)", vi:"Cup Noodles Kansas City BBQ Nissin (Mỹ)", es:"Cup Noodles Kansas City BBQ de Nissin (EE. UU.)"},
     "maruchan-saucy-noods-spicy-creamy-chicken-us":{zh:"Maruchan Saucy Noods 香辣奶油鸡肉炒面（美国）", ja:"マルちゃん ソーシー ヌードルズ スパイシー クリーミー チキン（米国）", th:"มารุจัง ซอสซี นูดส์ สไปซี ครีมี ชิกเกน (สหรัฐฯ)", vi:"Mì xào Saucy Noods Spicy Creamy Chicken Maruchan (Mỹ)", es:"Fideos salteados Saucy Noods Spicy Creamy Chicken de Maruchan (EE. UU.)"},
     "mama-ok-rose-high-protein-th":{zh:"MAMA OK ROSE' 高蛋白韩式玫瑰酱拌面（泰国）", ja:"ママ OK ロゼ ハイプロテイン（タイ）", th:"มาม่า โอเค โรเซ่ โปรตีนสูง (ไทย)", vi:"Mì trộn MAMA OK ROSE' giàu đạm (Thái Lan)", es:"Fideos MAMA OK ROSE' altos en proteína (Tailandia)"},
-    "mama-dried-squid-soup-th":{zh:"MAMA 干鱿鱼汤味（泰国）", ja:"ママ 干しイカスープ味（タイ）", th:"มาม่า รสซุปปลาหมึกแห้ง (ไทย)", vi:"Mì MAMA vị súp mực khô (Thái Lan)", es:"Fideos MAMA sabor sopa de calamar seco (Tailandia)"}
+    "mama-dried-squid-soup-th":{zh:"MAMA 干鱿鱼汤味（泰国）", ja:"ママ 干しイカスープ味（タイ）", th:"มาม่า รสซุปปลาหมึกแห้ง (ไทย)", vi:"Mì MAMA vị súp mực khô (Thái Lan)", es:"Fideos MAMA sabor sopa de calamar seco (Tailandia)"},
+    "ottogi-sesame-christmas-bowl":{zh:"不倒翁 芝麻拉面 圣诞版 碗面", ja:"オットギ ごまラーメン クリスマスエディション 碗", th:"ออตโตกิ บะหมี่งา รุ่นคริสต์มาส ถ้วย", vi:"Mì vừng Ottogi bản Giáng sinh (cốc)", es:"Ramen de sésamo Ottogi edición Navidad (vaso)"},
+    "ottogi-sesame-christmas-cup":{zh:"不倒翁 芝麻拉面 圣诞版 小杯", ja:"オットギ ごまラーメン クリスマスエディション カップ", th:"ออตโตกิ บะหมี่งา รุ่นคริสต์มาส ถ้วยเล็ก", vi:"Mì vừng Ottogi bản Giáng sinh (cốc nhỏ)", es:"Ramen de sésamo Ottogi edición Navidad (vaso pequeño)"},
+    "nissin-isekai-seafood-gohandesuyo":{zh:"日清 杯面 异世界合体 海鲜面 & Gohandesuyo!", ja:"日清 カップヌードル 異世界合体 シーフードヌードル&ごはんですよ!", th:"นิสชิน คัพนูดเดิล อิเซไก กัตไต ซีฟู้ดนูดเดิล & โกฮังเดสโยะ!", vi:"Cup Noodles Isekai Gattai Seafood & Gohandesuyo! Nissin", es:"Cup Noodles Isekai Gattai Seafood Noodle & Gohandesuyo! de Nissin"},
+    "nissin-isekai-curry-karamucho":{zh:"日清 杯面 异世界合体 咖喱 & Karamucho", ja:"日清 カップヌードル 異世界合体 カレー&カラムーチョ", th:"นิสชิน คัพนูดเดิล อิเซไก กัตไต กะหรี่ & คารามูโจ", vi:"Cup Noodles Isekai Gattai Curry & Karamucho Nissin", es:"Cup Noodles Isekai Gattai Curry & Karamucho de Nissin"},
+    "acecook-jut-wonton-malatang":{zh:"Acecook 竖杯 Jut!×馄饨面 麻辣烫味", ja:"エースコック タテ型 じゅーっと!×ワンタンメン 麻辣湯味", th:"เอซคุก จูต! x บะหมี่เกี๊ยว รสมหาหม่าล่าถัง", vi:"Mì hoành thánh vị malatang Jut! x Wontonmen Acecook", es:"Wontonmen sabor malatang Jut! de Acecook"},
+    "myojo-ippei-stamina-kimchi":{zh:"明星 一平夜店炒面 活力泡菜味", ja:"明星 一平ちゃん夜店の焼そば スタミナキムチ味", th:"เมียวโจ อิปเปย์จัง ยากิโซบะ รสกิมจิสตามิน่า", vi:"Mì xào Ippei-chan Yoru no Yakisoba vị kimchi stamina Myojo", es:"Yakisoba Ippei-chan Yoru no Yakisoba sabor kimchi stamina de Myojo"},
+    "acecook-mengaumai-miso-oomori":{zh:"Acecook Mengaumai 味噌拉面 大份", ja:"エースコック 麺がうまい 味噌らぁ麺 大盛り", th:"เอซคุก เมนงะอุมะอิ มิโซะราเมน ถ้วยใหญ่", vi:"Mì miso Mengaumai cỡ lớn Acecook", es:"Miso ramen Mengaumai grande de Acecook"},
+    "nissin-bold-tokyo-dan-dan-us":{zh:"日清 Bold Tastes of Tokyo 担担香辣芝麻面（美国）", ja:"日清 Bold Tastes of Tokyo 担担 スパイシーごま（米国）", th:"นิสชิน โบลด์ เทสต์ส ออฟ โตเกียว ตันตัน งาเผ็ด (สหรัฐฯ)", vi:"Mì Bold Tastes of Tokyo Dan Dan vừng cay Nissin (Mỹ)", es:"Fideos Bold Tastes of Tokyo Dan Dan sésamo picante de Nissin (EE. UU.)"},
+    "nissin-bold-tokyo-tonkotsu-us":{zh:"日清 Bold Tastes of Tokyo 豚骨香辣奶油猪肉面（美国）", ja:"日清 Bold Tastes of Tokyo 豚骨 スパイシー・クリーミー・ポーク（米国）", th:"นิสชิน โบลด์ เทสต์ส ออฟ โตเกียว ตงกตสึ หมูครีมมี่เผ็ด (สหรัฐฯ)", vi:"Mì Bold Tastes of Tokyo Tonkotsu thịt heo cay kem Nissin (Mỹ)", es:"Fideos Bold Tastes of Tokyo Tonkotsu cerdo cremoso picante de Nissin (EE. UU.)"},
+    "nissin-bold-tokyo-spicy-miso-us":{zh:"日清 Bold Tastes of Tokyo 味噌香辣味噌面（美国）", ja:"日清 Bold Tastes of Tokyo 味噌 スパイシー・ミソ（米国）", th:"นิสชิน โบลด์ เทสต์ส ออฟ โตเกียว มิโซะเผ็ด (สหรัฐฯ)", vi:"Mì Bold Tastes of Tokyo Miso cay Nissin (Mỹ)", es:"Fideos Bold Tastes of Tokyo Miso picante de Nissin (EE. UU.)"},
+    "nissin-sg-yokohama-tonkotsu":{zh:"日清 杯面 横滨豚骨味（新加坡）", ja:"日清 カップヌードル 横浜豚骨味（シンガポール）", th:"นิสชิน คัพนูดเดิล โยโกฮาม่า ตงกตสึ (สิงคโปร์)", vi:"Cup Noodles Yokohama Tonkotsu Nissin (Singapore)", es:"Cup Noodles Yokohama Tonkotsu de Nissin (Singapur)"},
+    "nissin-th-hot-chili-carbonara":{zh:"日清 Premium 韩式香辣鸡卡邦尼面（泰国）", ja:"日清 プレミアム 韓国風ホットチリチキンカルボナーラ（タイ）", th:"นิสชิน พรีเมียม ไก่เผ็ดเกาหลีคาโบนาร่า (ไทย)", vi:"Mì cao cấp gà cay kiểu Hàn carbonara Nissin (Thái Lan)", es:"Fideos premium pollo picante coreano carbonara de Nissin (Tailandia)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},

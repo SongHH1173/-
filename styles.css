@@ -1473,3 +1473,7 @@ svg{display:block}
 
 /* v48: 100g당 지표 정렬 시 카드 수치 칩 */
 .p100-flag{display:inline-flex;align-items:center;font-size:9.5px;font-weight:800;color:#1D4E89;background:#E8F0FA;border-radius:5px;padding:1.5px 5px;letter-spacing:.1px;white-space:nowrap}
+
+/* v49: 2종 비교 · 100g당 지표 행 */
+.cmp-table tr.cmp-p100-row th{color:#1D4E89}
+.cmp-table tr.cmp-p100-row td{border-bottom:1px dashed #DCE6F2}
