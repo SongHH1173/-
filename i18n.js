@@ -649,6 +649,8 @@ window.RAMEN_I18N = {
     p100Note: {zh:"按说明中的单份重量与营养标示换算为每100克，并与图鉴{n}种计算出的平均值比较。", ja:"説明に書かれた1食分の重量と栄養表示を100gに換算し、図鑑{n}品の平均と比較しています。", th:"คำนวณจากน้ำหนักและข้อมูลโภชนาการต่อหนึ่งมื้อที่ระบุในคำอธิบายเป็นต่อ 100 กรัม แล้วเทียบค่าเฉลี่ยจาก {n} รายการในสารบัญ", vi:"Quy đổi từ khối lượng và thông tin dinh dưỡng một phần ghi trong mô tả sang mỗi 100 g, rồi so với giá trị trung bình của {n} món trong danh mục.", es:"Convertido a 100 g a partir del peso y la información nutricional de una ración que aparece en la descripción, y comparado con la media de {n} productos del catálogo."},
     priceLocal: {zh:"按当地货币标示", ja:"現地通貨表示", th:"แสดงเป็นสกุลเงินท้องถิ่น", vi:"Hiển thị theo tiền tệ địa phương", es:"En moneda local"},
     priceLocalNote: {zh:"海外产品价格以当地货币显示，可能因汇率和销售渠道而异。", ja:"海外製品の価格は現地通貨で表記しています。為替や販売店により異なる場合があります。", th:"ราคาสินค้าต่างประเทศแสดงเป็นสกุลเงินท้องถิ่น อาจต่างกันตามอัตราแลกเปลี่ยนและร้านค้า", vi:"Giá sản phẩm nước ngoài được hiển thị theo tiền tệ địa phương và có thể khác nhau tùy tỷ giá và cửa hàng.", es:"Los precios de productos extranjeros se muestran en su moneda local y pueden variar según la tienda y el tipo de cambio."},
+    sortP100Kcal: {zh:"每100克热量从低到高", ja:"100gあたりカロリーが低い順", th:"แคลอรีต่อ 100 กรัมต่ำสุด", vi:"Ít calo nhất trên 100 g", es:"Menos kcal por 100 g"},
+    sortP100Na: {zh:"每100克钠含量从低到高", ja:"100gあたりナトリウムが少ない順", th:"โซเดียมต่อ 100 กรัมต่ำสุด", vi:"Ít natri nhất trên 100 g", es:"Menos sodio por 100 g"},
     // __MORE_UI__
   },
     names: {
@@ -1278,7 +1280,19 @@ window.RAMEN_I18N = {
     "indomie-goreng-cabe-ijo":{zh:"Indomie 炒面 青辣椒味", ja:"インドミー ミーゴレン カベ・イジョ（青唐辛子）", th:"อินโดมี กอเรง กาเบะ อีโจ (พริกเขียว)", vi:"Indomie Mi Goreng Cabe Ijo (Ớt Xanh)", es:"Indomie Mi Goreng Cabe Ijo (Chile Verde)"},
     "maggi-korean-bbq-chicken-in":{zh:"美极 韩式烧烤鸡肉面", ja:"マギー コリアンBBQチキンヌードル（インド）", th:"แม็กกี้ โคเรียนบีบีคิว ชิคเก้นนูดเดิล", vi:"Maggi Mì Gà BBQ Hàn Quốc", es:"Maggi Fideos Pollo BBQ Coreano"},
     "mama-cup-creamy-tom-yum-kung":{zh:"Mama 杯面 浓汤冬阴功虾", ja:"ママ カップ クリーミートムヤムクン", th:"มาม่า คัพ ต้มยำกุ้งน้ำข้น", vi:"Mama Cốc Tom Yum Kung Béo", es:"Mama Vaso Tom Yum Kung Cremoso"},
-    "unipresident-laiyike-shrimp-fishcake":{zh:"统一 來一客 鲜虾鱼板", ja:"統一 来一客 海老と魚板", th:"統一 ไหลอี้เค่อ กุ้งและลูกชิ้นปลา", vi:"Uni-President Lai Yi Ke Tôm & Chả Cá", es:"Uni-President Lai Yi Ke Gamba y Pastel de Pescado"}
+    "unipresident-laiyike-shrimp-fishcake":{zh:"统一 來一客 鲜虾鱼板", ja:"統一 来一客 海老と魚板", th:"統一 ไหลอี้เค่อ กุ้งและลูกชิ้นปลา", vi:"Uni-President Lai Yi Ke Tôm & Chả Cá", es:"Uni-President Lai Yi Ke Gamba y Pastel de Pescado"},
+    "nobrand-oldestaco-birria-ramen":{zh:"易买得NoBrand × Oldies Taco 比尔里亚拉面", ja:"イーマートノーブランド × オールディーズタコ ビリアラーメン", th:"โนแบรนด์ x โอลดี้ส์ทาโก บีเรียราเมน", vi:"Mì Birria No Brand x Oldies Taco", es:"Ramen Birria No Brand x Oldies Taco"},
+    "samyang-bigcup-jjajjaroni":{zh:"三养大杯Jjajjaroni炸酱面", ja:"三養 ビッグカップ チャチャロニ", th:"ซัมยาง บิ๊กคัพ จาจาโรนี", vi:"Mì Jjajjaroni cốc lớn Samyang", es:"Jjajjaroni vaso grande de Samyang"},
+    "myojo-charumera-shotens-taidashi-shoyu":{zh:"明星 铃铛杯 笑点 鲷鱼高汤酱油拉面", ja:"明星 チャルメラカップ 笑点 鯛だし醤油ラーメン", th:"เมียวโจ จารุเมระ คัพ โชเท็น ไท่ดาชิ โชยุ ราเมน", vi:"Mì ly Charumera Shoten Dashi cá tráp vị xì dầu Myojo", es:"Ramen de salsa de soja con caldo de dorada Charumera Cup Shoten de Myojo"},
+    "nissin-donbei-kitsune-soba":{zh:"日清 どん兵衛 狐狸荞麦面", ja:"日清のどん兵衛 きつねそば", th:"นิสชิน ดงเบ คิตสึเนะ โซบะ", vi:"Mì kiều mạch Kitsune Donbei Nissin", es:"Soba Kitsune Donbei de Nissin"},
+    "acecook-hachiya-asahikawa-shoyu-oomori":{zh:"Acecook 蜂屋 旭川酱油拉面 大份", ja:"エースコック 蜂屋 旭川醤油ラーメン 大盛り", th:"เอซคุก ฮาชิยะ อาซาฮิกาวะ โชยุ ราเมน ใหญ่", vi:"Mì Hachiya Asahikawa vị xì dầu cỡ lớn Acecook", es:"Ramen de salsa de soja Asahikawa Hachiya grande de Acecook"},
+    "nissin-u-f-o-black-garimayo-ikasu":{zh:"日清 U.F.O. BLACK 蒜香蛋黄酱黑墨鱼汁炒面", ja:"日清焼そばBLACK U.F.O. ガリマヨブラックイカスミソース焼そば", th:"นิสชิน U.F.O. BLACK ยากิโซบะ ซอสหมึกดำกระเทียมมายองเนส", vi:"Mì xào U.F.O. BLACK sốt mực đen tỏi mayo Nissin", es:"Yakisoba U.F.O. BLACK con salsa de tinta de calamar y mayonesa de ajo de Nissin"},
+    "nissin-black-donbei-seabura-shoyu-udon":{zh:"日清 BLACK どん兵衛 背脂酱油乌冬面", ja:"日清のBLACKどん兵衛 背脂醤油黒うどん", th:"นิสชิน BLACK ดงเบ อุด้งโชยุน้ำมันหมูหลัง", vi:"Mì udon sốt xì dầu mỡ heo Donbei BLACK Nissin", es:"Udon de salsa de soja con grasa de cerdo Donbei BLACK de Nissin"},
+    "maruchan-instant-lunch-flamin-hot-chicken-us":{zh:"Maruchan Instant Lunch Flamin' Hot 辣味鸡肉杯面（美国）", ja:"マルちゃん インスタントランチ フレイミングホット チキン（米国）", th:"มารุจัง อินสแตนท์ลันช์ เฟลมมิงฮอต ชิกเกน (สหรัฐฯ)", vi:"Mì ly Instant Lunch Flamin' Hot vị gà Maruchan (Mỹ)", es:"Sopa instantánea en vaso Instant Lunch Flamin' Hot sabor pollo de Maruchan (EE. UU.)"},
+    "nissin-cupnoodles-kansas-city-bbq-us":{zh:"日清 Cup Noodles 堪萨斯城烧烤味（美国）", ja:"日清 カップヌードル カンザスシティBBQ（米国）", th:"นิสชิน คัพนูดเดิล แคนซัสซิตี บาร์บีคิว (สหรัฐฯ)", vi:"Cup Noodles Kansas City BBQ Nissin (Mỹ)", es:"Cup Noodles Kansas City BBQ de Nissin (EE. UU.)"},
+    "maruchan-saucy-noods-spicy-creamy-chicken-us":{zh:"Maruchan Saucy Noods 香辣奶油鸡肉炒面（美国）", ja:"マルちゃん ソーシー ヌードルズ スパイシー クリーミー チキン（米国）", th:"มารุจัง ซอสซี นูดส์ สไปซี ครีมี ชิกเกน (สหรัฐฯ)", vi:"Mì xào Saucy Noods Spicy Creamy Chicken Maruchan (Mỹ)", es:"Fideos salteados Saucy Noods Spicy Creamy Chicken de Maruchan (EE. UU.)"},
+    "mama-ok-rose-high-protein-th":{zh:"MAMA OK ROSE' 高蛋白韩式玫瑰酱拌面（泰国）", ja:"ママ OK ロゼ ハイプロテイン（タイ）", th:"มาม่า โอเค โรเซ่ โปรตีนสูง (ไทย)", vi:"Mì trộn MAMA OK ROSE' giàu đạm (Thái Lan)", es:"Fideos MAMA OK ROSE' altos en proteína (Tailandia)"},
+    "mama-dried-squid-soup-th":{zh:"MAMA 干鱿鱼汤味（泰国）", ja:"ママ 干しイカスープ味（タイ）", th:"มาม่า รสซุปปลาหมึกแห้ง (ไทย)", vi:"Mì MAMA vị súp mực khô (Thái Lan)", es:"Fideos MAMA sabor sopa de calamar seco (Tailandia)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},

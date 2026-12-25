@@ -1470,3 +1470,6 @@ svg{display:block}
 .d-p100-avg{font-size:10px;font-weight:700;color:var(--ink2);line-height:1.35;word-break:keep-all}
 .d-p100-note{display:block;margin-top:6px;font-size:10px;line-height:1.45;color:#8A8F98}
 @media (max-width:400px){.d-p100-row{grid-template-columns:1fr}}
+
+/* v48: 100g당 지표 정렬 시 카드 수치 칩 */
+.p100-flag{display:inline-flex;align-items:center;font-size:9.5px;font-weight:800;color:#1D4E89;background:#E8F0FA;border-radius:5px;padding:1.5px 5px;letter-spacing:.1px;white-space:nowrap}
