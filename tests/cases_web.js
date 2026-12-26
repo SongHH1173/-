@@ -898,7 +898,7 @@
     document.dispatch("click", q('[data-filter="all"]'));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v35 catalog total " + total);
+    need(total === 677, "v35 catalog total " + total);
     for (i = 0; i < ids.length; i++) need(q('[data-open="' + ids[i] + '"]'), "missing v35 item " + ids[i]);
     need(grid.indexOf("images/ottogi-yeollyeora-cup.jpg") >= 0, "v35 poster not local (yeollyeora)");
     need(grid.indexOf("images/haidilao-majiangfen.jpg") >= 0, "v35 poster not local (haidilao)");
@@ -1046,7 +1046,7 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v36 catalog total " + total);
+    need(total === 677, "v36 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v36 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v36 poster not local: " + ids[i]);
@@ -1056,14 +1056,14 @@
     need(grid.indexOf("🇰🇷 한국") >= 0, "KR flag label missing");
     need(grid.indexOf("🇯🇵 일본") >= 0, "JP flag label missing");
     need(String(q("#distBadge").textContent || "").indexOf("650종 돌파") >= 0, "distBadge not 650");
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     need(String(q("#countryChips").innerHTML).indexOf('data-country="JP"') >= 0, "country JP chip missing");
     need(String(q("#countryChips").innerHTML).indexOf('data-country="KR"') >= 0, "country KR chip missing");
     /* 국가 필터: 일본만 보기 → JP 9종, 신라면 빠짐 */
     document.dispatch("click", q('[data-country="JP"]'));
     var jp = String(q("#grid").innerHTML);
     var jpRows = jp.split("data-open=").length - 1;
-    need(jpRows === 78, "JP country filter rows " + jpRows);
+    need(jpRows === 83, "JP country filter rows " + jpRows);
     need(jp.indexOf('data-open="nissin-ufo-yakisoba"') >= 0, "JP filter lost ufo yakisoba");
     need(jp.indexOf('data-open="shin"') < 0, "JP filter kept shin");
     need(q("#filterReset").hidden === false, "country filter not counted in reset");
@@ -1071,7 +1071,7 @@
     /* 원산 필터: 수입·해외 35종 */
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "import filter rows " + impRows);
+    need(impRows === 157, "import filter rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* 상세 시트 국가 배지 + 새 항목 정보 */
     document.dispatch("click", q('[data-open="nissin-ufo-yakisoba"]'));
@@ -1119,7 +1119,7 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v37 catalog total " + total);
+    need(total === 677, "v37 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v37 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v37 poster not local: " + ids[i]);
@@ -1138,11 +1138,11 @@
     /* 일본 13종·수입 42종 */
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v37 JP rows " + jpRows);
+    need(jpRows === 83, "v37 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "v37 import rows " + impRows);
+    need(impRows === 157, "v37 import rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* 신규 항목 상세: 영양·국가 배지 */
     document.dispatch("click", q('[data-open="nissin-raoh-shoyu"]'));
@@ -1151,7 +1151,7 @@
     need(h1.indexOf("430") >= 0 && (h1.indexOf("2,320") >= 0 || h1.indexOf("2320") >= 0), "raoh nutrition missing");
     /* 상세 시트 이전/다음 이동 버튼 + 위치 표시 */
     need(h1.indexOf("d-nav") >= 0 && h1.indexOf("d-navbtn") >= 0, "sheet nav missing");
-    need(h1.indexOf(" / 664") >= 0, "sheet nav position missing");
+    need(h1.indexOf(" / 677") >= 0, "sheet nav position missing");
     var pos1 = h1.match(/d-navpos">([^<]+)/);
     var t1 = (h1.match(/id="dTitle">([^<]*)</) || [])[1] || "";
     document.dispatch("click", q("#sheetInner").querySelector('[data-nav="1"]'));
@@ -1204,8 +1204,8 @@
     need(cats.length === 6, "oly cat count " + cats.length);
     var catHtml = String(q("#olyCats").innerHTML);
     need(catHtml.indexOf('data-olycat="bag"') >= 0 && catHtml.indexOf('data-olycat="cup"') >= 0 && catHtml.indexOf('data-olycat="named"') >= 0, "new oly cats missing");
-    need(catHtml.indexOf("봉지라면") >= 0 && catHtml.indexOf("280") >= 0, "bag cat label/count missing: " + catHtml.slice(0, 280));
-    need(catHtml.indexOf("컵라면") >= 0 && catHtml.indexOf("426") >= 0, "cup cat label/count missing");
+    need(catHtml.indexOf("봉지라면") >= 0 && catHtml.indexOf("283") >= 0, "bag cat label/count missing: " + catHtml.slice(0, 280));
+    need(catHtml.indexOf("컵라면") >= 0 && catHtml.indexOf("436") >= 0, "cup cat label/count missing");
     need(catHtml.indexOf("네임드 올림픽") >= 0 && catHtml.indexOf("32") >= 0, "named cat label/count missing");
     function catBtn(id) { return all('[data-olycat="' + id + '"]', q("#olyCats"))[0]; }
     function sizeBtn(n) { return all('[data-olysize="' + n + '"]', q("#olySizes"))[0]; }
@@ -1213,7 +1213,7 @@
     /* 봉지라면: 247종(승인 1종 포함) → 32·16·8강 전부 열림 */
     document.dispatch("click", catBtn("bag"));
     need(sizeBtn(32).getAttribute("disabled") === null, "bag 32 size disabled");
-    need(String(q("#olyHint").textContent || "").indexOf("280") >= 0, "bag hint missing 280");
+    need(String(q("#olyHint").textContent || "").indexOf("283") >= 0, "bag hint missing 283");
     document.dispatch("click", q("#olyStart"));
     var play = String(q("#olyPlay").innerHTML);
     need(play.indexOf('class="oly-round">32강<') >= 0, "bag 32 round missing");
@@ -1222,7 +1222,7 @@
     /* 컵라면: 312종(승인 1종 포함) → 32강 열림 */
     document.dispatch("click", catBtn("cup"));
     need(sizeBtn(32).getAttribute("disabled") === null, "cup 32 size disabled");
-    need(String(q("#olyHint").textContent || "").indexOf("426") >= 0, "cup hint missing 426");
+    need(String(q("#olyHint").textContent || "").indexOf("436") >= 0, "cup hint missing 436");
     document.dispatch("click", q("#olyStart"));
     need(String(q("#olyPlay").innerHTML).indexOf('class="oly-round">32강<') >= 0, "cup 32 round missing");
     document.dispatch("click", all("[data-olyquit]", q("#olyPlay"))[0]);
@@ -1290,21 +1290,21 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v39 catalog total " + total);
+    need(total === 677, "v39 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v39 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v39 poster not local: " + ids[i]);
     }
     need(grid.split('src="images/').length - 1 >= 530, "v39 local poster count too small: " + (grid.split('src="images/').length - 1));
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     /* 원산 필터: 수입·해외 51종(일본 19종) */
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v39 JP rows " + jpRows);
+    need(jpRows === 83, "v39 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "v39 import rows " + impRows);
+    need(impRows === 157, "v39 import rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* 신규 국내 항목: 영양·가격·판매처 배지(이마트24·롯데마트) + 네이버지도 링크 */
     document.dispatch("click", q('[data-open="paldofood-ari-truffle-cup"]'));
@@ -1404,21 +1404,21 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v40 catalog total " + total);
+    need(total === 677, "v40 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v40 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v40 poster not local: " + ids[i]);
     }
     need(grid.split('src="images/').length - 1 >= 540, "v40 local poster count too small: " + (grid.split('src="images/').length - 1));
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     /* 국가 필터: 일본 23종 · 수입·해외 55종 */
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v40 JP rows " + jpRows);
+    need(jpRows === 83, "v40 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "v40 import rows " + impRows);
+    need(impRows === 157, "v40 import rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* CU 한일 포차바지락칼국수: 365kcal·나트륨 2,200mg·CU 배지·5,500원 */
     document.dispatch("click", q('[data-open="hanil-pocha-bajirak-kalguksu"]'));
@@ -1479,20 +1479,20 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v41 catalog total " + total);
+    need(total === 677, "v41 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v41 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v41 poster not local: " + ids[i]);
     }
     need(grid.split('src="images/').length - 1 >= 552, "v41 local poster count too small: " + (grid.split('src="images/').length - 1));
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v41 JP rows " + jpRows);
+    need(jpRows === 83, "v41 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "v41 import rows " + impRows);
+    need(impRows === 157, "v41 import rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* CU HEYROO 청양고추짬뽕: 475kcal·1,690mg·1,800원·CU */
     document.dispatch("click", q('[data-open="cu-heyroo-cheongyang-jjamppong"]'));
@@ -1600,20 +1600,20 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v42 catalog total " + total);
+    need(total === 677, "v42 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v42 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v42 poster not local: " + ids[i]);
     }
     need(grid.split('src="images/').length - 1 >= 564, "v42 local poster count too small: " + (grid.split('src="images/').length - 1));
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v42 JP rows " + jpRows);
+    need(jpRows === 83, "v42 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "v42 import rows " + impRows);
+    need(impRows === 157, "v42 import rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* 국내 7종: 영양·가격 */
     var checks = [
@@ -1705,7 +1705,7 @@
     need(phHtml && phHtml[0].indexOf("4/4") >= 0 && phHtml[0].indexOf("✓") >= 0, "PH stamp count missing " + (phHtml && phHtml[0]));
     need(phHtml[0].indexOf("🇵🇭") >= 0 && phHtml[0].indexOf("필리핀") >= 0, "PH flag/name missing");
     var jpHtml = /<button[^>]*data-country="JP"[^>]*>[\s\S]*?<\/button>/.exec(c1);
-    need(jpHtml && jpHtml[0].indexOf("1/78") >= 0, "JP stamp count missing");
+    need(jpHtml && jpHtml[0].indexOf("1/83") >= 0, "JP stamp count missing");
     /* 칩 클릭 → 국가 필터로 이동 */
     document.dispatch("click", ph);
     var phRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
@@ -1740,20 +1740,20 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v43 catalog total " + total);
+    need(total === 677, "v43 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v43 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v43 poster not local: " + ids[i]);
     }
     need(grid.split('src="images/').length - 1 >= 575, "v43 local poster count too small: " + (grid.split('src="images/').length - 1));
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v43 JP rows " + jpRows);
+    need(jpRows === 83, "v43 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "v43 import rows " + impRows);
+    need(impRows === 157, "v43 import rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* 국내 6종: 영양·가격 */
     var checks = [
@@ -1887,19 +1887,19 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v44 catalog total " + total);
+    need(total === 677, "v44 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v44 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v44 poster not local: " + ids[i]);
     }
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v44 JP rows " + jpRows);
+    need(jpRows === 83, "v44 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "v44 import rows " + impRows);
+    need(impRows === 157, "v44 import rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* 국내 1종 + 일본 5종: 영양·가격·배지 */
     var checks = [
@@ -1970,7 +1970,7 @@
       var m = new RegExp('data-qc="' + id + '"[^>]*>[^<]*<span class="chip-n">(\\d+)<\\/span>').exec(String(q("#qcChips").innerHTML));
       return m ? Number(m[1]) : NaN;
     }
-    var cnt = {}, expCnt = {new: 169, light: 193, lowna: 197, value: 87, hot: 30, micro: 45, import: 147};
+    var cnt = {}, expCnt = {new: 175, light: 198, lowna: 201, value: 87, hot: 31, micro: 48, import: 157};
     var qids = ["new", "light", "lowna", "value", "hot", "micro", "import"];
     for (var ci = 0; ci < qids.length; ci++) {
       cnt[qids[ci]] = countOf(qids[ci]);
@@ -1998,7 +1998,7 @@
     /* 다시 누르면 해제 */
     document.dispatch("click", q('[data-qc="import"]'));
     var nAll = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(nAll === 664, "quick off rows " + nAll);
+    need(nAll === 677, "quick off rows " + nAll);
     need(q('[data-qc="import"]').getAttribute("aria-pressed") === "false", "import chip still pressed");
     /* 5개 언어 라벨은 사전에서 확인 (한글 누출 0) */
     var ui = window.RAMEN_I18N.ui;
@@ -2019,26 +2019,26 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v45 catalog total " + total);
+    need(total === 677, "v45 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v45 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v45 poster not local: " + ids[i]);
     }
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     need(String(q("#distBadge").textContent || "").indexOf("650종 돌파") >= 0, "distBadge not 650");
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v45 JP rows " + jpRows);
+    need(jpRows === 83, "v45 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="US"]'));
     var usHtml = String(q("#grid").innerHTML);
     var usRows = usHtml.split("data-open=").length - 1;
-    need(usRows === 13 && usHtml.indexOf('data-open="maruchan-ramen-chicken-us"') >= 0 && usHtml.indexOf('data-open="nissin-cupnoodles-spicy-birria-beef-us"') >= 0 && usHtml.indexOf('data-open="nissin-cupnoodles-spicy-jalapeno-chicken-us"') >= 0, "v45 US rows " + usRows);
+    need(usRows === 15 && usHtml.indexOf('data-open="maruchan-ramen-chicken-us"') >= 0 && usHtml.indexOf('data-open="nissin-cupnoodles-spicy-birria-beef-us"') >= 0 && usHtml.indexOf('data-open="nissin-cupnoodles-spicy-jalapeno-chicken-us"') >= 0, "v45 US rows " + usRows);
     need(usHtml.indexOf("🇺🇸 미국") >= 0, "v45 US badge missing");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-origin="import"]'));
     var impRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(impRows === 147, "v45 import rows " + impRows);
+    need(impRows === 157, "v45 import rows " + impRows);
     document.dispatch("click", q("#filterReset"));
     /* 국내 2종: 가격·설명 */
     var krChecks = [
@@ -2125,26 +2125,26 @@
     }
     var sum = 0, hs = [];
     for (var lv = 1; lv <= 5; lv++) { var v = barN("heat-" + lv); hs.push(v); sum += v; }
-    need(sum === 664, "dist heat sum " + sum);
-    need(hs[0] === 195 && hs[4] === 31, "dist heat counts " + hs.join(","));
-    need(barN("country-KR") === 517 && barN("country-JP") === 78 && barN("country-US") === 13, "dist country counts KR/JP/US: " + [barN("country-KR"), barN("country-JP"), barN("country-US")]);
+    need(sum === 677, "dist heat sum " + sum);
+    need(hs[0] === 199 && hs[4] === 32, "dist heat counts " + hs.join(","));
+    need(barN("country-KR") === 520 && barN("country-JP") === 83 && barN("country-US") === 15, "dist country counts KR/JP/US: " + [barN("country-KR"), barN("country-JP"), barN("country-US")]);
     need(db.indexOf("🇺🇸 미국") >= 0, "dist country US label missing");
     /* 맵기 막대 클릭 → 아주 매움 30종, 필터 칩·막대 켜짐 */
     document.dispatch("click", q('[data-dbar="heat-5"]'));
     var nHot = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(nHot === 31, "dist heat5 rows " + nHot);
+    need(nHot === 32, "dist heat5 rows " + nHot);
     need(q('[data-heat="5"]').classList.contains("on"), "heat chip not synced from dist bar");
     need(q('[data-dbar="heat-5"]').getAttribute("aria-pressed") === "true", "dist heat bar not pressed");
     document.dispatch("click", q("#filterReset"));
     /* 국가 막대 클릭 → 미국 1종, 국가 칩·막대 켜짐 */
     document.dispatch("click", q('[data-dbar="country-US"]'));
     var nUS = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(nUS === 13, "dist country US rows " + nUS);
+    need(nUS === 15, "dist country US rows " + nUS);
     need(q('[data-country="US"]').classList.contains("on"), "country chip not synced from dist bar");
     need(q('[data-dbar="country-US"]').getAttribute("aria-pressed") === "true", "dist country bar not pressed");
     document.dispatch("click", q("#filterReset"));
     var nAll = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(nAll === 664, "dist reset rows " + nAll);
+    need(nAll === 677, "dist reset rows " + nAll);
     /* 7개국어 라벨·배지·한글 누출 0 */
     var dLang = {ja:["辛さの内訳", "国別の内訳", "650種突破"], zh:["辣度分布", "国家分布", "突破650种"], th:["การกระจายความเผ็ด", "การกระจายตามประเทศ", "เกิน 650 ชนิด"], vi:["Phân bố độ cay", "Phân bố theo quốc gia", "Vượt 650 loại"], es:["Reparto de picante", "Reparto por país", "Más de 650"]};
     for (var code in dLang) {
@@ -2170,19 +2170,19 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v46 catalog total " + total);
+    need(total === 677, "v46 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v46 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v46 poster not local: " + ids[i]);
     }
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     document.dispatch("click", q('[data-country="JP"]'));
     var jpRows = String(q("#grid").innerHTML).split("data-open=").length - 1;
-    need(jpRows === 78, "v46 JP rows " + jpRows);
+    need(jpRows === 83, "v46 JP rows " + jpRows);
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="US"]'));
     var usHtml = String(q("#grid").innerHTML);
-    need(usHtml.split("data-open=").length - 1 === 13 && usHtml.indexOf('data-open="nissin-cupnoodles-spicy-birria-beef-us"') >= 0, "v46 US rows");
+    need(usHtml.split("data-open=").length - 1 === 15 && usHtml.indexOf('data-open="nissin-cupnoodles-spicy-birria-beef-us"') >= 0, "v46 US rows");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="IN"]'));
     need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 4, "v46 IN rows");
@@ -2264,7 +2264,7 @@
     var kcBox = /<div class="d-p100-item" data-p100="kcal">[\s\S]*?<\/div>/.exec(html);
     var naBox = /<div class="d-p100-item" data-p100="na">[\s\S]*?<\/div>/.exec(html);
     need(kcBox && kcBox[0].indexOf("355") >= 0 && kcBox[0].indexOf("398") >= 0 && kcBox[0].indexOf("11%") >= 0, "per100 kcal row: " + (kcBox ? kcBox[0] : ""));
-    need(naBox && naBox[0].indexOf("2,063") >= 0 && naBox[0].indexOf("1,544") >= 0 && naBox[0].indexOf("34%") >= 0, "per100 na row: " + (naBox ? naBox[0] : ""));
+    need(naBox && naBox[0].indexOf("2,063") >= 0 && naBox[0].indexOf("1,546") >= 0 && naBox[0].indexOf("33%") >= 0, "per100 na row: " + (naBox ? naBox[0] : ""));
     document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
     document.dispatch("click", q('[data-open="nissin-cupnoodles-spicy-birria-beef-us"]'));
     var us = String(q("#sheetInner").innerHTML);
@@ -2303,17 +2303,17 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v47 catalog total " + total);
+    need(total === 677, "v47 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v47 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v47 poster not local: " + ids[i]);
     }
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     document.dispatch("click", q('[data-country="JP"]'));
-    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 78, "v47 JP rows");
+    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 83, "v47 JP rows");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="US"]'));
-    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 13, "v47 US rows");
+    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 15, "v47 US rows");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="TW"]'));
     need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 5, "v47 TW rows");
@@ -2322,7 +2322,7 @@
     need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 10, "v47 TH rows");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="ID"]'));
-    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 12, "v47 ID rows");
+    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 14, "v47 ID rows");
     document.dispatch("click", q("#filterReset"));
     /* 국내 2종 */
     var krChecks = [
@@ -2419,7 +2419,7 @@
     document.dispatch("click", q('[data-open="nongshim-kaguri-bag"]'));
     var html = String(q("#sheetInner").innerHTML);
     need(html.indexOf('id="per100"') >= 0, "v47 per100 missing kaguri");
-    need(html.indexOf("424") >= 0 && html.indexOf("1,280") >= 0 && html.indexOf("398") >= 0 && html.indexOf("1,544") >= 0 && html.indexOf("461종") >= 0, "v47 per100 values kaguri");
+    need(html.indexOf("424") >= 0 && html.indexOf("1,280") >= 0 && html.indexOf("398") >= 0 && html.indexOf("1,546") >= 0 && html.indexOf("468종") >= 0, "v47 per100 values kaguri");
     document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
     document.dispatch("click", q('[data-open="nissin-cupnoodles-vampire-noodles-us"]'));
     var us = String(q("#sheetInner").innerHTML);
@@ -2460,18 +2460,18 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v48 catalog total " + total);
+    need(total === 677, "v48 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v48 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v48 poster not local: " + ids[i]);
     }
     need(grid.split('src="images/').length - 1 >= 650, "v48 local poster count too small: " + (grid.split('src="images/').length - 1));
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     document.dispatch("click", q('[data-country="JP"]'));
-    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 78, "v48 JP rows");
+    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 83, "v48 JP rows");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="US"]'));
-    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 13, "v48 US rows");
+    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 15, "v48 US rows");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="TH"]'));
     need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 10, "v48 TH rows");
@@ -2630,18 +2630,18 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v49 catalog total " + total);
+    need(total === 677, "v49 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v49 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v49 poster not local: " + ids[i]);
     }
     need(grid.split('src="images/').length - 1 >= 650, "v49 local poster count too small: " + (grid.split('src="images/').length - 1));
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     document.dispatch("click", q('[data-country="JP"]'));
-    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 78, "v49 JP rows");
+    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 83, "v49 JP rows");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="US"]'));
-    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 13, "v49 US rows");
+    need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 15, "v49 US rows");
     document.dispatch("click", q("#filterReset"));
     document.dispatch("click", q('[data-country="TH"]'));
     need(String(q("#grid").innerHTML).split("data-open=").length - 1 === 10, "v49 TH rows");
@@ -2791,14 +2791,14 @@
     if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
     var grid = String(q("#grid").innerHTML);
     var total = grid.split("data-open=").length - 1;
-    need(total === 664, "v50 catalog total " + total);
+    need(total === 677, "v50 catalog total " + total);
     for (i = 0; i < ids.length; i++) {
       need(q('[data-open="' + ids[i] + '"]'), "missing v50 item " + ids[i]);
       need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v50 poster not local: " + ids[i]);
     }
-    need(String(q("#footNote").textContent || "").indexOf("v50") >= 0, "footNote not v50");
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
     need(String(q("#distBadge").textContent || "").indexOf("650종 돌파") >= 0, "distBadge not 650");
-    var cc = [["KR", 517], ["JP", 78], ["US", 13], ["ID", 12], ["TW", 5]];
+    var cc = [["KR", 520], ["JP", 83], ["US", 15], ["ID", 14], ["TW", 5]];
     for (i = 0; i < cc.length; i++) {
       document.dispatch("click", q('[data-country="' + cc[i][0] + '"]'));
       need(String(q("#grid").innerHTML).split("data-open=").length - 1 === cc[i][1], "v50 " + cc[i][0] + " rows");
@@ -2815,7 +2815,7 @@
       for (var k = 0; k < krChecks[i][1].length; k++) need(hk.indexOf(krChecks[i][1][k]) >= 0, "v50 KR detail missing " + krChecks[i][0] + " " + krChecks[i][1][k]);
       need(hk.indexOf("편의점 기준가") >= 0, "v50 KR price label missing " + krChecks[i][0]);
       need(hk.indexOf('id="per100"') >= 0 && hk.indexOf(krChecks[i][2][0]) >= 0 && hk.indexOf(krChecks[i][2][1]) >= 0, "v50 KR per100 missing " + krChecks[i][0]);
-      need(hk.indexOf("398") >= 0 && hk.indexOf("1,544") >= 0 && hk.indexOf("461종") >= 0, "v50 KR per100 avg missing " + krChecks[i][0]);
+      need(hk.indexOf("398") >= 0 && hk.indexOf("1,546") >= 0 && hk.indexOf("468종") >= 0, "v50 KR per100 avg missing " + krChecks[i][0]);
       document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
     }
     /* 일본 5종 (2027-01 신제품) */
@@ -2927,10 +2927,179 @@
     need(res.indexOf("mg / 100 g") >= 0, "v50 pick result p100 na tag missing");
     document.dispatch("click", q('[data-pktoggle="p100kcal"]'));
     var onlyNa = poolTxt();
-    need(onlyNa.indexOf("129") >= 0, "v50 p100na pool " + onlyNa);
+    need(onlyNa.indexOf("130") >= 0, "v50 p100na pool " + onlyNa);
     document.dispatch("click", q('[data-pktoggle="p100na"]'));
     need(poolTxt() === base, "v50 picker toggles did not restore pool: " + poolTxt() + " vs " + base);
     need(String(q("#picker").innerHTML).indexOf("kcal / 100 g") < 0, "v50 pick result p100 tag left after toggle off");
+  });
+
+
+  step("v51Items", function () {
+    /* v51: 신규 13종(국내 3 + 일본 5 + 해외 5) · 총 676종(+승인 1=677) · 신규 800x800 로컬 포스터 */
+    var ids = ["ottogi-deep-carbonara-jin-jjamppong", "samyang-maepteng-cool-spicy-bibim-kimchi",
+      "ottogi-jin-ramen-slightly-spicy-big-cup",
+      "acecook-otoriyose-nippon-hanasaki-crab-shoyu", "acecook-otoriyose-nippon-ise-ebi-miso",
+      "acecook-otoriyose-nippon-oma-tuna-shio", "acecook-supercup-1-5-shibire-tantanmen",
+      "myojo-ippei-chan-omori-kohaku-mayo",
+      "nissin-cup-noodles-wings-spicy-buffalo-ranch-us", "nissin-cup-noodles-wings-garlic-parmesan-us",
+      "mie-sedaap-cup-goreng-pedas-dinamit-id", "cj-ohya-mi-kuah-ayam-bawang-id",
+      "haohao-premium-mi-tron-sa-te-tom-tac-vn"];
+    var i;
+    var sb = q("#q"); if (sb) { sb.value = ""; document.dispatch("input", sb); }
+    document.dispatch("click", q('[data-filter="all"]'));
+    if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
+    var grid = String(q("#grid").innerHTML);
+    var total = grid.split("data-open=").length - 1;
+    need(total === 677, "v51 catalog total " + total);
+    for (i = 0; i < ids.length; i++) {
+      need(q('[data-open="' + ids[i] + '"]'), "missing v51 item " + ids[i]);
+      need(grid.indexOf('src="images/' + ids[i] + '.jpg"') >= 0, "v51 poster not local: " + ids[i]);
+    }
+    need(grid.split('src="images/').length - 1 >= 663, "v51 local poster count too small: " + (grid.split('src="images/').length - 1));
+    need(String(q("#footNote").textContent || "").indexOf("v51") >= 0, "footNote not v51");
+    need(String(q("#distBadge").textContent || "").indexOf("650종 돌파") >= 0, "distBadge not 650");
+    var cc = [["KR", 520], ["JP", 83], ["US", 15], ["ID", 14], ["VN", 6]];
+    for (i = 0; i < cc.length; i++) {
+      document.dispatch("click", q('[data-country="' + cc[i][0] + '"]'));
+      need(String(q("#grid").innerHTML).split("data-open=").length - 1 === cc[i][1], "v51 " + cc[i][0] + " rows");
+      document.dispatch("click", q("#filterReset"));
+    }
+    /* 국내 3종 */
+    var krChecks = [
+      ["ottogi-deep-carbonara-jin-jjamppong", ["2,000", "505", "1,460", "110g", "2026.10.14"], ["459", "1,327"]],
+      ["samyang-maepteng-cool-spicy-bibim-kimchi", ["1,400", "545", "1,220", "134g", "2025.03.27"], ["407", "910"]],
+      ["ottogi-jin-ramen-slightly-spicy-big-cup", ["1,600", "495", "110g"], ["450"]]
+    ];
+    for (i = 0; i < krChecks.length; i++) {
+      document.dispatch("click", q('[data-open="' + krChecks[i][0] + '"]'));
+      var hk = String(q("#sheetInner").innerHTML);
+      for (var k = 0; k < krChecks[i][1].length; k++) need(hk.indexOf(krChecks[i][1][k]) >= 0, "v51 KR detail missing " + krChecks[i][0] + " " + krChecks[i][1][k]);
+      need(hk.indexOf("편의점 기준가") >= 0, "v51 KR price label missing " + krChecks[i][0]);
+      need(hk.indexOf('id="per100"') >= 0 && hk.indexOf(krChecks[i][2][0]) >= 0, "v51 KR per100 missing " + krChecks[i][0]);
+      if (krChecks[i][2][1]) need(hk.indexOf(krChecks[i][2][1]) >= 0, "v51 KR per100 na missing " + krChecks[i][0]);
+      else need(hk.indexOf('data-p100="na"') < 0, "v51 KR per100 na should be absent " + krChecks[i][0]);
+      need(hk.indexOf("398") >= 0 && hk.indexOf("468종") >= 0 && (!krChecks[i][2][1] || hk.indexOf("1,546") >= 0), "v51 KR per100 avg missing " + krChecks[i][0]);
+      document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
+    }
+    /* 일본 5종 */
+    var jpChecks = [
+      ["acecook-otoriyose-nippon-hanasaki-crab-shoyu", ["255엔", "268", "1,572", "63g", "2027.01.04"], ["425", "2,495"]],
+      ["acecook-otoriyose-nippon-ise-ebi-miso", ["255엔", "268", "1,572", "63g", "2027.01.04"], ["425", "2,495"]],
+      ["acecook-otoriyose-nippon-oma-tuna-shio", ["255엔", "250", "2027.01.04"], null],
+      ["acecook-supercup-1-5-shibire-tantanmen", ["298엔", "2027.01.11"], null],
+      ["myojo-ippei-chan-omori-kohaku-mayo", ["368엔", "179g", "2026.12.28"], null]
+    ];
+    for (i = 0; i < jpChecks.length; i++) {
+      document.dispatch("click", q('[data-open="' + jpChecks[i][0] + '"]'));
+      var hj = String(q("#sheetInner").innerHTML);
+      for (var k2 = 0; k2 < jpChecks[i][1].length; k2++) need(hj.indexOf(jpChecks[i][1][k2]) >= 0, "v51 JP detail missing " + jpChecks[i][0] + " " + jpChecks[i][1][k2]);
+      need(hj.indexOf("🇯🇵 일본") >= 0 && hj.indexOf("현지 통화 기준") >= 0, "v51 JP badge/local price missing " + jpChecks[i][0]);
+      if (jpChecks[i][2]) need(hj.indexOf('id="per100"') >= 0 && hj.indexOf(jpChecks[i][2][0]) >= 0 && hj.indexOf(jpChecks[i][2][1]) >= 0, "v51 JP per100 missing " + jpChecks[i][0]);
+      else need(hj.indexOf('id="per100"') < 0, "v51 JP per100 should be absent " + jpChecks[i][0]);
+      document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
+    }
+    /* 해외 5종 */
+    var ovChecks = [
+      ["nissin-cup-noodles-wings-spicy-buffalo-ranch-us", "🇺🇸 미국", ["$1.18", "380", "1,180", "85g", "2026.01.21"], ["447", "1,388"]],
+      ["nissin-cup-noodles-wings-garlic-parmesan-us", "🇺🇸 미국", ["$1.18", "380", "1,130", "85g"], ["447", "1,329"]],
+      ["mie-sedaap-cup-goreng-pedas-dinamit-id", "🇮🇩 인도네시아", ["Rp 5,700", "83g", "2026.11"], null],
+      ["cj-ohya-mi-kuah-ayam-bawang-id", "🇮🇩 인도네시아", ["Rp 4,800", "68g", "2026.12"], null],
+      ["haohao-premium-mi-tron-sa-te-tom-tac-vn", "🇻🇳 베트남", ["7,000₫", "87g"], null]
+    ];
+    for (i = 0; i < ovChecks.length; i++) {
+      document.dispatch("click", q('[data-open="' + ovChecks[i][0] + '"]'));
+      var ho = String(q("#sheetInner").innerHTML);
+      need(ho.indexOf(ovChecks[i][1]) >= 0, "v51 country badge missing " + ovChecks[i][0]);
+      for (var k3 = 0; k3 < ovChecks[i][2].length; k3++) need(ho.indexOf(ovChecks[i][2][k3]) >= 0, "v51 overseas detail missing " + ovChecks[i][0] + " " + ovChecks[i][2][k3]);
+      need(ho.indexOf("현지 통화 기준") >= 0, "v51 overseas local price missing " + ovChecks[i][0]);
+      if (ovChecks[i][3]) need(ho.indexOf('id="per100"') >= 0 && ho.indexOf(ovChecks[i][3][0]) >= 0 && ho.indexOf(ovChecks[i][3][1]) >= 0, "v51 overseas per100 missing " + ovChecks[i][0]);
+      else need(ho.indexOf('id="per100"') < 0, "v51 overseas per100 should be absent " + ovChecks[i][0]);
+      document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
+    }
+    /* 사전: v51 UI 4키 · 신규 이름 13종 · 5개 언어 한글 누출 0 */
+    var ui = window.RAMEN_I18N.ui, nm = window.RAMEN_I18N.names, langs = ["zh", "ja", "th", "vi", "es"];
+    var keys = ["statsP100Title", "statsP100Need", "statsP100Line", "statsP100Count"];
+    for (i = 0; i < keys.length; i++) {
+      need(ui[keys[i]], "v51 ui key missing: " + keys[i]);
+      for (var l = 0; l < langs.length; l++) {
+        var tv = ui[keys[i]][langs[l]];
+        need(typeof tv === "string" && tv.length > 0, "v51 ui translation empty: " + keys[i] + "." + langs[l]);
+        need(!/[\uac00-\ud7a3]/.test(tv), "v51 ui Korean leak: " + keys[i] + "." + langs[l]);
+      }
+    }
+    for (i = 0; i < ids.length; i++) {
+      need(nm[ids[i]], "v51 name translation missing: " + ids[i]);
+      for (var l2 = 0; l2 < langs.length; l2++) {
+        need(nm[ids[i]][langs[l2]], "v51 name lang missing: " + ids[i] + "." + langs[l2]);
+        need(!/[\uac00-\ud7a3]/.test(nm[ids[i]][langs[l2]]), "v51 name Korean leak: " + ids[i] + "." + langs[l2]);
+      }
+    }
+    /* 6개 언어: 신규 상세 이름·설명 한글 누출 0 */
+    var descIds = ["ottogi-deep-carbonara-jin-jjamppong", "acecook-otoriyose-nippon-hanasaki-crab-shoyu",
+      "myojo-ippei-chan-omori-kohaku-mayo", "nissin-cup-noodles-wings-spicy-buffalo-ranch-us",
+      "mie-sedaap-cup-goreng-pedas-dinamit-id", "haohao-premium-mi-tron-sa-te-tom-tac-vn"];
+    for (var di = 0; di < langs.length; di++) {
+      var code = langs[di];
+      document.dispatch("click", q('[data-lang="' + code + '"]'));
+      for (i = 0; i < descIds.length; i++) {
+        document.dispatch("click", q('[data-open="' + descIds[i] + '"]'));
+        var box = String(q("#sheetInner").innerHTML);
+        need(box.indexOf(nm[descIds[i]][code].replace(/&/g, "&amp;")) >= 0, code + " v51 translated name missing " + descIds[i]);
+        var dseg = /<p class="d-desc">([\s\S]*?)<\/p>/.exec(box);
+        need(dseg && dseg[1].length > 10, code + " v51 desc block missing " + descIds[i]);
+        need(!/[\uac00-\ud7a3]/.test(dseg[1]), code + " v51 desc Korean leak " + descIds[i] + ": " + (dseg[1].match(/[\uac00-\ud7a3]+/g) || []).slice(0, 5).join(","));
+        document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
+      }
+      document.dispatch("click", q('[data-lang="ko"]'));
+    }
+  });
+
+  step("v51Stats", function () {
+    /* v51: 내 수집 통계 요약 모달의 100g당 평균 지표 — 도감 평균(PER100_AVG) 대비 증감, 복사 텍스트, 7개국어 */
+    function stModal() {
+      var kids = (document.body && document.body.children) || [];
+      for (var i = 0; i < kids.length; i++) if (kids[i].id === "statsModal") return kids[i];
+      return null;
+    }
+    document.dispatch("click", q('[data-lang="ko"]'));
+    document.dispatch("click", q('[data-filter="all"]'));
+    if (q("#filterReset") && q("#filterReset").hidden === false) document.dispatch("click", q("#filterReset"));
+    /* 100g당 지표가 있는 K1을 먹어봄으로 표시 (이미 먹어봄이면 그대로) */
+    document.dispatch("click", q('[data-open="ottogi-deep-carbonara-jin-jjamppong"]'));
+    var eatBtn = q("#sheetInner").querySelector('[data-eat="ottogi-deep-carbonara-jin-jjamppong"]');
+    need(eatBtn, "v51 eat button missing");
+    var pressed = eatBtn.getAttribute("aria-pressed");
+    if (pressed !== "true") document.dispatch("click", eatBtn);
+    document.dispatch("click", q("#sheetInner").querySelector(".d-close"));
+    document.dispatch("click", q("#collect").querySelector('[data-stats="1"]'));
+    var modal = stModal();
+    need(modal && modal.classList.contains("open"), "v51 stats modal not open");
+    var card = String(modal.querySelector(".stats-card").innerHTML);
+    need(card.indexOf('id="statsP100"') >= 0, "v51 stats p100 block missing");
+    need(card.indexOf("먹어본 100g당 평균") >= 0, "v51 stats p100 title missing");
+    need(card.indexOf("칼로리 / 100g") >= 0 && card.indexOf("나트륨 / 100g") >= 0, "v51 stats p100 labels missing");
+    need(card.indexOf("398 kcal") >= 0 && card.indexOf("1,546 mg") >= 0, "v51 stats p100 dex average missing");
+    need(card.indexOf("평균보다") >= 0 || card.indexOf("도감 평균과 같음") >= 0, "v51 stats p100 delta missing");
+    need(card.indexOf("468종") >= 0 && card.indexOf("종 기준") >= 0, "v51 stats p100 count missing");
+    var ta = modal.querySelector("#statsShare");
+    var share = String((ta && ta.value) || "");
+    need(share.indexOf("먹어본 100g당 평균") >= 0 && share.indexOf("종 기준") >= 0, "v51 stats share p100 line missing: " + share.slice(0, 260));
+    need(share.indexOf("칼로리 / 100g") >= 0, "v51 stats share p100 kcal label missing");
+    /* 6개 외언어: 100g당 평균 블록 한글 누출 0 · 라벨 번역 */
+    var sLang = {zh: "吃过的每100克平均", ja: "食べた100gあたり平均", th: "ค่าเฉลี่ยต่อ 100 กรัมที่เคยกิน", vi: "Trung bình mỗi 100 g đã ăn", es: "Media por 100 g de lo probado"};
+    for (var code in sLang) {
+      if (!sLang.hasOwnProperty(code)) continue;
+      document.dispatch("click", q('[data-lang="' + code + '"]'));
+      document.dispatch("click", q("#collect").querySelector('[data-stats="1"]'));
+      var ms = stModal();
+      var sc = String(ms.querySelector(".stats-card").innerHTML);
+      need(sc.indexOf(sLang[code]) >= 0, code + " v51 stats p100 title missing");
+      need(!/[\uac00-\ud7a3]/.test(sc), code + " v51 stats Korean leak");
+      var sta = ms.querySelector("#statsShare");
+      need(!/[\uac00-\ud7a3]/.test(String((sta && sta.value) || "")), code + " v51 stats share Korean leak");
+      document.dispatch("click", ms.querySelector("[data-statsclose]"));
+    }
+    document.dispatch("click", q('[data-lang="ko"]'));
   });
 
   R.info.adminVisible = !q("#openAdmin").hidden;

@@ -657,6 +657,10 @@ window.RAMEN_I18N = {
     pkP100NaLow: {zh:"每100克低钠", ja:"100gあたり低ナトリウム", th:"โซเดียมต่ำต่อ 100 กรัม", vi:"Ít natri trên 100 g", es:"Bajo en sodio por 100 g"},
     pkP100Tip: {zh:"每100克350千卡以下", ja:"100gあたり350kcal以下", th:"ไม่เกิน 350 กิโลแคลอรีต่อ 100 กรัม", vi:"Tối đa 350 kcal/100 g", es:"350 kcal o menos por 100 g"},
     pkP100NaTip: {zh:"每100克1,200毫克以下", ja:"100gあたり1,200mg以下", th:"ไม่เกิน 1,200 มก. ต่อ 100 กรัม", vi:"Tối đa 1.200 mg/100 g", es:"1.200 mg o menos por 100 g"},
+    statsP100Title: {zh:"吃过的每100克平均", ja:"食べた100gあたり平均", th:"ค่าเฉลี่ยต่อ 100 กรัมที่เคยกิน", vi:"Trung bình mỗi 100 g đã ăn", es:"Media por 100 g de lo probado"},
+    statsP100Need: {zh:"吃过有每100克数据的拉面后就能与图鉴平均比较", ja:"100gあたりの情報があるラーメンを食べると図鑑平均と比べられます", th:"ลองกินบะหมี่ที่มีข้อมูลต่อ 100 กรัม แล้วจะเปรียบเทียบกับค่าเฉลี่ยของสมุดได้", vi:"Hãy thử mì có dữ liệu trên 100 g để so sánh với mức trung bình của bộ sưu tập", es:"Prueba un ramen con datos por 100 g para comparar con la media del catálogo"},
+    statsP100Line: {zh:"吃过的每100克平均", ja:"食べた100gあたり平均", th:"ค่าเฉลี่ยที่เคยกินต่อ 100 กรัม", vi:"Trung bình trên 100 g đã ăn", es:"Media por 100 g de lo probado"},
+    statsP100Count: {zh:"按{n}种计算", ja:"{n}種基準", th:"อิงจาก {n} รายการ", vi:"dựa trên {n} món", es:"sobre {n} productos"},
     // __MORE_UI__
   },
     names: {
@@ -1322,7 +1326,20 @@ window.RAMEN_I18N = {
     "nongshim-kpdh-zoey-burger-hero-us":{zh:"农心 K-Pop 猎魔女团 辛拉面 Zoey 汉堡英雄（美国）", ja:"農心 K-POP DEMON HUNTERS 辛ラーメン ゾイ バーガーヒーロー（米国）", th:"นงชิม K-Pop Demon Hunters ชินรามยอน โซอี้ เบอร์เกอร์ฮีโร่ (สหรัฐฯ)", vi:"Shin Ramyun Zoey Burger Hero K-Pop Demon Hunters Nongshim (Mỹ)", es:"Shin Ramyun Zoey Burger Hero K-Pop Demon Hunters de Nongshim (EE. UU.)"},
     "cj-ohya-mi-goreng-creamy-pedas-id":{zh:"CJ Ohya! 炒面 奶油辣味（印度尼西亚）", ja:"CJ Ohya! ミーゴレン クリーミースパイシー（インドネシア）", th:"CJ Ohya! มี่โกเร็ง ครีมมี่เผ็ด (อินโดนีเซีย)", vi:"Mì xào Ohya! Creamy Pedas của CJ (Indonesia)", es:"Mi goreng Ohya! Creamy Pedas de CJ (Indonesia)"},
     "cj-ohya-mi-kuah-kaldu-tulang-sapi-pedas-id":{zh:"CJ Ohya! 辣味牛骨汤面（印度尼西亚）", ja:"CJ Ohya! ミークア カルドゥ トゥラン サピ プダス（インドネシア）", th:"CJ Ohya! มี่กัวห์ น้ำซุปกระดูกวัวเผ็ด (อินโดนีเซีย)", vi:"Mì nước Ohya! Nước dùng xương bò cay của CJ (Indonesia)", es:"Sopa Ohya! Caldo de hueso de res picante de CJ (Indonesia)"},
-    "taiwan-ttl-guai-five-spice-teppan-dry-noodle":{zh:"台酒×乖乖 5香鐵板風味乾麵", ja:"台酒×乖乖 5香鉄板風味乾麺", th:"ไต้หวันทูแบคโค×กัวไก บะหมี่แห้งรสห้าสมุนไพรกระทะร้อน", vi:"Mì khô ngũ vị teppan TTL × Kuai Kuai", es:"Fideos secos cinco especias teppan TTL × Kuai Kuai"}
+    "taiwan-ttl-guai-five-spice-teppan-dry-noodle":{zh:"台酒×乖乖 5香鐵板風味乾麵", ja:"台酒×乖乖 5香鉄板風味乾麺", th:"ไต้หวันทูแบคโค×กัวไก บะหมี่แห้งรสห้าสมุนไพรกระทะร้อน", vi:"Mì khô ngũ vị teppan TTL × Kuai Kuai", es:"Fideos secos cinco especias teppan TTL × Kuai Kuai"},
+    "ottogi-deep-carbonara-jin-jjamppong":{zh:"不倒翁 深浓卡邦尼 真海鲜面", ja:"オットギ ディープカルボ 真ジャムポン", th:"ออตโตกิ ดีพ คาร์โบนาร่า จินจัมปง", vi:"Ottogi Deep Carbonara Jin Jjamppong", es:"Ottogi Deep Carbonara Jin Jjamppong"},
+    "samyang-maepteng-cool-spicy-bibim-kimchi":{zh:"三养 魔鬼 清凉辣拌面 泡菜味", ja:"三養 メプテン クールスパイシー混ぜ麺 キムチ味", th:"ซัมยาง แมปแท็ง คูลสไปซี่ บิบิม คิมชิ", vi:"Samyang Maeptaeng Cool Spicy Bibim Kimchi", es:"Samyang Maeptaeng Cool Spicy Bibim Kimchi"},
+    "ottogi-jin-ramen-slightly-spicy-big-cup":{zh:"不倒翁 真拉面 微辣 大杯", ja:"オットギ 真ラーメン やや辛口 大盛カップ", th:"ออตโตกิ จินรามยอน รสเผ็ดน้อย ถ้วยใหญ่", vi:"Ottogi Jin Ramen vị hơi cay ly lớn", es:"Ottogi Jin Ramen Ligeramente Picante taza grande"},
+    "acecook-otoriyose-nippon-hanasaki-crab-shoyu":{zh:"Acecook 宅配NIPPON 北海道产花咲蟹高汤酱油拉面", ja:"エースコック お取り寄せNIPPON 北海道産花咲ガニだし醤油ラーメン", th:"เอซคุก โอโทริโยเสะ NIPPON ราเมนโชยุปูฮานาซากิ ฮอกไกโด", vi:"Acecook Otoriyose NIPPON Mì Shoyu Cua Hanasaki Hokkaido", es:"Acecook Otoriyose NIPPON Ramen Shoyu de Cangrejo Hanasaki de Hokkaido"},
+    "acecook-otoriyose-nippon-ise-ebi-miso":{zh:"Acecook 宅配NIPPON 三重县产伊势龙虾高汤味噌拉面", ja:"エースコック お取り寄せNIPPON 三重県産伊勢海老だし味噌ラーメン", th:"เอซคุก โอโทริโยเสะ NIPPON ราเมนมิโซะกุ้งมังกรอิเซะ มิเอะ", vi:"Acecook Otoriyose NIPPON Mì Miso Tôm Hùm Ise Mie", es:"Acecook Otoriyose NIPPON Ramen Miso de Langosta Ise de Mie"},
+    "acecook-otoriyose-nippon-oma-tuna-shio":{zh:"Acecook 宅配NIPPON 青森大间产金枪鱼高汤盐味拉面", ja:"エースコック お取り寄せNIPPON 青森大間産まぐろだし塩ラーメン", th:"เอซคุก โอโทริโยเสะ NIPPON ราเมนซิโอทูน่าอูมะ อาโอโมริ", vi:"Acecook Otoriyose NIPPON Mì Shio Cá Ngừ Ōma Aomori", es:"Acecook Otoriyose NIPPON Ramen Shio de Atún Ōma de Aomori"},
+    "acecook-supercup-1-5-shibire-tantanmen":{zh:"Acecook Super Cup 1.5倍 麻辣担担面", ja:"エースコック スーパーカップ1.5倍 シビレ担担麺", th:"เอซคุก ซูเปอร์คัพ 1.5 เท่า ชิบิเระ ตันตันเมน", vi:"Acecook Super Cup 1.5 Tantanmen Tê Cay", es:"Acecook Super Cup 1.5x Tantanmen con Hormigueo de Sichuan"},
+    "myojo-ippei-chan-omori-kohaku-mayo":{zh:"明星 一平夜店炒面 大份 红白蛋黄酱大战", ja:"明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦", th:"เมียวโจ อิปเปยจัง ยากิโซบะ ใหญ่พิเศษ ศึกมายองเนสแดงขาว", vi:"Myojo Ippei-chan Yakisoba Oomori Kohaku Mayonnaise", es:"Myojo Ippei-chan Yakisoba Oomori Batalla Roja y Blanca de Mayonesa"},
+    "nissin-cup-noodles-wings-spicy-buffalo-ranch-us":{zh:"日清合味道 鸡翅 水牛城辣酱牧场（美国）", ja:"日清カップヌードル ウィングス スパイシーバッファロー・ランチ（米国）", th:"นิสชิน คัพนูดเดิลส์ วิงส์ สไปซี่ บัฟฟาโล แรนช์ (สหรัฐฯ)", vi:"Nissin Cup Noodles Wings Spicy Buffalo Ranch (Mỹ)", es:"Nissin Cup Noodles Wings Buffalo Picante con Ranch (EE. UU.)"},
+    "nissin-cup-noodles-wings-garlic-parmesan-us":{zh:"日清合味道 鸡翅 大蒜帕尔马干酪（美国）", ja:"日清カップヌードル ウィングス ガーリックパルメザン（米国）", th:"นิสชิน คัพนูดเดิลส์ วิงส์ กระเทียมพาร์เมซาน (สหรัฐฯ)", vi:"Nissin Cup Noodles Wings Tỏi Parmesan (Mỹ)", es:"Nissin Cup Noodles Wings Ajo y Parmesano (EE. UU.)"},
+    "mie-sedaap-cup-goreng-pedas-dinamit-id":{zh:"美喜达杯面 炒面 香辣爆破（印度尼西亚）", ja:"ミー スダップ カップ ゴレン プダス ディナミット（インドネシア）", th:"มี เซดาป คัพ กอเรง เปดัส ดีนามิต (อินโดนีเซีย)", vi:"Mie Sedaap Cup Goreng Pedas Dinamit (Indonesia)", es:"Mie Sedaap Cup Goreng Pedas Dinamit (Indonesia)"},
+    "cj-ohya-mi-kuah-ayam-bawang-id":{zh:"CJ Ohya! 蒜香鸡汤面（印度尼西亚）", ja:"CJ Ohya! ミークア アヤム バワン（インドネシア）", th:"CJ Ohya! มีกัวห์ อายัม บาวัง (อินโดนีเซีย)", vi:"CJ Ohya! Mì Nước Ayam Bawang (Indonesia)", es:"CJ Ohya! Sopa de Pollo al Ajo (Indonesia)"},
+    "haohao-premium-mi-tron-sa-te-tom-tac-vn":{zh:"Hao Hao Premium 虾沙爹金橘拌面（越南）", ja:"ハオハオ プレミアム ミー トロン サテ トム タック（ベトナム）", th:"ห่าวห่าว พรีเมียม มี่ตรอน ซาเต้ กุ้ง-มะนาวมงชิด (เวียดนาม)", vi:"Hảo Hảo Premium Mì Trộn Sa Tế Tôm Tắc (Việt Nam)", es:"Hảo Hảo Premium Fideos Mezclados Sa Te Tôm Tắc (Vietnam)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
