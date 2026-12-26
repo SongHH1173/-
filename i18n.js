@@ -549,7 +549,7 @@ window.RAMEN_I18N = {
     dailyNa:    {zh:"钠 {n}%", ja:"ナトリウム {n}%", th:"โซเดียม {n}%", vi:"{n}% natri", es:"{n}% de sodio"},
     dailyNote:  {zh:"以每日2,000kcal·2,000mg钠为基准的比例。", ja:"1日2,000kcal・ナトリウム2,000mgを基準にした割合。", th:"สัดส่วนเทียบเกณฑ์ต่อวัน 2,000 กิโลแคลอรี · โซเดียม 2,000 มก.", vi:"Tỷ lệ so với mức 2.000 kcal và 2.000 mg natri mỗi ngày.", es:"Proporción sobre 2.000 kcal y 2.000 mg de sodio al día."},
     distTitle:  {zh:"图鉴分布", ja:"図鑑の内訳", th:"ภาพรวมสารานุกรม", vi:"Phân bố sổ tay", es:"Reparto de la guía"},
-    distBadge:  {zh:"突破600种", ja:"600種突破", th:"เกิน 600 ชนิด", vi:"Vượt 600 loại", es:"Más de 600"},
+    distBadge:  {zh:"突破650种", ja:"650種突破", th:"เกิน 650 ชนิด", vi:"Vượt 650 loại", es:"Más de 650"},
     distLine:   {zh:"图鉴{n}种 · 袋面{b} · 杯面{c}", ja:"図鑑{n}種・袋{b}・カップ{c}", th:"สารานุกรม {n} ชนิด · ซอง {b} · ถ้วย {c}", vi:"{n} loại · gói {b} · cốc {c}", es:"{n} tipos · sobre {b} · vaso {c}"},
     distBrands: {zh:"制造商{n}家 · 收录最多的三家", ja:"メーカー{n}社・多く収録した3社", th:"ผู้ผลิต {n} ราย · สามอันดับแรก", vi:"{n} hãng · ba hãng nhiều nhất", es:"{n} fabricantes · tres primeros"},
     pbAll:      {zh:"全部价格", ja:"すべての価格", th:"ทุกราคา", vi:"Mọi mức giá", es:"Cualquier precio"},
@@ -653,6 +653,10 @@ window.RAMEN_I18N = {
     sortP100Na: {zh:"每100克钠含量从低到高", ja:"100gあたりナトリウムが少ない順", th:"โซเดียมต่อ 100 กรัมต่ำสุด", vi:"Ít natri nhất trên 100 g", es:"Menos sodio por 100 g"},
     cmpRowP100Kcal: {zh:"每100克热量", ja:"100gあたりカロリー", th:"แคลอรีต่อ 100 กรัม", vi:"Calo mỗi 100 g", es:"Calorías por 100 g"},
     cmpRowP100Na: {zh:"每100克钠", ja:"100gあたりナトリウム", th:"โซเดียมต่อ 100 กรัม", vi:"Natri mỗi 100 g", es:"Sodio por 100 g"},
+    pkP100KcalLow: {zh:"每100克低热量", ja:"100gあたり低カロリー", th:"แคลอรีต่ำต่อ 100 กรัม", vi:"Ít calo trên 100 g", es:"Bajo en calorías por 100 g"},
+    pkP100NaLow: {zh:"每100克低钠", ja:"100gあたり低ナトリウム", th:"โซเดียมต่ำต่อ 100 กรัม", vi:"Ít natri trên 100 g", es:"Bajo en sodio por 100 g"},
+    pkP100Tip: {zh:"每100克350千卡以下", ja:"100gあたり350kcal以下", th:"ไม่เกิน 350 กิโลแคลอรีต่อ 100 กรัม", vi:"Tối đa 350 kcal/100 g", es:"350 kcal o menos por 100 g"},
+    pkP100NaTip: {zh:"每100克1,200毫克以下", ja:"100gあたり1,200mg以下", th:"ไม่เกิน 1,200 มก. ต่อ 100 กรัม", vi:"Tối đa 1.200 mg/100 g", es:"1.200 mg o menos por 100 g"},
     // __MORE_UI__
   },
     names: {
@@ -1306,7 +1310,19 @@ window.RAMEN_I18N = {
     "nissin-bold-tokyo-tonkotsu-us":{zh:"日清 Bold Tastes of Tokyo 豚骨香辣奶油猪肉面（美国）", ja:"日清 Bold Tastes of Tokyo 豚骨 スパイシー・クリーミー・ポーク（米国）", th:"นิสชิน โบลด์ เทสต์ส ออฟ โตเกียว ตงกตสึ หมูครีมมี่เผ็ด (สหรัฐฯ)", vi:"Mì Bold Tastes of Tokyo Tonkotsu thịt heo cay kem Nissin (Mỹ)", es:"Fideos Bold Tastes of Tokyo Tonkotsu cerdo cremoso picante de Nissin (EE. UU.)"},
     "nissin-bold-tokyo-spicy-miso-us":{zh:"日清 Bold Tastes of Tokyo 味噌香辣味噌面（美国）", ja:"日清 Bold Tastes of Tokyo 味噌 スパイシー・ミソ（米国）", th:"นิสชิน โบลด์ เทสต์ส ออฟ โตเกียว มิโซะเผ็ด (สหรัฐฯ)", vi:"Mì Bold Tastes of Tokyo Miso cay Nissin (Mỹ)", es:"Fideos Bold Tastes of Tokyo Miso picante de Nissin (EE. UU.)"},
     "nissin-sg-yokohama-tonkotsu":{zh:"日清 杯面 横滨豚骨味（新加坡）", ja:"日清 カップヌードル 横浜豚骨味（シンガポール）", th:"นิสชิน คัพนูดเดิล โยโกฮาม่า ตงกตสึ (สิงคโปร์)", vi:"Cup Noodles Yokohama Tonkotsu Nissin (Singapore)", es:"Cup Noodles Yokohama Tonkotsu de Nissin (Singapur)"},
-    "nissin-th-hot-chili-carbonara":{zh:"日清 Premium 韩式香辣鸡卡邦尼面（泰国）", ja:"日清 プレミアム 韓国風ホットチリチキンカルボナーラ（タイ）", th:"นิสชิน พรีเมียม ไก่เผ็ดเกาหลีคาโบนาร่า (ไทย)", vi:"Mì cao cấp gà cay kiểu Hàn carbonara Nissin (Thái Lan)", es:"Fideos premium pollo picante coreano carbonara de Nissin (Tailandia)"}
+    "nissin-th-hot-chili-carbonara":{zh:"日清 Premium 韩式香辣鸡卡邦尼面（泰国）", ja:"日清 プレミアム 韓国風ホットチリチキンカルボナーラ（タイ）", th:"นิสชิน พรีเมียม ไก่เผ็ดเกาหลีคาโบนาร่า (ไทย)", vi:"Mì cao cấp gà cay kiểu Hàn carbonara Nissin (Thái Lan)", es:"Fideos premium pollo picante coreano carbonara de Nissin (Tailandia)"},
+    "ottogi-cupnoodle-tomyum-rice-noodle":{zh:"不倒翁 杯面 冬阴功汤 米线", ja:"オットギ カップヌードル トムヤムクン ライスヌードル", th:"ออตโตกิ คัพนูดเดิล ทอมยำกุ้ง เส้นข้าว", vi:"Mì gạo Tom Yum Kung Cup Noodle Ottogi", es:"Fideos de arroz Tom Yum Kung Cup Noodle de Ottogi"},
+    "cu-heyroo-ramyeon-deuktem":{zh:"CU HEYROO 实惠拉面", ja:"CU HEYROO お得ラーメン", th:"บะหมี่ซอง CU HEYROO รุ่นคุ้มค่า", vi:"Mì gói tiết kiệm CU HEYROO", es:"Fideos económicos CU HEYROO"},
+    "nissin-ufo-oomori-bukkkoi-buta-ninniku-shoyu":{zh:"日清 炒面 U.F.O. 大盛 浓郁 无汤猪肉蒜香酱油", ja:"日清焼そばU.F.O.大盛 ぶっ濃い 汁なし豚ニンニク醤油", th:"นิสชิน ยากิโซบะ U.F.O. ใหญ่พิเศษ บุคโคอิ หมู-กระเทียม โชยุแห้ง", vi:"Nissin Yakisoba U.F.O. Oomori Bukkoi Thịt Heo Tỏi Shoyu Không Nước", es:"Nissin Yakisoba U.F.O. Oomori Bukkoi Cerdo y Ajo Shoyu Sin Caldo"},
+    "myojo-wakashachiya-koku-uma-curry-udon":{zh:"明星 若鲱家 浓郁咖喱乌冬面", ja:"明星 若鯱家 コク旨カレーうどん", th:"เมียวโจ วาคาชาจิยะ คุ้มเข้ม ข้าวเหนียวแกงกะหรี่", vi:"Mì udon cà ri đậm đà Wakashachiya Myojo", es:"Udon al curry Wakashachiya de Myojo"},
+    "acecook-konshin-ippin-tokusei-wantan-miso-oomori":{zh:"Acecook 匠心极品 特制云吞味噌拉面 大份", ja:"エースコック 渾身の逸品 特製ワンタンみそラーメン 大盛り", th:"เอซคุก คอนชินโนอิปปิน ราเมนมิโซะเกี๊ยวพิเศษ ใหญ่พิเศษ", vi:"Mì miso hoành thánh đặc biệt Konshin no Ippin Oomori Acecook", es:"Ramen miso con wontón especial Konshin no Ippin Oomori de Acecook"},
+    "maruchan-qtta-kankoku-rose-cream":{zh:"Maruchan QTTA 韩式玫瑰奶油味", ja:"マルちゃん MARUCHAN QTTA 韓国風ロゼクリーム味", th:"มารุจัง MARUCHAN QTTA รสโรเซ่ครีมสไตล์เกาหลี", vi:"Maruchan QTTA vị kem hồng phong cách Hàn Quốc", es:"Maruchan QTTA sabor crema rosé estilo coreano"},
+    "maruchan-shinjun-ya-honjo-kinjiki-tori-chuka":{zh:"Maruchan 新旬屋本店 金色鸡中华面", ja:"マルちゃん 新旬屋本店 金色の鶏中華", th:"มารุจัง ชินชุนยะ ฮงเท็น ทอริจูกะ ทองคำ", vi:"Maruchan Shinjunya Honten Tori Chuka vàng kim", es:"Maruchan Shinjunya Honten Tori Chuka dorado"},
+    "nongshim-kpdh-shin-ramyun-zoey-us":{zh:"农心 K-Pop 猎魔女团 辛拉面 Zoey（美国）", ja:"農心 K-POP DEMON HUNTERS 辛ラーメン ゾイ（米国）", th:"นงชิม K-Pop Demon Hunters ชินรามยอน โซอี้ (สหรัฐฯ)", vi:"Shin Ramyun Zoey K-Pop Demon Hunters Nongshim (Mỹ)", es:"Shin Ramyun Zoey K-Pop Demon Hunters de Nongshim (EE. UU.)"},
+    "nongshim-kpdh-zoey-burger-hero-us":{zh:"农心 K-Pop 猎魔女团 辛拉面 Zoey 汉堡英雄（美国）", ja:"農心 K-POP DEMON HUNTERS 辛ラーメン ゾイ バーガーヒーロー（米国）", th:"นงชิม K-Pop Demon Hunters ชินรามยอน โซอี้ เบอร์เกอร์ฮีโร่ (สหรัฐฯ)", vi:"Shin Ramyun Zoey Burger Hero K-Pop Demon Hunters Nongshim (Mỹ)", es:"Shin Ramyun Zoey Burger Hero K-Pop Demon Hunters de Nongshim (EE. UU.)"},
+    "cj-ohya-mi-goreng-creamy-pedas-id":{zh:"CJ Ohya! 炒面 奶油辣味（印度尼西亚）", ja:"CJ Ohya! ミーゴレン クリーミースパイシー（インドネシア）", th:"CJ Ohya! มี่โกเร็ง ครีมมี่เผ็ด (อินโดนีเซีย)", vi:"Mì xào Ohya! Creamy Pedas của CJ (Indonesia)", es:"Mi goreng Ohya! Creamy Pedas de CJ (Indonesia)"},
+    "cj-ohya-mi-kuah-kaldu-tulang-sapi-pedas-id":{zh:"CJ Ohya! 辣味牛骨汤面（印度尼西亚）", ja:"CJ Ohya! ミークア カルドゥ トゥラン サピ プダス（インドネシア）", th:"CJ Ohya! มี่กัวห์ น้ำซุปกระดูกวัวเผ็ด (อินโดนีเซีย)", vi:"Mì nước Ohya! Nước dùng xương bò cay của CJ (Indonesia)", es:"Sopa Ohya! Caldo de hueso de res picante de CJ (Indonesia)"},
+    "taiwan-ttl-guai-five-spice-teppan-dry-noodle":{zh:"台酒×乖乖 5香鐵板風味乾麵", ja:"台酒×乖乖 5香鉄板風味乾麺", th:"ไต้หวันทูแบคโค×กัวไก บะหมี่แห้งรสห้าสมุนไพรกระทะร้อน", vi:"Mì khô ngũ vị teppan TTL × Kuai Kuai", es:"Fideos secos cinco especias teppan TTL × Kuai Kuai"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1367,9 +1383,10 @@ window.RAMEN_I18N = {
     "와이와이": {zh:"Wai Wai", ja:"Wai Wai", th:"ไวไว", vi:"Wai Wai", es:"Wai Wai"},
     "마기": {zh:"美极", ja:"マギー", th:"มากี", vi:"Maggi", es:"Maggi"},
     "야마다이": {zh:"Yamadai", ja:"ヤマダイ", th:"ยามาได", vi:"Yamadai", es:"Yamadai"},
-    "미성": {zh:"美成", ja:"ミソン", th:"มีซอง", vi:"Miseong", es:"Miseong"}
-  }
-  ,countries: {
+    "미성": {zh:"美成", ja:"ミソン", th:"มีซอง", vi:"Miseong", es:"Miseong"},
+    "대만주×구아이": {zh:"台酒×乖乖", ja:"台酒×乖乖", th:"ไต้หวันทูแบคโค×กัวไก", vi:"TTL × Kuai Kuai", es:"TTL × Kuai Kuai"}
+  },
+  countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},
     JP: {ko:"일본", en:"Japan", zh:"日本", ja:"日本", th:"ญี่ปุ่น", vi:"Nhật Bản", es:"Japón"},
     TH: {ko:"태국", en:"Thailand", zh:"泰国", ja:"タイ", th:"ไทย", vi:"Thái Lan", es:"Tailandia"},
