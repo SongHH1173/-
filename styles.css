@@ -1488,3 +1488,33 @@ svg{display:block}
 /* v49: 2종 비교 · 100g당 지표 행 */
 .cmp-table tr.cmp-p100-row th{color:#1D4E89}
 .cmp-table tr.cmp-p100-row td{border-bottom:1px dashed #DCE6F2}
+/* v52: 국가별 100g당 평균 지표 토글 패널 */
+.dist-p100-btn{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;border:0;background:#F3F7FC;border-radius:9px;padding:5px 8px;font:inherit;font-size:10.5px;font-weight:900;color:var(--ink2);cursor:pointer;text-align:left}
+.dist-p100-btn:hover{background:#E8F0FA}
+.dist-p100-btn.on{background:#1B1B1F;color:#fff}
+.dist-p100-caret{font-size:9px;opacity:.8}
+.dist-p100{margin-top:5px;display:flex;flex-direction:column;gap:3px}
+.dp100-note{font-size:9px;line-height:1.45;color:#8A9099;font-weight:700}
+.dp100-head{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;font-size:8.5px;font-weight:900;color:#8A9099;padding:0 5px}
+.dp100-head span:nth-child(2),.dp100-head span:nth-child(3){text-align:right;min-width:64px}
+.dp100-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto) minmax(0,auto);align-items:center;gap:4px 6px;border:0;background:transparent;padding:3px 5px;border-radius:7px;cursor:pointer;font:inherit;text-align:left;width:100%}
+.dp100-row:hover{background:#FAF8F3}
+.dp100-row.on{background:var(--ink,#1B1B1F);color:#fff}
+.dp100-row.on .dp100-lbl,.dp100-row.on .dp100-m b{color:#fff}
+.dp100-row.on .dp100-n{background:rgba(255,255,255,.2);color:#fff}
+.dp100-row.dp100-base{background:#F3F7FC;border:1px solid #D9E4F2;cursor:default}
+.dp100-row.dp100-base:hover{background:#F3F7FC}
+.dp100-lbl{display:flex;align-items:center;gap:4px;min-width:0;font-size:10px;font-weight:900;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dp100-n{flex:0 0 auto;font-size:8.5px;font-weight:800;color:#8A9099;background:#F1EFEA;border-radius:999px;padding:1px 5px}
+.dp100-m{display:flex;align-items:baseline;justify-content:flex-end;gap:2px;font-size:8.5px;font-weight:800;color:#8A9099;white-space:nowrap;font-variant-numeric:tabular-nums;min-width:64px}
+.dp100-m b{font-size:10.5px;font-weight:900;color:var(--ink2)}
+.dp100-d{font-size:8px;font-weight:900;padding:1px 4px;border-radius:999px;margin-left:2px}
+.dp100-d.up{color:#C0392B;background:#FCE9E6}
+.dp100-d.down{color:#1F6FB2;background:#E6F1FA}
+.dp100-d.same{color:#6B7280;background:#F1F2F4}
+@media (max-width:400px){
+  .dp100-row{grid-template-columns:minmax(0,1fr) auto;row-gap:1px}
+  .dp100-row .dp100-na{grid-column:1 / -1}
+  .dp100-head{display:none}
+  .dp100-m{min-width:0}
+}

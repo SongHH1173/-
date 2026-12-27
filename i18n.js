@@ -661,6 +661,13 @@ window.RAMEN_I18N = {
     statsP100Need: {zh:"吃过有每100克数据的拉面后就能与图鉴平均比较", ja:"100gあたりの情報があるラーメンを食べると図鑑平均と比べられます", th:"ลองกินบะหมี่ที่มีข้อมูลต่อ 100 กรัม แล้วจะเปรียบเทียบกับค่าเฉลี่ยของสมุดได้", vi:"Hãy thử mì có dữ liệu trên 100 g để so sánh với mức trung bình của bộ sưu tập", es:"Prueba un ramen con datos por 100 g para comparar con la media del catálogo"},
     statsP100Line: {zh:"吃过的每100克平均", ja:"食べた100gあたり平均", th:"ค่าเฉลี่ยที่เคยกินต่อ 100 กรัม", vi:"Trung bình trên 100 g đã ăn", es:"Media por 100 g de lo probado"},
     statsP100Count: {zh:"按{n}种计算", ja:"{n}種基準", th:"อิงจาก {n} รายการ", vi:"dựa trên {n} món", es:"sobre {n} productos"},
+    distP100Title: {zh:"各国每100克平均", ja:"国別100gあたり平均", th:"ค่าเฉลี่ยต่อ 100 กรัมรายประเทศ", vi:"Trung bình mỗi 100 g theo quốc gia", es:"Media por 100 g por país"},
+    distP100Note: {zh:"按有每100克数据的{n}种计算 · 点击国家只看该国", ja:"100gあたりの情報がある{n}種基準 · 国を押すとその国だけ表示", th:"อิงจาก {n} รายการที่มีข้อมูลต่อ 100 กรัม · แตะประเทศเพื่อกรองเฉพาะประเทศนั้น", vi:"Dựa trên {n} món có dữ liệu trên 100 g · nhấn quốc gia để lọc riêng nước đó", es:"Sobre {n} productos con datos por 100 g · toca un país para filtrar"},
+    distP100All: {zh:"图鉴整体平均", ja:"図鑑全体の平均", th:"ค่าเฉลี่ยรวมของสมุด", vi:"Trung bình toàn bộ sổ tay", es:"Media general del catálogo"},
+    distP100Count: {zh:"{n}种", ja:"{n}種", th:"{n} รายการ", vi:"{n} món", es:"{n} productos"},
+    distP100KcalLbl: {zh:"kcal/100g", ja:"kcal/100g", th:"kcal/100 ก.", vi:"kcal/100 g", es:"kcal/100 g"},
+    distP100NaLbl: {zh:"mg/100g", ja:"mg/100g", th:"mg/100 ก.", vi:"mg/100 g", es:"mg/100 g"},
+    distP100NoNa: {zh:"钠未确认", ja:"ナトリウム未確認", th:"โซเดียมไม่ทราบ", vi:"chưa rõ natri", es:"sodio n/d"},
     // __MORE_UI__
   },
     names: {
@@ -1339,7 +1346,20 @@ window.RAMEN_I18N = {
     "nissin-cup-noodles-wings-garlic-parmesan-us":{zh:"日清合味道 鸡翅 大蒜帕尔马干酪（美国）", ja:"日清カップヌードル ウィングス ガーリックパルメザン（米国）", th:"นิสชิน คัพนูดเดิลส์ วิงส์ กระเทียมพาร์เมซาน (สหรัฐฯ)", vi:"Nissin Cup Noodles Wings Tỏi Parmesan (Mỹ)", es:"Nissin Cup Noodles Wings Ajo y Parmesano (EE. UU.)"},
     "mie-sedaap-cup-goreng-pedas-dinamit-id":{zh:"美喜达杯面 炒面 香辣爆破（印度尼西亚）", ja:"ミー スダップ カップ ゴレン プダス ディナミット（インドネシア）", th:"มี เซดาป คัพ กอเรง เปดัส ดีนามิต (อินโดนีเซีย)", vi:"Mie Sedaap Cup Goreng Pedas Dinamit (Indonesia)", es:"Mie Sedaap Cup Goreng Pedas Dinamit (Indonesia)"},
     "cj-ohya-mi-kuah-ayam-bawang-id":{zh:"CJ Ohya! 蒜香鸡汤面（印度尼西亚）", ja:"CJ Ohya! ミークア アヤム バワン（インドネシア）", th:"CJ Ohya! มีกัวห์ อายัม บาวัง (อินโดนีเซีย)", vi:"CJ Ohya! Mì Nước Ayam Bawang (Indonesia)", es:"CJ Ohya! Sopa de Pollo al Ajo (Indonesia)"},
-    "haohao-premium-mi-tron-sa-te-tom-tac-vn":{zh:"Hao Hao Premium 虾沙爹金橘拌面（越南）", ja:"ハオハオ プレミアム ミー トロン サテ トム タック（ベトナム）", th:"ห่าวห่าว พรีเมียม มี่ตรอน ซาเต้ กุ้ง-มะนาวมงชิด (เวียดนาม)", vi:"Hảo Hảo Premium Mì Trộn Sa Tế Tôm Tắc (Việt Nam)", es:"Hảo Hảo Premium Fideos Mezclados Sa Te Tôm Tắc (Vietnam)"}
+    "haohao-premium-mi-tron-sa-te-tom-tac-vn":{zh:"Hao Hao Premium 虾沙爹金橘拌面（越南）", ja:"ハオハオ プレミアム ミー トロン サテ トム タック（ベトナム）", th:"ห่าวห่าว พรีเมียม มี่ตรอน ซาเต้ กุ้ง-มะนาวมงชิด (เวียดนาม)", vi:"Hảo Hảo Premium Mì Trộn Sa Tế Tôm Tắc (Việt Nam)", es:"Hảo Hảo Premium Fideos Mezclados Sa Te Tôm Tắc (Vietnam)"},
+    "hanil-gangneung-soondubu-udon":{zh:"韩一 江陵式香辣嫩豆腐乌冬面", ja:"ハニル 江陵式 辛口スンドゥブうどん", th:"ฮานิล อูด้งซุนดูบูเผ็ดสไตล์คังนึง", vi:"Hanil Mì Udon Sundubu Cay Kiểu Gangneung", es:"Hanil Udon con Sundubu Picante Estilo Gangneung"},
+    "hanil-paju-chicken-kalguksu":{zh:"韩一 坡州式鸡肉刀削面", ja:"ハニル 坡州式 鶏カルグクス", th:"ฮานิล คัลกุกซูไก่สไตล์พาจู", vi:"Hanil Mì Kalguksu Gà Kiểu Paju", es:"Hanil Kalguksu de Pollo Estilo Paju"},
+    "ottogi-jin-ramen-slightly-spicy-small-cup":{zh:"不倒翁 真拉面 微辣 小杯", ja:"オットギ 真ラーメン やや辛口 小カップ", th:"ออตโตกิ จินรามยอน รสเผ็ดน้อย ถ้วยเล็ก", vi:"Ottogi Jin Ramen vị hơi cay ly nhỏ", es:"Ottogi Jin Ramen Ligeramente Picante taza pequeña"},
+    "yamadai-sugomen-kyoto-fushimi-sakekasu-miso":{zh:"Yamadai New Touch 凄面 京都伏见酒粕味噌拉面", ja:"ヤマダイ ニュータッチ 凄麺 京都伏見酒粕味噌ラーメン", th:"ยามาได นิวทัช สุโกเมน ราเมนมิโซะสาเกคาสึเกียวโตฟุชิมิ", vi:"Yamadai New Touch Sugomen Mì Miso Sake Kasu Kyoto Fushimi", es:"Yamadai New Touch Sugomen Ramen Miso con Orujo de Sake de Kioto Fushimi"},
+    "yamadai-sugomen-chiba-takeoka-shoyu":{zh:"Yamadai New Touch 凄面 千叶竹冈式酱油拉面", ja:"ヤマダイ ニュータッチ 凄麺 千葉竹岡式らーめん", th:"ยามาได นิวทัช สุโกเมน ราเมนโชยุสไตล์ทาเกโอกะ จิบะ", vi:"Yamadai New Touch Sugomen Mì Shoyu Kiểu Takeoka Chiba", es:"Yamadai New Touch Sugomen Ramen Shoyu Estilo Takeoka de Chiba"},
+    "maruchan-zubaan-ninniku-uma-buta-shoyu":{zh:"Maruchan ZUBAAAN! 蒜香猪肉酱油 3包装", ja:"マルちゃん ZUBAAAN! にんにく旨豚醤油 3食パック", th:"มารุจัง ZUBAAAN! โชยุหมูหอมกระเทียม แพ็ก 3 ซอง", vi:"Maruchan ZUBAAAN! Mì Shoyu Thịt Heo Tỏi 3 Gói", es:"Maruchan ZUBAAAN! Shoyu de Cerdo y Ajo (paquete de 3)"},
+    "maruka-peyoung-paella-yakisoba":{zh:"Peyoung 西班牙海鲜饭风味炒面", ja:"ペヤング パエリア風やきそば", th:"เพยัง ยากิโซบะรสปาเอย่า", vi:"Peyoung Mì Xào Vị Paella", es:"Peyoung Yakisoba Sabor Paella"},
+    "sugakiya-shioramen-shinka-ao-togarashi-shio":{zh:"寿贺喜屋 盐拉面进化监修 青辣椒盐味拉面", ja:"寿がきや しおらーめん進化監修 青唐辛塩ラーメン", th:"สุกากิยะ ราเมนซิโอพริกเขียว สไตล์ชิโอราเมนชินกะ", vi:"Sugakiya Mì Shio Ớt Xanh do Shio Ramen Shinka giám chế", es:"Sugakiya Ramen Shio con Chile Verde Supervisado por Shio Ramen Shinka"},
+    "maruchan-saucy-noods-sweet-cheese-us":{zh:"Maruchan Saucy Noods 甜奶酪味（美国）", ja:"マルちゃん ソーシー ヌードルズ スイートチーズ（米国）", th:"มารุจัง ซอซี่ นูดส์ สวีทชีส (สหรัฐฯ)", vi:"Maruchan Saucy Noods Phô Mai Ngọt (Mỹ)", es:"Maruchan Saucy Noods Queso Dulce (EE. UU.)"},
+    "maruchan-saucy-noods-spicy-chicken-us":{zh:"Maruchan Saucy Noods 香辣鸡味（美国）", ja:"マルちゃん ソーシー ヌードルズ スパイシーチキン（米国）", th:"มารุจัง ซอซี่ นูดส์ สไปซี่ชิกเกน (สหรัฐฯ)", vi:"Maruchan Saucy Noods Gà Cay (Mỹ)", es:"Maruchan Saucy Noods Pollo Picante (EE. UU.)"},
+    "indomie-hype-abis-nyemek-jogja-rendang-id":{zh:"Indomie Hype Abis Mi Nyemek 日惹仁当味（印度尼西亚）", ja:"インドミー ハイプ アビス ミー ニャメック ジョグジャ レンダン（インドネシア）", th:"อินโดมี ไฮป์ อาบิส มี ญาเมก โจกจา เรนดัง (อินโดนีเซีย)", vi:"Indomie Hype Abis Mi Nyemek Jogja Rendang (Indonesia)", es:"Indomie Hype Abis Mi Nyemek Jogja Rendang (Indonesia)"},
+    "mama-spicy-chicken-korean-sauce-th":{zh:"MAMA 香辣鸡韩式酱味（泰国）", ja:"ママ スパイシーチキン コリアンソース味（タイ）", th:"มาม่า บะหมี่แห้ง รสไก่เผ็ดซอสเกาหลี (ไทย)", vi:"MAMA Mì Trộn Gà Cay Sốt Hàn Quốc (Thái Lan)", es:"MAMA Fideos Secos Pollo Picante Salsa Coreana (Tailandia)"},
+    "unipresident-ramendo-tokunou-tonkotsu-tw":{zh:"统一 拉面道 特浓豚骨风味（台湾）", ja:"統一 ラーメン道 特濃豚骨風味（台湾）", th:"ยูนิเพรสซิเดนท์ ราเมนเต้า โทกุโน ซุปกระดูกหมูเข้มข้น (ไต้หวัน)", vi:"Uni-President Ramendo Vị Tonkotsu Đậm Đà (Đài Loan)", es:"Uni-President Ramendo Sabor Tonkotsu Intenso (Taiwán)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1401,7 +1421,8 @@ window.RAMEN_I18N = {
     "마기": {zh:"美极", ja:"マギー", th:"มากี", vi:"Maggi", es:"Maggi"},
     "야마다이": {zh:"Yamadai", ja:"ヤマダイ", th:"ยามาได", vi:"Yamadai", es:"Yamadai"},
     "미성": {zh:"美成", ja:"ミソン", th:"มีซอง", vi:"Miseong", es:"Miseong"},
-    "대만주×구아이": {zh:"台酒×乖乖", ja:"台酒×乖乖", th:"ไต้หวันทูแบคโค×กัวไก", vi:"TTL × Kuai Kuai", es:"TTL × Kuai Kuai"}
+    "대만주×구아이": {zh:"台酒×乖乖", ja:"台酒×乖乖", th:"ไต้หวันทูแบคโค×กัวไก", vi:"TTL × Kuai Kuai", es:"TTL × Kuai Kuai"},
+    "스가키야": {zh:"寿贺喜屋", ja:"寿がきや", th:"สุกากิยะ", vi:"Sugakiya", es:"Sugakiya"},
   },
   countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},
