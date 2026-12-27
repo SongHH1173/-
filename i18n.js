@@ -549,7 +549,7 @@ window.RAMEN_I18N = {
     dailyNa:    {zh:"钠 {n}%", ja:"ナトリウム {n}%", th:"โซเดียม {n}%", vi:"{n}% natri", es:"{n}% de sodio"},
     dailyNote:  {zh:"以每日2,000kcal·2,000mg钠为基准的比例。", ja:"1日2,000kcal・ナトリウム2,000mgを基準にした割合。", th:"สัดส่วนเทียบเกณฑ์ต่อวัน 2,000 กิโลแคลอรี · โซเดียม 2,000 มก.", vi:"Tỷ lệ so với mức 2.000 kcal và 2.000 mg natri mỗi ngày.", es:"Proporción sobre 2.000 kcal y 2.000 mg de sodio al día."},
     distTitle:  {zh:"图鉴分布", ja:"図鑑の内訳", th:"ภาพรวมสารานุกรม", vi:"Phân bố sổ tay", es:"Reparto de la guía"},
-    distBadge:  {zh:"突破650种", ja:"650種突破", th:"เกิน 650 ชนิด", vi:"Vượt 650 loại", es:"Más de 650"},
+    distBadge:  {zh:"突破700种", ja:"700種突破", th:"เกิน 700 ชนิด", vi:"Vượt 700 loại", es:"Más de 700"},
     distLine:   {zh:"图鉴{n}种 · 袋面{b} · 杯面{c}", ja:"図鑑{n}種・袋{b}・カップ{c}", th:"สารานุกรม {n} ชนิด · ซอง {b} · ถ้วย {c}", vi:"{n} loại · gói {b} · cốc {c}", es:"{n} tipos · sobre {b} · vaso {c}"},
     distBrands: {zh:"制造商{n}家 · 收录最多的三家", ja:"メーカー{n}社・多く収録した3社", th:"ผู้ผลิต {n} ราย · สามอันดับแรก", vi:"{n} hãng · ba hãng nhiều nhất", es:"{n} fabricantes · tres primeros"},
     pbAll:      {zh:"全部价格", ja:"すべての価格", th:"ทุกราคา", vi:"Mọi mức giá", es:"Cualquier precio"},
@@ -668,6 +668,7 @@ window.RAMEN_I18N = {
     distP100KcalLbl: {zh:"kcal/100g", ja:"kcal/100g", th:"kcal/100 ก.", vi:"kcal/100 g", es:"kcal/100 g"},
     distP100NaLbl: {zh:"mg/100g", ja:"mg/100g", th:"mg/100 ก.", vi:"mg/100 g", es:"mg/100 g"},
     distP100NoNa: {zh:"钠未确认", ja:"ナトリウム未確認", th:"โซเดียมไม่ทราบ", vi:"chưa rõ natri", es:"sodio n/d"},
+    p100CtryLabel: {zh:"与{c}平均值相比", ja:"{c}の平均と比較", th:"เทียบค่าเฉลี่ย{c}", vi:"So với trung bình {c}", es:"Frente a la media de {c}"},
     // __MORE_UI__
   },
     names: {
@@ -1359,7 +1360,20 @@ window.RAMEN_I18N = {
     "maruchan-saucy-noods-spicy-chicken-us":{zh:"Maruchan Saucy Noods 香辣鸡味（美国）", ja:"マルちゃん ソーシー ヌードルズ スパイシーチキン（米国）", th:"มารุจัง ซอซี่ นูดส์ สไปซี่ชิกเกน (สหรัฐฯ)", vi:"Maruchan Saucy Noods Gà Cay (Mỹ)", es:"Maruchan Saucy Noods Pollo Picante (EE. UU.)"},
     "indomie-hype-abis-nyemek-jogja-rendang-id":{zh:"Indomie Hype Abis Mi Nyemek 日惹仁当味（印度尼西亚）", ja:"インドミー ハイプ アビス ミー ニャメック ジョグジャ レンダン（インドネシア）", th:"อินโดมี ไฮป์ อาบิส มี ญาเมก โจกจา เรนดัง (อินโดนีเซีย)", vi:"Indomie Hype Abis Mi Nyemek Jogja Rendang (Indonesia)", es:"Indomie Hype Abis Mi Nyemek Jogja Rendang (Indonesia)"},
     "mama-spicy-chicken-korean-sauce-th":{zh:"MAMA 香辣鸡韩式酱味（泰国）", ja:"ママ スパイシーチキン コリアンソース味（タイ）", th:"มาม่า บะหมี่แห้ง รสไก่เผ็ดซอสเกาหลี (ไทย)", vi:"MAMA Mì Trộn Gà Cay Sốt Hàn Quốc (Thái Lan)", es:"MAMA Fideos Secos Pollo Picante Salsa Coreana (Tailandia)"},
-    "unipresident-ramendo-tokunou-tonkotsu-tw":{zh:"统一 拉面道 特浓豚骨风味（台湾）", ja:"統一 ラーメン道 特濃豚骨風味（台湾）", th:"ยูนิเพรสซิเดนท์ ราเมนเต้า โทกุโน ซุปกระดูกหมูเข้มข้น (ไต้หวัน)", vi:"Uni-President Ramendo Vị Tonkotsu Đậm Đà (Đài Loan)", es:"Uni-President Ramendo Sabor Tonkotsu Intenso (Taiwán)"}
+    "unipresident-ramendo-tokunou-tonkotsu-tw":{zh:"统一 拉面道 特浓豚骨风味（台湾）", ja:"統一 ラーメン道 特濃豚骨風味（台湾）", th:"ยูนิเพรสซิเดนท์ ราเมนเต้า โทกุโน ซุปกระดูกหมูเข้มข้น (ไต้หวัน)", vi:"Uni-President Ramendo Vị Tonkotsu Đậm Đà (Đài Loan)", es:"Uni-President Ramendo Sabor Tonkotsu Intenso (Taiwán)"},
+    "ottogi-light-cupnoodle-rose":{zh:"不倒翁 LIGHT&JOY 减糖杯面 玫瑰味", ja:"オットギ LIGHT&JOY 糖質を抑えたカップヌードル ロゼ味", th:"ออตโตกิ LIGHT&JOY คัพนู้ดเดิลลดน้ำตาล รสโรเซ่", vi:"Ottogi LIGHT&JOY Cup Noodle Giảm Đường Vị Rosé", es:"Ottogi LIGHT&JOY Cup Noodle Reducido en Azúcar Rosé"},
+    "ottogi-light-cupnoodle-jjimdak":{zh:"不倒翁 LIGHT&JOY 减糖杯面 香辣炖鸡味", ja:"オットギ LIGHT&JOY 糖質を抑えたカップヌードル 辛口チムダク味", th:"ออตโตกิ LIGHT&JOY คัพนู้ดเดิลลดน้ำตาล รสจิมดักเผ็ด", vi:"Ottogi LIGHT&JOY Cup Noodle Giảm Đường Vị Jjimdak Cay", es:"Ottogi LIGHT&JOY Cup Noodle Reducido en Azúcar Jjimdak Picante"},
+    "hanil-jinhan-sagol-tteokkalguksu":{zh:"韩一 浓醇牛骨年糕刀削面", ja:"ハニル 濃厚牛骨トックカルグクス", th:"ฮานิล ต็อกกุกซูน้ำซุปกระดูกวัวเข้มข้น", vi:"Hanil Tteok-Kalguksu Nước Dùng Xương Đậm Đà", es:"Hanil Tteok-Kalguksu de Caldo de Hueso Intenso"},
+    "maruchan-ganbare-jukensei-iriko-udon":{zh:"Maruchan 加油！考生 小鱼干高汤乌冬面", ja:"マルちゃん がんばれ！受験生 いりこだしうどん", th:"มารุจัง Ganbare! Examinees อูด้งน้ำซุปอิริโกะ", vi:"Maruchan Ganbare! Examinees Udon Nước Dùng Cá Cơm Khô", es:"Maruchan Ganbare! Examinees Udon con Caldo de Anchoa Seca"},
+    "maruchan-ganbare-jukensei-iriko-shoyu":{zh:"Maruchan 加油！考生 面づくり 小鱼干高汤酱油拉面", ja:"マルちゃん がんばれ！受験生 麺づくり いりこだし醤油", th:"มารุจัง Ganbare! Examinees เม็นดึคุริ ราเมนโชยุน้ำซุปอิริโกะ", vi:"Maruchan Ganbare! Examinees Mendukuri Mì Shoyu Nước Dùng Cá Cơm Khô", es:"Maruchan Ganbare! Examinees Mendukuri Ramen Shoyu con Caldo de Anchoa Seca"},
+    "acecook-tatelong-wakame-bancho-ninniku-shoyu":{zh:"Acecook 长杯 裙带菜番长 蒜香酱油拉面", ja:"エースコック タテロング わかめ番長 にんにくしょうゆ味ラーメン", th:"เอซคุก ทาเทลอง วากาเมะบันโจ ราเมนโชยุกระเทียม", vi:"Acecook Tatelong Wakame Bancho Mì Shoyu Tỏi", es:"Acecook Tatelong Wakame Bancho Ramen Shoyu con Ajo"},
+    "sanyo-hotate-biyori-hotate-chowder-noodle":{zh:"三洋食品 ほたて日和监修 扇贝浓汤面", ja:"サンヨー食品 ほたて日和監修 ほたてチャウダー味ヌードル", th:"ซันโยฟู้ดส์ Hotate Biyori ควบคุมรส คัพนู้ดเดิลซุปหอยเชลล์ครีม", vi:"Sanyo Foods Hotate Biyori Giám Chế Mì Súp Sò Điệp Kem", es:"Sanyo Foods Hotate Biyori Supervisado Fideos Cremosos de Vieira"},
+    "sanyo-sapporo-ichiban-ramen-hisui-jidori-shio":{zh:"三洋食品 札幌一番 Ramen翡翠监修 地鸡高汤盐拉面", ja:"サンヨー食品 サッポロ一番 Ramen翡翠監修 地鶏だし塩らーめん", th:"ซันโยฟู้ดส์ ซัปโปโรอิจิบัง Ramen Hisui ควบคุมรส ราเมนซิโอ้น้ำซุปไก่พื้นเมือง", vi:"Sanyo Foods Sapporo Ichiban Ramen Hisui Giám Chế Mì Shio Nước Dùng Gà Địa Phương", es:"Sanyo Foods Sapporo Ichiban Ramen Hisui Supervisado Ramen Shio de Pollo de Corral"},
+    "nissin-cup-noodles-texas-bbq-us":{zh:"日清 杯面 德州烧烤味（美国）", ja:"日清 カップヌードル テキサスBBQ（米国）", th:"นิสชิน คัพนูดเดิล เท็กซัสบาร์บีคิว (สหรัฐฯ)", vi:"Nissin Cup Noodles Texas BBQ (Mỹ)", es:"Nissin Cup Noodles Texas BBQ (EE. UU.)"},
+    "nissin-cup-noodles-lemon-pepper-wings-us":{zh:"日清 杯面 柠檬胡椒鸡翅味（美国）", ja:"日清 カップヌードル レモンペッパーウィング（米国）", th:"นิสชิน คัพนูดเดิล เลมอนเปปเปอร์วิงส์ (สหรัฐฯ)", vi:"Nissin Cup Noodles Cánh Gà Tiêu Chanh (Mỹ)", es:"Nissin Cup Noodles Alitas Pimienta y Limón (EE. UU.)"},
+    "maruchan-gold-spicy-creamy-chicken-us":{zh:"Maruchan Gold 香辣奶油鸡味（美国）", ja:"マルちゃん ゴールド スパイシークリーミーチキン（米国）", th:"มารุจัง โกลด์ สไปซี่ครีมมี่ชิกเกน (สหรัฐฯ)", vi:"Maruchan Gold Gà Kem Cay (Mỹ)", es:"Maruchan Gold Pollo Cremoso Picante (EE. UU.)"},
+    "unipresident-dabutie-bianjiang-mayouji-tw":{zh:"统一 大补帖 煸姜麻油鸡细面（台湾）", ja:"統一 大補帖 煸薑胡麻油鶏細麺（台湾）", th:"ยูนิเพรสซิเดนท์ 大補帖 บะหมี่เส้นเล็กไก่น้ำมันงาขิง (ไต้หวัน)", vi:"Uni-President 大補帖 Mì Sợi Nhỏ Gà Dầu Mè Gừng (Đài Loan)", es:"Uni-President 大補帖 Fideos Finos de Pollo con Aceite de Sésamo y Jengibre (Taiwán)"},
+    "indomie-hype-abis-nyemek-banglahdese-kari-id":{zh:"Indomie Hype Abis Mi Nyemek Banglahdese 咖喱味（印度尼西亚）", ja:"インドミー ハイプ アビス ミー ニャメック バンラデセ カレー（インドネシア）", th:"อินโดมี ไฮป์ อาบิส มี ญาเมก บังลาเดเซ กะหรี่ (อินโดนีเซีย)", vi:"Indomie Hype Abis Mi Nyemek Banglahdese Vị Cà Ri (Indonesia)", es:"Indomie Hype Abis Mi Nyemek Banglahdese Curry (Indonesia)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},

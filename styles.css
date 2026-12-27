@@ -1518,3 +1518,10 @@ svg{display:block}
   .dp100-head{display:none}
   .dp100-m{min-width:0}
 }
+/* v53: 상세 시트 같은 국가 평균 대비 100g당 비교 줄 */
+.d-p100-ctry{margin-top:8px;padding:7px 9px;border-radius:9px;background:#F3F7FC;border:1px solid #D9E4F2}
+.d-p100-ctry-t{display:block;font-size:10px;font-weight:900;color:#1D4E89;margin-bottom:4px;word-break:keep-all}
+.d-p100-ctry-row{display:flex;flex-wrap:wrap;gap:5px}
+.d-p100-ci{display:inline-flex;align-items:center;gap:3px;padding:2px 6px 2px 7px;border-radius:999px;background:#fff;border:1px solid #DCE6F2;font-size:10px;font-weight:800;color:var(--ink2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.d-p100-ci-v b{font-size:11px;font-weight:900;color:var(--ink,#1B1B1F)}
+.d-p100-ctry .dp100-d{margin-left:1px}
