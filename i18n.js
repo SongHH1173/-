@@ -669,6 +669,9 @@ window.RAMEN_I18N = {
     distP100NaLbl: {zh:"mg/100g", ja:"mg/100g", th:"mg/100 ก.", vi:"mg/100 g", es:"mg/100 g"},
     distP100NoNa: {zh:"钠未确认", ja:"ナトリウム未確認", th:"โซเดียมไม่ทราบ", vi:"chưa rõ natri", es:"sodio n/d"},
     p100CtryLabel: {zh:"与{c}平均值相比", ja:"{c}の平均と比較", th:"เทียบค่าเฉลี่ย{c}", vi:"So với trung bình {c}", es:"Frente a la media de {c}"},
+    listSumCount: {zh:"当前 {n} 种", ja:"現在 {n}種", th:"ขณะนี้ {n} รายการ", vi:"Hiện có {n} món", es:"Mostrando {n}"},
+    listSumAvg: {zh:"每100克平均", ja:"100gあたり平均", th:"เฉลี่ยต่อ 100 กรัม", vi:"Trung bình mỗi 100 g", es:"Media por 100 g"},
+    listSumBase: {zh:"基于{n}种100克数据", ja:"100gデータ{n}種基準", th:"จากข้อมูลต่อ 100 กรัม {n} รายการ", vi:"trên {n} món có dữ liệu 100 g", es:"sobre {n} productos con datos por 100 g"},
     // __MORE_UI__
   },
     names: {
@@ -1373,7 +1376,20 @@ window.RAMEN_I18N = {
     "nissin-cup-noodles-lemon-pepper-wings-us":{zh:"日清 杯面 柠檬胡椒鸡翅味（美国）", ja:"日清 カップヌードル レモンペッパーウィング（米国）", th:"นิสชิน คัพนูดเดิล เลมอนเปปเปอร์วิงส์ (สหรัฐฯ)", vi:"Nissin Cup Noodles Cánh Gà Tiêu Chanh (Mỹ)", es:"Nissin Cup Noodles Alitas Pimienta y Limón (EE. UU.)"},
     "maruchan-gold-spicy-creamy-chicken-us":{zh:"Maruchan Gold 香辣奶油鸡味（美国）", ja:"マルちゃん ゴールド スパイシークリーミーチキン（米国）", th:"มารุจัง โกลด์ สไปซี่ครีมมี่ชิกเกน (สหรัฐฯ)", vi:"Maruchan Gold Gà Kem Cay (Mỹ)", es:"Maruchan Gold Pollo Cremoso Picante (EE. UU.)"},
     "unipresident-dabutie-bianjiang-mayouji-tw":{zh:"统一 大补帖 煸姜麻油鸡细面（台湾）", ja:"統一 大補帖 煸薑胡麻油鶏細麺（台湾）", th:"ยูนิเพรสซิเดนท์ 大補帖 บะหมี่เส้นเล็กไก่น้ำมันงาขิง (ไต้หวัน)", vi:"Uni-President 大補帖 Mì Sợi Nhỏ Gà Dầu Mè Gừng (Đài Loan)", es:"Uni-President 大補帖 Fideos Finos de Pollo con Aceite de Sésamo y Jengibre (Taiwán)"},
-    "indomie-hype-abis-nyemek-banglahdese-kari-id":{zh:"Indomie Hype Abis Mi Nyemek Banglahdese 咖喱味（印度尼西亚）", ja:"インドミー ハイプ アビス ミー ニャメック バンラデセ カレー（インドネシア）", th:"อินโดมี ไฮป์ อาบิส มี ญาเมก บังลาเดเซ กะหรี่ (อินโดนีเซีย)", vi:"Indomie Hype Abis Mi Nyemek Banglahdese Vị Cà Ri (Indonesia)", es:"Indomie Hype Abis Mi Nyemek Banglahdese Curry (Indonesia)"}
+    "indomie-hype-abis-nyemek-banglahdese-kari-id":{zh:"Indomie Hype Abis Mi Nyemek Banglahdese 咖喱味（印度尼西亚）", ja:"インドミー ハイプ アビス ミー ニャメック バンラデセ カレー（インドネシア）", th:"อินโดมี ไฮป์ อาบิส มี ญาเมก บังลาเดเซ กะหรี่ (อินโดนีเซีย)", vi:"Indomie Hype Abis Mi Nyemek Banglahdese Vị Cà Ri (Indonesia)", es:"Indomie Hype Abis Mi Nyemek Banglahdese Curry (Indonesia)"},
+    "mijungdang-cream-curry-napjak-dangmyeon":{zh:"美井堂 奶油咖喱宽粉", ja:"ミジョンダン クリームカレー平打ち春雨", th:"มิจองดัง วุ้นเส้นแบนซอสครีมกะหรี่", vi:"Mijungdang Miến Dẹt Sốt Cà Ri Kem", es:"Mijungdang Fideos Anchos de Vidrio con Curry Cremoso"},
+    "ottogi-garak-saeng-udon-2p":{zh:"不倒翁 韩式鲜面乌冬（2人份）", ja:"オットギ カラク生うどん 2人前", th:"ออตโตกิ อูด้งเส้นสดการัก (2 ที่)", vi:"Ottogi Udon Sợi Tươi Garak (2 phần)", es:"Ottogi Udon Fresco Garak (2 raciones)"},
+    "ottogi-kkalkkal-jjamppong-kaljebi-2p":{zh:"不倒翁 香辣炒码面片汤（2人份）", ja:"オットギ カルカルチャンポンカルチェビ 2人前", th:"ออตโตกิ คัลเจบีจัมปงเผ็ด (2 ที่)", vi:"Ottogi Kaljebi Jjamppong Cay (2 phần)", es:"Ottogi Kaljebi Jjamppong Picante (2 raciones)"},
+    "sanyo-kuzefuku-mainichi-dashi-wafu-curry-udon":{zh:"三洋食品 札幌一番 久世福商店监修 “每日高汤” 和风咖喱乌冬", ja:"サッポロ一番 久世福商店監修 「毎日だし」で仕上げた 和風カレーうどん", th:"ซันโยฟู้ดส์ ซัปโปโรอิจิบัง อูด้งกะหรี่วาฟุ ควบคุมโดยคุเซฟุกุโชเต็น", vi:"Sanyo Foods Sapporo Ichiban Udon Cà Ri Kiểu Nhật Kuzefuku Shoten Giám Chế", es:"Sanyo Foods Sapporo Ichiban Udon al Curry Japonés Supervisado por Kuze Fuku Shoten"},
+    "nissin-cupnoodle-shiromiso":{zh:"日清 杯面 白味噌", ja:"日清 カップヌードル 白味噌", th:"นิสชิน คัพนู้ดเดิล ซุปมิโสะขาว", vi:"Nissin Cup Noodle Miso Trắng", es:"Nissin Cup Noodle Miso Blanco"},
+    "nissin-donbei-benishoga-tenso":{zh:"日清 どん兵衛 红姜天妇罗荞麦面", ja:"日清のどん兵衛 紅生姜天そば", th:"นิสชิน ดงเบย์ โซบะเทมปุระขิงดองแดง", vi:"Nissin Donbei Soba Tempura Gừng Đỏ", es:"Nissin Donbei Soba con Tempura de Jengibre Rojo"},
+    "maruchan-ganbare-jukensei-orenoshio-iriko-yakisoba":{zh:"Maruchan 加油！考生 我的盐 小鱼干高汤盐味炒面", ja:"マルちゃん がんばれ！受験生 俺の塩 いりこだし塩焼そば", th:"มารุจัง Ganbare! Examinees Ore no Shio ยาเกโซบะรสเกลือน้ำซุปอิริโกะ", vi:"Maruchan Ganbare! Examinees Orenoshio Yakisoba Muối Cá Cơm Khô", es:"Maruchan Ganbare! Examinees Orenoshio Yakisoba de Sal con Caldo de Anchoa"},
+    "myojo-ippei-chan-kansai-okonomiyaki-yakisoba":{zh:"明星 一平酱 关西风大阪烧酱味炒面", ja:"明星 一平ちゃん夜店の焼そば 関西風お好み焼ソース味", th:"เมียวโจ อิปเปจัง ยาเกโซบะ รสซอสโอโคโนมิยากิแบบคันไซ", vi:"Myojo Ippei-chan Yakisoba Sốt Okonomiyaki Kiểu Kansai", es:"Myojo Ippei-chan Yakisoba Salsa Okonomiyaki Estilo Kansai"},
+    "samyang-buldak-taco-us":{zh:"三养 火鸡面 塔可味（美国）", ja:"サンヤン ブルダック タコ味（米国）", th:"ซัมยาง บูลดัก ทาโก้ (สหรัฐฯ)", vi:"Samyang Buldak Taco (Mỹ)", es:"Samyang Buldak Taco (EE. UU.)"},
+    "jif-peanut-butter-ramen-us":{zh:"Jif 花生酱炒面式杯面（美国）", ja:"Jif ピーナッツバター 炒め麺スタイル・ヌードル（米国）", th:"Jif บะหมี่สไตล์ผัดเนยถั่ว (สหรัฐฯ)", vi:"Jif Mì Kiểu Xào Bơ Đậu Phộng (Mỹ)", es:"Jif Fideos Estilo Salteado con Mantequilla de Cacahuete (EE. UU.)"},
+    "jif-pad-thai-ramen-us":{zh:"Jif 泰式炒河粉味炒面式杯面（美国）", ja:"Jif パッタイ味 炒め麺スタイル・ヌードル（米国）", th:"Jif บะหมี่สไตล์ผัดรสผัดไทย (สหรัฐฯ)", vi:"Jif Mì Kiểu Xào Vị Pad Thái (Mỹ)", es:"Jif Fideos Estilo Salteado Sabor Pad Thai (EE. UU.)"},
+    "yumyum-sooded-scramble-egg-shrimp-dry-th":{zh:"Yum Yum Sood-Ded 滑蛋虾油干拌面（泰国）", ja:"ヤムヤム スードデッド スクランブルエッグ・シュリンプファットソース（タイ）", th:"ยำยำ สูตรเด็ด ไข่ข้นซอสมันกุ้ง แบบแห้ง (ไทย)", vi:"Yum Yum Sood-Ded Mì Khô Trứng Bác Sốt Mỡ Tôm (Thái Lan)", es:"Yum Yum Sood-Ded Fideos Secos Huevo Revuelto con Salsa de Grasa de Gamba (Tailandia)"},
+    "yumyum-sooded-pork-ribs-bbq-dry-th":{zh:"Yum Yum Sood-Ded 烤猪肋排烧烤味干拌面（泰国）", ja:"ヤムヤム スードデッド ポークリブBBQ（タイ）", th:"ยำยำ สูตรเด็ด ซี่โครงหมูบาร์บีคิว แบบแห้ง (ไทย)", vi:"Yum Yum Sood-Ded Mì Khô Sườn Heo BBQ (Thái Lan)", es:"Yum Yum Sood-Ded Fideos Secos Costilla de Cerdo BBQ (Tailandia)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1437,6 +1453,8 @@ window.RAMEN_I18N = {
     "미성": {zh:"美成", ja:"ミソン", th:"มีซอง", vi:"Miseong", es:"Miseong"},
     "대만주×구아이": {zh:"台酒×乖乖", ja:"台酒×乖乖", th:"ไต้หวันทูแบคโค×กัวไก", vi:"TTL × Kuai Kuai", es:"TTL × Kuai Kuai"},
     "스가키야": {zh:"寿贺喜屋", ja:"寿がきや", th:"สุกากิยะ", vi:"Sugakiya", es:"Sugakiya"},
+    "Jif": {zh:"Jif", ja:"Jif", th:"Jif", vi:"Jif", es:"Jif"},
+    "윰윰": {zh:"养养", ja:"ヤムヤム", th:"ยำยำ", vi:"Yum Yum", es:"Yum Yum"},
   },
   countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},

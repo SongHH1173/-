@@ -1525,3 +1525,14 @@ svg{display:block}
 .d-p100-ci{display:inline-flex;align-items:center;gap:3px;padding:2px 6px 2px 7px;border-radius:999px;background:#fff;border:1px solid #DCE6F2;font-size:10px;font-weight:800;color:var(--ink2);white-space:nowrap;font-variant-numeric:tabular-nums}
 .d-p100-ci-v b{font-size:11px;font-weight:900;color:var(--ink,#1B1B1F)}
 .d-p100-ctry .dp100-d{margin-left:1px}
+/* v54: 도감 필터 결과 100g당 평균 요약 줄 */
+.flist-sum{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:2px 0 8px;padding:7px 10px;border-radius:10px;background:#F3F7FC;border:1px solid #D9E4F2;font-size:11px;font-weight:800;color:var(--ink2);line-height:1.35;min-width:0}
+.flist-sum[hidden]{display:none}
+.flist-sum-item{display:inline-flex;align-items:center;gap:2px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.flist-sum-cnt{font-weight:900;color:var(--ink,#1B1B1F)}
+.flist-sum-lbl{color:#1D4E89;font-weight:900}
+.flist-sum-val b{font-size:13px;font-weight:900;color:var(--ink,#1B1B1F);letter-spacing:-.02em}
+.flist-sum-val .dp100-d{margin-left:2px}
+.flist-sum-base{font-size:9.5px;font-weight:700;color:#8A8F98}
+.flist-sum-sep{color:#B7C6D9}
+@media (max-width:400px){.flist-sum{padding:6px 8px;gap:3px 5px;font-size:10.5px}.flist-sum-val b{font-size:12px}}
