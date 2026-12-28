@@ -672,6 +672,7 @@ window.RAMEN_I18N = {
     listSumCount: {zh:"当前 {n} 种", ja:"現在 {n}種", th:"ขณะนี้ {n} รายการ", vi:"Hiện có {n} món", es:"Mostrando {n}"},
     listSumAvg: {zh:"每100克平均", ja:"100gあたり平均", th:"เฉลี่ยต่อ 100 กรัม", vi:"Trung bình mỗi 100 g", es:"Media por 100 g"},
     listSumBase: {zh:"基于{n}种100克数据", ja:"100gデータ{n}種基準", th:"จากข้อมูลต่อ 100 กรัม {n} รายการ", vi:"trên {n} món có dữ liệu 100 g", es:"sobre {n} productos con datos por 100 g"},
+    pkP100Badge: {zh:"每100克", ja:"100gあたり", th:"ต่อ 100 กรัม", vi:"Mỗi 100 g", es:"Por 100 g"},
     // __MORE_UI__
   },
     names: {
@@ -1389,7 +1390,20 @@ window.RAMEN_I18N = {
     "jif-peanut-butter-ramen-us":{zh:"Jif 花生酱炒面式杯面（美国）", ja:"Jif ピーナッツバター 炒め麺スタイル・ヌードル（米国）", th:"Jif บะหมี่สไตล์ผัดเนยถั่ว (สหรัฐฯ)", vi:"Jif Mì Kiểu Xào Bơ Đậu Phộng (Mỹ)", es:"Jif Fideos Estilo Salteado con Mantequilla de Cacahuete (EE. UU.)"},
     "jif-pad-thai-ramen-us":{zh:"Jif 泰式炒河粉味炒面式杯面（美国）", ja:"Jif パッタイ味 炒め麺スタイル・ヌードル（米国）", th:"Jif บะหมี่สไตล์ผัดรสผัดไทย (สหรัฐฯ)", vi:"Jif Mì Kiểu Xào Vị Pad Thái (Mỹ)", es:"Jif Fideos Estilo Salteado Sabor Pad Thai (EE. UU.)"},
     "yumyum-sooded-scramble-egg-shrimp-dry-th":{zh:"Yum Yum Sood-Ded 滑蛋虾油干拌面（泰国）", ja:"ヤムヤム スードデッド スクランブルエッグ・シュリンプファットソース（タイ）", th:"ยำยำ สูตรเด็ด ไข่ข้นซอสมันกุ้ง แบบแห้ง (ไทย)", vi:"Yum Yum Sood-Ded Mì Khô Trứng Bác Sốt Mỡ Tôm (Thái Lan)", es:"Yum Yum Sood-Ded Fideos Secos Huevo Revuelto con Salsa de Grasa de Gamba (Tailandia)"},
-    "yumyum-sooded-pork-ribs-bbq-dry-th":{zh:"Yum Yum Sood-Ded 烤猪肋排烧烤味干拌面（泰国）", ja:"ヤムヤム スードデッド ポークリブBBQ（タイ）", th:"ยำยำ สูตรเด็ด ซี่โครงหมูบาร์บีคิว แบบแห้ง (ไทย)", vi:"Yum Yum Sood-Ded Mì Khô Sườn Heo BBQ (Thái Lan)", es:"Yum Yum Sood-Ded Fideos Secos Costilla de Cerdo BBQ (Tailandia)"}
+    "yumyum-sooded-pork-ribs-bbq-dry-th":{zh:"Yum Yum Sood-Ded 烤猪肋排烧烤味干拌面（泰国）", ja:"ヤムヤム スードデッド ポークリブBBQ（タイ）", th:"ยำยำ สูตรเด็ด ซี่โครงหมูบาร์บีคิว แบบแห้ง (ไทย)", vi:"Yum Yum Sood-Ded Mì Khô Sườn Heo BBQ (Thái Lan)", es:"Yum Yum Sood-Ded Fideos Secos Costilla de Cerdo BBQ (Tailandia)"},
+    "ottogi-jinhan-jang-kaljebi-2p":{zh:"不倒翁 浓郁大酱刀削面疙瘩 (2人份)", ja:"オットギ 濃厚ジャンカルジェビ (2人前)", th:"ออตโตกิ จังคัลเจบีเข้มข้น (2 ที่)", vi:"Ottogi Jang Kaljebi đậm đà (2 phần)", es:"Ottogi Jang Kaljebi intenso (2 raciones)"},
+    "mishi-mapssa-cup":{zh:"The美食 匠人拉面 香辣爽口杯面", ja:"Theミシク 匠人ラーメン ピリ辛爽やかカップ", th:"The Mishi จังอินราเมน รสเผ็ดซ่า คัพ", vi:"The Mishi Jangin Ramyun vị cay sảng khoái (cốc)", es:"The Mishi Jangin Ramyun picante y refrescante (vaso)"},
+    "ottogi-cupnoodle-jjasullang":{zh:"不倒翁 杯面 炸酱面", ja:"オットギ カップヌードル チャシュルレン", th:"ออตโตกิ คัพนู้ดเดิล จาจัง จัสซุลแลง", vi:"Ottogi Cup Noodle Jjasullang", es:"Ottogi Cup Noodle Jjasullang"},
+    "famima-yasai-tantanmen":{zh:"FamilyMart 满满蔬菜汤面", ja:"ファミマル 野菜たっぷりタンメン", th:"ฟามิมารุ บะหมี่ต้มผักเยอะ", vi:"Famimaru Mì nước rau củ đầy đặn", es:"Famimaru Fideos con verduras abundantes"},
+    "seven-premium-rayu-niku-soba":{zh:"7-Premium 辣油肉荞麦面", ja:"7プレミアム ラー油肉そば", th:"7 พรีเมียม โซบะเนื้อราดน้ำมันพริก", vi:"7-Premium Soba thịt sốt dầu ớt", es:"7-Premium Soba de carne con aceite de chili"},
+    "ikemori-kuro-kakumei-soba":{zh:"池森荞麦 黑革命荞麦面", ja:"池森そば 黒革命そば", th:"อิเคโมริ โซบะ คุโระ คาคุเมย์ โซบะ", vi:"Ikemori Soba Kuro Kakumei Soba", es:"Ikemori Soba Kuro Kakumei Soba"},
+    "famima-junren-kaori-shoyu-ramen":{zh:"FamilyMart 纯连监修 香浓酱油拉面", ja:"ファミマル 純連監修 香味正油ラーメン", th:"ฟามิมารุ ราเมงโชยุหอม เข้มข้น (จุนเร็น)", vi:"Famimaru Ramen shoyu thơm (Junren)", es:"Famimaru Ramen shoyu aromático (Junren)"},
+    "lawson-kitsune-udon-150":{zh:"Lawson 油豆腐乌冬 (面量1.5倍)", ja:"ローソンオリジナル きつねうどん 50%増量", th:"ลอว์สัน อุด้งคิตสึเนะ (เพิ่มเส้น 50%)", vi:"Lawson Udon kitsune (tăng 50% mì)", es:"Lawson Udon kitsune (50% más fideos)"},
+    "kingcar-kavalan-whisky-beef-noodle-tw":{zh:"金车汉宝 噶玛兰威士忌红烧牛肉面", ja:"キングカー 漢寶 カバラン ウイスキー紅焼牛肉麺", th:"คิงคาร์ ฮั่นเป่า บะหมี่เนื้อตุ๋นรสวิสกี้คาวาลัน", vi:"King Car HanBao Mì bò kho vị whisky Kavalan", es:"King Car HanBao Fideos de ternera estofada con whisky Kavalan"},
+    "vedan-shuangxiangpao-scallion-beef-noodle-tw":{zh:"味丹 双响泡 浓厚葱酱牛肉汤面", ja:"ヴェダン 双響泡 濃厚葱醤牛肉湯麺", th:"เวดาน ซวงเซี่ยงเพา บะหมี่น้ำเนื้อซอสหอมใหญ่เข้มข้น", vi:"Vedan Shuangxiangpao Mì nước bò sốt hành đậm đà", es:"Vedan Shuangxiangpao Sopa de fideos con ternera y salsa de cebolleta"},
+    "popmie-goreng-cabe-ijo-cup-id":{zh:"Pop Mie 青辣椒炒面杯", ja:"ポップミー 青唐辛子焼きそばカップ", th:"ป๊อปมี ก๋วยเตี๋ยวผัดพริกเขียวถ้วย", vi:"Pop Mie Mì xào ớt xanh (cốc)", es:"Pop Mie Fideos salteados con chile verde (vaso)"},
+    "cj-ohya-mi-goreng-ayam-pedas-id":{zh:"CJ Ohya! 火辣鸡肉炒面", ja:"CJ オヤ! ミーゴレン アヤム プダス", th:"CJ โอย่า! มีโกระเรง อายัม เปดัส", vi:"CJ Ohya! Mì xào gà cay", es:"CJ Ohya! Fideos salteados de pollo picante"},
+    "weilih-supiaoxiang-coriander-radish-noodle-tw":{zh:"维力 素飘香 香菜萝卜风味面", ja:"ウェイリ 素飄香 香菜大根風味麺", th:"เวยลี่ ซูเพียวเซียง บะหมี่รสผักชีหัวไชเท้า", vi:"Wei Lih Supiaoxiang Mì vị rau mùi củ cải", es:"Wei Lih Supiaoxiang Fideos sabor cilantro y rábano"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1455,6 +1469,9 @@ window.RAMEN_I18N = {
     "스가키야": {zh:"寿贺喜屋", ja:"寿がきや", th:"สุกากิยะ", vi:"Sugakiya", es:"Sugakiya"},
     "Jif": {zh:"Jif", ja:"Jif", th:"Jif", vi:"Jif", es:"Jif"},
     "윰윰": {zh:"养养", ja:"ヤムヤム", th:"ยำยำ", vi:"Yum Yum", es:"Yum Yum"},
+    "킹카 한바오": {zh:"金车汉宝", ja:"キングカー 漢寶", th:"คิงคาร์ ฮั่นเป่า", vi:"King Car HanBao", es:"King Car HanBao"},
+    "웨이단": {zh:"味丹", ja:"ヴェダン", th:"เวดาน", vi:"Vedan", es:"Vedan"},
+    "로손": {zh:"Lawson", ja:"ローソン", th:"ลอว์สัน", vi:"Lawson", es:"Lawson"},
   },
   countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},
