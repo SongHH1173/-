@@ -138,7 +138,7 @@ with sync_playwright() as p:
                         ("cj-ohya-mi-goreng-ayam-pedas-id", "Rp 5,700"),
                         ("weilih-supiaoxiang-coriander-radish-noodle-tw", "80g")]:
         t = open_detail(page, rid)
-        check("%s 상세 %s" % (rid, needle), needle in t.replace(" ", ""), t[:100].replace("\n", " "))
+        check("%s 상세 %s" % (rid, needle), needle.replace(" ", "") in t.replace(" ", ""), t[:100].replace("\n", " "))
         close_detail(page)
     # 100g당 지표 평균 갱신
     t = open_detail(page, "nissin-mao-daimaou-miso")
@@ -261,6 +261,8 @@ with sync_playwright() as p:
         check("%s 국가 평균 줄 라벨·상세 한글 누출 0" % code, ctry_lbl in ctxt and len(dleak) == 0, (ctxt[:70], dleak))
         close_detail(page)
     # v55 신규 기능: ‘오늘 뭐 먹지?’ 뽑기 결과 카드 100g당 지표 배지 (라이브, 도감 평균 397kcal·1,556mg)
+    set_lang(page, "ko")
+    page.wait_for_timeout(300)
     page.click('[data-tab="dex"]')
     page.wait_for_timeout(320)
     if page.locator("#filterReset").is_visible():
