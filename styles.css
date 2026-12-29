@@ -383,6 +383,16 @@ svg{display:block}
 .t5-sum .cnt{font-weight:900;color:var(--ink2)}
 .t5-sum .live{display:inline-flex;align-items:center;gap:4px;color:var(--green);font-weight:800}
 .t5-sum .live i{width:6px;height:6px;border-radius:50%;background:var(--green);display:block}
+/* v56: ‘나만의 TOP 5’ 100g당 평균 지표 요약 줄 */
+.t5-p100{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:8px 16px 0;padding:7px 10px;border-radius:10px;background:#F3F7FC;border:1px solid #D9E4F2;font-size:11px;font-weight:800;color:var(--ink2);line-height:1.35;min-width:0;max-width:100%}
+.t5-p100[hidden]{display:none}
+.t5-p100-lbl{color:#1D4E89;font-weight:900}
+.t5-p100-i{display:inline-flex;align-items:center;gap:2px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.t5-p100-i b{font-size:13px;font-weight:900;color:var(--ink,#1B1B1F);letter-spacing:-.02em}
+.t5-p100-i .dp100-d{margin-left:2px}
+.t5-p100-base{font-size:9.5px;font-weight:700;color:#8A8F98}
+.t5-p100-sep{color:#B7C6D9}
+@media (max-width:400px){.t5-p100{margin:8px 12px 0;padding:6px 8px;gap:3px 5px;font-size:10.5px}.t5-p100-i b{font-size:12px}}
 .t5-card{margin:9px 16px 0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
 .t5-row{display:flex;align-items:center;gap:9px;padding:9px 11px;border-bottom:1px solid #F3F4F6}
 .t5-row:last-child{border-bottom:0}

@@ -673,6 +673,8 @@ window.RAMEN_I18N = {
     listSumAvg: {zh:"每100克平均", ja:"100gあたり平均", th:"เฉลี่ยต่อ 100 กรัม", vi:"Trung bình mỗi 100 g", es:"Media por 100 g"},
     listSumBase: {zh:"基于{n}种100克数据", ja:"100gデータ{n}種基準", th:"จากข้อมูลต่อ 100 กรัม {n} รายการ", vi:"trên {n} món có dữ liệu 100 g", es:"sobre {n} productos con datos por 100 g"},
     pkP100Badge: {zh:"每100克", ja:"100gあたり", th:"ต่อ 100 กรัม", vi:"Mỗi 100 g", es:"Por 100 g"},
+    t5P100Avg: {zh:"TOP 5 每100克平均", ja:"TOP 5 100gあたり平均", th:"เฉลี่ยต่อ 100 กรัมของ TOP 5", vi:"Trung bình trên 100 g của TOP 5", es:"Promedio por 100 g de tu TOP 5"},
+    t5P100Base: {zh:"按 TOP 5 中有每100克数据的 {n} 款计", ja:"TOP 5のうち100gデータのある{n}品で算出", th:"คิดจาก {n} รายการใน TOP 5 ที่มีข้อมูลต่อ 100 กรัม", vi:"tính trên {n} món trong TOP 5 có dữ liệu mỗi 100 g", es:"sobre {n} de tu TOP 5 con datos por 100 g"},
     // __MORE_UI__
   },
     names: {
@@ -1403,7 +1405,19 @@ window.RAMEN_I18N = {
     "vedan-shuangxiangpao-scallion-beef-noodle-tw":{zh:"味丹 双响泡 浓厚葱酱牛肉汤面", ja:"ヴェダン 双響泡 濃厚葱醤牛肉湯麺", th:"เวดาน ซวงเซี่ยงเพา บะหมี่น้ำเนื้อซอสหอมใหญ่เข้มข้น", vi:"Vedan Shuangxiangpao Mì nước bò sốt hành đậm đà", es:"Vedan Shuangxiangpao Sopa de fideos con ternera y salsa de cebolleta"},
     "popmie-goreng-cabe-ijo-cup-id":{zh:"Pop Mie 青辣椒炒面杯", ja:"ポップミー 青唐辛子焼きそばカップ", th:"ป๊อปมี ก๋วยเตี๋ยวผัดพริกเขียวถ้วย", vi:"Pop Mie Mì xào ớt xanh (cốc)", es:"Pop Mie Fideos salteados con chile verde (vaso)"},
     "cj-ohya-mi-goreng-ayam-pedas-id":{zh:"CJ Ohya! 火辣鸡肉炒面", ja:"CJ オヤ! ミーゴレン アヤム プダス", th:"CJ โอย่า! มีโกระเรง อายัม เปดัส", vi:"CJ Ohya! Mì xào gà cay", es:"CJ Ohya! Fideos salteados de pollo picante"},
-    "weilih-supiaoxiang-coriander-radish-noodle-tw":{zh:"维力 素飘香 香菜萝卜风味面", ja:"ウェイリ 素飄香 香菜大根風味麺", th:"เวยลี่ ซูเพียวเซียง บะหมี่รสผักชีหัวไชเท้า", vi:"Wei Lih Supiaoxiang Mì vị rau mùi củ cải", es:"Wei Lih Supiaoxiang Fideos sabor cilantro y rábano"}
+    "weilih-supiaoxiang-coriander-radish-noodle-tw":{zh:"维力 素飘香 香菜萝卜风味面", ja:"ウェイリ 素飄香 香菜大根風味麺", th:"เวยลี่ ซูเพียวเซียง บะหมี่รสผักชีหัวไชเท้า", vi:"Wei Lih Supiaoxiang Mì vị rau mùi củ cải", es:"Wei Lih Supiaoxiang Fideos sabor cilantro y rábano"},
+    "cu-cheatkey-myeolchi-kalguksu":{zh:"CU Cheat Key 浓醇鳀鱼刀削面", ja:"CU チートキー 濃厚いりこカルグクス", th:"CU Cheat Key คัลกุกซูปลาไส้ตันเข้มข้น", vi:"CU Cheat Key Kalguksu cá cơm đậm", es:"CU Cheat Key Kalguksu de anchoa intenso"},
+    "seven-select-squid-alive-bokkeum-myeon":{zh:"7-Select 鱿鱼Alive 辣味拌面", ja:"セブンセレクト イカアライブ辛口拌麺", th:"7-Select บะหมี่ผัดเผ็ด Squid Alive", vi:"7-Select Mì trộn cay Squid Alive", es:"7-Select Fideos fritos picantes Squid Alive"},
+    "gs25-teumsae-bigim-myeon":{zh:"GS25 Teumsae 拌海苔面（巨无霸）", ja:"GS25 トゥムセビギム麺（ジャンボ）", th:"GS25 ทึมแซบีกیمมยอน (จัมโบ้)", vi:"GS25 Mì trộn Teumsae Bigim (cỡ lớn)", es:"GS25 Fideos bibim Teumsae Bigim (gigante)"},
+    "seven-premium-tomita-buta-mazesoba":{zh:"7-Premium 中华荞麦 富田监修 猪肉拌面", ja:"7プレミアム 中華蕎麦とみ田監修 豚まぜそば", th:"7-Premium บะหมี่แห้งคลุกเนื้อหมู รับรองโดย Tomita", vi:"7-Premium Mì trộn khô thịt heo Tomita giám sát", es:"7-Premium Maze-soba de cerdo supervisado por Tomita"},
+    "seven-premium-sumire-allstars-miso":{zh:"7-Premium すみれAll Stars 村中一杯 味噌拉面", ja:"7プレミアム すみれオールスターズ ムラナカの一杯 味噌ラーメン", th:"7-Premium ซูมิเรออลสตาร์ บะหมี่น้ำมิโซะ", vi:"7-Premium Sumire All Stars Mì miso Muranaka", es:"7-Premium Sumire All Stars Ramen de miso Muranaka"},
+    "seven-premium-ninniku-shoyu-mazesoba":{zh:"7-Premium 大蒜酱油拌面", ja:"7プレミアム にんにく醤油まぜそば", th:"7-Premium บะหมี่แห้งคลุกโชยูกระเทียม", vi:"7-Premium Mì trộn khô tỏi shoyu", es:"7-Premium Maze-soba de ajo y shoyu"},
+    "maruchan-tanakashoten-karaoni-tonkotsu":{zh:"Maruchan 田中商店 辛鬼 浓厚豚骨", ja:"マルちゃん 田中商店 辛オニ濃厚豚骨", th:"Maruchan ทานากะโชเท็น คาราโอนิ โทนโกสึเข้มข้น", vi:"Maruchan Tanakashoten Kara-oni Tonkotsu đậm", es:"Maruchan Tanakashoten Kara-oni Tonkotsu intenso"},
+    "weilih-cup-noodle-hot-sour-shrimp-tw":{zh:"维力 杯面 酸辣虾风味（台湾）", ja:"維力 杯麺 酸辣蝦風味（台湾）", th:"Wei Lih บะหมี่ถ้วย รสกุ้งเปรี้ยวเผ็ด (ไต้หวัน)", vi:"Wei Lih Mì cốc vị tôm chua cay (Đài Loan)", es:"Wei Lih Cup Noodle sabor camarón agridulce y picante (Taiwán)"},
+    "nongshim-bowl-noodle-chipotle-shrimp-us":{zh:"农心 Bowl Noodle 香辣烟熏辣椒虾味（美国）", ja:"農心 ボウルヌードル スパイシーチポトレシュリンプ（米国）", th:"Nongshim Bowl Noodle รสชิโปเตลกุ้งเผ็ด (สหรัฐฯ)", vi:"Nongshim Bowl Noodle Tôm chipotle cay (Mỹ)", es:"Nongshim Bowl Noodle Camarón chipotle picante (EE. UU.)"},
+    "nongshim-bowl-noodle-spicy-cheese-us":{zh:"农心 Bowl Noodle 香辣芝士（美国）", ja:"農心 ボウルヌードル スパイシーチーズ（米国）", th:"Nongshim Bowl Noodle รสชีสเผ็ด (สหรัฐฯ)", vi:"Nongshim Bowl Noodle Phô mai cay (Mỹ)", es:"Nongshim Bowl Noodle Queso picante (EE. UU.)"},
+    "weilih-cup-noodle-stewed-beef-tw":{zh:"维力 杯面 清炖牛肉风味（台湾）", ja:"維力 杯麺 清燉牛肉風味（台湾）", th:"Wei Lih บะหมี่ถ้วย รสเนื้อตุ๋นน้ำใส (ไต้หวัน)", vi:"Wei Lih Mì cốc vị bò hầm thanh đạm (Đài Loan)", es:"Wei Lih Cup Noodle sabor ternera estofada (Taiwán)"},
+    "vedan-suiyuan-mala-milk-hotpot-noodle-tw":{zh:"味丹 随缘 碗面 麻奶锅汤面（台湾）", ja:"味丹 隨緣 碗麺 麻奶鍋湯麺（台湾）", th:"Vedan Sui Yuan บะหมี่ถ้วย รสหม่าล่านมหม้อไฟ (ไต้หวัน)", vi:"Vedan Sui Yuan Mì cốc vị lẩu mala sữa (Đài Loan)", es:"Vedan Sui Yuan Vaso de fideos sabor olla mala con leche (Taiwán)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
