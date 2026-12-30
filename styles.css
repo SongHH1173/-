@@ -1512,6 +1512,12 @@ svg{display:block}
 
 /* v48: 100g당 지표 정렬 시 카드 수치 칩 */
 .p100-flag{display:inline-flex;align-items:center;font-size:9.5px;font-weight:800;color:#1D4E89;background:#E8F0FA;border-radius:5px;padding:1.5px 5px;letter-spacing:.1px;white-space:nowrap}
+/* v59: 100g당 정렬 카드 칩 — 100g당 라벨 + 수치 + 평균 대비 편차 */
+.p100-chip{display:inline-flex;align-items:center;gap:2px;padding:1.5px 5px;max-width:100%;font-variant-numeric:tabular-nums}
+.p100-chip-t{font-size:8px;font-weight:900;color:#1D4E89;white-space:nowrap}
+.p100-chip b{font-size:11px;font-weight:900;color:var(--ink,#1B1B1F);letter-spacing:-.02em}
+.p100-chip .dp100-d{margin-left:1px;font-size:7.5px}
+@media (max-width:360px){.p100-chip{gap:1px;padding:1.5px 4px;font-size:9px}.p100-chip-t{font-size:7.5px}.p100-chip b{font-size:10.5px}}
 
 /* v49: 2종 비교 · 100g당 지표 행 */
 .cmp-table tr.cmp-p100-row th{color:#1D4E89}
