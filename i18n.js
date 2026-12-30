@@ -1432,7 +1432,21 @@ window.RAMEN_I18N = {
     "masterspicy-green-pepper-clam-soup-noodle-tw":{zh:"大师兄销魂面铺 青花椒蛤蜊风味汤面", ja:"大師兄銷魂麺舖 青花椒蛤蠣風味湯麺", th:"มาสเตอร์สไปซี่ บะหมี่น้ำซุปหอยลายพริกชาเสฉวนเขียว", vi:"Master Spicy Mì nước nghêu tiêu Tứ Xuyên xanh", es:"Master Spicy Fideos de sopa de almejas y pimienta verde"},
     "jif-hot-honey-peanut-butter-noodles-us":{zh:"Jif 热蜂蜜花生酱炒面（美国）", ja:"Jif ホットハニー ピーナッツバター 焼きそば風ヌードル（米国）", th:"Jif ฮอตนี้น้ำผึ้งถั่วลิสง บะหมี่ผัด (สหรัฐฯ)", vi:"Jif Mì xào bơ đậu phộng mật ong cay (Mỹ)", es:"Jif Fideos salteados de cacahuete y miel picante (EE. UU.)"},
     "kraft-cheesy-ramen-spicy-us":{zh:"卡夫 芝士通心粉拉面 香辣味（美国）", ja:"クラフト チーズラーメン スパイシー（米国）", th:"คราฟต์ มักแอนด์ชีส ชีสซีราเมน รสเผ็ด (สหรัฐฯ)", vi:"Kraft Mac & Cheese Mì phô mai cay (Mỹ)", es:"Kraft Mac & Cheese Ramen con queso picante (EE. UU.)"},
-    "mama-ok-rose-high-fiber-th":{zh:"Mama OK 玫瑰酱 高纤维（泰国）", ja:"ママ OK ROSE' 高食物繊維（タイ）", th:"MAMA OK ROSE' ไฟเบอร์สูง (ไทย)", vi:"MAMA OK ROSE' Giàu chất xơ (Thái Lan)", es:"MAMA OK ROSE' Alto en fibra (Tailandia)"}
+    "mama-ok-rose-high-fiber-th":{zh:"Mama OK 玫瑰酱 高纤维（泰国）", ja:"ママ OK ROSE' 高食物繊維（タイ）", th:"MAMA OK ROSE' ไฟเบอร์สูง (ไทย)", vi:"MAMA OK ROSE' Giàu chất xơ (Thái Lan)", es:"MAMA OK ROSE' Alto en fibra (Tailandia)"},
+    "ottogi-oramyeon":{zh:"不倒翁 O拉面", ja:"オットギ オラミョン", th:"อตโตกิ โอราเมียน", vi:"Ottogi O'Ramyeon", es:"Ottogi O'Ramyeon"},
+    "ottogi-jjajangmyeon":{zh:"不倒翁 炸酱面", ja:"オットギ ジャジャンミョン", th:"อตโตกิ จาจังมยอน", vi:"Ottogi Mì tương đen Jjajang", es:"Ottogi Fideos Jjajang"},
+    "ottogi-odongtongmyeon-cup":{zh:"不倒翁 乌冬乌冬面 杯装", ja:"オットギ オドントンミョン カップ", th:"อตโตกิ โอดงตงมยอน ถ้วย", vi:"Ottogi Mì ly Odongtongmyeon", es:"Ottogi Fideos Odongtongmyeon (vaso)"},
+    "ottogi-snackmyeon-cup":{zh:"不倒翁 零食面 小杯", ja:"オットギ スネッミョン カップ", th:"อตโตกิ สแน็กมยอน คัพ", vi:"Ottogi Mì ly Snackmyeon", es:"Ottogi Fideos Snackmyeon (vaso)"},
+    "seven-premium-iidashoten-wantan-shoyu":{zh:"7 Premium 饭田商店 馄饨酱油拉面", ja:"7プレミアム 飯田商店 わんたん入りしょうゆらぁ麺", th:"7 พรีเมียม อีดะโชเท็น บะหมี่โชยุเกี๊ยว", vi:"7 Premium Iidashoten Mì Shoyu kèm hoành thánh", es:"7 Premium Iidashoten Ramen Shoyu con wantán"},
+    "seven-premium-moukotanmen-nakamoto-karashibi-miso":{zh:"7 Premium 蒙古汤面中本 辛旨味噌", ja:"7プレミアム 蒙古タンメン中本 辛旨味噌", th:"7 พรีเมียม มองโกลทันเมน นากาโมโตะ คาราชิบิมิโซะ", vi:"7 Premium Mông Cổ Tanmen Nakamoto Miso cay", es:"7 Premium Mouko Tanmen Nakamoto Miso Picante"},
+    "seven-premium-santoka-asahikawa-tonkotsu-shio":{zh:"7 Premium 山头火 旭川豚骨盐味", ja:"7プレミアム 山頭火 旭川とんこつ塩", th:"7 พรีเมียม ซันโตกะ อาซาฮิกาวะ โทนโกสึชิโอะ", vi:"7 Premium Santoka Tonkotsu muối Asahikawa", es:"7 Premium Santoka Asahikawa Tonkotsu Sal"},
+    "seven-premium-ippudo-akamaru-shinmi":{zh:"7 Premium 一风堂 赤丸新味 博多豚骨", ja:"7プレミアム 一風堂 赤丸新味 博多とんこつ", th:"7 พรีเมียม อิปปูโด อาคามารุชินมิ ฮากาตะโทนโกสึ", vi:"7 Premium Ippudo Akamaru Shinmi Tonkotsu Hakata", es:"7 Premium Ippudo Akamaru Shinmi Tonkotsu Hakata"},
+    "seven-premium-sumire-sapporo-nokomiso":{zh:"7 Premium 纯 札幌浓厚味噌", ja:"7プレミアム すみれ 札幌濃厚みそ", th:"7 พรีเมียม สุมิเระ ซัปโปโร มิโซะเข้มข้น", vi:"7 Premium Sumire Miso đậm đà Sapporo", es:"7 Premium Sumire Sapporo Miso Intenso"},
+    "arih-modern-noodle-doenjang-butter-us":{zh:"ARIH 现代面 大酱黄油（美国）", ja:"ARIH モダンヌードル テンジャンバター（米国）", th:"ARIH โมเดิร์นนู้ดเดิล เดนจังบัตเตอร์ (สหรัฐฯ)", vi:"ARIH Modern Noodle Sốt tương đậu nành bơ (Mỹ)", es:"ARIH Modern Noodle Doenjang con mantequilla (EE. UU.)"},
+    "sun-noodle-jiro-style-garlic-shoyu-us":{zh:"Sun Noodle 二郎系蒜香酱油拉面（美国）", ja:"Sun Noodle 二郎系にんにく醤油（米国）", th:"Sun Noodle บะหมี่โชยุกระเทียมสไตล์จิโร (สหรัฐฯ)", vi:"Sun Noodle Ramen Shoyu tỏi kiểu Jiro (Mỹ)", es:"Sun Noodle Ramen Shoyu al ajo estilo Jiro (EE. UU.)"},
+    "nissin-thai-signature-spicy-basil-dry-th":{zh:"日清 Thai Signature 香辣打抛干拌面（泰国）", ja:"日清 タイシグネチャー 辛口ガパオ焼きそば（タイ）", th:"นิสชิน ไทยซิกเนเจอร์ ผัดกะเพราแซ่บแห้ง (ไทย)", vi:"Nissin Thai Signature Mì trộn Pad Kaphrao cay (Thái Lan)", es:"Nissin Thai Signature Fideos secos Pad Kaphrao picante (Tailandia)"},
+    "kuaikuai-ttl-wuxiang-teppan-dry-noodle-tw":{zh:"乖乖×台酒 五香铁板风味干面（台湾）", ja:"乖乖×台湾菸酒 五香鉄板風味乾麺（台湾）", th:"กัวกัว×ไต้หวันทู ก๋วยเตี๋ยวแห้งรสห้าสมุนไพรกระทะร้อน (ไต้หวัน)", vi:"Kuai Kuai × TTL Mì khô ngũ vị sốt teppan (Đài Loan)", es:"Kuai Kuai × TTL Fideos secos cinco especias al teppan (Taiwán)"},
+    "mama-cup-tom-saep-th":{zh:"MAMA 杯面 冬阴功酸辣味（泰国）", ja:"ママ カップ トムセープ（タイ）", th:"มาม่า คัพ รสต้มแซ่บ (ไทย)", vi:"Mama Ly Tom Saep cay chua (Thái Lan)", es:"Mama Vaso Tom Saep picante y ácido (Tailandia)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1505,6 +1519,8 @@ window.RAMEN_I18N = {
     "웨이리×노협진": {zh:"维力×老协珍", ja:"ウィリ×老協珍", th:"เวย์ลี×เล่าสิ่วเจิน", vi:"Wei Lih × Lao Xie Zhen", es:"Wei Lih × Lao Xie Zhen"},
     "대사형 소혼면포": {zh:"大师兄销魂面铺", ja:"大師兄銷魂麺舖", th:"มาสเตอร์สไปซี่", vi:"Master Spicy", es:"Master Spicy"},
     "크래프트": {zh:"卡夫", ja:"クラフト", th:"คราฟต์", vi:"Kraft", es:"Kraft"},
+    "선 누들": {zh:"Sun Noodle", ja:"サンヌードル", th:"ซันนูดเดิล", vi:"Sun Noodle", es:"Sun Noodle"},
+    "콰이콰이×타이완주": {zh:"乖乖×台湾菸酒", ja:"乖乖×台湾菸酒", th:"กัวกัว×ไต้หวันทู", vi:"Kuai Kuai × TTL", es:"Kuai Kuai × TTL"},
   },
   countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},
