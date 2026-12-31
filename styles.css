@@ -1581,3 +1581,10 @@ svg{display:block}
 .oly-p100-i.win b{color:#12724B}
 .oly-p100-sep{color:#B7C6D9}
 @media (max-width:360px){.oly-p100{gap:1px 3px;padding:2px 4px;font-size:9px}.oly-p100-t{font-size:7.5px}.oly-p100-i b{font-size:10.5px}.oly-p100-i .dp100-d{font-size:7px}}
+
+/* v61: 올림픽 우승 카드·최근 우승 기록 100g당 지표 칩 */
+.oly-winp100{display:flex;justify-content:center;margin-top:8px;min-width:0;max-width:100%}
+.oly-winp100 .oly-p100{display:inline-flex;justify-content:center;margin-top:0;max-width:100%}
+.oly-row{flex-wrap:wrap;gap:4px 7px}
+.oly-row .oly-p100{flex:0 0 100%;margin-top:0;max-width:100%}
+@media (max-width:360px){.oly-row{gap:3px 6px}.oly-row .oly-p100{padding:2px 4px}}

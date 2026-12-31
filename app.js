@@ -16653,6 +16653,311 @@ const RAMEN = [
       {u:"대만라면", s:4, sp:3, t:{ko:"얇은 면이 국물을 잘 먹어요. 고기는 조금 적어요.",en:"Thin noodles hold the broth well, though beef is a bit scarce."}},
       {u:"가성비헌터", s:3, sp:3, t:{ko:"79위안은 비싼 편이에요. 양은 그만해요.",en:"NT$79 is pricey; the portion is average."}}]
   },
+  {
+    id:"nongshim-shin-cup-newyear-2027", name:{ko:"농심 신라면컵 2027 새해 에디션",en:"Nongshim Shin Ramyun Cup 2027 New Year Edition"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/nongshim-shin-cup-newyear-2027.jpg",
+    posterFrom:"농심 공식 이미지(십나 인스타)",
+    releasedAt:"2027-01-04",
+    tone:"#C8202C",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:3, arom:3},
+    price:{"bag":null, "cup":1375},
+    desc:{ko:"농심이 2027년 1월 4일 새해 첫 생산분으로 내는 신라면컵 새해 에디션. 일출·양 일러스트·불꽃놀이 등 새해 분위기를 담은 6종 스페셜 디자인 중 하나가 랜덤 발송된다. 농심몰 단독 판매로 6입 2박스(총 12개) 16,500원 한정 수량이며, 내용은 신라면컵 65g 그대로다. 65g 300kcal·나트륨 1,290mg(100g당 462kcal·1,985mg). 개당 1,375원. 입고 알림은 2026년 12월 31일 09:00, 판매 시작은 2027년 1월 4일 09:00, 순차 배송은 1월 5일부터다.",
+          en:"Nongshim's New Year edition of Shin Ramyun Cup, made from the first production run of 4 January 2027. One of six special New Year designs — sunrise, sheep, fireworks — is sent at random. Sold only on Nongshim Mall as two 6-packs (12 cups) for ₩16,500 while stock lasts, with the same 65 g Shin Ramyun Cup inside. 65 g, 300 kcal, 1,290 mg sodium (462 kcal and 1,985 mg per 100 g); about ₩1,375 per cup. Stock alert from 31 Dec 2026 09:00, sales from 4 Jan 2027 09:00, shipping from 5 Jan.",
+          zh:"农心以2027年1月4日新年首批生产推出的辛拉面杯新年限定版。日升、羊插图、烟花等6种新年特别设计随机发送。仅在农心商城单独销售，6入×2盒（共12个）16,500韩元，限量售完即止，内容物仍是辛拉面杯65克。65克、300千卡、钠1,290毫克（每100克462千卡、1,985毫克）。每个约1,375韩元。2026年12月31日09:00开放到货通知，2027年1月4日09:00开售，1月5日起依次配送。",
+          ja:"農心が2027年1月4日の新春初回生産で出す辛ラーメンカップ新春エディション。日の出・羊のイラスト・花火など新春の雰囲気を描いた全6種のスペシャルデザインから1種がランダムで送られる。農心モール限定で6個入り2箱（計12個）16,500ウォン、数量限定。中身は辛ラーメンカップ65gそのまま。65g、300kcal、ナトリウム1,290mg（100gあたり462kcal・1,985mg）。1個あたり1,375ウォン。入荷通知は2026年12月31日9時、販売は2027年1月4日9時開始、1月5日から順次発送。",
+          th:"ฉบับปีใหม่ของชินรามยอนคัพจากนงชิม ผลิตจากล็อตแรกของปี 2027 (จำหน่าย 4 มกราคม 2027) ลวดลายพิเศษปีใหม่ 6 แบบ (พระอาทิตย์ขึ้น แพะ ดอกไม้ไฟ) ส่งแบบสุ่ม ขายเฉพาะในห้างออนไลน์นงชิม เป็นแพ็ก 6 ถ้วย 2 กล่อง (12 ถ้วย) 16,500 วอน จำนวนจำกัด ข้างในเป็นชินรามยอนคัพ 65 ก. เหมือนเดิม 65 ก. 300 กิโลแคลอรี โซเดียม 1,290 มก. (ต่อ 100 ก. 462 กิโลแคลอรี · 1,985 มก.) ประมาณถ้วยละ 1,375 วอน เปิดแจ้งเตือน 31 ธันวาคม 2026 09:00 เริ่มขาย 4 มกราคม 2027 09:00 จัดส่งตั้งแต่ 5 มกราคม",
+          vi:"Phiên bản Tết của Shin Ramyun Cup do Nongshim sản xuất từ lô đầu tiên ngày 4/1/2027. Một trong 6 thiết kế đặc biệt (mặt trời mọc, dê, pháo hoa) được gửi ngẫu nhiên. Chỉ bán trên Nongshim Mall, 2 hộp 6 cốc (12 cốc) giá 16.500 won, số lượng giới hạn; bên trong vẫn là Shin Ramyun Cup 65 g. 65 g, 300 kcal, natri 1.290 mg (100 g: 462 kcal · 1.985 mg). Khoảng 1.375 won/cốc. Đăng ký thông báo từ 31/12/2026 09:00, mở bán 4/1/2027 09:00, giao hàng từ 5/1.",
+          es:"Edición de Año Nuevo de Shin Ramyun Cup de Nongshim, hecha con la primera producción del 4 de enero de 2027. Se envía al azar uno de seis diseños especiales (amanecer, oveja, fuegos artificiales). Solo en Nongshim Mall, dos cajas de 6 (12 vasos) por 16.500 wones en cantidad limitada; el contenido es el Shin Ramyun Cup de 65 g. 65 g, 300 kcal, 1.290 mg de sodio (462 kcal y 1.985 mg por 100 g); unos 1.375 wones por vaso. Aviso de stock desde el 31/12/2026 09:00, venta el 4/1/2027 09:00 y envíos desde el 5/1."},
+    points:{
+      ko:["농심 신라면컵 2027 새해 에디션 — 2027-01-04 새해 첫 생산분", "일출·양·불꽃놀이 6종 디자인 랜덤, 농심몰 단독 12개 16,500원", "65g 300kcal·나트륨 1,290mg (신라면컵과 동일)"],
+      en:["Nongshim Shin Ramyun Cup 2027 New Year Edition — first 2027 production (4 Jan 2027)", "Six New Year designs sent at random; Nongshim Mall only, 12 cups for ₩16,500", "65 g, 300 kcal, 1,290 mg sodium — same as the regular Shin Ramyun Cup"]},
+    reviews:[
+      {u:"새해첫컵", s:5, sp:4, t:{ko:"2027년 첫 신라면이라니 소장 가치가 있어요. 디자인이 예뻐요.",en:"First Shin Ramyun of 2027 — a keeper, and the designs are lovely."}},
+      {u:"신라면덕후", s:4, sp:4, t:{ko:"맛은 신라면컵 그대로예요. 6종 중 뭐가 올지 궁금해요.",en:"Tastes exactly like Shin Ramyun Cup; I wonder which of the six arrives."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"개당 1,375원이면 평소보다 조금 비싸요.",en:"₩1,375 a cup is a bit above the usual price."}}]
+  },
+  {
+    id:"gs25-bonjang-buldak-udon", name:{ko:"GS25 본고장 불닭우동",en:"GS25 Bonjang Buldak Udon"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/gs25-bonjang-buldak-udon.jpg",
+    posterFrom:"GS25 공식 인스타그램 제품컷(십나)",
+    tone:"#B3201E",
+    taste:{heat:4, salt:4, savor:4, nutty:2, sweet:3, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":2900},
+    desc:{ko:"GS25가 2026년 11월 말 신상으로 소개한 국물 우동. 한일식품이 제조했고, 매콤한 불닭맛 소스에 쫄깃한 우동 면발을 더한 239g 대용량 제품이다. 239g 400kcal·나트륨 2,000mg(100g당 167kcal·837mg). GS25 2,900원. 출시일은 미확인(2026년 11월 26일 GS25 인스타그램 소개, 12월 초 판매 시작). 어묵·카레·마요네즈·반숙란 등을 곁들이는 조합이 화제가 됐다.",
+          en:"A soup udon that GS25 introduced as a new item in late November 2026, made by Hanil Food. A large 239 g cup of chewy udon noodles in a spicy buldak (fire chicken) sauce broth. 239 g, 400 kcal, 2,000 mg sodium (167 kcal and 837 mg per 100 g). ₩2,900 at GS25. Release date not confirmed (shown on GS25's Instagram on 26 November 2026, on sale from early December). Pairing it with fish cake, curry, mayo or a soft-boiled egg became a talking point.",
+          zh:"GS25于2026年11月底作为新品推出的汤乌冬，由韩一食品制造。筋道乌冬面配香辣火鸡酱汤，239克大份量。239克、400千卡、钠2,000毫克（每100克167千卡、837毫克）。GS25售价2,900韩元。上市日期未确认（2026年11月26日GS25 Instagram介绍，12月初开售）。加鱼饼、咖喱、蛋黄酱、半熟蛋等搭配成为话题。",
+          ja:"GS25が2026年11月末に新商品として紹介したスープうどん。ハニル食品製造で、ピリ辛のプルダック風ソースにコシのあるうどん麺を合わせた239gの大容量。239g、400kcal、ナトリウム2,000mg（100gあたり167kcal・837mg）。GS25で2,900ウォン。発売日未確認（2026年11月26日にGS25のインスタで紹介、12月初旬販売開始）。練り物・カレー・マヨネーズ・半熟卵などを添える組み合わせが話題に。",
+          th:"อุด้งน้ำซุปที่ GS25 เปิดตัวเป็นสินค้าใหม่ปลายพฤศจิกายน 2026 ผลิตโดยฮันอิลฟู้ด อุด้งเส้นหนึบในน้ำซุปซอสบูลดักเผ็ด ถ้วยใหญ่ 239 ก. 239 ก. 400 กิโลแคลอรี โซเดียม 2,000 มก. (ต่อ 100 ก. 167 กิโลแคลอรี · 837 มก.) GS25 2,900 วอน วันที่วางขายยังไม่ยืนยัน (GS25 อินสตาแกรม 26 พฤศจิกายน 2026 เริ่มขายต้นธันวาคม) การใส่ลูกชิ้นปลา แกงกะหรี่ มายองเนส ไข่ต้มยางมะตูม กลายเป็นกระแส",
+          vi:"Mì udon nước mà GS25 giới thiệu cuối tháng 11/2026, do Hanil Food sản xuất. Sợi udon dai trong nước dùng sốt buldak cay, cốc lớn 239 g. 239 g, 400 kcal, natri 2.000 mg (100 g: 167 kcal · 837 mg). 2.900 won tại GS25. Ngày ra mắt chưa xác nhận (GS25 đăng Instagram ngày 26/11/2026, bán từ đầu tháng 12). Kết hợp với chả cá, cà ri, mayonnaise, trứng lòng đào trở thành chủ đề bàn tán.",
+          es:"Udon en caldo que GS25 presentó como novedad a fines de noviembre de 2026, fabricado por Hanil Food. Udon masticable en caldo de salsa buldak picante, en vaso grande de 239 g. 239 g, 400 kcal, 2.000 mg de sodio (167 kcal y 837 mg por 100 g). 2.900 wones en GS25. Fecha de lanzamiento sin confirmar (publicado en Instagram de GS25 el 26/11/2026, a la venta desde principios de diciembre). Combinarlo con pastel de pescado, curry, mayonesa o huevo pasado por agua se volvió tema de conversación."},
+    points:{
+      ko:["GS25 본고장 불닭우동 — 한일식품 제조, 239g 2,900원", "매콤한 불닭소스 국물 + 쫄깃한 우동면", "239g 400kcal·나트륨 2,000mg"],
+      en:["GS25 Bonjang Buldak Udon — made by Hanil Food, 239 g for ₩2,900", "Spicy buldak sauce broth with chewy udon noodles", "239 g, 400 kcal, 2,000 mg sodium"]},
+    reviews:[
+      {u:"불닭러버", s:5, sp:4, t:{ko:"국물이 진하고 매콤해요. 어묵 넣으니 딱이에요.",en:"Deep, spicy broth; fish cake makes it perfect."}},
+      {u:"GS25헌터", s:4, sp:4, t:{ko:"239g이라 양이 많아요. 2,900원이면 납득.",en:"A big 239 g portion; fair at ₩2,900."}},
+      {u:"매운맛연구소", s:4, sp:3, t:{ko:"매운 편이니 매운 걸 못 먹으면 조심하세요.",en:"Quite spicy — be careful if you cannot handle heat."}}]
+  },
+  {
+    id:"samyang-basil-cream-buldak-udon", name:{ko:"삼양 바질크림불닭우동",en:"Samyang Basil Cream Buldak Udon"}, brand:{ko:"삼양",en:"Samyang"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/samyang-basil-cream-buldak-udon.jpg",
+    posterFrom:"홈플러스 제품컷",
+    tone:"#3E7A3A",
+    taste:{heat:4, salt:3, savor:4, nutty:2, sweet:3, body:4, noodle:4, arom:5},
+    price:{"bag":null, "cup":3600},
+    desc:{ko:"삼양이 2023년 2월경 낸 컵우동. 불닭소스에 바질페스토·버터맛소스·모짜렐라치즈분말을 더해 꾸덕한 크림 우동으로 만들었다. 끓는 물 90ml를 넣고 전자레인지 1,000W 기준 2분 30초(700W 3분) 돌린 뒤 후첨분말을 뿌려 먹는다. 213.5g 385kcal·나트륨 1,150mg(100g당 180kcal·539mg). CU 등 편의점 3,600원. 출시일은 미확인(2023년 2월 출시 소식).",
+          en:"A cup udon from Samyang released around February 2023. Buldak sauce is enriched with basil pesto, butter-flavoured sauce and mozzarella cheese powder for a thick, creamy udon. Add 90 ml boiling water, microwave for 2 min 30 s at 1,000 W (3 min at 700 W) and sprinkle the finishing powder. 213.5 g, 385 kcal, 1,150 mg sodium (180 kcal and 539 mg per 100 g). ₩3,600 at CU and other convenience stores. Release date not confirmed (reported in February 2023).",
+          zh:"三养于2023年2月左右推出的杯乌冬。火鸡酱加入罗勒青酱、黄油风味酱和马苏里拉奶酪粉，做成浓稠奶油乌冬。加90毫升沸水，用微波炉1,000W加热2分30秒（700W 3分钟），再撒上后加粉。213.5克、385千卡、钠1,150毫克（每100克180千卡、539毫克）。CU等便利店3,600韩元。上市日期未确认（2023年2月有上市消息）。",
+          ja:"三養が2023年2月頃に出したカップうどん。プルダックソースにバジルペースト・バター風味ソース・モッツァレラチーズパウダーを加え、濃厚なクリームうどんに仕上げた。熱湯90mlを入れて電子レンジ1,000Wで2分30秒（700Wで3分）加熱し、後入れパウダーをかける。213.5g、385kcal、ナトリウム1,150mg（100gあたり180kcal・539mg）。CUなどコンビニで3,600ウォン。発売日未確認（2023年2月に発売の報あり）。",
+          th:"อุด้งถ้วยของซัมยางที่ออกช่วงกุมภาพันธ์ 2023 ซอสบูลดักผสมเพสโต้โหระพา ซอสกลิ่นเนย และผงมอสซาเรลล่าชีส ให้เป็นอุด้งครีมข้น ใส่น้ำร้อน 90 มล. แล้วอุ่นไมโครเวฟ 1,000W 2 นาที 30 วินาที (700W 3 นาที) แล้วโรยผงหลัง 213.5 ก. 385 กิโลแคลอรี โซเดียม 1,150 มก. (ต่อ 100 ก. 180 กิโลแคลอรี · 539 มก.) CU และร้านสะดวกซื้ออื่น 3,600 วอน วันที่วางขายยังไม่ยืนยัน (มีข่าวออก กุมภาพันธ์ 2023)",
+          vi:"Mì udon cốc của Samyang ra khoảng tháng 2/2023. Sốt buldak kết hợp pesto húng quế, sốt vị bơ và bột phô mai mozzarella tạo nên udon kem đặc sánh. Cho 90 ml nước sôi, quay lò vi sóng 1.000W 2 phút 30 giây (700W 3 phút) rồi rắc bột sau. 213,5 g, 385 kcal, natri 1.150 mg (100 g: 180 kcal · 539 mg). 3.600 won tại CU và các cửa hàng tiện lợi. Ngày ra mắt chưa xác nhận (có tin ra mắt tháng 2/2023).",
+          es:"Udon en vaso de Samyang lanzado hacia febrero de 2023. La salsa buldak se enriquece con pesto de albahaca, salsa con sabor a mantequilla y queso mozzarella en polvo para un udon cremoso y espeso. Añadir 90 ml de agua hirviendo, calentar 2 min 30 s en microondas a 1.000 W (3 min a 700 W) y espolvorear el polvo final. 213,5 g, 385 kcal, 1.150 mg de sodio (180 kcal y 539 mg por 100 g). 3.600 wones en CU y otras tiendas de conveniencia. Fecha de lanzamiento sin confirmar (se informó en febrero de 2023)."},
+    points:{
+      ko:["삼양 바질크림불닭우동 — 불닭소스 + 바질페스토·크림", "전자레인지 2분 30초(1,000W) 조리, 후첨 바질페스토 분말", "213.5g 385kcal·나트륨 1,150mg, 편의점 3,600원"],
+      en:["Samyang Basil Cream Buldak Udon — buldak sauce with basil pesto and cream", "Microwave 2 min 30 s (1,000 W); finishing basil pesto powder", "213.5 g, 385 kcal, 1,150 mg sodium; ₩3,600"]},
+    reviews:[
+      {u:"바질덕후", s:4, sp:4, t:{ko:"바질 향이 진하고 크림이 꾸덕해요.",en:"Bold basil aroma and a thick creamy sauce."}},
+      {u:"불닭연구소", s:4, sp:3, t:{ko:"불닭 맛이 바질에 조금 가려져요. 면은 맛있어요.",en:"The basil partly hides the buldak; the noodles are good."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"3,600원은 조금 비싼 편이에요.",en:"₩3,600 is on the pricey side."}}]
+  },
+  {
+    id:"gs25-bonjang-instant-spicy-udon", name:{ko:"GS25 본고장 즉석매운우동 한그릇",en:"GS25 Bonjang Instant Spicy Udon Bowl"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/gs25-bonjang-instant-spicy-udon.jpg",
+    posterFrom:"한일식품 제품컷(용기 상단)",
+    tone:"#C62828",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:2, body:3, noodle:4, arom:4},
+    price:{"bag":null, "cup":2900},
+    desc:{ko:"GS25가 '본고장' 브랜드로 파는 즉석 매운우동 한그릇. 한일식품이 제조하며, 매운 국물에 굵은 우동면이 든 164.5g 용기 제품이다. 164.5g 250kcal·나트륨 1,731mg(100g당 152kcal·1,052mg). GS25 2,900원. 출시일은 미확인(2026년 5월·7월 2+1 행사 이력 확인).",
+          en:"An instant spicy udon bowl sold by GS25 under its Bonjang brand and made by Hanil Food: thick udon noodles in a spicy broth, 164.5 g. 164.5 g, 250 kcal, 1,731 mg sodium (152 kcal and 1,052 mg per 100 g). ₩2,900 at GS25. Release date not confirmed (2+1 promotions seen in May and July 2026).",
+          zh:"GS25以“本故乡”品牌销售的即食香辣乌冬一碗，韩一食品制造。香辣汤头配粗乌冬面，164.5克容器装。164.5克、250千卡、钠1,731毫克（每100克152千卡、1,052毫克）。GS25售价2,900韩元。上市日期未确认（2026年5月、7月有2+1活动记录）。",
+          ja:"GS25が「ポンゴジャン」ブランドで売る即席辛口うどん一杯。ハニル食品製造で、辛いスープに太いうどん麺が入った164.5gの容器品。164.5g、250kcal、ナトリウム1,731mg（100gあたり152kcal・1,052mg）。GS25で2,900ウォン。発売日未確認（2026年5月・7月に2+1セールの履歴あり）。",
+          th:"อุด้งเผ็ดสำเร็จรูปแบบถ้วยที่ GS25 ขายในแบรนด์ บนจัง ผลิตโดยฮันอิลฟู้ด เส้นอุด้งหนาในน้ำซุปเผ็ด น้ำหนัก 164.5 ก. 164.5 ก. 250 กิโลแคลอรี โซเดียม 1,731 มก. (ต่อ 100 ก. 152 กิโลแคลอรี · 1,052 มก.) GS25 2,900 วอน วันที่วางขายยังไม่ยืนยัน (มีประวัติโปรโมชัน 2+1 ในเดือนพฤษภาคมและกรกฎาคม 2026)",
+          vi:"Udon cay ăn liền dạng tô bán tại GS25 dưới thương hiệu Bonjang, Hanil Food sản xuất: sợi udon to trong nước dùng cay, 164,5 g. 164,5 g, 250 kcal, natri 1.731 mg (100 g: 152 kcal · 1.052 mg). 2.900 won tại GS25. Ngày ra mắt chưa xác nhận (có khuyến mãi 2+1 vào tháng 5 và 7/2026).",
+          es:"Tazón de udon picante instantáneo que GS25 vende con su marca Bonjang, fabricado por Hanil Food: fideos udon gruesos en caldo picante, 164,5 g. 164,5 g, 250 kcal, 1.731 mg de sodio (152 kcal y 1.052 mg por 100 g). 2.900 wones en GS25. Fecha de lanzamiento sin confirmar (promociones 2+1 en mayo y julio de 2026)."},
+    points:{
+      ko:["GS25 본고장 즉석매운우동 한그릇 — 한일식품 제조, 164.5g 2,900원", "매운 국물 + 굵은 우동면, 용기형 즉석 우동", "164.5g 250kcal·나트륨 1,731mg"],
+      en:["GS25 Bonjang Instant Spicy Udon Bowl — made by Hanil Food, 164.5 g for ₩2,900", "Spicy broth with thick udon noodles in a tray cup", "164.5 g, 250 kcal, 1,731 mg sodium"]},
+    reviews:[
+      {u:"매운우동파", s:4, sp:4, t:{ko:"국물이 얼큰하고 면이 굵어요. 밥 말아 먹기 좋아요.",en:"Spicy broth and thick noodles — great with rice."}},
+      {u:"편의점탐험", s:4, sp:3, t:{ko:"250kcal라 가벼워요. 양은 적은 편이에요.",en:"Only 250 kcal; the portion is on the small side."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"2,900원이면 무난해요.",en:"Fair enough at ₩2,900."}}]
+  },
+  {
+    id:"acecook-omotenashi-kuroshichimi-chukasoba", name:{ko:"에이스콕 일본의 오모테나시 구로시치미 중화소바",en:"Acecook Nihon no Omotenashi Kuroshichimi Chukasoba"}, brand:{ko:"에이스콕",en:"Acecook"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/acecook-omotenashi-kuroshichimi-chukasoba.jpg",
+    posterFrom:"에이스콕 공식 제품컷",
+    releasedAt:"2026-11-02",
+    tone:"#2C1A12",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:5},
+    price:{"bag":null, "cup":255},
+    desc:{ko:"에이스콕이 2026년 11월 2일 낸 '일본의 오모테나시' 시리즈. 교토 기온의 노포 원료각(原了郭)이 만드는 구로시치미(黒七味)로 향을 낸 간장 베이스 중화소바다. 가쓰오·호타테·곤부의 감칠맛을 더한 국물에 별첨 구로시치미 조미유를 넣고, 콩소보로·가마보코·파를 올렸다. 57g(면 50g) 246kcal·나트륨 1,140mg(식염상당량 2.9g×393 환산; 100g당 432kcal·2,000mg). 255엔(세전), 끓는 물 290ml. JAN 4901071410919.",
+          en:"Acecook's Nihon no Omotenashi series, launched on 2 November 2026. A soy sauce-based chukasoba scented with kuro-shichimi (black seven-spice) from the old Kyoto Gion house Hararyokaku. The broth adds bonito, scallop and kelp umami, with a separate sachet of kuro-shichimi flavoured oil, soy meat crumbles, kamaboko and green onion. 57 g (50 g noodles), 246 kcal, 1,140 mg sodium (salt 2.9 g × 393; 432 kcal and 2,000 mg per 100 g). ¥255 (before tax), 290 ml boiling water. JAN 4901071410919.",
+          zh:"爱思贝于2026年11月2日推出的“日本之款待”系列。以京都祇园老店原了郭的黑七味调香的酱油系中华面。汤头加鲣鱼、扇贝、昆布鲜味，另附黑七味调味油，配大豆肉末、鱼糕和葱。57克（面50克）、246千卡、钠1,140毫克（食盐当量2.9克×393换算；每100克432千卡、2,000毫克）。255日元（税前），290毫升沸水。JAN 4901071410919。",
+          ja:"エースコックが2026年11月2日に出した「日本のおもてなし」シリーズ。京都祇園の老舗・原了郭の「黒七味」を香らせた醤油ベースの中華そば。鰹・帆立・昆布の旨みを加えたスープに、別添の黒七味入り調味油を加え、大豆そぼろ・かまぼこ・ねぎを入れた。57g（めん50g）、246kcal、ナトリウム1,140mg（食塩相当量2.9g×393換算；100gあたり432kcal・2,000mg）。255円（税別）、熱湯290ml。JAN 4901071410919。",
+          th:"ซีรีส์ นิฮงโนะโอโมเตนาชิ ของเอซคุก ออก 2 พฤศจิกายน 2026 บะหมี่น้ำซุปโชยุหอมเครื่องเทศเจ็ดรสสีดำ คุโรชิจิมิตามแบบร้านเก่าแก่ ฮาราเรียวคาคุ ย่านกิอง เกียวโต น้ำซุปเพิ่มอูมามิจากโบคัตสึ หอยเชลล์ และสาหร่ายคอมบุ มีน้ำมันปรุงกลิ่นคุโรชิจิมิต่างหาก ใส่เนื้อถั่วเหลืองปรุงรส ลูกชิ้นปลา และต้นหอม 57 ก. (เส้น 50 ก.) 246 กิโลแคลอรี โซเดียม 1,140 มก. (เกลือ 2.9 ก. × 393; ต่อ 100 ก. 432 กิโลแคลอรี · 2,000 มก.) 255 เยน (ก่อนภาษี) น้ำร้อน 290 มล. JAN 4901071410919",
+          vi:"Dòng Nihon no Omotenashi của Acecook ra ngày 2/11/2026. Mì Trung Hoa nước tương thơm củi-shichimi (bảy vị đen) của lò lâu đời Hararyokaku, Gion Kyoto. Nước dùng thêm vị umami cá ngừ bào, sò điệp, tảo bẹ; kèm gói dầu củi-shichimi, thịt đậu nành vụn, chả cá và hành. 57 g (sợi 50 g), 246 kcal, natri 1.140 mg (muối 2,9 g × 393; 100 g: 432 kcal · 2.000 mg). 255 yên (chưa thuế), 290 ml nước sôi. JAN 4901071410919.",
+          es:"Línea Nihon no Omotenashi de Acecook, lanzada el 2 de noviembre de 2026. Chukasoba de salsa de soja aromatizado con kuro-shichimi (siete especias negras) de la casa centenaria Hararyokaku del Gion de Kioto. El caldo suma umami de bonito, vieira y alga kelp, con un sobre de aceite aromatizado y trozos de soja, kamaboko y cebolleta. 57 g (50 g de fideo), 246 kcal, 1.140 mg de sodio (sal 2,9 g × 393; 432 kcal y 2.000 mg por 100 g). 255 yenes (sin impuestos), 290 ml de agua hirviendo. JAN 4901071410919."},
+    points:{
+      ko:["에이스콕 일본의 오모테나시 구로시치미 중화소바 — 교토 기온 원료각 흑칠미(2026-11-02)", "간장 베이스에 가쓰오·호타테·곤부 감칠맛, 별첨 흑칠미 조미유", "57g(면 50g) 246kcal·나트륨 1,140mg, 255엔"],
+      en:["Acecook Nihon no Omotenashi Kuroshichimi Chukasoba — Kyoto Gion Hararyokaku black shichimi (2 Nov 2026)", "Soy broth with bonito, scallop and kelp umami; separate black shichimi oil", "57 g (50 g noodles), 246 kcal, 1,140 mg sodium; ¥255"]},
+    reviews:[
+      {u:"시오라멘파", s:4, sp:4, t:{ko:"흑칠미 향이 은은하고 국물이 깔끔해요.",en:"A gentle black shichimi aroma and a clean broth."}},
+      {u:"일본컵면", s:4, sp:3, t:{ko:"57g이라 양은 적지만 향이 좋아요.",en:"Only 57 g, but the aroma is lovely."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"255엔이면 납득이에요.",en:"Fair at ¥255."}}]
+  },
+  {
+    id:"acecook-omotenashi-kuroshichimi-udon", name:{ko:"에이스콕 일본의 오모테나시 구로시치미 우동",en:"Acecook Nihon no Omotenashi Kuroshichimi Udon"}, brand:{ko:"에이스콕",en:"Acecook"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/acecook-omotenashi-kuroshichimi-udon.jpg",
+    posterFrom:"에이스콕 공식 제품컷",
+    releasedAt:"2026-11-02",
+    tone:"#E8D9B8",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:3, body:3, noodle:4, arom:5},
+    price:{"bag":null, "cup":255},
+    desc:{ko:"에이스콕 '일본의 오모테나시' 시리즈의 우동(2026년 11월 2일). 교토 기온 원료각(原了郭)의 구로시치미로 향을 냈고, 간장 베이스에 가쓰오·호타테·곤부 감칠맛을 더한 부드러운 국물에 별첨 구로시치미 조미유를 넣는다. 적당한 탄력과 목 넘김을 살린 우동면에 콩소보로·가마보코·파를 올렸다. 57g(면 50g) 254kcal·나트륨 1,454mg(식염상당량 3.7g×393 환산; 100g당 446kcal·2,551mg). 255엔(세전), 끓는 물 290ml. JAN 4901071410933.",
+          en:"The udon of Acecook's Nihon no Omotenashi series (2 November 2026). Scented with kuro-shichimi from Kyoto Gion's Hararyokaku; a gentle soy-based broth with bonito, scallop and kelp umami, finished with a separate kuro-shichimi oil sachet. Springy, smooth udon with soy crumbles, kamaboko and green onion. 57 g (50 g noodles), 254 kcal, 1,454 mg sodium (salt 3.7 g × 393; 446 kcal and 2,551 mg per 100 g). ¥255 (before tax), 290 ml boiling water. JAN 4901071410933.",
+          zh:"爱思贝“日本之款待”系列的乌冬（2026年11月2日）。以京都祇园原了郭的黑七味调香，酱油底汤加鲣鱼、扇贝、昆布鲜味，配另附黑七味调味油。保留适度弹性与顺滑口感的乌冬面，加了大豆肉末、鱼糕和葱。57克（面50克）、254千卡、钠1,454毫克（食盐当量3.7克×393换算；每100克446千卡、2,551毫克）。255日元（税前），290毫升沸水。JAN 4901071410933。",
+          ja:"エースコック「日本のおもてなし」シリーズのうどん（2026年11月2日）。京都祇園・原了郭の黒七味を香らせ、醤油ベースに鰹・帆立・昆布の旨みを加えたやさしいスープに、別添の黒七味入り調味油を加える。適度な弾力と喉越しのうどん麺に、大豆そぼろ・かまぼこ・ねぎを入れた。57g（めん50g）、254kcal、ナトリウム1,454mg（食塩相当量3.7g×393換算；100gあたり446kcal・2,551mg）。255円（税別）、熱湯290ml。JAN 4901071410933。",
+          th:"อุด้งในซีรีส์ นิฮงโนะโอโมเตนาชิ ของเอซคุก (2 พฤศจิกายน 2026) หอมเครื่องเทศเจ็ดรสสีดำ คุโรชิจิมิตามแบบ ฮาราเรียวคาคุ กิอง เกียวโต น้ำซุปโชยุอ่อน ๆ เพิ่มอูมามิจากโบคัตสึ หอยเชลล์ และคอมบุ ใส่น้ำมันปรุงกลิ่นคุโรชิจิมิต่างหาก เส้นอุด้งหนึบลื่น ใส่เนื้อถั่วเหลืองปรุงรส ลูกชิ้นปลา และต้นหอม 57 ก. (เส้น 50 ก.) 254 กิโลแคลอรี โซเดียม 1,454 มก. (เกลือ 3.7 ก. × 393; ต่อ 100 ก. 446 กิโลแคลอรี · 2,551 มก.) 255 เยน (ก่อนภาษี) น้ำร้อน 290 มล. JAN 4901071410933",
+          vi:"Udon trong dòng Nihon no Omotenashi của Acecook (2/11/2026). Thơm củi-shichimi của Hararyokaku, Gion Kyoto; nước dùng nền tương nhẹ với umami cá ngừ bào, sò điệp, tảo bẹ, thêm gói dầu củi-shichimi. Sợi udon dai vừa, trơn; thịt đậu nành vụn, chả cá, hành. 57 g (sợi 50 g), 254 kcal, natri 1.454 mg (muối 3,7 g × 393; 100 g: 446 kcal · 2.551 mg). 255 yên (chưa thuế), 290 ml nước sôi. JAN 4901071410933.",
+          es:"El udon de la línea Nihon no Omotenashi de Acecook (2 de noviembre de 2026). Aromatizado con kuro-shichimi de Hararyokaku (Gion, Kioto); caldo suave a base de soja con umami de bonito, vieira y kelp, con sobre de aceite de kuro-shichimi. Udon elástico y suave con trozos de soja, kamaboko y cebolleta. 57 g (50 g de fideo), 254 kcal, 1.454 mg de sodio (sal 3,7 g × 393; 446 kcal y 2.551 mg por 100 g). 255 yenes (sin impuestos), 290 ml de agua hirviendo. JAN 4901071410933."},
+    points:{
+      ko:["에이스콕 일본의 오모테나시 구로시치미 우동 — 교토 기온 원료각 흑칠미(2026-11-02)", "간장 베이스 가쓰오·호타테·곤부 국물 + 별첨 흑칠미 조미유", "57g(면 50g) 254kcal·나트륨 1,454mg, 255엔"],
+      en:["Acecook Nihon no Omotenashi Kuroshichimi Udon — Kyoto Gion Hararyokaku black shichimi (2 Nov 2026)", "Soy broth with bonito, scallop and kelp; separate black shichimi oil", "57 g (50 g noodles), 254 kcal, 1,454 mg sodium; ¥255"]},
+    reviews:[
+      {u:"우동팬", s:4, sp:4, t:{ko:"흑칠미 향이 우동 국물과 잘 어울려요.",en:"The black shichimi aroma suits the udon broth."}},
+      {u:"일본컵면", s:4, sp:3, t:{ko:"면이 부드럽고 국물이 깔끔해요.",en:"Soft noodles and a clean broth."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"255엔이면 괜찮아요.",en:"Good enough at ¥255."}}]
+  },
+  {
+    id:"sanyo-cupstar-karaguchi-onomichi-chukasoba", name:{ko:"산요식품 삿포로이치방 컵스타 가라구치 오노미치 중화소바",en:"Sanyo Foods Sapporo Ichiban Cup Star Karaguchi Onomichi Chukasoba"}, brand:{ko:"산요식품",en:"Sanyo Foods"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/sanyo-cupstar-karaguchi-onomichi-chukasoba.jpg",
+    posterFrom:"제품 실사(Altrader)",
+    releasedAt:"2026-11-02",
+    tone:"#2E7D32",
+    taste:{heat:4, salt:5, savor:5, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":236},
+    desc:{ko:"산요식품이 2026년 11월 2일 낸 컵스타. 히로시마 지역 방송 '겐나리(元就。)' 콜라보 3탄으로, 돼지고기·닭고기 감칠맛에 멸치 풍미를 더하고 간장으로 간한 뒤 등지방 향과 고추 매운맛을 얹은 가라구치 오노미치 중화소바다. 64g(면 50g) 286kcal·나트륨 1,886mg(식염상당량 4.8g×393 환산; 100g당 447kcal·2,947mg). 236엔(세전), JAN 4901734063476. 고명은 등지방 가공품·파·고추다.",
+          en:"A Cup Star from Sanyo Foods released on 2 November 2026 as the third tie-in with the Hiroshima TV show Genari. Karaguchi (spicy) Onomichi chukasoba: pork and chicken umami with dried sardine, seasoned with soy sauce, then finished with back-fat aroma and chili heat. 64 g (50 g noodles), 286 kcal, 1,886 mg sodium (salt 4.8 g × 393; 447 kcal and 2,947 mg per 100 g). ¥236 (before tax), JAN 4901734063476. Toppings: back-fat pieces, green onion and chili.",
+          zh:"三洋食品于2026年11月2日推出的 Cup Star。作为与广岛地方节目《元就。》联动的第3弹，猪、鸡鲜味加小鱼干风味，以酱油调味，再加背脂香气与辣椒辛辣的辛口尾道中华面。64克（面50克）、286千卡、钠1,886毫克（食盐当量4.8克×393换算；每100克447千卡、2,947毫克）。236日元（税前），JAN 4901734063476。配料为背脂加工品、葱和辣椒。",
+          ja:"サンヨー食品が2026年11月2日に出したカップスター。広島のローカル番組「元就。」とのコラボ第3弾で、ポークとチキンの旨みに煮干しの風味を合わせ、醤油で味を調えたあと背脂の香りと唐辛子の辛みを加えた辛口尾道中華そば。64g（めん50g）、286kcal、ナトリウム1,886mg（食塩相当量4.8g×393換算；100gあたり447kcal・2,947mg）。236円（税別）、JAN 4901734063476。具は背脂加工品・ねぎ・唐辛子。",
+          th:"คัพสตาร์จากซันโยช็อกุฮิน ออก 2 พฤศจิกายน 2026 เป็นคอลแลบรุ่นที่ 3 กับรายการท้องถิ่นฮิโรชิมะ เก็นนาริ รสคารากุจิ โอโนมิจิ จูกาโซบะ: อูมามิหมูและไก่ผสมปลาแห้ง ปรุงรสด้วยโชยุ เติมกลิ่นมันหมูหลังและความเผ็ดพริก 64 ก. (เส้น 50 ก.) 286 กิโลแคลอรี โซเดียม 1,886 มก. (เกลือ 4.8 ก. × 393; ต่อ 100 ก. 447 กิโลแคลอรี · 2,947 มก.) 236 เยน (ก่อนภาษี) JAN 4901734063476 เครื่องเคียงมันหมูหลัง ต้นหอม และพริก",
+          vi:"Cup Star của Sanyo Foods ra ngày 2/11/2026, phần 3 hợp tác với chương trình địa phương Hiroshima Genari. Chukasoba Karaguchi Onomichi: vị umami thịt heo, gà hòa cá cơm khô, nêm nước tương, thêm hương mỡ lưng và độ cay ớt. 64 g (sợi 50 g), 286 kcal, natri 1.886 mg (muối 4,8 g × 393; 100 g: 447 kcal · 2.947 mg). 236 yên (chưa thuế), JAN 4901734063476. Topping: mỡ lưng chế biến, hành, ớt.",
+          es:"Cup Star de Sanyo Foods lanzado el 2 de noviembre de 2026, tercera colaboración con el programa local de Hiroshima Genari. Chukasoba Karaguchi Onomichi: umami de cerdo y pollo con sardina seca, sazonado con soja y terminado con aroma de grasa de cerdo y picante de chile. 64 g (50 g de fideo), 286 kcal, 1.886 mg de sodio (sal 4,8 g × 393; 447 kcal y 2.947 mg por 100 g). 236 yenes (sin impuestos), JAN 4901734063476. Ingredientes: grasa de cerdo, cebolleta y chile."},
+    points:{
+      ko:["산요식품 컵스타 가라구치 오노미치 중화소바 — '겐나리' 콜라보 3탄(2026-11-02)", "돼지·닭 감칠맛 + 멸치 풍미, 등지방·고추 매운맛", "64g(면 50g) 286kcal·나트륨 1,886mg, 236엔"],
+      en:["Sanyo Foods Cup Star Karaguchi Onomichi Chukasoba — Genari tie-in No. 3 (2 Nov 2026)", "Pork and chicken umami with dried sardine, back fat and chili heat", "64 g (50 g noodles), 286 kcal, 1,886 mg sodium; ¥236"]},
+    reviews:[
+      {u:"오노미치러버", s:4, sp:4, t:{ko:"등지방 향이 고소하고 매콤해요. 국물이 진해요.",en:"Rich back-fat aroma with heat; a deep broth."}},
+      {u:"일본컵면", s:4, sp:4, t:{ko:"히로시마 한정 느낌의 간장 중화소바예요.",en:"A soy chukasoba with a Hiroshima-limited feel."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"236엔이면 훌륭해요.",en:"Great at ¥236."}}]
+  },
+  {
+    id:"sanyo-newtantan-misotan-tatebig", name:{ko:"산요식품 삿포로이치방 고토치네츠아이멘 뉴탄탄멘혼포 감수 미소탄 타테빅",en:"Sanyo Foods Sapporo Ichiban Gotochi Netsuai Men Ganso New Tantanmen Honpo Miso Tan Tate Big"}, brand:{ko:"산요식품",en:"Sanyo Foods"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/sanyo-newtantan-misotan-tatebig.jpg",
+    posterFrom:"요도바시 제품컷",
+    releasedAt:"2026-11-02",
+    tone:"#E4572E",
+    taste:{heat:4, salt:5, savor:5, nutty:3, sweet:2, body:5, noodle:4, arom:5},
+    price:{"bag":null, "cup":271},
+    desc:{ko:"산요식품이 2026년 11월 2일 낸 세로형 빅컵. 가와사키의 소울푸드 '원조 뉴탄탄멘혼포'가 감수한 점포 한정 메뉴 '미소탄'을 재현했다. 돼지고기·닭고기 베이스에 적된장과 백된장의 감칠맛, 마늘과 고추 향을 더한 국물에 고밀도 제법의 굵은 면, 계란국물·닭고기소보로·고추 고명을 올렸다. 96g(면 70g) 392kcal·나트륨 2,672mg(식염상당량 6.8g×393 환산; 100g당 408kcal·2,783mg). 271엔(세전), JAN 4901734063513, 5분.",
+          en:"A tall big cup from Sanyo Foods released on 2 November 2026, recreating the shop-only Miso Tan supervised by Kawasaki's soul-food restaurant Ganso New Tantanmen Honpo. A pork and chicken base with red and white miso, garlic and chili; firm high-density noodles with egg, chicken crumbles and chili. 96 g (70 g noodles), 392 kcal, 2,672 mg sodium (salt 6.8 g × 393; 408 kcal and 2,783 mg per 100 g). ¥271 (before tax), JAN 4901734063513, 5 minutes.",
+          zh:"三洋食品于2026年11月2日推出的竖型大杯。重现川崎灵魂美食“元祖新担担面本铺”监修的店内限定菜单“味噌担”。猪、鸡底汤加红味噌与白味噌的醇厚、大蒜与辣椒香气，配高密度制法的粗面，以及鸡蛋、鸡肉末和辣椒。96克（面70克）、392千卡、钠2,672毫克（食盐当量6.8克×393换算；每100克408千卡、2,783毫克）。271日元（税前），JAN 4901734063513，5分钟。",
+          ja:"サンヨー食品が2026年11月2日に出したタテ型ビッグ。川崎のソウルフード「元祖ニュータンタンメン本舗」監修の店舗限定メニュー「味噌タン」を再現した。ポーク・チキンベースに赤味噌と白味噌のコク、にんにく・唐辛子の風味を重ねたスープに、高密度製法の太麺、かき卵・鶏そぼろ・唐辛子の具を入れた。96g（めん70g）、392kcal、ナトリウム2,672mg（食塩相当量6.8g×393換算；100gあたり408kcal・2,783mg）。271円（税別）、JAN 4901734063513、5分。",
+          th:"ถ้วยใหญ่ทรงสูงจากซันโยช็อกุฮิน ออก 2 พฤศจิกายน 2026 สร้างเมนูพิเศษหน้าร้าน มิโซตัน ที่ร้านเก็นโซ นิวตันตันเม็งฮมโป เมืองคาวาซากิ ควบคุม ฐานน้ำซุปหมูและไก่ ผสมมิโซแดงและมิโซขาว กลิ่นกระเทียมและพริก เส้นหนาจากกรรมวิธีความหนาแน่นสูง ใส่ไข่ ไก่สับ และพริก 96 ก. (เส้น 70 ก.) 392 กิโลแคลอรี โซเดียม 2,672 มก. (เกลือ 6.8 ก. × 393; ต่อ 100 ก. 408 กิโลแคลอรี · 2,783 มก.) 271 เยน (ก่อนภาษี) JAN 4901734063513 5 นาที",
+          vi:"Cốc lớn đứng của Sanyo Foods ra ngày 2/11/2026, tái hiện món chỉ bán tại quán Miso Tan do Ganso New Tantanmen Honpo — linh hồn ẩm thực Kawasaki — giám sát. Nền thịt heo và gà với miso đỏ, miso trắng, tỏi, ớt; sợi mì dày công nghệ mật độ cao, thêm trứng, thịt gà vụn và ớt. 96 g (sợi 70 g), 392 kcal, natri 2.672 mg (muối 6,8 g × 393; 100 g: 408 kcal · 2.783 mg). 271 yên (chưa thuế), JAN 4901734063513, 5 phút.",
+          es:"Vaso grande vertical de Sanyo Foods lanzado el 2 de noviembre de 2026, que recrea el Miso Tan exclusivo de tienda supervisado por Ganso New Tantanmen Honpo, emblema de Kawasaki. Base de cerdo y pollo con miso rojo y blanco, ajo y chile; fideos gruesos de alta densidad con huevo, pollo desmenuzado y chile. 96 g (70 g de fideo), 392 kcal, 2.672 mg de sodio (sal 6,8 g × 393; 408 kcal y 2.783 mg por 100 g). 271 yenes (sin impuestos), JAN 4901734063513, 5 minutos."},
+    points:{
+      ko:["산요식품 뉴탄탄멘혼포 감수 미소탄 타테빅 — 점포 한정 메뉴 재현(2026-11-02)", "적·백된장 + 마늘·고추 국물, 계란·닭소보로 고명, 고밀도 면", "96g(면 70g) 392kcal·나트륨 2,672mg, 271엔"],
+      en:["Sanyo Foods New Tantanmen Honpo Miso Tan Tate Big — shop-only menu recreated (2 Nov 2026)", "Red and white miso with garlic and chili; egg, chicken crumbles, high-density noodles", "96 g (70 g noodles), 392 kcal, 2,672 mg sodium; ¥271"]},
+    reviews:[
+      {u:"탄탄멘덕후", s:4, sp:4, t:{ko:"된장 국물이 진하고 마늘 향이 좋아요.",en:"Deep miso broth with a lovely garlic aroma."}},
+      {u:"일본컵면", s:4, sp:4, t:{ko:"96g이라 든든해요. 계란 고명이 잘 어울려요.",en:"A hearty 96 g; the egg topping works well."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"271엔이면 빅컵치고 괜찮아요.",en:"Fair for a big cup at ¥271."}}]
+  },
+  {
+    id:"waiwai-wow-moopad-cumin-th", name:{ko:"와이와이 와우 돼지고기 커민 볶음면 (태국)",en:"Wai Wai Wow Stir-Fried Pork with Cumin (Thailand)"}, brand:{ko:"와이와이",en:"Wai Wai"},
+    cat:"stir", formats:["bag"], country:"TH",
+    posterUrl:"images/waiwai-wow-moopad-cumin-th.jpg",
+    posterFrom:"제품 실사(니코니코 타이마켓)",
+    tone:"#2F6B5E",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:2, body:4, noodle:4, arom:5},
+    price:{"bag":10, "cup":null},
+    desc:{ko:"태국 와이와이(Thai Preserved Food Factory)가 2026년 프리미엄 라인 '와이와이 와우(ว้าว)'로 낸 마른 볶음면. 태국 커민(ยี่หร่า)과 고추·마늘·고수뿌리 양념에 돼지고기 향을 입혀 매콤하고 향이 강하다. 72g 340kcal·나트륨 1,150mg(100g당 472kcal·1,597mg). 5입 50바트(개당 10바트, TOPS 기준), Big C 행사가 45바트. 출시일은 미확인(2026년 신제품).",
+          en:"A dry fried noodle from Thailand's Wai Wai (Thai Preserved Food Factory) under its 2026 premium Wai Wai Wow line. Thai cumin with chili, garlic and coriander-root seasoning and pork aroma — spicy and strongly aromatic. 72 g, 340 kcal, 1,150 mg sodium (472 kcal and 1,597 mg per 100 g). 50 baht for a 5-pack (10 baht each at TOPS), 45 baht on promotion at Big C. Release date not confirmed (2026 product).",
+          zh:"泰国Wai Wai（Thai Preserved Food Factory）2026年高端系列“Wai Wai WOW”的干拌面。泰国孜然配辣椒、大蒜、香菜根调味与猪肉香气，香辣浓烈。72克、340千卡、钠1,150毫克（每100克472千卡、1,597毫克）。5包50泰铢（TOPS每个10泰铢），Big C特价45泰铢。上市日期未确认（2026年新品）。",
+          ja:"タイのワイワイ（Thai Preserved Food Factory）が2026年のプレミアムライン「ワイワイ ワオ」で出した乾麺タイプの焼きそば。タイのクミン（ยี่หร่า）に唐辛子・にんにく・パクチー根の調味料と豚肉の香りを利かせ、辛く香りが強い。72g、340kcal、ナトリウム1,150mg（100gあたり472kcal・1,597mg）。5個入り50バーツ（TOPSで1個10バーツ）、Big Cのセールで45バーツ。発売日未確認（2026年の新商品）。",
+          th:"บะหมี่กึ่งสำเร็จรูปแบบแห้งจากไวไว (Thai Preserved Food Factory) ในไลน์พรีเมียม ไวไว ว้าว ปี 2026 รสหมูผัดยี่หร่า เครื่องเทศยี่หร่าไทยกับพริก กระเทียม รากผักชี และกลิ่นหมู เผ็ดหอมจัด 72 ก. 340 กิโลแคลอรี โซเดียม 1,150 มก. (ต่อ 100 ก. 472 กิโลแคลอรี · 1,597 มก.) แพ็ก 5 ซอง 50 บาท (ซองละ 10 บาทที่ TOPS) Big C ลดเหลือ 45 บาท วันที่วางขายยังไม่ยืนยัน (สินค้าใหม่ปี 2026)",
+          vi:"Mì xào khô của Wai Wai (Thái Lan) trong dòng cao cấp Wai Wai Wow ra năm 2026. Hương thì là Ai Cập kiểu Thái cùng ớt, tỏi, rễ ngò và hương thịt heo — cay và thơm nồng. 72 g, 340 kcal, natri 1.150 mg (100 g: 472 kcal · 1.597 mg). Lốc 5 gói 50 baht (10 baht/gói tại TOPS), Big C giảm còn 45 baht. Ngày ra mắt chưa xác nhận (sản phẩm 2026).",
+          es:"Fideos fritos secos de Wai Wai (Tailandia) de su línea premium Wai Wai Wow de 2026. Comino tailandés con chile, ajo, raíz de cilantro y aroma de cerdo: picante y muy aromático. 72 g, 340 kcal, 1.150 mg de sodio (472 kcal y 1.597 mg por 100 g). 50 bahts el paquete de 5 (10 bahts cada uno en TOPS), 45 bahts en oferta en Big C. Fecha de lanzamiento sin confirmar (producto de 2026)."},
+    points:{
+      ko:["와이와이 와우 돼지고기 커민 볶음면 — 2026 프리미엄 라인(태국)", "태국 커민·고추·마늘·고수뿌리 양념의 마른 볶음면", "72g 340kcal·나트륨 1,150mg, 개당 10바트"],
+      en:["Wai Wai Wow Stir-Fried Pork with Cumin — 2026 premium line (Thailand)", "Dry fried noodle with Thai cumin, chili, garlic and coriander root", "72 g, 340 kcal, 1,150 mg sodium; 10 baht each"]},
+    reviews:[
+      {u:"커민러버", s:4, sp:4, t:{ko:"커민 향이 확 나고 매콤해요.",en:"The cumin aroma hits at once, and it is spicy."}},
+      {u:"태국라면", s:4, sp:4, t:{ko:"마른 면이라 식감이 쫄깃해요.",en:"Dry-style noodles with a chewy bite."}},
+      {u:"가성비헌터", s:5, sp:4, t:{ko:"개당 10바트면 아주 저렴해요.",en:"Very cheap at 10 baht a pack."}}]
+  },
+  {
+    id:"waiwai-wow-pork-ribs-black-pepper-th", name:{ko:"와이와이 와우 돼지갈비 흑후추 볶음면 (태국)",en:"Wai Wai Wow Pork Ribs Black Pepper (Thailand)"}, brand:{ko:"와이와이",en:"Wai Wai"},
+    cat:"stir", formats:["bag"], country:"TH",
+    posterUrl:"images/waiwai-wow-pork-ribs-black-pepper-th.jpg",
+    posterFrom:"제품 실사(니코니코 타이마켓)",
+    tone:"#1F2A44",
+    taste:{heat:3, salt:4, savor:5, nutty:2, sweet:2, body:4, noodle:4, arom:4},
+    price:{"bag":10, "cup":null},
+    desc:{ko:"와이와이 와우의 돼지갈비 흑후추 볶음면(2026년). 진한 돼지갈비 국물 맛에 흑후추·백후추의 알싸함, 튀긴 마늘기름 향을 얹었다. 72g 330kcal·나트륨 1,270mg(100g당 458kcal·1,764mg). 5입 50바트(개당 10바트, TOPS 기준), Big C 행사가 45바트. 출시일은 미확인(2026년 신제품).",
+          en:"Wai Wai Wow's pork ribs black pepper fried noodle (2026). A deep pork-rib broth flavour with black and white pepper heat and fried garlic oil aroma. 72 g, 330 kcal, 1,270 mg sodium (458 kcal and 1,764 mg per 100 g). 50 baht for a 5-pack (10 baht each at TOPS), 45 baht on promotion at Big C. Release date not confirmed (2026 product).",
+          zh:"Wai Wai WOW 黑胡椒猪排骨拌面（2026年）。浓郁猪排骨汤味，加黑胡椒与白胡椒的辛香和炸蒜油香。72克、330千卡、钠1,270毫克（每100克458千卡、1,764毫克）。5包50泰铢（TOPS每个10泰铢），Big C特价45泰铢。上市日期未确认（2026年新品）。",
+          ja:"ワイワイ ワオの豚カルビ黒胡椒焼きそば（2026年）。濃厚な豚カルビスープの味に、黒胡椒・白胡椒の辛さと揚げにんにく油の香りを重ねた。72g、330kcal、ナトリウム1,270mg（100gあたり458kcal・1,764mg）。5個入り50バーツ（TOPSで1個10バーツ）、Big Cのセールで45バーツ。発売日未確認（2026年の新商品）。",
+          th:"บะหมี่กึ่งสำเร็จรูปแบบแห้ง ไวไว ว้าว รสกระดูกหมูพริกไทยดำ (ปี 2026) รสน้ำซุปกระดูกหมูเข้มข้น ผสานความเผ็ดร้อนของพริกไทยดำและพริกไทยขาว กลิ่นน้ำมันกระเทียมเจียว 72 ก. 330 กิโลแคลอรี โซเดียม 1,270 มก. (ต่อ 100 ก. 458 กิโลแคลอรี · 1,764 มก.) แพ็ก 5 ซอง 50 บาท (ซองละ 10 บาทที่ TOPS) Big C ลดเหลือ 45 บาท วันที่วางขายยังไม่ยืนยัน (สินค้าใหม่ปี 2026)",
+          vi:"Mì xào khô Wai Wai Wow vị sườn heo tiêu đen (2026). Vị nước dùng sườn heo đậm, vị cay của tiêu đen và tiêu trắng, hương dầu tỏi phi. 72 g, 330 kcal, natri 1.270 mg (100 g: 458 kcal · 1.764 mg). Lốc 5 gói 50 baht (10 baht/gói tại TOPS), Big C giảm còn 45 baht. Ngày ra mắt chưa xác nhận (sản phẩm 2026).",
+          es:"Fideos fritos secos Wai Wai Wow sabor costilla de cerdo con pimienta negra (2026). Sabor intenso de caldo de costilla con el picante de pimienta negra y blanca y aroma de aceite de ajo frito. 72 g, 330 kcal, 1.270 mg de sodio (458 kcal y 1.764 mg por 100 g). 50 bahts el paquete de 5 (10 bahts cada uno en TOPS), 45 bahts en oferta en Big C. Fecha de lanzamiento sin confirmar (producto de 2026)."},
+    points:{
+      ko:["와이와이 와우 돼지갈비 흑후추 볶음면 — 2026 프리미엄 라인(태국)", "진한 돼지갈비 맛 + 흑후추·백후추·튀긴 마늘기름", "72g 330kcal·나트륨 1,270mg, 개당 10바트"],
+      en:["Wai Wai Wow Pork Ribs Black Pepper — 2026 premium line (Thailand)", "Deep pork rib flavour with black and white pepper and fried garlic oil", "72 g, 330 kcal, 1,270 mg sodium; 10 baht each"]},
+    reviews:[
+      {u:"흑후추파", s:4, sp:4, t:{ko:"후추 향이 알싸하고 국물 맛이 진해요.",en:"Peppery bite with a deep broth flavour."}},
+      {u:"태국라면", s:4, sp:4, t:{ko:"돼지갈비 향이 꽤 진해요. 짭짤해요.",en:"The pork rib aroma is quite strong and savoury."}},
+      {u:"가성비헌터", s:5, sp:4, t:{ko:"개당 10바트면 가성비 최고예요.",en:"Best value at 10 baht a pack."}}]
+  },
+  {
+    id:"waiwai-wow-spicy-crispy-chicken-th", name:{ko:"와이와이 와우 바삭 닭고기 매운소스 볶음면 (태국)",en:"Wai Wai Wow Spicy Crispy Chicken (Thailand)"}, brand:{ko:"와이와이",en:"Wai Wai"},
+    cat:"stir", formats:["bag"], country:"TH",
+    posterUrl:"images/waiwai-wow-spicy-crispy-chicken-th.jpg",
+    posterFrom:"제품 실사(니코니코 마켓)",
+    tone:"#B4241B",
+    taste:{heat:5, salt:4, savor:4, nutty:2, sweet:2, body:3, noodle:4, arom:4},
+    price:{"bag":11, "cup":null},
+    desc:{ko:"와이와이 와우의 매운 바삭 닭고기 볶음면(2026년). 태국 고추 '고스트 페퍼'로 매운맛을 올리고 바삭한 닭고기 토핑을 뿌린 마른 볶음면이다. 72g, 5입 51바트(개당 11바트, Lotus's 기준). 열량·나트륨 미확인.",
+          en:"Wai Wai Wow's spicy crispy chicken fried noodle (2026): dried noodles with ghost pepper heat and a crunchy chicken topping. 72 g; 51 baht for a 5-pack (11 baht each at Lotus's). Calories and sodium not confirmed.",
+          zh:"Wai Wai WOW 香脆鸡肉辣酱拌面（2026年）。用泰国“鬼椒”提升辣度，撒上香脆鸡肉粒的干拌面。72克，5包51泰铢（Lotus's每个11泰铢）。热量、钠未确认。",
+          ja:"ワイワイ ワオのクリスピーチキン辛口ソース焼きそば（2026年）。タイの唐辛子「ゴーストペッパー」で辛さを上げ、クリスピーチキンのトッピングを散らした乾麺の焼きそば。72g、5個入り51バーツ（Lotus'sで1個11バーツ）。熱量・ナトリウム未確認。",
+          th:"บะหมี่กึ่งสำเร็จรูปแบบแห้ง ไวไว ว้าว รสไก่กรอบซอสเผ็ด (ปี 2026) เพิ่มความเผ็ดด้วยพริก Ghost Pepper ของไทย โรยไก่กรอบ 72 ก. แพ็ก 5 ซอง 51 บาท (ซองละ 11 บาทที่ Lotus's) พลังงานและโซเดียมยังไม่ยืนยัน",
+          vi:"Mì xào khô Wai Wai Wow gà giòn sốt cay (2026): tăng độ cay bằng ớt Ghost Pepper Thái Lan, rắc gà giòn. 72 g, lốc 5 gói 51 baht (11 baht/gói tại Lotus's). Năng lượng và natri chưa xác nhận.",
+          es:"Fideos fritos secos Wai Wai Wow pollo crujiente picante (2026): con chile fantasma tailandés y trocitos de pollo crujiente. 72 g; 51 bahts el paquete de 5 (11 bahts cada uno en Lotus's). Calorías y sodio sin confirmar."},
+    points:{
+      ko:["와이와이 와우 바삭 닭고기 매운소스 볶음면 — 고스트 페퍼(태국)", "고스트 페퍼 매운맛 + 바삭한 닭고기 토핑, 마른 볶음면", "72g, 개당 11바트, 열량·나트륨 미확인"],
+      en:["Wai Wai Wow Spicy Crispy Chicken — ghost pepper (Thailand)", "Ghost pepper heat with a crunchy chicken topping, dry fried noodle", "72 g, 11 baht each; calories and sodium not confirmed"]},
+    reviews:[
+      {u:"고스트페퍼", s:5, sp:4, t:{ko:"매운맛이 제법 강해요. 닭고기 토핑이 바삭해요.",en:"The heat is real, and the chicken topping is crunchy."}},
+      {u:"태국라면", s:4, sp:3, t:{ko:"매운 걸 좋아하면 추천해요.",en:"Recommended if you like it hot."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"개당 11바트면 저렴해요.",en:"Cheap at 11 baht a pack."}}]
+  },
+  {
+    id:"haohao-mixao-tom-xao-chua-ngot-vn", name:{ko:"하오하오 미싸오 똠 싸오 쭈어 응옷 (베트남)",en:"Hao Hao Mi Xao Tom Xao Chua Ngot (Sweet & Sour Shrimp, Vietnam)"}, brand:{ko:"하오하오",en:"Hao Hao"},
+    cat:"stir", formats:["bag"], country:"VN",
+    posterUrl:"images/haohao-mixao-tom-xao-chua-ngot-vn.jpg",
+    posterFrom:"제품 실사(Farmers Market)",
+    tone:"#2F8F46",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:4, body:3, noodle:4, arom:4},
+    price:{"bag":4600, "cup":null},
+    desc:{ko:"아세콕 베트남의 하오하오 브랜드 볶음면 '미싸오 똠 싸오 쭈어 응옷(새우 볶음 새콤달콤)'. 끓는 물 400ml에 3분 불린 뒤 물을 버리고, 타마린드·토마토·새우 추출물이 든 걸쭉한 소스를 비벼 먹는 75g 제품이다. 75g 361kcal·나트륨 968mg(100g당 481kcal·1,291mg). 1봉 4,600동(롯데마트 베트남·사뜨라). 출시일은 미확인.",
+          en:"A fried noodle from Acecook Vietnam's Hao Hao brand: Mi Xao Tom Xao Chua Ngot (sweet and sour shrimp stir-fry). Soak in 400 ml boiling water for 3 minutes, drain, then mix with a thick sauce of tamarind, tomato and shrimp extract — 75 g. 75 g, 361 kcal, 968 mg sodium (481 kcal and 1,291 mg per 100 g). ₫4,600 a pack (Lotte Mart Vietnam, Satra). Release date not confirmed.",
+          zh:"越南Acecook旗下Hao Hao品牌炒面“酸甜炒虾味”。用400毫升沸水泡3分钟后倒掉水，拌入含罗望子、番茄、虾提取物的浓酱，75克。75克、361千卡、钠968毫克（每100克481千卡、1,291毫克）。每包4,600越南盾（越南乐天玛特、Satra）。上市日期未确认。",
+          ja:"ベトナムのエースコックが作るハオハオブランドの焼きそば「ミーサオ トムサオチュアゴット（エビの甘酸っぱい炒め味）」。熱湯400mlで3分戻して水を切り、タマリンド・トマト・エビエキスの入った濃いソースを絡めて食べる75g。75g、361kcal、ナトリウム968mg（100gあたり481kcal・1,291mg）。1袋4,600ドン（ベトナムのロッテマート・Satra）。発売日未確認。",
+          th:"บะหมี่กึ่งสำเร็จรูปแบบแห้ง ฮ่าวห่าว มี่ซาว รสกุ้งผัดเปรี้ยวหวาน ของเอซคุกเวียดนาม แช่น้ำร้อน 400 มล. 3 นาที เทน้ำทิ้ง แล้วคลุกซอสข้นจากมะขาม มะเขือเทศ และสารสกัดกุ้ง 75 ก. 75 ก. 361 กิโลแคลอรี โซเดียม 968 มก. (ต่อ 100 ก. 481 กิโลแคลอรี · 1,291 มก.) ซองละ 4,600 ดง (Lotte Mart เวียดนาม, Satra) วันที่วางขายยังไม่ยืนยัน",
+          vi:"Mì xào của Hao Hao (Acecook Việt Nam): Mì Xào Tôm Xào Chua Ngọt. Ngâm nước sôi 400 ml 3 phút, chắt khô rồi trộn sốt sệt từ me, cà chua và chiết xuất tôm — gói 75 g. 75 g, 361 kcal, natri 968 mg (100 g: 481 kcal · 1.291 mg). 4.600 đồng/gói (Lotte Mart Việt Nam, Satra). Ngày ra mắt chưa xác nhận.",
+          es:"Fideo frito de Hao Hao (Acecook Vietnam): Mi Xao Tom Xao Chua Ngot (camarón agridulce). Remojar en 400 ml de agua hirviendo 3 minutos, escurrir y mezclar con una salsa espesa de tamarindo, tomate y extracto de camarón; 75 g. 75 g, 361 kcal, 968 mg de sodio (481 kcal y 1.291 mg por 100 g). 4.600 dongs el paquete (Lotte Mart Vietnam, Satra). Fecha de lanzamiento sin confirmar."},
+    points:{
+      ko:["하오하오 미싸오 똠 싸오 쭈어 응옷 — 새우 볶음 새콤달콤(베트남)", "타마린드·토마토·새우 추출물 걸쭉 소스, 3분 불려 비비는 볶음면", "75g 361kcal·나트륨 968mg, 4,600동"],
+      en:["Hao Hao Mi Xao Tom Xao Chua Ngot — sweet and sour shrimp (Vietnam)", "Thick tamarind, tomato and shrimp sauce; soak 3 minutes and mix", "75 g, 361 kcal, 968 mg sodium; ₫4,600"]},
+    reviews:[
+      {u:"새콤달콤", s:4, sp:4, t:{ko:"새콤달콤한 소스가 면에 잘 배어요.",en:"The sweet-sour sauce coats the noodles well."}},
+      {u:"베트남라면", s:4, sp:4, t:{ko:"매운맛은 거의 없고 새우 향이 좋아요.",en:"Hardly spicy, with a nice shrimp aroma."}},
+      {u:"가성비헌터", s:5, sp:4, t:{ko:"4,600동이면 아주 저렴해요.",en:"Very cheap at ₫4,600."}}]
+  },
+  {
+    id:"weilih-yiduzan-cilantro-beef-noodle-tw", name:{ko:"웨이리 이두잔 고수 우육면 (대만)",en:"Wei Lih Yi Du Zan Cilantro Beef Noodle (Taiwan)"}, brand:{ko:"웨이리",en:"Wei Lih"},
+    cat:"soup", formats:["bag"], country:"TW",
+    posterUrl:"images/weilih-yiduzan-cilantro-beef-noodle-tw.jpg",
+    posterFrom:"제품 실사(PChome)",
+    releasedAt:"2026-04-20",
+    tone:"#2E7D32",
+    taste:{heat:3, salt:5, savor:5, nutty:2, sweet:2, body:4, noodle:4, arom:5},
+    price:{"bag":44, "cup":null},
+    desc:{ko:"대만 웨이리가 2026년 4월 낸 일도잔 향채우육면. 고수(香菜)를 따로 담은 건조 고수 팩과 진짜 소고기 덩어리 조리팩, 홍샤오(紅燒) 우육 국물, 넓은 면이 특징이다. 185g 544kcal·나트륨 2,242mg(표기 543.7kcal; 100g당 294kcal·1,212mg). 봉지 3입 132위안(개당 44위안, 전롄), 7-ELEVEN 용기 59위안. 2026년 4월 20일 웨이리 공식 신제품 공지.",
+          en:"Wei Lih's Yi Du Zan cilantro beef noodle, launched in Taiwan in April 2026. A separate dried cilantro sachet, a real beef chunk retort pack, a red-braised beef broth and wide noodles. 185 g, 544 kcal (543.7 on the label), 2,242 mg sodium (294 kcal and 1,212 mg per 100 g). NT$132 for a 3-pack bag (NT$44 each, PX Mart), NT$59 for the 7-ELEVEN bowl. Announced on Weilih's official site on 20 April 2026.",
+          zh:"台湾维力2026年4月推出的一度赞香菜牛肉面。附单独干燥香菜包、真牛肉块调理包，红烧牛肉汤与宽面。185克、544千卡（标示543.7千卡）、钠2,242毫克（每100克294千卡、1,212毫克）。袋装3入132新台币（全联每个44新台币），7-ELEVEN碗装59新台币。2026年4月20日维力官方新品公告。",
+          ja:"台湾のウェイリーが2026年4月に出した一度賛パクチー牛肉麺。乾燥パクチーの別添パック、本物の牛肉塊の調理パック、紅焼牛肉スープ、幅広麺が特徴。185g、544kcal（表示543.7kcal）、ナトリウム2,242mg（100gあたり294kcal・1,212mg）。袋3個入り132台湾元（全聯で1個44元）、セブンイレブンのカップは59元。2026年4月20日にウェイリー公式が新商品告知。",
+          th:"บะหมี่เนื้อใส่ผักชี อี้ตู้จั้น ของเวย์ลี่ ออกที่ไต้หวันเดือนเมษายน 2026 มีซองผักชีอบแห้งแยกต่างหาก ซองเนื้อตุ๋นจริง น้ำซุปเนื้อแดงเคี่ยว และเส้นแบน 185 ก. 544 กิโลแคลอรี (ฉลาก 543.7) โซเดียม 2,242 มก. (ต่อ 100 ก. 294 กิโลแคลอรี · 1,212 มก.) แบบซอง 3 ห่อ 132 เหรียญไต้หวัน (ห่อละ 44 ที่ PX Mart) แบบถ้วยที่ 7-ELEVEN 59 เหรียญ เวย์ลี่ประกาศสินค้าใหม่ 20 เมษายน 2026",
+          vi:"Mì bò rau mùi Yi Du Zan của Wei Lih ra tại Đài Loan tháng 4/2026. Gói rau mùi khô riêng, gói thịt bò thật, nước dùng bò kho đỏ và sợi mì bản rộng. 185 g, 544 kcal (nhãn 543,7), natri 2.242 mg (100 g: 294 kcal · 1.212 mg). Túi 3 gói 132 Đài tệ (44 Đài tệ/gói tại PX Mart), tô tại 7-ELEVEN 59 Đài tệ. Wei Lih công bố sản phẩm mới ngày 20/4/2026.",
+          es:"Fideos de ternera con cilantro Yi Du Zan de Wei Lih, lanzados en Taiwán en abril de 2026. Sobre aparte de cilantro seco, bolsa de ternera real, caldo de ternera estofada y fideos anchos. 185 g, 544 kcal (543,7 en la etiqueta), 2.242 mg de sodio (294 kcal y 1.212 mg por 100 g). 132 NT$ la bolsa de 3 (44 NT$ cada una en PX Mart), 59 NT$ el vaso en 7-ELEVEN. Wei Lih anunció el producto el 20 de abril de 2026."},
+    points:{
+      ko:["웨이리 일도잔 고수 우육면 — 대만 2026년 신제품(2026-04-20)", "건조 고수 팩 + 진짜 소고기 조리팩, 홍샤오 우육 국물, 넓은 면", "185g 544kcal·나트륨 2,242mg, 봉지 개당 44위안"],
+      en:["Wei Lih Yi Du Zan Cilantro Beef Noodle — new in Taiwan (20 Apr 2026)", "Dried cilantro sachet, real beef pack, red-braised beef broth, wide noodles", "185 g, 544 kcal, 2,242 mg sodium; NT$44 per bag"]},
+    reviews:[
+      {u:"고수러버", s:5, sp:4, t:{ko:"고수 향이 찐해요. 진짜 소고기 덩어리가 들어 있어요.",en:"Real cilantro aroma, and there are chunks of actual beef."}},
+      {u:"우육면덕후", s:4, sp:4, t:{ko:"홍샤오 국물이 진하고 면이 넓어요.",en:"A deep red-braised broth and wide noodles."}},
+      {u:"가성비헌터", s:4, sp:3, t:{ko:"과일 하나에 44위안이면 조금 비싼 편이지만 고기 값이에요.",en:"NT$44 a pack is a bit pricey, but it has real beef."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -17064,7 +17369,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v60","Ramen Dex · v60"],
+  foot:["Ramen Dex · v61","Ramen Dex · v61"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -17336,7 +17641,7 @@ Object.assign(S, {
   dailyNa:["나트륨 {n}%","{n}% of sodium"],
   dailyNote:["1일 기준 2,000kcal·나트륨 2,000mg과 비교한 비율이에요.","Share of a 2,000 kcal / 2,000 mg daily reference."],
   distTitle:["도감 분포","What's inside"],
-  distBadge:["750종 돌파","Past 750"],
+  distBadge:["800종 돌파","Past 800"],
   distLine:["도감 {n}종 · 봉지 {b} · 컵 {c}","{n} ramyun · {b} bag · {c} cup"],
   distBrands:["제조사 {n}곳 · 많이 담긴 셋","{n} makers · top three"],
   distImportNote:["해외 브랜드·수입 제품만 따로 보기","See only imported and overseas brands"],
@@ -18371,7 +18676,13 @@ const PRICE_CUR_BY_ID = {
   "seven-premium-edamame-salmon-cream-udon":"JPY", "seven-premium-ebi-bisque-noodle":"JPY",
   "maruchan-seimen-cup-korean-seafood-chanpon":"JPY", "seven-premium-tororo-konbu-ume-udon":"JPY",
   "nissin-cup-noodles-protein-rich-savory-beef-us":"USD", "nissin-cup-noodles-protein-rich-savory-chicken-us":"USD",
-  "haohao-sa-te-hanh-tim-vn":"VND", "shuishui-zaoka-numbing-milky-beef-noodle-tw":"TWD"
+  "haohao-sa-te-hanh-tim-vn":"VND", "shuishui-zaoka-numbing-milky-beef-noodle-tw":"TWD",
+  /* v61 신규 13종 중 일본 4종·해외 5종의 현지 통화 가격 */
+  "acecook-omotenashi-kuroshichimi-chukasoba":"JPY", "acecook-omotenashi-kuroshichimi-udon":"JPY",
+  "sanyo-cupstar-karaguchi-onomichi-chukasoba":"JPY", "sanyo-newtantan-misotan-tatebig":"JPY",
+  "waiwai-wow-moopad-cumin-th":"THB", "waiwai-wow-pork-ribs-black-pepper-th":"THB",
+  "waiwai-wow-spicy-crispy-chicken-th":"THB",
+  "haohao-mixao-tom-xao-chua-ngot-vn":"VND", "weilih-yiduzan-cilantro-beef-noodle-tw":"TWD"
 };
 function currencyOf(item) {
   const code = (item && (item.priceCur || PRICE_CUR_BY_ID[item.id])) || "KRW";
@@ -22349,11 +22660,14 @@ function renderOlyHist() {
     '<span class="nm">' + esc(olyName(c)) + '</span>' +
     '<span class="ct">' + esc(t(c.c === 1 ? "olyChampCount1" : "olyChampCount").replace("{n}", c.c)) + '</span></div>'
   ).join("") + '</div>';
-  s += '<div class="oly-recent">' + list.slice(0, 6).map(r =>
-    '<div class="oly-row"><span class="cat">' + esc(olyCatShort(r.c)) + ' · ' + esc(olySizeLabel(r.s)) + '</span>' +
+  /* v61: 최근 우승 기록 각 줄에도 그 라면의 100g당 지표 칩 (도감에 있는 라면만, 없으면 생략) */
+  s += '<div class="oly-recent">' + list.slice(0, 6).map(r => {
+    const hit = r && r.w ? find(r.w) : null;
+    return '<div class="oly-row"><span class="cat">' + esc(olyCatShort(r.c)) + ' · ' + esc(olySizeLabel(r.s)) + '</span>' +
     '<span class="nm">' + esc(olyName(r)) + '</span>' +
-    '<span class="d">' + esc(olyDate(r.at)) + '</span></div>'
-  ).join("") + '</div>';
+    '<span class="d">' + esc(olyDate(r.at)) + '</span>' +
+    (hit ? olyP100HTML(hit, null) : '') + '</div>';
+  }).join("") + '</div>';
   s += '<button class="oly-clear" type="button" data-olyclear>' + esc(t("olyClear")) + '</button>';
   el.olyHist.innerHTML = s;
 }
@@ -22486,12 +22800,15 @@ function renderOlyWin() {
   const comment = t("olyWinComment").replace("{ax}", axName(top.ax)).replace("{v}", top.v)
     .replace("{n}", r.size - 1);
   const runner = r.runner ? find(r.runner) : null;
+  /* v61: 우승 라면의 100g당 지표 칩 (대결 상대가 없으니 rival=null → .win 없음) */
+  const winP = olyP100HTML(it, null);
   el.olyWin.innerHTML =
     '<div class="oly-trophy" aria-hidden="true">🏆</div>' +
     '<p class="oly-wkicker">' + esc(t("olyWinKicker")) + '</p>' +
     '<div class="oly-winposter">' + posterHTML(it, {cls:"win-poster"}) + '</div>' +
     '<h3 class="oly-winname">' + esc(nm(it.name)) + '</h3>' +
     '<p class="oly-winbrand">' + esc(nm(it.brand)) + '</p>' +
+    (winP ? '<div class="oly-winp100">' + winP + '</div>' : '') +
     '<p class="oly-winmeta">' + esc(t("olyWinMeta").replace("{cat}", olyCatLabel(r.cat)).replace("{size}", olySizeLabel(r.size))) + '</p>' +
     '<p class="oly-wincomment">' + esc(comment) + '</p>' +
     '<div class="oly-acts">' +
