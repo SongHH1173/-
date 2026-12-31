@@ -1458,7 +1458,19 @@ window.RAMEN_I18N = {
     "yumyum-jumbo-pork-nam-tok-dry-th":{zh:"养养 巨无霸 烤猪Nam Tok干拌面（泰国）", ja:"ヤムヤム ジャンボ ムーヤーン ナムトック ドライ（タイ）", th:"ยำยำ จัมโบ้ รสหมูย่างน้ำตก แบบแห้ง (ไทย)", vi:"Yum Yum Jumbo Mì khô thịt heo nướng Nam Tok (Thái Lan)", es:"Yum Yum Jumbo Fideos secos cerdo a la parrilla Nam Tok (Tailandia)"},
     "yumyum-cup-tom-saep-isan-th":{zh:"养养 杯面 冬阴功酸辣伊森风味（泰国）", ja:"ヤムヤム カップ トムセープ イサーン風（タイ）", th:"ยำยำ คัพ รสต้มแซ่บสไตล์อีสาน (ไทย)", vi:"Yum Yum Ly Tom Saep kiểu Isan (Thái Lan)", es:"Yum Yum Vaso Tom Saep estilo Isan (Tailandia)"},
     "popmie-pokemon-chicken-yuzu-id":{zh:"Pop Mie 宝可梦 鸡肉柚子 杯面（印度尼西亚）", ja:"ポップミー ポケモン チキンユズ カップ（インドネシア）", th:"ป๊อปมี โปเกมอน ไก่ยูซุ (อินโดนีเซีย)", vi:"Pop Mie Pokémon Thịt gà Yuzu (Indonesia)", es:"Pop Mie Pokémon Pollo Yuzu (Indonesia)"},
-    "popmie-pokemon-spicy-torimen-id":{zh:"Pop Mie 宝可梦 香辣鸡白汤 杯面（印度尼西亚）", ja:"ポップミー ポケモン スパイシートリメン カップ（インドネシア）", th:"ป๊อปมี โปเกมอน สไปซีโทริเมน (อินโดนีเซีย)", vi:"Pop Mie Pokémon Torimen cay (Indonesia)", es:"Pop Mie Pokémon Torimen Picante (Indonesia)"}
+    "popmie-pokemon-spicy-torimen-id":{zh:"Pop Mie 宝可梦 香辣鸡白汤 杯面（印度尼西亚）", ja:"ポップミー ポケモン スパイシートリメン カップ（インドネシア）", th:"ป๊อปมี โปเกมอน สไปซีโทริเมน (อินโดนีเซีย)", vi:"Pop Mie Pokémon Torimen cay (Indonesia)", es:"Pop Mie Pokémon Torimen Picante (Indonesia)"},
+    "gs25-ghwahchun-bul-jjajang":{zh:"GS25 公和春 火辣炸酱", ja:"GS25 コンファチュン プルチャジャン", th:"GS25 กงฮวาชุน พุลจาจัง", vi:"GS25 Gonghwachun Bul Jjajang", es:"GS25 Gonghwachun Bul Jjajang"},
+    "ottogi-yukgaejang-smallcup":{zh:"不倒翁 牛肉辣汤小杯", ja:"オットギ ユッケジャン 小カップ", th:"อตโตกิ ยุกเกจัง ถ้วยเล็ก", vi:"Ottogi Yukgaejang cốc nhỏ", es:"Ottogi Yukgaejang vaso pequeño"},
+    "chungjungone-kongdambaek-plus":{zh:"清净园 豆清白面 Plus", ja:"チョンジョンウォン コンダムベク麺 Plus", th:"Chung Jung One คงดัมแบก พลัส", vi:"Chung Jung One Kongdambaek Plus", es:"Chung Jung One Kongdambaek Plus"},
+    "chungjungone-kongdambaek-gold":{zh:"清净园 豆清白面 黄金", ja:"チョンジョンウォン コンダムベク麺 ゴールド", th:"Chung Jung One คงดัมแบก โกลด์", vi:"Chung Jung One Kongdambaek Gold", es:"Chung Jung One Kongdambaek Gold"},
+    "seven-premium-edamame-salmon-cream-udon":{zh:"7-Eleven 7 Premium 毛豆鲑鱼奶油乌冬", ja:"７プレミアム 枝豆と鮭のクリームうどん", th:"7 Premium อุด้งครีมถั่วแระและแซลมอน", vi:"7 Premium Udon kem đậu nành Nhật và cá hồi", es:"7 Premium Udon cremoso de edamame y salmón"},
+    "seven-premium-ebi-bisque-noodle":{zh:"7-Eleven 7 Premium 虾浓汤风味面", ja:"７プレミアム 海老のビスク味ヌードル", th:"7 Premium บะหมี่รสบิสก์กุ้ง", vi:"7 Premium Mì vị súp kem tôm", es:"7 Premium Fideos sabor bisque de gambas"},
+    "maruchan-seimen-cup-korean-seafood-chanpon":{zh:"Maruchan 正面 杯 韩式海鲜杂烩面", ja:"マルちゃん正麺 カップ 韓国風海鮮ちゃんぽん", th:"Maruchan Seimen Cup ชัมปงซีฟู้ดเกาหลี", vi:"Maruchan Seimen Cup Champon hải sản kiểu Hàn", es:"Maruchan Seimen Cup Champon de marisco estilo coreano"},
+    "seven-premium-tororo-konbu-ume-udon":{zh:"7-Eleven 7 Premium 海带丝梅子乌冬", ja:"７プレミアム とろろ昆布と梅のうどん", th:"7 Premium อุด้งสาหร่ายโทโรโร่และบ๊วย", vi:"7 Premium Udon rong biển tororo và mơ muối", es:"7 Premium Udon con tororo konbu y ciruela"},
+    "nissin-cup-noodles-protein-rich-savory-beef-us":{zh:"日清 Cup Noodles Protein 浓郁鲜香牛肉（美国）", ja:"日清 Cup Noodles Protein リッチ＆セイボリービーフ（米国）", th:"นิสชิน คัพนู้ดเดิลส์ โปรตีน รสเนื้อเข้มข้น (สหรัฐฯ)", vi:"Nissin Cup Noodles Protein vị bò đậm đà (Mỹ)", es:"Nissin Cup Noodles Protein Ternera Rico y Sabroso (EE. UU.)"},
+    "nissin-cup-noodles-protein-rich-savory-chicken-us":{zh:"日清 Cup Noodles Protein 浓郁鲜香鸡肉（美国）", ja:"日清 Cup Noodles Protein リッチ＆セイボリーチキン（米国）", th:"นิสชิน คัพนู้ดเดิลส์ โปรตีน รสไก่เข้มข้น (สหรัฐฯ)", vi:"Nissin Cup Noodles Protein vị gà đậm đà (Mỹ)", es:"Nissin Cup Noodles Protein Pollo Rico y Sabroso (EE. UU.)"},
+    "haohao-sa-te-hanh-tim-vn":{zh:"Hao Hao 沙爹红葱酥（越南）", ja:"ハオハオ サテ・ハントム（ベトナム）", th:"ฮ่าวห่าว ซาเต๊ะหอมแดงเจียว (เวียดนาม)", vi:"Hao Hao Sa tế hành tím", es:"Hao Hao Sa Te Hanh Tim (Vietnam)"},
+    "shuishui-zaoka-numbing-milky-beef-noodle-tw":{zh:"水水灶咖 椒麻奶香牛肉面（台湾）", ja:"水水灶咖 椒麻奶香牛肉麺（台湾）", th:"สุยสุยจ้าวคา บะหมี่เนื้อน้ำซุปพริกเสฉวนหอมนม (ไต้หวัน)", vi:"Shuishui Zaoka Mì bò vị tiêu tê sữa béo (Đài Loan)", es:"Shuishui Zaoka Fideos con ternera, sabor a pimienta y leche (Taiwán)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1533,6 +1545,7 @@ window.RAMEN_I18N = {
     "크래프트": {zh:"卡夫", ja:"クラフト", th:"คราฟต์", vi:"Kraft", es:"Kraft"},
     "선 누들": {zh:"Sun Noodle", ja:"サンヌードル", th:"ซันนูดเดิล", vi:"Sun Noodle", es:"Sun Noodle"},
     "콰이콰이×타이완주": {zh:"乖乖×台湾菸酒", ja:"乖乖×台湾菸酒", th:"กัวกัว×ไต้หวันทู", vi:"Kuai Kuai × TTL", es:"Kuai Kuai × TTL"},
+    "水水灶咖": {zh:"水水灶咖", ja:"水水灶咖", th:"Shuishui Zaoka", vi:"Shuishui Zaoka", es:"Shuishui Zaoka"},
   },
   countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},

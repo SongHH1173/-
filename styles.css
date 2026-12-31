@@ -1570,3 +1570,14 @@ svg{display:block}
 .flist-sum-base{font-size:9.5px;font-weight:700;color:#8A8F98}
 .flist-sum-sep{color:#B7C6D9}
 @media (max-width:400px){.flist-sum{padding:6px 8px;gap:3px 5px;font-size:10.5px}.flist-sum-val b{font-size:12px}}
+
+/* v60: 올림픽 대결 카드 100g당 지표 비교 칩 */
+.oly-p100{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;margin-top:5px;padding:3px 5px;border-radius:8px;background:#F3F7FC;border:1px solid #D9E4F2;font-size:9.5px;font-weight:800;color:var(--ink2);line-height:1.25;min-width:0;max-width:100%}
+.oly-p100-t{font-size:8px;font-weight:900;color:#1D4E89;white-space:nowrap}
+.oly-p100-i{display:inline-flex;align-items:center;gap:1px;white-space:nowrap;font-variant-numeric:tabular-nums;border-radius:6px;padding:1px 3px}
+.oly-p100-i b{font-size:11px;font-weight:900;color:var(--ink,#1B1B1F);letter-spacing:-.02em}
+.oly-p100-i .dp100-d{margin-left:2px;font-size:7.5px}
+.oly-p100-i.win{background:#F2FBF4;color:#12724B;box-shadow:inset 0 0 0 1px #BFE5CC}
+.oly-p100-i.win b{color:#12724B}
+.oly-p100-sep{color:#B7C6D9}
+@media (max-width:360px){.oly-p100{gap:1px 3px;padding:2px 4px;font-size:9px}.oly-p100-t{font-size:7.5px}.oly-p100-i b{font-size:10.5px}.oly-p100-i .dp100-d{font-size:7px}}
