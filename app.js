@@ -17294,6 +17294,339 @@ const RAMEN = [
       {u:"카르보나라파", s:4, sp:3, t:{ko:"봉지 버전보다 면이 더 쫄깃해요. 조금 짜요.",en:"Chewier than the bag version; a bit salty."}},
       {u:"가성비헌터", s:5, sp:4, t:{ko:"20밭이면 가성비 최고예요.",en:"20 baht is excellent value."}}]
   },
+  {
+    id:"nongshim-shin-ramyun-haemul-eomuk", name:{ko:"농심 신라면 해물&어묵",en:"Nongshim Shin Ramyun Haemul & Eomuk (Seafood & Fish Cake)"}, brand:{ko:"농심",en:"Nongshim"},
+    cat:"soup", formats:["bag"], country:"KR",
+    posterUrl:"images/nongshim-shin-ramyun-haemul-eomuk.jpg",
+    posterFrom:"농심 제공 보도 제품컷(연합뉴스)",
+    releasedAt:"2026-11-30",
+    tone:"#1E4E9C",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:3, arom:4},
+    price:{"bag":1538, "cup":null},
+    desc:{ko:"농심이 신라면 출시 40주년을 기념해 2026년 11월 30일 한정 출시한 신라면 해물&어묵. 에드워드 리 셰프와 농심 연구진이 공동 개발했고, 약 6만 명이 참여한 소비자 투표에서 55%를 얻어 '신라면 치즈&된장'을 꺾었다. 사골·해산물·채소 육수에 신라면 특유의 매운맛과 어묵 풍미를 더했으며, 어묵 후레이크와 대파풍미유가 들어 있다. 129g 550kcal·나트륨 1,780mg(100g당 426kcal·1,380mg), 탄수화물 86g·당류 6g·지방 18g(포화 8g)·단백질 11g·칼슘 143mg. 4입 6,150원(봉당 약 1,538원), 편의점 판매가 1,900원. 2027년 1분기까지 약 4개월간 한정 판매하며, 끓는 물 500ml에 4분 30초 조리한다.",
+          en:"Nongshim's limited Shin Ramyun Haemul & Eomuk, released on 30 November 2026 to mark the 40th anniversary of Shin Ramyun. Co-developed with chef Edward Lee, it won about 55% of a consumer vote of some 60,000 people against Shin Ramyun Cheese & Doenjang. A bone, seafood and vegetable broth carries Shin Ramyun's signature heat and a fish-cake savour, with fish-cake flakes and a scallion oil sachet. 129 g, 550 kcal, 1,780 mg sodium (426 kcal and 1,380 mg per 100 g), 86 g carbohydrate, 6 g sugars, 18 g fat (8 g saturated), 11 g protein. Four bags for ₩6,150 (about ₩1,538 a bag), ₩1,900 at convenience stores. Sold for about four months until Q1 2027; cook in 500 ml boiling water for 4 min 30 s.",
+          zh:"农心为纪念辛拉面上市40周年，于2026年11月30日限量推出的辛拉面海鲜鱼糕味。与厨师Edward Lee及农心研究人员共同开发，在约6万人参与的口味投票中以55%胜过辛拉面芝士大酱味。以牛骨、海鲜和蔬菜高汤加入辛拉面的辣味与鱼糕风味，内含鱼糕碎和葱香调味油。129克、550千卡、钠1,780毫克（每100克426千卡、1,380毫克），碳水86克、糖6克、脂肪18克（饱和8克）、蛋白质11克。4包装6,150韩元（每袋约1,538韩元），便利店1,900韩元。限售至2027年第一季度，沸水500毫升煮4分30秒。",
+          ja:"農心が辛ラーメン発売40周年を記念し、2026年11月30日に限定発売した「辛ラーメン 海鮮＆練り物」。シェフのエドワード・リー氏と農心の研究陣が共同開発し、約6万人が参加した消費者投票で55%を獲得して「辛ラーメン チーズ＆テンジャン」を破った。牛骨・海産物・野菜のスープに辛ラーメン特有の辛さと練り物の風味を加え、練り物フレークとネギ香り油が付く。129g、550kcal、ナトリウム1,780mg（100gあたり426kcal・1,380mg）、炭水化物86g・糖類6g・脂質18g（飽和8g）・たんぱく質11g。4袋6,150ウォン（1袋約1,538ウォン）、コンビニ1,900ウォン。2027年第1四半期まで約4か月限定販売。熱湯500mlで4分30秒。",
+          th:"ซินราเม็งซีฟู้ดและลูกชิ้นปลา (Haemul & Eomuk) ของนงชิม ออกแบบจำกัด 30 พฤศจิกายน 2026 ฉลองครบรอบ 40 ปีของซินราเม็ง พัฒนาร่วมกับเชฟ Edward Lee และทีมวิจัยนงชิม ชนะโหวตผู้บริโภคราว 60,000 คนด้วย 55% เหนือรสชีสและเต้าเจี้ยว น้ำซุปกระดูก อาหารทะเล และผัก ผสมความเผ็ดซินราเม็งกับกลิ่นลูกชิ้นปลา มีเกล็ดลูกชิ้นปลาและน้ำมันต้นหอม 129 ก. 550 กิโลแคลอรี โซเดียม 1,780 มก. (ต่อ 100 ก. 426 กิโลแคลอรี · 1,380 มก.) คาร์บ 86 ก. น้ำตาล 6 ก. ไขมัน 18 ก. (อิ่มตัว 8 ก.) โปรตีน 11 ก. 4 ซอง 6,150 วอน (ซองละประมาณ 1,538 วอน) ร้านสะดวกซื้อ 1,900 วอน ขายถึงไตรมาส 1 ปี 2027 ต้มน้ำ 500 มล. 4 นาที 30 วินาที",
+          vi:"Shin Ramyun Haemul & Eomuk của Nongshim, ra mắt giới hạn ngày 30/11/2026 nhân 40 năm Shin Ramyun. Phát triển cùng đầu bếp Edward Lee, thắng 55% trong cuộc bình chọn khoảng 60.000 người trước vị phô mai và tương đậu. Nước dùng xương, hải sản và rau củ cùng vị cay đặc trưng và hương chả cá, có vụn chả cá và dầu hành lá. 129 g, 550 kcal, natri 1.780 mg (100 g: 426 kcal · 1.380 mg), carb 86 g, đường 6 g, béo 18 g (bão hòa 8 g), đạm 11 g. 4 gói 6.150 won (khoảng 1.538 won/gói), cửa hàng tiện lợi 1.900 won. Bán khoảng 4 tháng đến quý 1/2027; nấu 500 ml nước sôi 4 phút 30 giây.",
+          es:"Shin Ramyun Haemul & Eomuk de Nongshim, lanzado en edición limitada el 30 de noviembre de 2026 por el 40.º aniversario de Shin Ramyun. Desarrollado con el chef Edward Lee, ganó el 55 % de una votación de unos 60.000 consumidores frente al sabor queso y pasta de soja. Caldo de hueso, marisco y verduras con el picante característico y sabor a pastel de pescado, con escamas de pastel de pescado y aceite de cebolleta. 129 g, 550 kcal, 1.780 mg de sodio (426 kcal y 1.380 mg por 100 g), 86 g de carbohidratos, 6 g de azúcares, 18 g de grasa (8 g saturada), 11 g de proteína. Cuatro bolsas por 6.150 wones (unos 1.538 wones cada una), 1.900 wones en tiendas de conveniencia. A la venta unos cuatro meses hasta el primer trimestre de 2027; cocer en 500 ml de agua hirviendo 4 min 30 s."},
+    points:{
+      ko:["농심 신라면 해물&어묵 — 신라면 40주년·에드워드 리 셰프 공동 개발, 2026-11-30 한정 출시", "사골·해산물·채소 육수 + 어묵 풍미·어묵 후레이크·대파풍미유", "129g 550kcal·나트륨 1,780mg, 4입 6,150원(봉당 1,538원)"],
+      en:["Nongshim Shin Ramyun Haemul & Eomuk — 40th anniversary, co-developed with chef Edward Lee, limited release 30 Nov 2026", "Bone, seafood and vegetable broth with fish-cake flavour, fish-cake flakes and scallion oil", "129 g, 550 kcal, 1,780 mg sodium; four bags for ₩6,150 (₩1,538 each)"]},
+    reviews:[
+      {u:"신라면팬", s:4, sp:4, t:{ko:"국물이 시원하고 어묵 향이 은은해요. 해장용으로 딱 좋아요.",en:"Clean, spicy broth with a subtle fish-cake aroma; great hangover food."}},
+      {u:"에드워드리", s:5, sp:4, t:{ko:"셰프 협업이라 기대했는데 매운맛과 감칠맛 균형이 좋아요.",en:"Lived up to the chef collaboration; well balanced heat and umami."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"4입 6,150원이면 한정판치고 무난한 가격이에요.",en:"₩6,150 for four bags is fair for a limited edition."}}]
+  },
+  {
+    id:"gs25-ghwahchun-aju-maeun-jjamppong", name:{ko:"GS25 공화춘 아주매운짬뽕",en:"GS25 Gonghwachun Aju Maeun Jjamppong (Extra Hot Seafood Noodle)"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"soup", formats:["cup"], country:"KR",
+    posterUrl:"images/gs25-ghwahchun-aju-maeun-jjamppong.jpg",
+    posterFrom:"제품 실사(리뷰 블로그)",
+    releasedAt:"2012-10",
+    tone:"#C41E2A",
+    taste:{heat:5, salt:5, savor:4, nutty:1, sweet:1, body:4, noodle:3, arom:4},
+    price:{"bag":null, "cup":1850},
+    desc:{ko:"GS25 PB 유어스의 공화춘 아주매운짬뽕은 팔도가 제조하는 큰컵 짬뽕 라면. 2012년 10월 공화춘 자장곱빼기와 함께 출시했고, 청량고추보다 5배 매운 하늘초를 써서 해물짬뽕의 깊은 맛 뒤에 강한 매운맛이 밀려온다. 짬뽕블록스프·분말스프·짬뽕향미유 구성에 전자레인지 조리도 된다. 110g 501kcal·나트륨 1,730mg(100g당 455kcal·1,573mg), 탄수화물 70g·당류 2g·지방 20g(포화 8g)·단백질 10g·콜레스테롤 17mg. GS25 판매가 1,850원(2024년 기준).",
+          en:"GS25 private-label Gonghwachun Aju Maeun Jjamppong is a large-cup seafood noodle made by Paldo. Launched in October 2012 alongside Gonghwachun Jjajang Gopbaei, it uses haneul chili, five times hotter than cheongyang pepper, so a strong heat follows the deep seafood broth. Includes a jjamppong block, powder soup and seasoned oil; microwave cooking is possible. 110 g, 501 kcal, 1,730 mg sodium (455 kcal and 1,573 mg per 100 g), 70 g carbohydrate, 2 g sugars, 20 g fat (8 g saturated), 10 g protein. ₩1,850 at GS25 (2024).",
+          zh:"GS25自有品牌You Us的共和春超辣海鲜面，由八道制造的大杯海鲜面。2012年10月与共和春炸酱大份一同上市，使用比青阳辣椒辣五倍的天空椒，海鲜汤的浓郁之后涌来强烈辣味。内含海鲜块汤料、粉末汤料和海鲜香油，也可用微波炉加热。110克、501千卡、钠1,730毫克（每100克455千卡、1,573毫克），碳水70克、糖2克、脂肪20克（饱和8克）、蛋白质10克。GS25售价1,850韩元（2024年）。",
+          ja:"GS25のPB「ユアーズ」の共和春アジュメウン・チャンポンは、パルド製造の大カップ海鮮麺。2012年10月に共和春チャジャン・コッペギと共に発売され、青唐辛子の5倍辛いハヌル唐辛子を使い、海鮮スープの深みのあとに強い辛さが押し寄せる。チャンポンブロック・粉末スープ・チャンポン香り油の構成で電子レンジ調理も可能。110g、501kcal、ナトリウム1,730mg（100gあたり455kcal・1,573mg）、炭水化物70g・糖類2g・脂質20g（飽和8g）・たんぱく質10g。GS25で1,850ウォン（2024年時点）。",
+          th:"กงฮวาชุน จัมปงเผ็ดมาก ของ GS25 (ยูอัส) ผลิตโดยพัลโด เป็นบะหมี่ถ้วยใหญ่ ออกตุลาคม 2012 คู่กับกงฮวาชุนจาจังโกบแบก ใช้พริกฮานึลเผ็ดกว่าพริกชองยาง 5 เท่า ความเผ็ดจัดตามหลังรสน้ำซุปอาหารทะเลเข้มข้น มีบล็อกจัมปง ผงซุป และน้ำมันหอมจัมปง อุ่นไมโครเวฟได้ 110 ก. 501 กิโลแคลอรี โซเดียม 1,730 มก. (ต่อ 100 ก. 455 กิโลแคลอรี · 1,573 มก.) คาร์บ 70 ก. น้ำตาล 2 ก. ไขมัน 20 ก. (อิ่มตัว 8 ก.) โปรตีน 10 ก. GS25 ราคา 1,850 วอน (ปี 2024)",
+          vi:"Gonghwachun Aju Maeun Jjamppong của nhãn riêng GS25 do Paldo sản xuất, cốc lớn mì hải sản cay. Ra tháng 10/2012 cùng Gonghwachun Jjajang Gopbaei, dùng ớt haneul cay gấp 5 lần ớt cheongyang nên vị cay mạnh ập đến sau nước dùng hải sản đậm. Có block jjamppong, bột súp và dầu thơm; quay được lò vi sóng. 110 g, 501 kcal, natri 1.730 mg (100 g: 455 kcal · 1.573 mg), carb 70 g, đường 2 g, béo 20 g (bão hòa 8 g), đạm 10 g. GS25 bán 1.850 won (2024).",
+          es:"Gonghwachun Aju Maeun Jjamppong de la marca propia de GS25, fabricado por Paldo: un vaso grande de fideos de marisco. Lanzado en octubre de 2012 junto al Gonghwachun Jjajang Gopbaei, usa chile haneul, cinco veces más picante que el cheongyang, así que tras el caldo profundo de marisco llega un picante fuerte. Incluye bloque de jjamppong, sopa en polvo y aceite aromático; apto para microondas. 110 g, 501 kcal, 1.730 mg de sodio (455 kcal y 1.573 mg por 100 g), 70 g de carbohidratos, 2 g de azúcares, 20 g de grasa (8 g saturada), 10 g de proteína. 1.850 wones en GS25 (2024)."},
+    points:{
+      ko:["GS25 공화춘 아주매운짬뽕 — 팔도 제조 큰컵, 2012-10 출시", "하늘초 사용으로 해물짬뽕 국물 뒤 강한 매운맛, 전자레인지 조리 가능", "110g 501kcal·나트륨 1,730mg, GS25 1,850원"],
+      en:["GS25 Gonghwachun Aju Maeun Jjamppong — large cup made by Paldo, launched Oct 2012", "Haneul chili gives strong heat after the seafood broth; microwaveable", "110 g, 501 kcal, 1,730 mg sodium; ₩1,850 at GS25"]},
+    reviews:[
+      {u:"매운맛연구소", s:5, sp:5, t:{ko:"확실히 매워요. 신라면보다 매콤하고 국물이 진해요.",en:"Definitely hot — spicier than Shin Ramyun with a deep broth."}},
+      {u:"짬뽕덕후", s:4, sp:5, t:{ko:"해물 향은 약하지만 불향 나는 매운 짬뽕 국물이 중독적이에요.",en:"Seafood aroma is mild, but the smoky spicy broth is addictive."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"1,850원이면 양 대비 괜찮지만 나트륨은 높아요.",en:"Fair for ₩1,850, though sodium is high."}}]
+  },
+  {
+    id:"gs25-hong-ramyeon-maeun-cheese-bokkeum", name:{ko:"GS25 홍라면 매운치즈볶음면",en:"GS25 Hong Ramyeon Spicy Cheese Stir-fried Noodle"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"stir", formats:["cup"], country:"KR",
+    posterUrl:"images/gs25-hong-ramyeon-maeun-cheese-bokkeum.jpg",
+    posterFrom:"제품 실사(리뷰 블로그)",
+    releasedAt:"2014-09-26",
+    tone:"#E23B2E",
+    taste:{heat:4, salt:4, savor:4, nutty:1, sweet:3, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":1800},
+    desc:{ko:"GS25가 방송인 홍석천(이태원 레스토랑 '마이홍')과 5개월 넘게 개발해 2014년 9월 26일 내놓은 PB 볶음면 '홍라면'의 매운치즈볶음면. 해물 베이스의 스프에 고추기름·치즈양념을 더하고 청량고추보다 10배 매운 베트남 고추 하늘초를 써서 고소하고 매콤하다. 119g 495kcal·나트륨 1,160mg(100g당 416kcal·975mg), 스프류·치즈분 1.9% 함유. GS25 판매가 1,800원(2024년 2월 기준), 출시 당시 1,400원. 끓는 물을 버리고 비벼 먹으며 전자레인지 3분 30초 조리도 된다.",
+          en:"GS25's Hong Ramyeon Spicy Cheese, a private-label stir-fried noodle developed over five months with broadcaster Hong Seok-cheon of Itaewon restaurant My Hong and launched on 26 September 2014. A seafood-based soup with chilli oil and cheese seasoning is sharpened with haneul, a Vietnamese chilli ten times hotter than cheongyang. 119 g, 495 kcal, 1,160 mg sodium (416 kcal and 975 mg per 100 g), contains 1.9% cheese powder. ₩1,800 at GS25 (February 2024); ₩1,400 at launch. Drain and mix; 3 min 30 s in the microwave.",
+          zh:"GS25与主持人洪锡天（梨泰院餐厅My Hong）历时五个多月开发，于2014年9月26日推出的自有品牌炒面“洪拉面”之辣味芝士炒面。在海鲜底汤中加入辣椒油和芝士调味，并使用比青阳辣椒辣十倍的越南天空椒，香辣浓郁。119克、495千卡、钠1,160毫克（每100克416千卡、975毫克），含汤料类、芝士粉1.9%。GS25售价1,800韩元（2024年2月），上市时1,400韩元。沥水拌匀，微波炉3分30秒。",
+          ja:"GS25がタレントのホン・ソクチョン（梨泰院のレストラン「マイホン」）と5か月以上かけて開発し、2014年9月26日に出したPB炒め麺「ホンラミョン」の辛口チーズ炒め麺。海鮮ベースのスープにコチュジャン油とチーズ調味を加え、青唐辛子の10倍辛いベトナム唐辛子ハヌルチョを使い、香ばしく辛い。119g、495kcal、ナトリウム1,160mg（100gあたり416kcal・975mg）、スープ類・チーズ粉1.9%含有。GS25で1,800ウォン（2024年2月時点）、発売当初1,400ウォン。湯を捨てて混ぜ、電子レンジ3分30秒も可能。",
+          th:"หงรามยอน รสชีสเผ็ด ของ GS25 พัฒนาร่วมกับพิธีกร Hong Seok-cheon (ร้าน My Hong ย่านอีแทวอน) กว่า 5 เดือน ออก 26 กันยายน 2014 เป็นบะหมี่ผัด บะหมี่กึ่งสำเร็จรูป ซอสฐานอาหารทะเลผสมน้ำมันพริกและผงชีส ใช้พริกเวียดนามฮานึลเผ็ดกว่าพริกชองยาง 10 เท่า 119 ก. 495 กิโลแคลอรี โซเดียม 1,160 มก. (ต่อ 100 ก. 416 กิโลแคลอรี · 975 มก.) มีผงชีส 1.9% GS25 ราคา 1,800 วอน (กุมภาพันธ์ 2024) ตอนเปิดตัว 1,400 วอน เทน้ำออกคลุก อุ่นไมโครเวฟ 3 นาที 30 วินาที",
+          vi:"Hong Ramyeon vị phô mai cay của GS25, phát triển cùng MC Hong Seok-cheon (nhà hàng My Hong ở Itaewon) hơn 5 tháng, ra ngày 26/9/2014. Sốt nền hải sản trộn dầu ớt và gia vị phô mai, thêm ớt haneul của Việt Nam cay gấp 10 lần ớt cheongyang. 119 g, 495 kcal, natri 1.160 mg (100 g: 416 kcal · 975 mg), chứa 1,9% bột phô mai. GS25 bán 1.800 won (2/2024), giá ra mắt 1.400 won. Chắt nước trộn đều; quay lò vi sóng 3 phút 30 giây.",
+          es:"Hong Ramyeon sabor queso picante de GS25, fideos salteados de marca propia desarrollados más de cinco meses con el presentador Hong Seok-cheon (restaurante My Hong en Itaewon) y lanzados el 26 de septiembre de 2014. Salsa base de marisco con aceite de chile y condimento de queso, realzada con chile haneul vietnamita diez veces más picante que el cheongyang. 119 g, 495 kcal, 1.160 mg de sodio (416 kcal y 975 mg por 100 g), con un 1,9 % de polvo de queso. 1.800 wones en GS25 (febrero de 2024); 1.400 wones al lanzarse. Escurrir y mezclar; 3 min 30 s en microondas."},
+    points:{
+      ko:["GS25 홍라면 매운치즈볶음면 — 홍석천 협업 PB 볶음면, 2014-09-26 출시", "해물 베이스 스프 + 고추기름·치즈양념, 하늘초로 매운맛", "119g 495kcal·나트륨 1,160mg, GS25 1,800원"],
+      en:["GS25 Hong Ramyeon Spicy Cheese — private-label stir-fried noodle with Hong Seok-cheon, launched 26 Sep 2014", "Seafood-base soup with chilli oil and cheese seasoning, heat from haneul chilli", "119 g, 495 kcal, 1,160 mg sodium; ₩1,800 at GS25"]},
+    reviews:[
+      {u:"치즈덕후", s:4, sp:4, t:{ko:"치즈 향이 고소하고 매운맛이 뒤에 와요. 궁합이 좋아요.",en:"Savory cheese aroma up front and heat at the end — a good match."}},
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"매운해물보다 이게 더 균형 잡혀 있어요.",en:"Better balanced than the spicy seafood version."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"양은 보통이지만 1,800원이면 무난해요.",en:"Average portion, but ₩1,800 is reasonable."}}]
+  },
+  {
+    id:"gs25-ghwahchun-jjajang-gopbaei-cup", name:{ko:"GS25 공화춘 짜장곱빼기",en:"GS25 Gonghwachun Jjajang Gopbaei (Extra Jjajang)"}, brand:{ko:"GS25",en:"GS25"},
+    cat:"jjajang", formats:["cup"], country:"KR",
+    posterUrl:"images/gs25-ghwahchun-jjajang-gopbaei-cup.jpg",
+    posterFrom:"제품 실사(리뷰 블로그)",
+    releasedAt:"2012-10",
+    tone:"#1C1C1C",
+    taste:{heat:1, salt:4, savor:4, nutty:3, sweet:3, body:4, noodle:4, arom:3},
+    price:{"bag":null, "cup":1800},
+    desc:{ko:"GS25가 2012년 10월 공화춘 아주매운짬뽕과 함께 내놓은 큰컵 짜장 라면(팔도 제조). 기존 공화춘 자장보다 면 중량을 28% 늘린 곱빼기로, 230g 컵에 액상 짜장소스·올리브 짜장풍미유·넓적한 면을 담았다. 5분 불려 물을 버리고 비벼 먹는다. 230g 745kcal·나트륨 1,230mg(100g당 324kcal·535mg), 탄수화물 91g·당류 7g·지방 36g·단백질 14g. 2012년 출시 당시 1,700원, 2018년 자료 1,800원이며 그 뒤 235g 750kcal 표기 제품도 확인된다.",
+          en:"GS25's large-cup jjajang noodle made by Paldo, launched in October 2012 with Gonghwachun Aju Maeun Jjamppong. It is a larger portion with 28% more noodles than the standard Gonghwachun jjajang: a 230 g cup with liquid jjajang sauce, olive jjajang oil and wide flat noodles. Soak for five minutes, drain and mix. 230 g, 745 kcal, 1,230 mg sodium (324 kcal and 535 mg per 100 g), 91 g carbohydrate, 7 g sugars, 36 g fat, 14 g protein. ₩1,700 at launch in 2012, ₩1,800 in a 2018 source; a later 235 g, 750 kcal version is also seen.",
+          zh:"GS25于2012年10月与共和春超辣海鲜面一同推出的大杯炸酱面（八道制造）。比普通共和春炸酱面面条量多28%的大份，230克杯中装有液态炸酱酱料、橄榄炸酱香油和宽面条。泡5分钟后倒水拌食。230克、745千卡、钠1,230毫克（每100克324千卡、535毫克），碳水91克、糖7克、脂肪36克、蛋白质14克。2012年上市时1,700韩元，2018年资料1,800韩元，之后也见到235克、750千卡标注的产品。",
+          ja:"GS25が2012年10月に共和春アジュメウン・チャンポンと共に出した大カップのジャジャン麺（パルド製造）。通常の共和春チャジャンより麺量を28%増やしたコッペギで、230gのカップに液体チャジャンソース、オリーブチャジャン香り油、幅広麺が入る。5分戻して湯を捨てて混ぜる。230g、745kcal、ナトリウム1,230mg（100gあたり324kcal・535mg）、炭水化物91g・糖類7g・脂質36g・たんぱく質14g。2012年発売時1,700ウォン、2018年の資料で1,800ウォン、その後235g・750kcal表記の品も確認される。",
+          th:"กงฮวาชุน จาจังโกบแบก ของ GS25 ผลิตโดยพัลโด ออกตุลาคม 2012 คู่กับกงฮวาชุนจัมปงเผ็ดมาก ปริมาณเส้นมากกว่าจาจังปกติ 28% ถ้วย 230 ก. มีซอสจาจังเหลว น้ำมันจาจังมะกอก และเส้นแบน寬 พัก 5 นาที เทน้ำออกคลุก 230 ก. 745 กิโลแคลอรี โซเดียม 1,230 มก. (ต่อ 100 ก. 324 กิโลแคลอรี · 535 มก.) คาร์บ 91 ก. น้ำตาล 7 ก. ไขมัน 36 ก. โปรตีน 14 ก. เปิดตัวปี 2012 ราคา 1,700 วอน ข้อมูลปี 2018 1,800 วอน ต่อมามีรุ่น 235 ก. 750 กิโลแคลอรี",
+          vi:"Gonghwachun Jjajang Gopbaei của GS25 do Paldo sản xuất, ra tháng 10/2012 cùng Gonghwachun Aju Maeun Jjamppong. Phần lớn hơn với lượng mì nhiều hơn 28% so với jjajang thường: cốc 230 g có sốt jjajang lỏng, dầu jjajang ô liu và sợi mì dẹt rộng. Ngâm 5 phút, chắt nước rồi trộn. 230 g, 745 kcal, natri 1.230 mg (100 g: 324 kcal · 535 mg), carb 91 g, đường 7 g, béo 36 g, đạm 14 g. Giá ra mắt 2012 là 1.700 won, nguồn 2018 là 1.800 won; sau đó có bản 235 g, 750 kcal.",
+          es:"Gonghwachun Jjajang Gopbaei de GS25, fabricado por Paldo, lanzado en octubre de 2012 junto al Gonghwachun Aju Maeun Jjamppong. Es una ración mayor con un 28 % más de fideos que el jjajang normal: vaso de 230 g con salsa líquida de jjajang, aceite de jjajang con oliva y fideos anchos. Remojar cinco minutos, escurrir y mezclar. 230 g, 745 kcal, 1.230 mg de sodio (324 kcal y 535 mg por 100 g), 91 g de carbohidratos, 7 g de azúcares, 36 g de grasa, 14 g de proteína. 1.700 wones al lanzarse en 2012, 1.800 wones en una fuente de 2018; también se ve una versión de 235 g y 750 kcal."},
+    points:{
+      ko:["GS25 공화춘 짜장곱빼기 — 팔도 제조 큰컵, 2012-10 출시", "면 중량 28% 증량, 액상 짜장소스·올리브 짜장풍미유·넓적한 면", "230g 745kcal·나트륨 1,230mg, 1,800원(2018)"],
+      en:["GS25 Gonghwachun Jjajang Gopbaei — large cup made by Paldo, launched Oct 2012", "28% more noodles, liquid jjajang sauce, olive jjajang oil, wide flat noodles", "230 g, 745 kcal, 1,230 mg sodium; ₩1,800 (2018)"]},
+    reviews:[
+      {u:"짜장연구소", s:4, sp:4, t:{ko:"액상 소스라 진하고 넓적한 면에 잘 배어요. 양도 많아요.",en:"Rich liquid sauce coats the wide noodles; a generous portion."}},
+      {u:"한끼해결", s:5, sp:4, t:{ko:"230g이라 한 끼 든든해요. 좀 짜서 물 조절 필요해요.",en:"230 g is filling; a bit salty, so adjust the water."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"1,800원이면 곱빼기치고 괜찮은데 나트륨은 신경 써야 해요.",en:"₩1,800 is fair for a large cup, but mind the sodium."}}]
+  },
+  {
+    id:"seven-premium-okura-mekabu-katsuokombu-udon", name:{ko:"7프리미엄 오쿠라와 메카부 가쓰오곤부다시 우동",en:"7 Premium Okura & Mekabu Katsuo Kombu Dashi Udon"}, brand:{ko:"세븐일레븐",en:"Seven-Eleven"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/seven-premium-okura-mekabu-katsuokombu-udon.jpg",
+    posterFrom:"세븐일레븐 제품 그래픽(보도사진)",
+    releasedAt:"2027-01-08",
+    tone:"#2E7D32",
+    taste:{heat:1, salt:3, savor:4, nutty:1, sweet:2, body:2, noodle:4, arom:3},
+    price:{"bag":null, "cup":158},
+    desc:{ko:"세븐일레븐 7프리미엄의 컵우동. 2026년 3월 10일 한정 출시돼 SNS에서 화제가 됐고, 2027년 1월 8일 레귤러 상품으로 다시 나온다. 가쓰오와 곤부 다시에 오쿠라·메카부 건더기를 얹은 노프라이 우동이다. 63g(면 53g) 222kcal·나트륨 1,572mg(식염상당량 4.0g×393 환산; 100g당 352kcal·2,495mg), 단백질 5.5g·지방 2.7g·탄수화물 46.5g(식이섬유 5.1g). 158엔(세전, 세후 170.64엔). 끓는 물 4분, 물 280ml. 명성식품 제조.",
+          en:"A cup udon from Seven-Eleven's 7 Premium line. First sold in limited areas on 10 March 2026 to social-media buzz, it returns as a regular item on 8 January 2027. Non-fried udon in a bonito and kelp broth with okra and mekabu seaweed. 63 g (53 g noodles), 222 kcal, 1,572 mg sodium (salt 4.0 g × 393; 352 kcal and 2,495 mg per 100 g), 5.5 g protein, 2.7 g fat, 46.5 g carbohydrate (5.1 g fibre). ¥158 before tax (¥170.64 with tax). Four minutes with boiling water, 280 ml. Made by Myojo Foods.",
+          zh:"7-Eleven 7 Premium杯乌冬。2026年3月10日限定发售引发社交网络热议，2027年1月8日作为常规商品回归。柴鱼与昆布高汤中加入秋葵和裙带菜芽的非油炸乌冬。63克（面53克）、222千卡、钠1,572毫克（食盐当量4.0克×393换算；每100克352千卡、2,495毫克），蛋白质5.5克、脂肪2.7克、碳水46.5克（膳食纤维5.1克）。158日元（税前，含税170.64日元）。沸水4分钟，水量280毫升。明星食品制造。",
+          ja:"セブン-イレブン「7プレミアム」のカップうどん。2026年3月10日に限定発売されSNSで話題になり、2027年1月8日にレギュラー商品として再登場する。鰹と昆布のだしにオクラ・めかぶの具を入れたノンフライうどん。63g（めん53g）、222kcal、ナトリウム1,572mg（食塩相当量4.0g×393換算；100gあたり352kcal・2,495mg）、たんぱく質5.5g・脂質2.7g・炭水化物46.5g（食物繊維5.1g）。158円（税別、税込170.64円）。熱湯4分、湯量280ml。明星食品製造。",
+          th:"บะหมี่อุด้งถ้วย 7 Premium ของเซเว่น-อีเลฟเว่น เปิดตัวจำกัด 10 มีนาคม 2026 เป็นกระแสดังบนโซเชียล กลับมาเป็นสินค้าประจำ 8 มกราคม 2027 อุด้งไม่อัดน้ำมัน ในน้ำซุปคัตสึโอะและสาหร่ายคอมบุ ใส่โอคุระและเมคาบุ 63 ก. (เส้น 53 ก.) 222 กิโลแคลอรี โซเดียม 1,572 มก. (เกลือ 4.0 ก. × 393; ต่อ 100 ก. 352 กิโลแคลอรี · 2,495 มก.) โปรตีน 5.5 ก. ไขมัน 2.7 ก. คาร์บ 46.5 ก. (ใยอาหาร 5.1 ก.) 158 เยน (ก่อนภาษี รวมภาษี 170.64 เยน) น้ำร้อน 4 นาที 280 มล. ผลิตโดยเมียวโจ",
+          vi:"Udon cốc 7 Premium của Seven-Eleven. Bán giới hạn ngày 10/3/2026 gây sốt mạng xã hội, trở lại thành sản phẩm thường ngày từ 8/1/2027. Udon không chiên trong nước dùng cá bào và tảo bẹ, có đậu bắp và rong biển mekabu. 63 g (mì 53 g), 222 kcal, natri 1.572 mg (muối 4,0 g × 393; 100 g: 352 kcal · 2.495 mg), đạm 5,5 g, béo 2,7 g, carb 46,5 g (chất xơ 5,1 g). 158 yên (chưa thuế, 170,64 yên có thuế). Nước sôi 4 phút, 280 ml. Myojo sản xuất.",
+          es:"Udon en vaso de la línea 7 Premium de Seven-Eleven. Lanzado en edición limitada el 10 de marzo de 2026 con gran revuelo en redes, vuelve como producto habitual el 8 de enero de 2027. Udon sin freír en caldo de bonito y alga kombu con okra y alga mekabu. 63 g (53 g de fideo), 222 kcal, 1.572 mg de sodio (sal 4,0 g × 393; 352 kcal y 2.495 mg por 100 g), 5,5 g de proteína, 2,7 g de grasa, 46,5 g de carbohidratos (5,1 g de fibra). 158 yenes sin impuestos (170,64 con impuestos). Cuatro minutos con agua hirviendo, 280 ml. Fabricado por Myojo Foods."},
+    points:{
+      ko:["7프리미엄 오쿠라와 메카부 가쓰오곤부다시 우동 — 2026-03-10 한정 → 2027-01-08 레귤러 재출시", "가쓰오·곤부 다시 + 오쿠라·메카부, 노프라이 우동", "63g(면 53g) 222kcal·나트륨 1,572mg, 158엔(세전)"],
+      en:["7 Premium Okura & Mekabu Katsuo Kombu Dashi Udon — limited 10 Mar 2026, regular re-release 8 Jan 2027", "Bonito and kelp broth with okra and mekabu; non-fried udon", "63 g (53 g noodles), 222 kcal, 1,572 mg sodium; ¥158 before tax"]},
+    reviews:[
+      {u:"저칼로리러버", s:5, sp:4, t:{ko:"222kcal에 식이섬유 5.1g이면 야식으로 부담 없어요.",en:"222 kcal and 5.1 g fibre make it an easy late-night choice."}},
+      {u:"우동팬", s:4, sp:3, t:{ko:"국물이 깔끔하고 오쿠라·메카부 식감이 좋아요.",en:"Clean broth; the okra and mekabu texture is pleasant."}},
+      {u:"가성비헌터", s:5, sp:4, t:{ko:"170엔이면 가성비 최고예요. 품절 전에 사야 해요.",en:"Great value at ¥170; grab it before it sells out."}}]
+  },
+  {
+    id:"lawson-yoshimuraya-tonkotsu-shoyu", name:{ko:"로손 명점 가계총본산 요시무라야 돈코츠쇼유 라멘",en:"Lawson Meiten Yoshimuraya Tonkotsu Shoyu Ramen"}, brand:{ko:"로손",en:"Lawson"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/lawson-yoshimuraya-tonkotsu-shoyu.jpg",
+    posterFrom:"로손 공식 제품컷",
+    releasedAt:"2025-03-18",
+    tone:"#8E1B1B",
+    taste:{heat:2, salt:5, savor:4, nutty:3, sweet:2, body:5, noodle:4, arom:4},
+    price:{"bag":null, "cup":348},
+    desc:{ko:"로손 오리지널 '명점' 시리즈의 요코하마 이에케이 라멘 총본산 '요시무라야' 감수 컵라면. 2025년 3월 18일 '명성식품 가계총본산 요시무라야 돈코츠쇼유 라멘'으로 리뉴얼돼 지금 이름이 됐다. 노프라이 면에 진한 돈코츠·닭기름 국물, 차슈·시금치·파·구운 김 4종 별첨. 113g 393kcal·나트륨 3,655mg(식염상당량 9.30g×393 환산; 100g당 348kcal·3,235mg), 단백질 10.2g·지방 11.9g·탄수화물 62.6g. 348엔(세금 포함). 명성식품 제조.",
+          en:"A Lawson Meiten cup noodle supervised by Yoshimuraya, the Yokohama headquarters of Iekei ramen. Renamed from the Myojo-branded version on 18 March 2025. Non-fried noodles in a rich tonkotsu and chicken-oil broth with four sachets: chashu, spinach, scallion and roasted nori. 113 g, 393 kcal, 3,655 mg sodium (salt 9.30 g × 393; 348 kcal and 3,235 mg per 100 g), 10.2 g protein, 11.9 g fat, 62.6 g carbohydrate. ¥348 including tax. Made by Myojo Foods.",
+          zh:"Lawson原创“名店”系列中由横滨家系拉面总本山“吉村家”监制的杯面。2025年3月18日以“明星食品 家系总本山 吉村家 豚骨酱油拉面”升级后改用现名。非油炸面配浓厚豚骨与鸡油汤头，另附叉烧、菠菜、葱和烤海苔四包。113克、393千卡、钠3,655毫克（食盐当量9.30克×393换算；每100克348千卡、3,235毫克），蛋白质10.2克、脂肪11.9克、碳水62.6克。348日元（含税）。明星食品制造。",
+          ja:"ローソンオリジナル「名店」シリーズの、横浜家系ラーメン総本山「吉村家」監修カップ麺。2025年3月18日に「明星食品 家系総本山 吉村家 豚骨醤油ラーメン」からリニューアルされ現在の名前に。ノンフライ麺に濃厚な豚骨・鶏油スープ、チャーシュー・ほうれん草・ネギ・焼き海苔の4袋別添。113g、393kcal、ナトリウム3,655mg（食塩相当量9.30g×393換算；100gあたり348kcal・3,235mg）、たんぱく質10.2g・脂質11.9g・炭水化物62.6g。348円（税込）。明星食品製造。",
+          th:"บะหมี่ถ้วย ไลน์ Meiten ของลอว์สัน กำกับโดย Yoshimuraya ร้านต้นตำรับอีเอเกย์ที่โยโกฮาม่า เปลี่ยนชื่อเป็นรุ่นปัจจุบัน 18 มีนาคม 2025 เส้นไม่อัดน้ำมัน น้ำซุปตงโกสึและน้ำมันไก่เข้มข้น แถม 4 ซอง หมูชาชู ผักโขม ต้นหอม และสาหร่ายย่าง 113 ก. 393 กิโลแคลอรี โซเดียม 3,655 มก. (เกลือ 9.30 ก. × 393; ต่อ 100 ก. 348 กิโลแคลอรี · 3,235 มก.) โปรตีน 10.2 ก. ไขมัน 11.9 ก. คาร์บ 62.6 ก. 348 เยน (รวมภาษี) ผลิตโดยเมียวโจ",
+          vi:"Mì cốc dòng Meiten của Lawson, do Yoshimuraya — trụ sở chính phái Iekei ở Yokohama — giám sát. Đổi tên từ bản Myojo ngày 18/3/2025. Mì không chiên trong nước dùng tonkotsu và dầu gà đậm, kèm 4 gói: chashu, rau chân vịt, hành lá và rong biển nướng. 113 g, 393 kcal, natri 3.655 mg (muối 9,30 g × 393; 100 g: 348 kcal · 3.235 mg), đạm 10,2 g, béo 11,9 g, carb 62,6 g. 348 yên (đã gồm thuế). Myojo sản xuất.",
+          es:"Vaso de fideos de la línea Meiten de Lawson, supervisado por Yoshimuraya, la sede de Yokohama del ramen Iekei. Renombrado desde la versión de Myojo el 18 de marzo de 2025. Fideos sin freír en caldo intenso de tonkotsu y aceite de pollo con cuatro sobres: chashu, espinacas, cebolleta y nori tostado. 113 g, 393 kcal, 3.655 mg de sodio (sal 9,30 g × 393; 348 kcal y 3.235 mg por 100 g), 10,2 g de proteína, 11,9 g de grasa, 62,6 g de carbohidratos. 348 yenes con impuestos. Fabricado por Myojo Foods."},
+    points:{
+      ko:["로손 명점 가계총본산 요시무라야 돈코츠쇼유 라멘 — 2025-03-18 리뉴얼", "노프라이 면, 진한 돈코츠·닭기름 국물, 차슈·시금치·파·구운 김 4종 별첨", "113g 393kcal·나트륨 3,655mg, 348엔(세금 포함)"],
+      en:["Lawson Meiten Yoshimuraya Tonkotsu Shoyu Ramen — renewed 18 Mar 2025", "Non-fried noodles, rich tonkotsu and chicken-oil broth, four toppings", "113 g, 393 kcal, 3,655 mg sodium; ¥348 including tax"]},
+    reviews:[
+      {u:"돈코츠덕후", s:5, sp:4, t:{ko:"국물이 진하고 닭기름 향이 좋아요. 밥 말아 먹고 싶어요.",en:"Deep broth with great chicken-oil aroma; makes you want rice."}},
+      {u:"이에케이", s:4, sp:5, t:{ko:"집에서 가계 라멘 느낌이 꽤 나요. 짜서 국물은 남겼어요.",en:"Comes close to a shop Iekei bowl; salty, so I left some broth."}},
+      {u:"가성비헌터", s:3, sp:4, t:{ko:"348엔은 비싼 편이지만 토핑 4종이 들어 있어요.",en:"¥348 is pricey, but it comes with four toppings."}}]
+  },
+  {
+    id:"lawson-wakamusha-tokunou-umakara-tori-taiwan", name:{ko:"로손 명점 와카무샤 도쿠노우마카라 토리타이완",en:"Lawson Meiten Wakamusha Tokunou Umakara Tori Taiwan"}, brand:{ko:"로손",en:"Lawson"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/lawson-wakamusha-tokunou-umakara-tori-taiwan.jpg",
+    posterFrom:"로손 공식 제품컷",
+    releasedAt:"2018-07-24",
+    tone:"#D7263D",
+    taste:{heat:4, salt:5, savor:4, nutty:2, sweet:2, body:5, noodle:4, arom:4},
+    price:{"bag":null, "cup":319},
+    desc:{ko:"후쿠시마 니혼마쓰의 인기점 '멘도코로 와카무샤'가 감수한 로손 한정 컵라면. 2018년 7월 24일 첫 출시 뒤 여러 차례 리뉴얼·재발매됐고, 2026년 10월 현재 '명점 와카무샤 도쿠노우마카라 토리타이완'으로 팔린다. 닭백탕 베이스 국물에 고추·라유의 매운맛을 얹은 타이완 라멘이다. 114g 551kcal·나트륨 2,712mg(식염상당량 6.90g×393 환산; 100g당 483kcal·2,379mg), 단백질 15.8g·지방 30.2g·탄수화물 56.2g. 319엔(세금 포함). 동양수산 제조.",
+          en:"A Lawson-only cup noodle supervised by Wakamusha, the popular shop in Nihonmatsu, Fukushima. First launched on 24 July 2018 and renewed or re-released several times, sold as Meiten Wakamusha Tokunou Umakara Tori Taiwan as of October 2026. A Taiwan ramen with chilli and raayu heat over a chicken paitan broth. 114 g, 551 kcal, 2,712 mg sodium (salt 6.90 g × 393; 483 kcal and 2,379 mg per 100 g), 15.8 g protein, 30.2 g fat, 56.2 g carbohydrate. ¥319 including tax. Made by Toyo Suisan.",
+          zh:"由福岛二本松人气店“面处若武者”监制的Lawson限定杯面。2018年7月24日首次上市，此后多次升级复出，2026年10月以“名店 若武者 特浓旨辛 鸡台湾”之名销售。鸡白汤底汤加入辣椒与辣油的辣味，是台湾拉面风格。114克、551千卡、钠2,712毫克（食盐当量6.90克×393换算；每100克483千卡、2,379毫克），蛋白质15.8克、脂肪30.2克、碳水56.2克。319日元（含税）。东洋水产制造。",
+          ja:"福島・二本松の人気店「麺処 若武者」監修のローソン限定カップ麺。2018年7月24日の初発売後、何度もリニューアル・再発売され、2026年10月現在は「名店 若武者 特濃旨辛 鶏台湾」として販売。鶏白湯ベースのスープに唐辛子とラー油の辛みを利かせた台湾ラーメン。114g、551kcal、ナトリウム2,712mg（食塩相当量6.90g×393換算；100gあたり483kcal・2,379mg）、たんぱく質15.8g・脂質30.2g・炭水化物56.2g。319円（税込）。東洋水産製造。",
+          th:"บะหมี่ถ้วยเฉพาะลอว์สัน กำกับโดย Wakamusha ร้านดังที่นิฮงมัตสึ ฟุกุชิมะ เปิดตัว 24 กรกฎาคม 2018 แล้วรีนิวอัลและออกซ้ำหลายครั้ง ตุลาคม 2026 ขายในชื่อ Meiten Wakamusha Tokunou Umakara Tori Taiwan ราเมงไต้หวัน น้ำซุปไก่ข้นแบบไปถัง ใส่พริกและน้ำมันพริก 114 ก. 551 กิโลแคลอรี โซเดียม 2,712 มก. (เกลือ 6.90 ก. × 393; ต่อ 100 ก. 483 กิโลแคลอรี · 2,379 มก.) โปรตีน 15.8 ก. ไขมัน 30.2 ก. คาร์บ 56.2 ก. 319 เยน (รวมภาษี) ผลิตโดยโตโยซูอิซัง",
+          vi:"Mì cốc riêng của Lawson do Wakamusha — quán nổi tiếng ở Nihonmatsu, Fukushima — giám sát. Ra lần đầu 24/7/2018, tái cải tiến nhiều lần; tháng 10/2026 bán dưới tên Meiten Wakamusha Tokunou Umakara Tori Taiwan. Ramen kiểu Đài Loan với vị cay của ớt và dầu ớt trên nền nước dùng gà paitan. 114 g, 551 kcal, natri 2.712 mg (muối 6,90 g × 393; 100 g: 483 kcal · 2.379 mg), đạm 15,8 g, béo 30,2 g, carb 56,2 g. 319 yên (đã thuế). Toyo Suisan sản xuất.",
+          es:"Vaso de fideos exclusivo de Lawson supervisado por Wakamusha, la popular tienda de Nihonmatsu (Fukushima). Lanzado el 24 de julio de 2018 y renovado varias veces; en octubre de 2026 se vende como Meiten Wakamusha Tokunou Umakara Tori Taiwan. Ramen estilo Taiwán con picante de chile y aceite de chile sobre caldo paitan de pollo. 114 g, 551 kcal, 2.712 mg de sodio (sal 6,90 g × 393; 483 kcal y 2.379 mg por 100 g), 15,8 g de proteína, 30,2 g de grasa, 56,2 g de carbohidratos. 319 yenes con impuestos. Fabricado por Toyo Suisan."},
+    points:{
+      ko:["로손 명점 와카무샤 도쿠노우마카라 토리타이완 — 2018-07-24 첫 출시, 2026년 리뉴얼판", "닭백탕 국물 + 고추·라유 매운맛의 타이완 라멘", "114g 551kcal·나트륨 2,712mg, 319엔(세금 포함)"],
+      en:["Lawson Meiten Wakamusha Tokunou Umakara Tori Taiwan — first launched 24 Jul 2018, 2026 version", "Taiwan ramen with chilli and raayu heat over chicken paitan broth", "114 g, 551 kcal, 2,712 mg sodium; ¥319 including tax"]},
+    reviews:[
+      {u:"매운맛연구소", s:4, sp:4, t:{ko:"닭백탕에 고추·라유 향이 진해요. 꽤 맵고 짭짤해요.",en:"Chicken paitan with strong chilli and raayu aroma; quite hot and salty."}},
+      {u:"타이완러버", s:4, sp:4, t:{ko:"국물에 감칠맛이 많아요. 면이 가는 편이에요.",en:"Lots of umami in the broth; thin noodles."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"319엔이면 보통 가격이에요. 양은 적당해요.",en:"¥319 is a normal price; the portion is fair."}}]
+  },
+  {
+    id:"lawson-sapporo-ebisoba-ichigen-ebimiso", name:{ko:"로손 명점 삿포로 에비소바 잇겐 노코우 에비미소",en:"Lawson Meiten Sapporo Ebisoba Ichigen Noukou Ebi Miso"}, brand:{ko:"로손",en:"Lawson"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/lawson-sapporo-ebisoba-ichigen-ebimiso.jpg",
+    posterFrom:"로손 공식 제품컷",
+    releasedAt:"2025-09-02",
+    tone:"#E4572E",
+    taste:{heat:2, salt:5, savor:5, nutty:2, sweet:3, body:5, noodle:4, arom:5},
+    price:{"bag":null, "cup":319},
+    desc:{ko:"삿포로 새우라멘 명점 '에비소바 잇겐'이 감수한 로손 한정 컵라면. 2025년 9월 2일 288엔에 처음 나왔고, 2026년 10월 현재 319엔에 팔린다. 새우 머리와 껍질의 풍미를 살린 농후 에비미소 국물에 면량 80g의 노프라이 면, 별첨 새우 오일이 들어간다. 112g 521kcal·나트륨 2,672mg(식염상당량 6.80g×393 환산; 100g당 465kcal·2,386mg), 단백질 13.1g·지방 23.4g·탄수화물 65.9g. 319엔(세금 포함). 닛신식품 제조.",
+          en:"A Lawson-only cup noodle supervised by Sapporo shrimp-ramen shop Ebisoba Ichigen. First sold on 2 September 2025 for ¥288; ¥319 as of October 2026. A rich shrimp-miso broth built on shrimp heads and shells, 80 g of non-fried noodles and a separate shrimp oil sachet. 112 g, 521 kcal, 2,672 mg sodium (salt 6.80 g × 393; 465 kcal and 2,386 mg per 100 g), 13.1 g protein, 23.4 g fat, 65.9 g carbohydrate. ¥319 including tax. Made by Nissin Foods.",
+          zh:"由札幌虾味噌拉面名店“虾面一幻”监制的Lawson限定杯面。2025年9月2日以288日元首次上市，2026年10月售价319日元。以虾头和虾壳熬出的浓厚虾味噌汤头，配80克面量的非油炸面，另附虾油。112克、521千卡、钠2,672毫克（食盐当量6.80克×393换算；每100克465千卡、2,386毫克），蛋白质13.1克、脂肪23.4克、碳水65.9克。319日元（含税）。日清食品制造。",
+          ja:"札幌の海老ラーメン名店「えびそば一幻」監修のローソン限定カップ麺。2025年9月2日に288円で初登場し、2026年10月現在は319円。海老の頭と殻の風味を生かした濃厚な海老味噌スープに、麺量80gのノンフライ麺、別添の海老オイルが付く。112g、521kcal、ナトリウム2,672mg（食塩相当量6.80g×393換算；100gあたり465kcal・2,386mg）、たんぱく質13.1g・脂質23.4g・炭水化物65.9g。319円（税込）。日清食品製造。",
+          th:"บะหมี่ถ้วยเฉพาะลอว์สัน กำกับโดย Ebisoba Ichigen ร้านราเมงกุ้งดังที่ซัปโปโร เปิดตัว 2 กันยายน 2025 ราคา 288 เยน ตุลาคม 2026 ราคา 319 เยน น้ำซุปมิโสะกุ้งเข้มข้นจากหัวและเปลือกกุ้ง เส้นไม่อัดน้ำมัน 80 ก. พร้อมซองน้ำมันกุ้ง 112 ก. 521 กิโลแคลอรี โซเดียม 2,672 มก. (เกลือ 6.80 ก. × 393; ต่อ 100 ก. 465 กิโลแคลอรี · 2,386 มก.) โปรตีน 13.1 ก. ไขมัน 23.4 ก. คาร์บ 65.9 ก. 319 เยน (รวมภาษี) ผลิตโดยนิสชิน",
+          vi:"Mì cốc riêng của Lawson do Ebisoba Ichigen — quán ramen tôm nổi tiếng ở Sapporo — giám sát. Ra ngày 2/9/2025 giá 288 yên; tháng 10/2026 giá 319 yên. Nước dùng miso tôm đậm từ đầu và vỏ tôm, 80 g mì không chiên, kèm gói dầu tôm. 112 g, 521 kcal, natri 2.672 mg (muối 6,80 g × 393; 100 g: 465 kcal · 2.386 mg), đạm 13,1 g, béo 23,4 g, carb 65,9 g. 319 yên (đã thuế). Nissin sản xuất.",
+          es:"Vaso de fideos exclusivo de Lawson supervisado por Ebisoba Ichigen, famoso local de ramen de gamba de Sapporo. Lanzado el 2 de septiembre de 2025 a 288 yenes; 319 yenes en octubre de 2026. Caldo intenso de miso y gamba hecho con cabezas y cáscaras, 80 g de fideos sin freír y sobre de aceite de gamba. 112 g, 521 kcal, 2.672 mg de sodio (sal 6,80 g × 393; 465 kcal y 2.386 mg por 100 g), 13,1 g de proteína, 23,4 g de grasa, 65,9 g de carbohidratos. 319 yenes con impuestos. Fabricado por Nissin Foods."},
+    points:{
+      ko:["로손 명점 삿포로 에비소바 잇겐 노코우 에비미소 — 2025-09-02 출시(288엔) → 2026-10 319엔", "새우 머리·껍질 풍미의 농후 에비미소 국물, 노프라이 면 80g, 별첨 새우 오일", "112g 521kcal·나트륨 2,672mg, 319엔(세금 포함)"],
+      en:["Lawson Meiten Sapporo Ebisoba Ichigen Noukou Ebi Miso — launched 2 Sep 2025 at ¥288, ¥319 by Oct 2026", "Rich shrimp-miso broth from shrimp heads and shells, 80 g non-fried noodles, shrimp oil", "112 g, 521 kcal, 2,672 mg sodium; ¥319 including tax"]},
+    reviews:[
+      {u:"에비덕후", s:5, sp:4, t:{ko:"새우 향이 정말 진해요. 국물이 묵직하고 맛있어요.",en:"Intense shrimp aroma and a rich, satisfying broth."}},
+      {u:"삿포로팬", s:4, sp:4, t:{ko:"가격이 31엔 올랐지만 새우 오일이 좋아요.",en:"Up ¥31, but the shrimp oil is worth it."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"319엔이면 부담스러운 날도 있어요.",en:"¥319 can feel steep some days."}}]
+  },
+  {
+    id:"famima-niboshimania-kake-niboshi-soba", name:{ko:"패밀리마트 파미마루 NIBOSHIMANIA 카케 노코우 니보시소바",en:"FamilyMart Famimaru NIBOSHIMANIA Kake Noukou Niboshi Soba"}, brand:{ko:"패밀리마트",en:"FamilyMart"},
+    cat:"soup", formats:["cup"], country:"JP",
+    posterUrl:"images/famima-niboshimania-kake-niboshi-soba.jpg",
+    posterFrom:"제품 실사(리뷰 블로그)",
+    releasedAt:"2026-11",
+    tone:"#2B2B2B",
+    taste:{heat:1, salt:5, savor:5, nutty:2, sweet:1, body:5, noodle:4, arom:5},
+    price:{"bag":null, "cup":298},
+    desc:{ko:"패밀리마트 PB '파미마루'가 도쿄 니보시 라멘 명점 'NIBOSHIMANIA'의 감수를 받아 낸 노프라이 컵라면. 2025년 11월 18일 288엔으로 처음 나왔고, 면을 80g으로 늘려 2026년 11월 298엔에 다시 출시했다. 니보시 엑기스에 니보시 가루를 넣은 농후 국물에 액체스프·가루스프 2종, 건더기 없는 '카케' 스타일. 115g(면 80g) 378kcal·나트륨 2,712mg(식염상당량 6.9g×393 환산; 100g당 329kcal·2,358mg), 단백질 15.8g·지방 5.8g·탄수화물 67.3g. 298엔(세금 포함). 동양수산 제조.",
+          en:"A non-fried cup noodle from FamilyMart's Famimaru private label, supervised by Tokyo niboshi-ramen shop NIBOSHIMANIA. First sold on 18 November 2025 for ¥288, it returned in November 2026 at ¥298 with noodles increased to 80 g. A rich broth of niboshi extract and niboshi powder with liquid soup and two powder sachets, in a topping-free 'kake' style. 115 g (80 g noodles), 378 kcal, 2,712 mg sodium (salt 6.9 g × 393; 329 kcal and 2,358 mg per 100 g), 15.8 g protein, 5.8 g fat, 67.3 g carbohydrate. ¥298 including tax. Made by Toyo Suisan.",
+          zh:"FamilyMart自有品牌Famimaru获得东京煮干拉面名店NIBOSHIMANIA监制的非油炸杯面。2025年11月18日以288日元首次上市，2026年11月将面量增至80克、以298日元再上市。煮干提取物加煮干粉的浓厚汤头，配液态汤料和两份粉末汤料，是没有配料的“挂面”风格。115克（面80克）、378千卡、钠2,712毫克（食盐当量6.9克×393换算；每100克329千卡、2,358毫克），蛋白质15.8克、脂肪5.8克、碳水67.3克。298日元（含税）。东洋水产制造。",
+          ja:"ファミリーマートのPB「ファミマル」が、東京の煮干しラーメン名店「NIBOSHIMANIA」の監修で出したノンフライカップ麺。2025年11月18日に288円で初登場し、麺量を80gに増やして2026年11月に298円で再発売。煮干しエキスに煮干し粉を加えた濃厚スープに液体スープと粉末スープ2袋、具なしの「かけ」スタイル。115g（めん80g）、378kcal、ナトリウム2,712mg（食塩相当量6.9g×393換算；100gあたり329kcal・2,358mg）、たんぱく質15.8g・脂質5.8g・炭水化物67.3g。298円（税込）。東洋水産製造。",
+          th:"บะหมี่ถ้วยไม่อัดน้ำมัน của Famimaru แบรนด์ของ FamilyMart กำกับโดย NIBOSHIMANIA ร้านราเมงนิโบชิดังที่โตเกียว เปิดตัว 18 พฤศจิกายน 2025 ราคา 288 เยน กลับมาพฤศจิกายน 2026 ราคา 298 เยน เพิ่มเส้นเป็น 80 ก. น้ำซุปเข้มข้นจากสารสกัดนิโบชิและผงนิโบชิ พร้อมซุปเหลวและผงซุป 2 ซอง ไม่มีเครื่องเคียง แบบคาเกะ 115 ก. (เส้น 80 ก.) 378 กิโลแคลอรี โซเดียม 2,712 มก. (เกลือ 6.9 ก. × 393; ต่อ 100 ก. 329 กิโลแคลอรี · 2,358 มก.) โปรตีน 15.8 ก. ไขมัน 5.8 ก. คาร์บ 67.3 ก. 298 เยน (รวมภาษี) ผลิตโดยโตโยซูอิซัง",
+          vi:"Mì cốc không chiên của nhãn riêng Famimaru thuộc FamilyMart, do quán ramen niboshi nổi tiếng NIBOSHIMANIA ở Tokyo giám sát. Ra ngày 18/11/2025 giá 288 yên, trở lại tháng 11/2026 giá 298 yên với sợi mì tăng lên 80 g. Nước dùng đậm từ chiết xuất và bột cá cơm khô, kèm súp lỏng và 2 gói súp bột, kiểu 'kake' không topping. 115 g (mì 80 g), 378 kcal, natri 2.712 mg (muối 6,9 g × 393; 100 g: 329 kcal · 2.358 mg), đạm 15,8 g, béo 5,8 g, carb 67,3 g. 298 yên (đã thuế). Toyo Suisan sản xuất.",
+          es:"Vaso de fideos sin freír de la marca propia Famimaru de FamilyMart, supervisado por el famoso local de ramen de niboshi NIBOSHIMANIA de Tokio. Lanzado el 18 de noviembre de 2025 a 288 yenes, volvió en noviembre de 2026 a 298 yenes con los fideos aumentados a 80 g. Caldo intenso de extracto y polvo de niboshi con sopa líquida y dos sobres de polvo, sin toppings, estilo kake. 115 g (80 g de fideo), 378 kcal, 2.712 mg de sodio (sal 6,9 g × 393; 329 kcal y 2.358 mg por 100 g), 15,8 g de proteína, 5,8 g de grasa, 67,3 g de carbohidratos. 298 yenes con impuestos. Fabricado por Toyo Suisan."},
+    points:{
+      ko:["패밀리마트 파미마루 NIBOSHIMANIA 카케 노코우 니보시소바 — 2025-11-18(288엔) → 2026-11 298엔", "니보시 엑기스·니보시 가루 농후 국물, 건더기 없는 카케 스타일", "115g(면 80g) 378kcal·나트륨 2,712mg, 298엔(세금 포함)"],
+      en:["FamilyMart Famimaru NIBOSHIMANIA Kake Noukou Niboshi Soba — 18 Nov 2025 (¥288) → Nov 2026 ¥298", "Rich niboshi extract and powder broth, topping-free kake style", "115 g (80 g noodles), 378 kcal, 2,712 mg sodium; ¥298 including tax"]},
+    reviews:[
+      {u:"니보시러버", s:5, sp:5, t:{ko:"쓴맛 없는 진한 니보시 국물이에요. 면도 쫄깃해요.",en:"Deep niboshi broth without bitterness; springy noodles."}},
+      {u:"건더기없어도", s:4, sp:4, t:{ko:"건더기가 없어도 국물이 좋아요. 국물은 좀 짜요.",en:"No toppings, yet the broth satisfies; a little salty."}},
+      {u:"가성비헌터", s:4, sp:4, t:{ko:"298엔에 면 80g이면 양이 괜찮아요.",en:"298 yenes for 80 g of noodles is a good portion."}}]
+  },
+  {
+    id:"tw-ttl-huadiao-chicken-noodle-bowl", name:{ko:"대만주 타이주 화조계면 (화조주 닭고기 국수)",en:"TTL Hua Tiao Chicken Noodles (Taiwan)"}, brand:{ko:"대만주",en:"Taiwan Tobacco & Liquor (TTL)"},
+    cat:"soup", formats:["bag", "cup"], country:"TW",
+    posterUrl:"images/tw-ttl-huadiao-chicken-noodle-bowl.jpg",
+    posterFrom:"유통 판매처 제품컷",
+    releasedAt:"2013",
+    tone:"#8B1E2D",
+    taste:{heat:1, salt:4, savor:5, nutty:2, sweet:2, body:5, noodle:4, arom:5},
+    price:{"bag":46, "cup":49},
+    desc:{ko:"대만주(TTL)가 2013년 내놓은 화조주 라면 시리즈의 대표작. 15년 이상 숙성한 화조주 소스와 닭고기 조리팩, 면, 분말스프·양념으로 구성돼 실제 닭고기와 술 향이 난다. 200g 537kcal·나트륨 2,536mg(100g당 269kcal·1,268mg), 단백질 19.8g·지방 24.8g·탄수화물 58.6g·당류 4g. 2015년 PTT 입소문으로 폭발해 2017년 한 해 1,200만 그릇 이상 팔렸다. 컵 정가 NT$49(전롄), 봉지 3입 NT$139(봉당 약 NT$46), 공식몰 4그릇 NT$236. 끓는 물 3분.",
+          en:"The flagship of Taiwan Tobacco & Liquor's 2013 Huadiao rice-wine noodle line. Aged Huadiao wine sauce, a real chicken retort pouch, noodles and seasonings give it genuine chicken and wine aroma. 200 g, 537 kcal, 2,536 mg sodium (269 kcal and 1,268 mg per 100 g), 19.8 g protein, 24.8 g fat, 58.6 g carbohydrate, 4 g sugars. It went viral on PTT in 2015 and sold over 12 million bowls in 2017. Bowl NT$49 at PX Mart, three bags NT$139 (about NT$46 each), four bowls NT$236 on the official shop. Three minutes with boiling water.",
+          zh:"台湾烟酒公司（TTL）2013年推出的花雕酒泡面系列代表作。含15年以上陈年花雕酒酱包、鸡肉调理包、面体、调味粉和佐料，能吃到真实鸡肉与酒香。200克、537千卡、钠2,536毫克（每100克269千卡、1,268毫克），蛋白质19.8克、脂肪24.8克、碳水58.6克、糖4克。2015年因PTT文章爆红，2017年全年销量超1,200万碗。碗面原价49元新台币（全联），袋装3入139元（每袋约46元），官网4碗236元。沸水3分钟。",
+          ja:"台湾煙酒公司（TTL）が2013年に出した花彫酒ラーメンシリーズの代表作。15年以上熟成の花彫酒ソースと鶏肉レトルトパック、麺、粉末スープ・調味料で本物の鶏肉と酒の香りがする。200g、537kcal、ナトリウム2,536mg（100gあたり269kcal・1,268mg）、たんぱく質19.8g・脂質24.8g・炭水化物58.6g・糖類4g。2015年にPTTで話題となり爆発的に売れ、2017年は年間1,200万杯以上を売り上げた。カップ定価NT$49（PXマート）、袋3袋NT$139（1袋約NT$46）、公式ショップ4杯NT$236。熱湯3分。",
+          th:"ไต้หวันยาสูบและเหล้า (TTL) ออกปี 2013 เป็นตัวแทนซีรีส์บะหมี่เหล้าหัวเตียว มีซอสเหล้าหัวเตียวบ่มกว่า 15 ปี ซองไก่ปรุงสำเร็จ เส้น และเครื่องปรุง ให้กลิ่นไก่และเหล้าจริง 200 ก. 537 กิโลแคลอรี โซเดียม 2,536 มก. (ต่อ 100 ก. 269 กิโลแคลอรี · 1,268 มก.) โปรตีน 19.8 ก. ไขมัน 24.8 ก. คาร์บ 58.6 ก. น้ำตาล 4 ก. ปี 2015 ฮิตบน PTT ปี 2017 ขายได้กว่า 12 ล้านชาม ถ้วย NT$49 (PX Mart) ซอง 3 ห่อ NT$139 (ห่อละประมาณ NT$46) ร้านทางการ 4 ถ้วย NT$236 ต้มน้ำร้อน 3 นาที",
+          vi:"Sản phẩm tiêu biểu trong dòng mì rượu hoa điêu của Công ty Thuốc lá và Rượu Đài Loan (TTL) ra năm 2013. Gồm sốt rượu hoa điêu ủ trên 15 năm, gói thịt gà hầm, mì và gia vị, có vị thịt gà và mùi rượu thật. 200 g, 537 kcal, natri 2.536 mg (100 g: 269 kcal · 1.268 mg), đạm 19,8 g, béo 24,8 g, carb 58,6 g, đường 4 g. Nổi tiếng trên PTT năm 2015, năm 2017 bán hơn 12 triệu tô. Tô NT$49 (PX Mart), 3 gói NT$139 (khoảng NT$46/gói), shop chính thức 4 tô NT$236. Nước sôi 3 phút.",
+          es:"El producto insignia de la línea de fideos con vino de arroz Huadiao que Taiwan Tobacco & Liquor (TTL) lanzó en 2013. Salsa de vino Huadiao con más de 15 años de crianza, bolsa de pollo cocido, fideos y condimentos dan un auténtico aroma a pollo y vino. 200 g, 537 kcal, 2.536 mg de sodio (269 kcal y 1.268 mg por 100 g), 19,8 g de proteína, 24,8 g de grasa, 58,6 g de carbohidratos, 4 g de azúcares. Se hizo viral en PTT en 2015 y vendió más de 12 millones de cuencos en 2017. Cuenco NT$49 en PX Mart, tres bolsas NT$139 (unos NT$46 cada una), cuatro cuencos NT$236 en la tienda oficial. Tres minutos con agua hirviendo."},
+    points:{
+      ko:["대만주 타이주 화조계면 — 2013년 출시, 15년산 화조주 소스 + 닭고기 조리팩", "200g 537kcal·나트륨 2,536mg, 컵 NT$49·봉지 3입 NT$139", "2015년 PTT 입소문 이후 2017년 1,200만 그릇 이상 판매"],
+      en:["TTL Hua Tiao Chicken Noodles — launched 2013, aged Huadiao wine sauce with a real chicken pouch", "200 g, 537 kcal, 2,536 mg sodium; bowl NT$49, three bags NT$139", "Viral on PTT in 2015; over 12 million bowls sold in 2017"]},
+    reviews:[
+      {u:"술향러버", s:5, sp:4, t:{ko:"화조주 향이 은은하고 닭고기가 진짜로 들어 있어요.",en:"Subtle Huadiao aroma and real pieces of chicken."}},
+      {u:"대만여행자", s:4, sp:4, t:{ko:"선물용으로 좋아요. 컵은 NT$49면 가성비 있어요.",en:"Great as a gift; NT$49 a bowl is good value."}},
+      {u:"짠맛주의", s:3, sp:3, t:{ko:"국물은 좀 짜니 다 마시지 않는 게 좋아요.",en:"The broth is salty, so better not finish it."}}]
+  },
+  {
+    id:"tw-unipresident-shiaoguang-spicy-mushroom-bag", name:{ko:"통일면 小時光麵館 한풍 매운 표고버섯 맛 봉지면",en:"Uni-President Shiaoguang Noodle House Spicy Mushroom Flavor Bag Noodle"}, brand:{ko:"통일",en:"Uni-President"},
+    cat:"soup", formats:["bag"], country:"TW",
+    posterUrl:"images/tw-unipresident-shiaoguang-spicy-mushroom-bag.jpg",
+    posterFrom:"제품 실사(보도사진)",
+    releasedAt:"2025-12",
+    tone:"#D62828",
+    taste:{heat:3, salt:4, savor:4, nutty:2, sweet:2, body:4, noodle:4, arom:4},
+    price:{"bag":49, "cup":null},
+    desc:{ko:"통일면 '小時光麵館(샤오광 몐관)' 시리즈가 2025년 12월 낸 한식 컨셉의 매운 표고버섯 국물 봉지면. 한국 된장과 청양고추 가루, 해남 일광 건조 표고를 써서 구수하고 칼칼한 국물을 내고, 폭 2mm 넓은 면과 큼직한 표고 건더기가 특징이다. 92g, 끓는 물에 4분. 단품 NT$49, 4입 NT$135~196(2026년 말~2027년 초 유통가 기준). 열량·나트륨은 확인된 제품 표기가 없어 미확인(100g당 지표에서 제외).",
+          en:"A Korean-style spicy mushroom bag noodle from Uni-President's Shiaoguang Noodle House line, launched in December 2025. Korean doenjang, cheongyang chilli powder and sun-dried Haenam shiitake give a savoury, lightly fiery broth, with 2 mm wide noodles and chunky shiitake pieces. 92 g; four minutes in boiling water. NT$49 a bag, NT$135–196 for four packs in late 2026 and early 2027 retail listings. Calories and sodium are not confirmed on any product label found (excluded from the per-100 g figures).",
+          zh:"统一面“小时光面馆”系列于2025年12月推出的韩式辣香菇汤袋面。使用韩国大酱、青阳辣椒粉与海南日晒香菇，汤头浓郁香辣，面条宽2毫米，配有大块香菇。92克，沸水煮4分钟。单包NT$49，4包装NT$135~196（2026年底至2027年初渠道价）。热量与钠未见确认的产品标示，未确认（不计入每100克指标）。",
+          ja:"統一麺「小時光麵館」シリーズが2025年12月に出した韓国風の辛い椎茸スープ袋麺。韓国のテンジャン、チョンヤン唐辛子粉、海南の天日干し椎茸を使い、コクのあるピリ辛スープに幅2mmの太麺と大きな椎茸の具。92g、熱湯4分。単品NT$49、4袋NT$135〜196（2026年末〜2027年初の小売価格）。カロリーとナトリウムは確認できる製品表示がなく未確認（100gあたり指標から除外）。",
+          th:"บะหมี่ซองรสเผ็ดเห็ดหอมสไตล์เกาหลี ของซีรีส์小時光麵館 (Siaoguang Noodle House) วางขายธันวาคม 2025 ใช้เต้าเจี้ยวเกาหลี ผงพริกชองยาง และเห็ดหอมแห้งตากแดดจากแฮนัม ให้รสเข้มข้นเผ็ดเบา ๆ เส้นกว้าง 2 มม. พร้อมชิ้นเห็ดหอมใหญ่ 92 ก. ต้มน้ำร้อน 4 นาที ซองละ NT$49 แพ็ค 4 ซอง NT$135–196 (ราคาปลีกปลายปี 2026 ถึงต้นปี 2027) แคลอรีและโซเดียมไม่มีฉลากยืนยัน ไม่ทราบ (ไม่รวมในตัวชี้วัดต่อ 100 ก.)",
+          vi:"Mì gói vị nấm hương cay kiểu Hàn của dòng Shiaoguang Noodle House thuộc Uni-President, ra tháng 12/2025. Dùng tương đậu Hàn Quốc, bột ớt cheongyang và nấm hương phơi nắng Haenam, nước dùng đậm và cay nhẹ, sợi mì rộng 2 mm và nấm hương miếng lớn. 92 g, nấu nước sôi 4 phút. NT$49/gói, 4 gói NT$135–196 (giá bán lẻ cuối 2026 đến đầu 2027). Không có nhãn xác nhận calo và natri, chưa xác nhận (không tính vào chỉ số mỗi 100 g).",
+          es:"Fideos en bolsa de sopa de setas picante estilo coreano de la línea Shiaoguang Noodle House de Uni-President, lanzados en diciembre de 2025. Con doenjang coreano, polvo de chile cheongyang y shiitake secado al sol de Haenam logra un caldo sabroso y ligeramente picante, con fideos de 2 mm de ancho y trozos grandes de shiitake. 92 g; cuatro minutos en agua hirviendo. NT$49 por bolsa, NT$135–196 por cuatro paquetes en listados de finales de 2026 y principios de 2027. Calorías y sodio no se confirman en ninguna etiqueta encontrada (fuera de los datos por 100 g)."},
+    points:{
+      ko:["통일면 小時光麵館 한풍 매운 표고버섯 맛 봉지면 — 2025-12 출시", "한국 된장·청양고추 가루·해남 건표고, 폭 2mm 넓은 면, 4분 조리", "92g, 단품 NT$49·4입 NT$135~196, 열량·나트륨 미확인"],
+      en:["Uni-President Shiaoguang Noodle House Spicy Mushroom bag noodle — launched Dec 2025", "Korean doenjang, cheongyang chilli powder, Haenam dried shiitake; 2 mm wide noodles, 4 minutes", "92 g, NT$49 a bag, NT$135–196 for four; calories and sodium not confirmed"]},
+    reviews:[
+      {u:"표고덕후", s:4, sp:4, t:{ko:"표고 향이 진하고 국물이 구수해요. 넓은 면도 좋아요.",en:"Strong shiitake aroma and a savoury broth; the wide noodles are nice."}},
+      {u:"매운맛연구소", s:3, sp:4, t:{ko:"매운맛은 중간 정도예요. 청양고추 향이 살아 있어요.",en:"Medium heat with a clear cheongyang chilli aroma."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"4입 NT$135면 괜찮아요. 단품은 조금 비싸요.",en:"NT$135 for four is fair; a single bag is a bit pricier."}}]
+  },
+  {
+    id:"tw-unipresident-rouzao-flavor-bag", name:{ko:"통일면 로자오(볶은 돼지고기) 맛면",en:"Uni-President Minced Pork Flavor Noodles (Rouzao)"}, brand:{ko:"통일",en:"Uni-President"},
+    cat:"soup", formats:["bag"], country:"TW",
+    posterUrl:"images/tw-unipresident-rouzao-flavor-bag.jpg",
+    posterFrom:"유통 판매처 제품컷(PChome)",
+    tone:"#E03A6E",
+    taste:{heat:1, salt:5, savor:5, nutty:3, sweet:2, body:4, noodle:4, arom:5},
+    price:{"bag":16, "cup":null},
+    desc:{ko:"대만에서 '통일면'(統一麵)으로 불리는 국민 봉지면의 기본형 '로자오(肉燥) 맛'. 향을 낸 돼지기름과 붉은 양파(홍총) 오일팩, 돼지고기·표고·가쓰오 분말스프를 넣어 짭짤하고 고소한 돼지고기 볶음 맛 국물을 낸다. 85g 417kcal·나트륨 1,632mg(100g당 491kcal·1,920mg), 단백질 9.0g·지방 20.7g·탄수화물 48.9g·당류 1.8g. 5입 NT$78~79(봉당 약 NT$16), 유통처 5입 NT$79. 출시 연도는 확인되지 않아 미확인.",
+          en:"The original 'rouzao' (minced pork) flavour of the bag noodle known in Taiwan as 'Tung-I Mien' (Uni-President Noodles). A fragrant lard and fried shallot oil sachet with pork, shiitake and bonito powder soup gives a savoury, salty pork-braise broth. 85 g, 417 kcal, 1,632 mg sodium (491 kcal and 1,920 mg per 100 g), 9.0 g protein, 20.7 g fat, 48.9 g carbohydrate, 1.8 g sugars. Five bags NT$78–79 (about NT$16 each), NT$79 at one retailer. Launch year not confirmed.",
+          zh:"在台湾被称为“统一面”的国民袋面之基本款“肉燥”风味。香浓猪油与红葱头油包，加上猪肉、香菇、柴鱼粉末汤料，汤头咸香有肉燥味。85克、417千卡、钠1,632毫克（每100克491千卡、1,920毫克），蛋白质9.0克、脂肪20.7克、碳水48.9克、糖1.8克。5包装NT$78~79（每袋约NT$16），卖场5包装NT$79。上市年份未确认。",
+          ja:"台湾で「統一麺」と呼ばれる国民的袋麺の基本形「肉燥（ロウザオ）味」。香りを出したラードと赤ねぎ（ホンツォン）のオイルパック、豚肉・椎茸・鰹の粉末スープで塩気のある香ばしい肉そぼろ風スープになる。85g、417kcal、ナトリウム1,632mg（100gあたり491kcal・1,920mg）、たんぱく質9.0g・脂質20.7g・炭水化物48.9g・糖類1.8g。5袋NT$78〜79（1袋約NT$16）、小売5袋NT$79。発売年は未確認。",
+          th:"รสโร่วจาว (หมูสับ) พื้นฐานของบะหมี่ซองชื่อดัง 'ถงอี้เมี่ยน' (Uni-President) ในไต้หวัน ซองน้ำมันหมูหอมและหอมแดงเจียว กับผงซุปหมู เห็ดหอม และปลาคัตสึโอะ ให้รสเค็มมันหอมหมูผัด 85 ก. 417 กิโลแคลอรี โซเดียม 1,632 มก. (ต่อ 100 ก. 491 กิโลแคลอรี · 1,920 มก.) โปรตีน 9.0 ก. ไขมัน 20.7 ก. คาร์บ 48.9 ก. น้ำตาล 1.8 ก. 5 ซอง NT$78–79 (ซองละประมาณ NT$16) ร้านค้า 5 ซอง NT$79 ปีที่ออกไม่ทราบ",
+          vi:"Vị rouzao (thịt băm) cơ bản của mì gói 'Tung-I Mien' (Uni-President) nổi tiếng ở Đài Loan. Gói dầu mỡ heo và hành phi thơm cùng bột súp thịt heo, nấm hương và cá bào cho nước dùng mặn mà thơm vị thịt kho. 85 g, 417 kcal, natri 1.632 mg (100 g: 491 kcal · 1.920 mg), đạm 9,0 g, béo 20,7 g, carb 48,9 g, đường 1,8 g. 5 gói NT$78–79 (khoảng NT$16/gói), một cửa hàng bán 5 gói NT$79. Năm ra mắt chưa xác nhận.",
+          es:"El sabor original 'rouzao' (carne de cerdo picada) del fideo en bolsa conocido en Taiwán como 'Tung-I Mien' (Uni-President). Sobre de aceite de manteca y chalota frita con sopa en polvo de cerdo, shiitake y bonito da un caldo salado y sabroso a carne guisada. 85 g, 417 kcal, 1.632 mg de sodio (491 kcal y 1.920 mg por 100 g), 9,0 g de proteína, 20,7 g de grasa, 48,9 g de carbohidratos, 1,8 g de azúcares. Cinco bolsas NT$78–79 (unos NT$16 cada una), NT$79 en un minorista. Año de lanzamiento no confirmado."},
+    points:{
+      ko:["통일면 로자오 맛면 — 대만 국민 봉지면 기본형", "돼지기름·홍총 오일팩 + 돼지고기·표고·가쓰오 분말스프", "85g 417kcal·나트륨 1,632mg, 5입 NT$78~79(봉당 약 NT$16)"],
+      en:["Uni-President Rouzao noodles — the original flavour of Taiwan's everyday bag noodle", "Lard and fried shallot oil sachet with pork, shiitake and bonito powder soup", "85 g, 417 kcal, 1,632 mg sodium; five bags NT$78–79 (about NT$16 each)"]},
+    reviews:[
+      {u:"대만교환학생", s:5, sp:4, t:{ko:"기본에 충실한 고소한 국물이에요. 날계란 넣으면 최고예요.",en:"Savory, faithful to the classic; even better with an egg."}},
+      {u:"가성비헌터", s:5, sp:5, t:{ko:"봉당 NT$16이면 최고의 가성비예요.",en:"NT$16 a bag is unbeatable value."}},
+      {u:"짠맛주의", s:3, sp:5, t:{ko:"많이 짜요. 국물은 반만 먹는 게 좋아요.",en:"Quite salty; better to drink only half the broth."}}]
+  },
+  {
+    id:"mama-thai-connext-pad-thai-90g", name:{ko:"마마 타이 ConNext 인스턴트 팟타이 90g",en:"MAMA Thai ConNext Instant Pad Thai Noodles 90g"}, brand:{ko:"마마",en:"MAMA (Thai President Foods)"},
+    cat:"stir", formats:["bag"], country:"TH",
+    posterUrl:"images/mama-thai-connext-pad-thai-90g.jpg",
+    posterFrom:"홍콩 판매처 제품컷(cubuy)",
+    tone:"#7B2D8E",
+    taste:{heat:2, salt:4, savor:4, nutty:3, sweet:4, body:3, noodle:4, arom:4},
+    price:{"bag":12, "cup":null},
+    desc:{ko:"태국 마마(Thai President Foods)가 수출용으로 내놓은 'Thai ConNext' 라인의 인스턴트 팟타이. 쌀국수 면을 500ml 끓는 물에 4분 불려 물을 버린 뒤, 새콤·달콤·매콤한 타이 시그니처 소스와 양념에 비벼 먹는다. 90g. 홍콩 cubuy 판매가 HK$12(세일 HK$9). 출시일과 열량·나트륨 표기는 확인되지 않아 미확인(100g당 지표에서 제외).",
+          en:"An instant Pad Thai from Thai President Foods' export 'Thai ConNext' line. Soak the rice noodles in 500 ml boiling water for four minutes, drain, then toss with the sweet, sour and spicy Thai signature sauce and seasonings. 90 g. HK$12 (HK$9 on sale) at cubuy in Hong Kong. Release date and calorie or sodium figures are not confirmed (excluded from the per-100 g figures).",
+          zh:"泰国妈妈（Thai President Foods）出口线“Thai ConNext”的即食泰式炒河粉。将米线放入500毫升沸水泡4分钟，沥干后拌入酸甜微辣的泰式招牌酱与调料。90克。香港cubuy售价HK$12（特价HK$9）。上市日期与热量、钠标示未确认（不计入每100克指标）。",
+          ja:"タイのママ（Thai President Foods）が輸出向けに出した「Thai ConNext」ラインの即席パッタイ。ライスヌードルを熱湯500mlで4分戻して湯を切り、甘酸っぱく辛いタイ定番ソースと調味料で和える。90g。香港cubuyでHK$12（セールHK$9）。発売日とカロリー・ナトリウム表示は未確認（100gあたり指標から除外）。",
+          th:"มาม่า (Thai President Foods) สายส่งออก Thai ConNext พัดไทยกึ่งสำเร็จรูป แช่เส้นข้าวในน้ำร้อน 500 มล. 4 นาที เทน้ำออก คลุกซอสสูตรไทยหวานเปรี้ยวเผ็ดและเครื่องปรุง 90 ก. ขายที่ cubuy ฮ่องกง HK$12 (ลด HK$9) วันเปิดตัวและแคลอรี/โซเดียมยังไม่ยืนยัน (ไม่รวมในตัวชี้วัดต่อ 100 ก.)",
+          vi:"Pad Thái ăn liền thuộc dòng xuất khẩu 'Thai ConNext' của Thai President Foods (MAMA). Ngâm sợi gạo trong 500 ml nước sôi 4 phút, chắt nước rồi trộn với sốt đặc trưng Thái chua, ngọt, cay và gia vị. 90 g. Giá HK$12 (giảm HK$9) tại cubuy Hồng Kông. Ngày ra mắt và chỉ số calo, natri chưa xác nhận (không tính vào chỉ số mỗi 100 g).",
+          es:"Pad Thai instantáneo de la línea de exportación 'Thai ConNext' de Thai President Foods (MAMA). Remojar los fideos de arroz en 500 ml de agua hirviendo cuatro minutos, escurrir y mezclar con la salsa tailandesa agridulce y picante y sus condimentos. 90 g. HK$12 (HK$9 rebajado) en cubuy, Hong Kong. Fecha de lanzamiento y valores de calorías y sodio sin confirmar (fuera de los datos por 100 g)."},
+    points:{
+      ko:["마마 타이 ConNext 인스턴트 팟타이 90g — 태국프레지던트푸드 수출선", "쌀국수 면 500ml 4분 불려 물 버린 뒤 타이 시그니처 소스에 비빔", "90g, 홍콩 HK$12(세일 HK$9), 열량·나트륨 미확인"],
+      en:["MAMA Thai ConNext Instant Pad Thai 90 g — export line of Thai President Foods", "Soak rice noodles in 500 ml for four minutes, drain, then toss with Thai signature sauce", "90 g, HK$12 in Hong Kong (HK$9 on sale); calories and sodium not confirmed"]},
+    reviews:[
+      {u:"팟타이팬", s:4, sp:4, t:{ko:"쌀국수라 쫄깃하고 소스가 새콤달콤해요.",en:"Chewy rice noodles and a sweet-sour sauce."}},
+      {u:"태국라면덕후", s:3, sp:4, t:{ko:"물 버리는 번거로움이 있지만 맛은 팟타이에 가까워요.",en:"Draining is a hassle, but the taste is close to Pad Thai."}},
+      {u:"가성비헌터", s:3, sp:3, t:{ko:"HK$12면 한 끼로는 괜찮아요.",en:"HK$12 is decent for a quick meal."}}]
+  },
+  {
+    id:"nissin-us-cup-noodles-stir-fry-sweet-chili", name:{ko:"닛신 컵누들 스터프라이 스윗 칠리 (미국)",en:"Nissin Cup Noodles Stir Fry Sweet Chili (US)"}, brand:{ko:"닛신",en:"Nissin"},
+    cat:"stir", formats:["cup"], country:"US",
+    posterUrl:"images/nissin-us-cup-noodles-stir-fry-sweet-chili.jpg",
+    posterFrom:"닛신 미국 공식 제품컷",
+    tone:"#7A1F3D",
+    taste:{heat:2, salt:4, savor:4, nutty:2, sweet:4, body:4, noodle:4, arom:4},
+    price:{"bag":null, "cup":1.49},
+    desc:{ko:"닛신 미국법인이 내놓은 비벼 먹는 '컵누들 스터프라이' 라인의 스윗 칠리 맛. 고기 없이 채식으로 만든 볶음면에 그린빈·양배추를 넣고 달콤·매콤한 칠리 소스를 입혔다. 물을 넣고 전자레인지로 3분 조리한 뒤 비벼 먹는다. 82g 370kcal·나트륨 1,130mg(100g당 451kcal·1,378mg), 지방 13g(포화 6g)·탄수화물 55g·당류 7g·단백질 8g. 소매가 US$1.49(ShopRite), 월마트 US$1.44. 출시일은 확인되지 않아 미확인.",
+          en:"The Sweet Chili flavour from Nissin Foods USA's no-drain Cup Noodles Stir Fry line. Vegetarian stir-fry style noodles with green beans and cabbage in a sweet and spicy chilli sauce. Add water, microwave for three minutes and mix. 82 g, 370 kcal, 1,130 mg sodium (451 kcal and 1,378 mg per 100 g), 13 g fat (6 g saturated), 55 g carbohydrate, 7 g sugars, 8 g protein. US$1.49 at ShopRite, US$1.44 at Walmart. Launch date not confirmed.",
+          zh:"日清美国公司不必沥水的“杯面 Stir Fry”系列之甜辣味。素食炒面式面条配青豆和卷心菜，裹上甜辣酱。加水微波3分钟后拌匀食用。82克、370千卡、钠1,130毫克（每100克451千卡、1,378毫克），脂肪13克（饱和6克）、碳水55克、糖7克、蛋白质8克。ShopRite售价US$1.49，沃尔玛US$1.44。上市日期未确认。",
+          ja:"日清食品アメリカの湯切り不要「カップヌードル スターフライ」シリーズのスイートチリ味。肉を使わないベジタリアン炒め麺にインゲンとキャベツを入れ、甘辛いチリソースを絡めた。水を加えて電子レンジ3分で調理し混ぜて食べる。82g、370kcal、ナトリウム1,130mg（100gあたり451kcal・1,378mg）、脂質13g（飽和6g）・炭水化物55g・糖類7g・たんぱく質8g。ShopRiteでUS$1.49、ウォルマートでUS$1.44。発売日は未確認。",
+          th:"รสสวีทชิลี ของซีรีส์ Cup Noodles Stir Fry จากนิสชินสหรัฐฯ ไม่ต้องเทน้ำ เส้นแบบผัด végétarian ใส่ถั่วแขกและกะหล่ำปลี ราดซอสชิลีหวานเผ็ด ใส่น้ำ อุ่นไมโครเวฟ 3 นาที แล้วคลุก 82 ก. 370 กิโลแคลอรี โซเดียม 1,130 มก. (ต่อ 100 ก. 451 กิโลแคลอรี · 1,378 มก.) ไขมัน 13 ก. (อิ่มตัว 6 ก.) คาร์บ 55 ก. น้ำตาล 7 ก. โปรตีน 8 ก. ShopRite US$1.49 วอลมาร์ต US$1.44 วันวางขายไม่ทราบ",
+          vi:"Vị Sweet Chili thuộc dòng Cup Noodles Stir Fry không cần chắt nước của Nissin Foods Mỹ. Mì kiểu xào ăn chay với đậu que và bắp cải, sốt ớt ngọt cay. Thêm nước, quay lò vi sóng 3 phút rồi trộn. 82 g, 370 kcal, natri 1.130 mg (100 g: 451 kcal · 1.378 mg), béo 13 g (bão hòa 6 g), carb 55 g, đường 7 g, đạm 8 g. Giá bán lẻ US$1,49 tại ShopRite, US$1,44 tại Walmart. Ngày ra mắt chưa xác nhận.",
+          es:"Sabor Sweet Chili de la línea Cup Noodles Stir Fry de Nissin Foods USA, que no necesita escurrir. Fideos estilo salteado vegetarianos con judías verdes y col en salsa de chile dulce y picante. Añadir agua, 3 minutos en microondas y mezclar. 82 g, 370 kcal, 1.130 mg de sodio (451 kcal y 1.378 mg por 100 g), 13 g de grasa (6 g saturada), 55 g de carbohidratos, 7 g de azúcares, 8 g de proteína. US$1,49 en ShopRite, US$1,44 en Walmart. Fecha de lanzamiento no confirmada."},
+    points:{
+      ko:["닛신 컵누들 스터프라이 스윗 칠리 (미국) — 물 버리지 않는 비빔형 컵", "채식 볶음면 + 그린빈·양배추 + 달콤매콤 칠리 소스, 전자레인지 3분", "82g 370kcal·나트륨 1,130mg, US$1.49(ShopRite)"],
+      en:["Nissin Cup Noodles Stir Fry Sweet Chili (US) — no-drain stir-fry cup", "Vegetarian noodles with green beans, cabbage and sweet-spicy chilli sauce; 3 minutes in the microwave", "82 g, 370 kcal, 1,130 mg sodium; US$1.49 at ShopRite"]},
+    reviews:[
+      {u:"채식러버", s:4, sp:4, t:{ko:"고기 없이도 맛있어요. 달콤하고 살짝 매콤해요.",en:"Tasty without meat — sweet with a light kick."}},
+      {u:"컵누들팬", s:4, sp:3, t:{ko:"물 안 버려도 돼서 간편해요. 면은 조금 퍼진 느낌이에요.",en:"Convenient with no draining; the noodles come out a little soft."}},
+      {u:"가성비헌터", s:5, sp:4, t:{ko:"US$1.49면 저렴해요.",en:"US$1.49 is cheap."}}]
+  },
 ];
 /* =========================================================
    단종·재출시 청원 데이터
@@ -17705,7 +18038,7 @@ const S = {
   step1:["한국 라면 도감 · 맛 평가","Korean ramen dex · ratings"],
   step2:["해외 라면 확장","Global ramen"],
   step3:["제조사 컨택 · 공식 포스터","Makers · official posters"],
-  foot:["Ramen Dex · v62","Ramen Dex · v62"],
+  foot:["Ramen Dex · v63","Ramen Dex · v63"],
   footSub:["형태·가격·순위·단종 청원 공감 수는 예시 데이터예요. 현역 포스터는 각 제조사 공식 판매몰 이미지, 단종 라면은 옛 포장 실물 사진을 씁니다.","Formats, prices, rankings and cheer counts are sample data. Live posters use each maker's official store image; discontinued bowls use period packaging photos."],
 
   /* --- my top 5 --- */
@@ -19024,7 +19357,14 @@ const PRICE_CUR_BY_ID = {
   "seven-premium-kuro-mayu-tonkotsu":"JPY", "seven-premium-gold-tomita-tonkotsu-gyokai":"JPY",
   "seven-premium-wakame-asari-shio":"JPY",
   "nomi-umami-beef-us":"USD", "nomi-golden-chicken-us":"USD", "nomi-tokyo-curry-us":"USD", "nomi-black-garlic-us":"USD",
-  "nissin-th-korean-hot-chili-carbonara-cup":"THB"
+  "nissin-th-korean-hot-chili-carbonara-cup":"THB",
+  /* v63 신규 14종 중 일본 5종·해외 5종의 현지 통화 가격 */
+  "seven-premium-okura-mekabu-katsuokombu-udon":"JPY",
+  "lawson-yoshimuraya-tonkotsu-shoyu":"JPY", "lawson-wakamusha-tokunou-umakara-tori-taiwan":"JPY",
+  "lawson-sapporo-ebisoba-ichigen-ebimiso":"JPY", "famima-niboshimania-kake-niboshi-soba":"JPY",
+  "tw-ttl-huadiao-chicken-noodle-bowl":"TWD", "tw-unipresident-shiaoguang-spicy-mushroom-bag":"TWD",
+  "tw-unipresident-rouzao-flavor-bag":"TWD", "mama-thai-connext-pad-thai-90g":"HKD",
+  "nissin-us-cup-noodles-stir-fry-sweet-chili":"USD"
 };
 function currencyOf(item) {
   const code = (item && (item.priceCur || PRICE_CUR_BY_ID[item.id])) || "KRW";
@@ -22786,6 +23126,20 @@ function ctryOptionsHTML(cur) {
     '<option value="' + c.id + '"' + (c.id === cur ? " selected" : "") + '>' + c.flag + ' ' + esc(t(c.key)) + '</option>'
   ).join("");
 }
+/* v63: ‘나만의 TOP 5’ 각 행 100g당 지표 칩 — per100Of·dp100Delta·PER100_AVG·pkP100Badge 재사용,
+   PER100 없으면 생략, 나트륨 null이면 칼로리만(구분점 생략) */
+function t5RowP100HTML(it) {
+  const v = per100Of(it);
+  if (!v || !v.kcal) return "";
+  let inner = '<span class="t5-row-p100-t">' + esc(t("pkP100Badge")) + '</span>';
+  inner += '<span class="t5-row-p100-i" data-t5rowp100="kcal"><b>' + num(v.kcal) + '</b>kcal' + dp100Delta(v.kcal, PER100_AVG.kcal) + '</span>';
+  if (v.na !== null) {
+    inner += '<span class="t5-row-p100-sep" aria-hidden="true">·</span>' +
+      '<span class="t5-row-p100-i" data-t5rowp100="na"><b>' + num(v.na) + '</b>mg' + dp100Delta(v.na, PER100_AVG.na) + '</span>';
+  }
+  return '<span class="t5-row-p100" data-t5rowp100="1">' + inner + '</span>';
+}
+
 function renderTop5() {
   if (!el.t5List) return;
   const list = top5List();
@@ -22804,7 +23158,8 @@ function renderTop5() {
       rows.push('<div class="t5-row" data-t5row="' + it.id + '">' + rk +
         '<span class="t5-thumb">' + posterHTML(it, {cls:"t5-poster", newTag:false}) + '</span>' +
         '<span class="t5-main"><span class="t5-name">' + esc(nm(it.name)) + '</span>' +
-          '<span class="t5-sub">' + esc(nm(it.brand)) + ' · ★' + fm(avgOf(it)) + '</span></span>' +
+          '<span class="t5-sub">' + esc(nm(it.brand)) + ' · ★' + fm(avgOf(it)) + '</span>' +
+          t5RowP100HTML(it) + '</span>' +
         '<span class="t5-btns">' +
           '<button class="t5-ib" type="button" data-t5up="' + it.id + '" aria-label="' + esc(t("t5MoveUp")) +
             '"' + (i === 0 ? " disabled" : "") + '>▲</button>' +

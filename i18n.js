@@ -1497,7 +1497,21 @@ window.RAMEN_I18N = {
     "nomi-golden-chicken-us":{zh:"NOMI 金鸡拉面（美国）", ja:"NOMI ゴールデンチキンラーメン（アメリカ）", th:"NOMI ราเมงรสโกลเดนชิกเกน (สหรัฐ)", vi:"NOMI Ramen Golden Chicken (Mỹ)", es:"NOMI Ramen Golden Chicken (EE. UU.)"},
     "nomi-tokyo-curry-us":{zh:"NOMI 东京咖喱拉面（美国）", ja:"NOMI 東京カレーラーメン（アメリカ）", th:"NOMI ราเมงรสโตเกียวแกงกะหรี่ (สหรัฐ)", vi:"NOMI Ramen Tokyo Curry (Mỹ)", es:"NOMI Ramen Tokyo Curry (EE. UU.)"},
     "nomi-black-garlic-us":{zh:"NOMI 黑蒜拉面（美国）", ja:"NOMI ブラックガーリックラーメン（アメリカ）", th:"NOMI ราเมงรสแบล็กการ์ลิก (สหรัฐ)", vi:"NOMI Ramen Black Garlic (Mỹ)", es:"NOMI Ramen Black Garlic (EE. UU.)"},
-    "nissin-th-korean-hot-chili-carbonara-cup":{zh:"日清 Premium Cup 韩式香辣鸡卡邦尼（泰国）", ja:"日清 プレミアムカップ コリアン・ホットチリチキン・カルボナーラ（タイ）", th:"นิสชิน Premium Cup ไก่พริกเกาหลีคาโบนารา (ไทย)", vi:"Nissin Premium Cup Gà Ớt Cay Hàn Quốc Carbonara (Thái Lan)", es:"Nissin Premium Cup Pollo con Chile Picante Coreano Carbonara (Tailandia)"}
+    "nissin-th-korean-hot-chili-carbonara-cup":{zh:"日清 Premium Cup 韩式香辣鸡卡邦尼（泰国）", ja:"日清 プレミアムカップ コリアン・ホットチリチキン・カルボナーラ（タイ）", th:"นิสชิน Premium Cup ไก่พริกเกาหลีคาโบนารา (ไทย)", vi:"Nissin Premium Cup Gà Ớt Cay Hàn Quốc Carbonara (Thái Lan)", es:"Nissin Premium Cup Pollo con Chile Picante Coreano Carbonara (Tailandia)"},
+    "nongshim-shin-ramyun-haemul-eomuk":{zh:"农心 辛拉面 海鲜鱼糕味", ja:"農心 辛ラーメン 海鮮＆練り物", th:"นงชิม ซินราเม็ง ซีฟู้ดแอนด์ลูกชิ้นปลา", vi:"Nongshim Shin Ramyun Hải Sản & Chả Cá", es:"Nongshim Shin Ramyun Haemul y Eomuk (Marisco y Pastel de Pescado)"},
+    "gs25-ghwahchun-aju-maeun-jjamppong":{zh:"GS25 共和春 超辣海鲜面", ja:"GS25 共和春 アジュメウン・チャンポン", th:"GS25 กงฮวาชุน จัมปงเผ็ดมาก", vi:"GS25 Gonghwachun Jjamppong Cay Đặc Biệt", es:"GS25 Gonghwachun Aju Maeun Jjamppong (Fideos de Marisco Muy Picantes)"},
+    "gs25-hong-ramyeon-maeun-cheese-bokkeum":{zh:"GS25 洪拉面 辣味芝士炒面", ja:"GS25 ホンラミョン 辛口チーズ炒め麺", th:"GS25 หงรามยอน บะหมี่ผัดชีสเผ็ด", vi:"GS25 Hong Ramyeon Mì Xào Phô Mai Cay", es:"GS25 Hong Ramyeon Fideos Salteados de Queso Picante"},
+    "gs25-ghwahchun-jjajang-gopbaei-cup":{zh:"GS25 共和春 炸酱大份", ja:"GS25 共和春 チャジャン・コッペギ", th:"GS25 กงฮวาชุน จาจังโกบแบก", vi:"GS25 Gonghwachun Jjajang Gopbaei (Phần Lớn)", es:"GS25 Gonghwachun Jjajang Gopbaei (Ración Grande)"},
+    "seven-premium-okura-mekabu-katsuokombu-udon":{zh:"7 Premium 秋葵裙带菜芽 柴鱼昆布高汤乌冬", ja:"7プレミアム おくらとめかぶ 鰹と昆布だしのうどん", th:"7 Premium อุด้งโอคุระและเมคาบุ น้ำซุปคัตสึโอะคอมบุ", vi:"7 Premium Udon Đậu Bắp Rong Biển Mekabu Nước Dùng Cá Bào Tảo Bẹ", es:"7 Premium Udon con Okra y Mekabu en Caldo de Bonito y Kombu"},
+    "lawson-yoshimuraya-tonkotsu-shoyu":{zh:"Lawson 名店 家系总本山 吉村家 豚骨酱油拉面", ja:"ローソン 名店 家系総本山 吉村家 豚骨醤油ラーメン", th:"ลอว์สัน เมตเต็น โยชิมุรายะ ราเมงตงโกสึโชยุ", vi:"Lawson Meiten Yoshimuraya Ramen Tonkotsu Shoyu", es:"Lawson Meiten Yoshimuraya Ramen Tonkotsu Shoyu"},
+    "lawson-wakamusha-tokunou-umakara-tori-taiwan":{zh:"Lawson 名店 若武者 特浓旨辛 鸡台湾", ja:"ローソン 名店 若武者 特濃旨辛 鶏台湾", th:"ลอว์สัน เมตเต็น วาคามูชะ โทกุโนะอุมาการะ โทริไต้หวัน", vi:"Lawson Meiten Wakamusha Tokunou Umakara Tori Taiwan", es:"Lawson Meiten Wakamusha Tokunou Umakara Tori Taiwan"},
+    "lawson-sapporo-ebisoba-ichigen-ebimiso":{zh:"Lawson 名店 札幌虾面一幻 浓厚虾味噌", ja:"ローソン 名店 札幌えびそば一幻 濃厚えびみそ", th:"ลอว์สัน เมตเต็น ซัปโปโร เอบิโซบะ อิจิเก็น เอบิมิโสะ", vi:"Lawson Meiten Sapporo Ebisoba Ichigen Ebi Miso Đậm", es:"Lawson Meiten Sapporo Ebisoba Ichigen Ebi Miso Intenso"},
+    "famima-niboshimania-kake-niboshi-soba":{zh:"FamilyMart Famimaru NIBOSHIMANIA 挂面浓厚煮干荞麦面", ja:"ファミマル NIBOSHIMANIA かけ濃厚煮干そば", th:"แฟมิมารุ NIBOSHIMANIA โซบะนิโบชิเข้มข้นแบบคาเกะ", vi:"FamilyMart Famimaru NIBOSHIMANIA Soba Niboshi Đậm Kiểu Kake", es:"FamilyMart Famimaru NIBOSHIMANIA Soba Niboshi Intenso Estilo Kake"},
+    "tw-ttl-huadiao-chicken-noodle-bowl":{zh:"台酒 花雕鸡面", ja:"台酒 花彫鶏麺", th:"ไต้หวันยาสูบ หัวเตียวไก่เมี่ยน", vi:"TTL Mì Gà Hoa Điêu", es:"TTL Fideos de Pollo al Vino Huadiao"},
+    "tw-unipresident-shiaoguang-spicy-mushroom-bag":{zh:"统一面 小时光面馆 辛辣香菇风味袋面", ja:"統一麺 小時光麵館 辛口椎茸風味袋麺", th:"ถงอี้เมี่ยน 小时光麵館 บะหมี่ซองรสเห็ดหอมเผ็ด", vi:"Uni-President Mì Gói Vị Nấm Hương Cay Shiaoguang", es:"Uni-President Fideos en Bolsa Sabor Setas Picantes Shiaoguang"},
+    "tw-unipresident-rouzao-flavor-bag":{zh:"统一面 肉燥风味袋面", ja:"統一麺 肉燥風味袋麺", th:"ถงอี้เมี่ยน บะหมี่ซองรสโร่วจาว", vi:"Uni-President Mì Gói Vị Thịt Băm Rouzao", es:"Uni-President Fideos en Bolsa Sabor Cerdo Picado Rouzao"},
+    "mama-thai-connext-pad-thai-90g":{zh:"MAMA 泰国 ConNext 即食泰式炒河粉 90克", ja:"MAMA タイ ConNext 即席パッタイ 90g", th:"มาม่า ไทย ConNext พัดไทยกึ่งสำเร็จรูป 90 ก.", vi:"MAMA Thái ConNext Pad Thái Ăn Liền 90 g", es:"MAMA Thai ConNext Pad Thai Instantáneo 90 g"},
+    "nissin-us-cup-noodles-stir-fry-sweet-chili":{zh:"日清 Cup Noodles Stir Fry 甜辣味（美国）", ja:"日清 カップヌードル スターフライ スイートチリ（アメリカ）", th:"นิสชิน คัพนูดเดิล สเตอร์ฟราย สวีทชิลี (สหรัฐ)", vi:"Nissin Cup Noodles Stir Fry Sweet Chili (Mỹ)", es:"Nissin Cup Noodles Stir Fry Sweet Chili (EE. UU.)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1575,6 +1589,7 @@ window.RAMEN_I18N = {
     "水水灶咖": {zh:"水水灶咖", ja:"水水灶咖", th:"Shuishui Zaoka", vi:"Shuishui Zaoka", es:"Shuishui Zaoka"},
     "NOMI": {zh:"NOMI", ja:"NOMI", th:"NOMI", vi:"NOMI", es:"NOMI"},
     "세이코마트": {zh:"Seicomart", ja:"セイコーマート", th:"เซย์โกมาร์ท", vi:"Seicomart", es:"Seicomart"},
+    "패밀리마트": {zh:"FamilyMart", ja:"ファミリーマート", th:"แฟมิลี่มาร์ท", vi:"FamilyMart", es:"FamilyMart"},
   },
   countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},
