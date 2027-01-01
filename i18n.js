@@ -1483,7 +1483,21 @@ window.RAMEN_I18N = {
     "waiwai-wow-pork-ribs-black-pepper-th":{zh:"Wai Wai WOW 黑胡椒猪排骨拌面（泰国）", ja:"ワイワイ ワオ 豚カルビ黒胡椒味（タイ）", th:"ไวไว ว้าว รสกระดูกหมูพริกไทยดำ (ไทย)", vi:"Wai Wai Wow Mì Xào Sườn Heo Tiêu Đen (Thái Lan)", es:"Wai Wai Wow Fideos Salteados Costilla de Cerdo y Pimienta Negra (Tailandia)"},
     "waiwai-wow-spicy-crispy-chicken-th":{zh:"Wai Wai WOW 香脆鸡肉辣酱拌面（泰国）", ja:"ワイワイ ワオ クリスピーチキン辛口ソース味（タイ）", th:"ไวไว ว้าว รสไก่กรอบซอสเผ็ด (ไทย)", vi:"Wai Wai Wow Mì Xào Gà Giòn Sốt Cay (Thái Lan)", es:"Wai Wai Wow Fideos Salteados Pollo Crujiente Picante (Tailandia)"},
     "haohao-mixao-tom-xao-chua-ngot-vn":{zh:"Hao Hao 炒面 酸甜炒虾味（越南）", ja:"ハオハオ ミーサオ トムサオチュアゴット（ベトナム）", th:"ฮ่าวห่าว มี่ซาว รสกุ้งผัดเปรี้ยวหวาน (เวียดนาม)", vi:"Hao Hao Mì Xào Tôm Xào Chua Ngọt", es:"Hao Hao Mi Xao Tom Xao Chua Ngot (Camarón agridulce, Vietnam)"},
-    "weilih-yiduzan-cilantro-beef-noodle-tw":{zh:"维力 一度赞 香菜牛肉面（台湾）", ja:"ウェイリー 一度賛 パクチー牛肉麺（台湾）", th:"เวย์ลี่ อี้ตู้จั้น บะหมี่เนื้อใส่ผักชี (ไต้หวัน)", vi:"Wei Lih Yi Du Zan Mì Bò Rau Mùi (Đài Loan)", es:"Wei Lih Yi Du Zan Fideos de Ternera con Cilantro (Taiwán)"}
+    "weilih-yiduzan-cilantro-beef-noodle-tw":{zh:"维力 一度赞 香菜牛肉面（台湾）", ja:"ウェイリー 一度賛 パクチー牛肉麺（台湾）", th:"เวย์ลี่ อี้ตู้จั้น บะหมี่เนื้อใส่ผักชี (ไต้หวัน)", vi:"Wei Lih Yi Du Zan Mì Bò Rau Mùi (Đài Loan)", es:"Wei Lih Yi Du Zan Fideos de Ternera con Cilantro (Taiwán)"},
+    "homeplus-chunsam-jjajang-nonfried":{zh:"Simplus 李春三炸酱面 非油炸", ja:"シンプラス イ・チュンサム チャジャンラーメン ノンフライ", th:"ซิมพลัส อีชุนซัม จาจังราเมง เส้นไม่อัดน้ำมัน", vi:"Simplus Mì Jjajang Ichunsam Không Chiên", es:"Simplus Ichunsam Jjajang Ramyun Sin Freír"},
+    "homeplus-leebong-jjamppong-nonfried":{zh:"Simplus 李海峰海鲜面 非油炸", ja:"シンプラス イ・ヘボン チャンポンラーメン ノンフライ", th:"ซิมพลัส อีแฮบง จัมปงราเมง เส้นไม่อัดน้ำมัน", vi:"Simplus Mì Jjamppong Leebong Không Chiên", es:"Simplus Leebong Jjamppong Ramyun Sin Freír"},
+    "nobrand-ramyeon-han-geureut":{zh:"No Brand 一碗拉面（原味）", ja:"No Brand ラミョン・ハングルッ（オリジナル）", th:"No Brand รามยอน ฮัน คือรึด (ออริจินัล)", vi:"No Brand Ramyun Han Geureut (Nguyên bản)", es:"No Brand Ramyun Han Geureut (Original)"},
+    "cu-ganjjamppong-bokkeum-noodle":{zh:"CU Food 干海鲜炒面", ja:"CUフード カン・チャンポン炒め麺", th:"CU Food บะหมี่ผัดกันจัมปง", vi:"CU Food Mì Xào Ganjjamppong", es:"CU Food Fideos Salteados Ganjjamppong"},
+    "samyang-swicy-buldak-big-cup-jp":{zh:"三养 甜蜜辣火鸡面 BIG杯（日本）", ja:"三養 スワイシー プルダック炒め麺 BIGカップ（日本）", th:"ซัมยาง สวิซี บุลดักผัด ถ้วย BIG (ญี่ปุ่น)", vi:"Samyang Mì Xào Buldak Swicy Cốc BIG (Nhật Bản)", es:"Samyang Swicy Buldak Fideos Salteados Vaso BIG (Japón)"},
+    "seicomart-toridashi-shio-soba":{zh:"Seicomart 鸡汤盐味荞麦面", ja:"セイコーマート 鶏だし塩そば", th:"Seicomart โซบะน้ำซุปเกลือไก่", vi:"Seicomart Soba Vị Muối Nước Dùng Gà", es:"Seicomart Soba de Sal con Caldo de Pollo"},
+    "seven-premium-kuro-mayu-tonkotsu":{zh:"7 Premium 黑麻油猪骨拉面", ja:"7プレミアム 黒マー油豚骨ラーメン", th:"7 Premium ราเมงตงโกสึน้ำมันกระเทียมดำ", vi:"7 Premium Ramen Tonkotsu Dầu Tỏi Đen", es:"7 Premium Ramen Tonkotsu Kuro Mayu"},
+    "seven-premium-gold-tomita-tonkotsu-gyokai":{zh:"7 Premium Gold 富田猪骨鱼介中华荞麦面", ja:"7プレミアムゴールド 中華蕎麦とみ田 濃厚豚骨魚介中華そば", th:"7 Premium Gold จูกะโซบะตงโกสึเกียวกาอิ โทมิตะ", vi:"7 Premium Gold Chukasoba Tomita Tonkotsu Gyokai", es:"7 Premium Gold Chukasoba Tomita Tonkotsu Gyokai"},
+    "seven-premium-wakame-asari-shio":{zh:"7 Premium 裙带菜蛤蜊盐味拉面", ja:"7プレミアム わかめたくさん あさりだし塩ラーメン", th:"7 Premium ราเมงเกลือซุปหอยลายสาหร่ายวากาเมะ", vi:"7 Premium Ramen Vị Muối Ngao Rong Biển Wakame", es:"7 Premium Ramen de Sal con Almeja y Wakame"},
+    "nomi-umami-beef-us":{zh:"NOMI 鲜味牛肉拉面（美国）", ja:"NOMI うまみビーフラーメン（アメリカ）", th:"NOMI ราเมงรสอูมามิบีฟ (สหรัฐ)", vi:"NOMI Ramen Umami Beef (Mỹ)", es:"NOMI Ramen Umami Beef (EE. UU.)"},
+    "nomi-golden-chicken-us":{zh:"NOMI 金鸡拉面（美国）", ja:"NOMI ゴールデンチキンラーメン（アメリカ）", th:"NOMI ราเมงรสโกลเดนชิกเกน (สหรัฐ)", vi:"NOMI Ramen Golden Chicken (Mỹ)", es:"NOMI Ramen Golden Chicken (EE. UU.)"},
+    "nomi-tokyo-curry-us":{zh:"NOMI 东京咖喱拉面（美国）", ja:"NOMI 東京カレーラーメン（アメリカ）", th:"NOMI ราเมงรสโตเกียวแกงกะหรี่ (สหรัฐ)", vi:"NOMI Ramen Tokyo Curry (Mỹ)", es:"NOMI Ramen Tokyo Curry (EE. UU.)"},
+    "nomi-black-garlic-us":{zh:"NOMI 黑蒜拉面（美国）", ja:"NOMI ブラックガーリックラーメン（アメリカ）", th:"NOMI ราเมงรสแบล็กการ์ลิก (สหรัฐ)", vi:"NOMI Ramen Black Garlic (Mỹ)", es:"NOMI Ramen Black Garlic (EE. UU.)"},
+    "nissin-th-korean-hot-chili-carbonara-cup":{zh:"日清 Premium Cup 韩式香辣鸡卡邦尼（泰国）", ja:"日清 プレミアムカップ コリアン・ホットチリチキン・カルボナーラ（タイ）", th:"นิสชิน Premium Cup ไก่พริกเกาหลีคาโบนารา (ไทย)", vi:"Nissin Premium Cup Gà Ớt Cay Hàn Quốc Carbonara (Thái Lan)", es:"Nissin Premium Cup Pollo con Chile Picante Coreano Carbonara (Tailandia)"}
   },
   brands: {
     "농심":   {zh:"农心", ja:"農心", th:"นงชิม", vi:"Nongshim", es:"Nongshim"},
@@ -1559,6 +1573,8 @@ window.RAMEN_I18N = {
     "선 누들": {zh:"Sun Noodle", ja:"サンヌードル", th:"ซันนูดเดิล", vi:"Sun Noodle", es:"Sun Noodle"},
     "콰이콰이×타이완주": {zh:"乖乖×台湾菸酒", ja:"乖乖×台湾菸酒", th:"กัวกัว×ไต้หวันทู", vi:"Kuai Kuai × TTL", es:"Kuai Kuai × TTL"},
     "水水灶咖": {zh:"水水灶咖", ja:"水水灶咖", th:"Shuishui Zaoka", vi:"Shuishui Zaoka", es:"Shuishui Zaoka"},
+    "NOMI": {zh:"NOMI", ja:"NOMI", th:"NOMI", vi:"NOMI", es:"NOMI"},
+    "세이코마트": {zh:"Seicomart", ja:"セイコーマート", th:"เซย์โกมาร์ท", vi:"Seicomart", es:"Seicomart"},
   },
   countries: {
     KR: {ko:"한국", en:"Korea", zh:"韩国", ja:"韓国", th:"เกาหลีใต้", vi:"Hàn Quốc", es:"Corea del Sur"},

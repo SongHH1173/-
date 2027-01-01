@@ -1588,3 +1588,12 @@ svg{display:block}
 .oly-row{flex-wrap:wrap;gap:4px 7px}
 .oly-row .oly-p100{flex:0 0 100%;margin-top:0;max-width:100%}
 @media (max-width:360px){.oly-row{gap:3px 6px}.oly-row .oly-p100{padding:2px 4px}}
+
+/* v62: 순위 탭 행 100g당 지표 칩 (도감 평균 대비 ±%) */
+.rank-p100{display:inline-flex;flex-wrap:wrap;align-items:center;gap:1px 4px;flex:0 0 100%;min-width:0;max-width:100%;margin-top:1px;padding:2px 5px;border-radius:7px;background:#F3F7FC;border:1px solid #D9E4F2;font-size:9px;font-weight:800;color:var(--ink2);line-height:1.25}
+.rank-p100-t{font-size:7.5px;font-weight:900;color:#1D4E89;white-space:nowrap}
+.rank-p100-i{display:inline-flex;align-items:center;gap:1px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rank-p100-i b{font-size:10.5px;font-weight:900;color:var(--ink,#1B1B1F);letter-spacing:-.02em}
+.rank-p100-i .dp100-d{margin-left:1px;font-size:7px}
+.rank-p100-sep{color:#B7C6D9}
+@media (max-width:360px){.rank-p100{gap:1px 3px;padding:2px 4px;font-size:8.5px}.rank-p100-t{font-size:7px}.rank-p100-i b{font-size:10px}.rank-p100-i .dp100-d{font-size:6.5px}.rank-sub{gap:4px}}
